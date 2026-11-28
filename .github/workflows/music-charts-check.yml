@@ -16,6 +16,7 @@ permissions:
 concurrency:
   group: nachtfragment-music-charts-check
   cancel-in-progress: false
+  queue: max
 
 jobs:
   validate:
@@ -24,10 +25,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Repository auschecken
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Python einrichten
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
