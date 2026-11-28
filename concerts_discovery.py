@@ -532,22 +532,22 @@ def bing_html_items(raw):
     out=[]
     # Bing marks organic result containers with the b_algo class.
     blocks=re.findall(
-        r'<li\\b(?=[^>]*\\bclass\\s*=\\s*["\\'][^"\\']*\\bb_algo\\b[^"\\']*["\\'])[^>]*>(.*?)</li>',
+        r'<li\b(?=[^>]*\bclass\s*=\s*["\'][^"\']*\bb_algo\b[^"\']*["\'])[^>]*>(.*?)</li>',
         raw or '', re.I | re.S
     )
     for block in blocks:
         match=re.search(
-            r'<h2\\b[^>]*>\\s*<a\\b[^>]*href\\s*=\\s*["\\']([^"\\']+)["\\'][^>]*>(.*?)</a>',
+            r'<h2\b[^>]*>\s*<a\b[^>]*href\s*=\s*["\']([^"\']+)["\'][^>]*>(.*?)</a>',
             block, re.I | re.S
         )
         if not match:
             continue
         link=html.unescape(match.group(1).replace('&amp;','&')).strip()
         title=re.sub(r'(?is)<[^>]+>', ' ', match.group(2))
-        title=re.sub(r'\\s+', ' ', html.unescape(title)).strip()
-        paragraphs=re.findall(r'<p\\b[^>]*>(.*?)</p>', block, re.I | re.S)
+        title=re.sub(r'\s+', ' ', html.unescape(title)).strip()
+        paragraphs=re.findall(r'<p\b[^>]*>(.*?)</p>', block, re.I | re.S)
         description=' '.join(re.sub(r'(?is)<[^>]+>', ' ', p) for p in paragraphs)
-        description=re.sub(r'\\s+', ' ', html.unescape(description)).strip()
+        description=re.sub(r'\s+', ' ', html.unescape(description)).strip()
         link=canonical_url(link)
         if title and link:
             out.append({'title':title,'url':link,'description':description,
