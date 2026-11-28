@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Nachtfragment concert discovery from public artist/source pages, Schema.org, iCalendar feeds, public search feeds and publicly indexed Facebook events.
+"""Nachtfragment concert discovery from public artist/source pages, Schema.org, iCalendar feeds, public HTML search and publicly indexed Facebook events.
 No API keys. Candidates require an explicit future event date and matching artist.
 Only candidates with sufficient evidence are automatically published; others remain for review.
 """
@@ -526,6 +526,35 @@ def rss_items(raw):
             })
     return out
 
+
+def bing_html_items(raw):
+    """Extract organic results from Bing's public HTML page (not its RSS endpoint)."""
+    out=[]
+    # Bing marks organic result containers with the b_algo class.
+    blocks=re.findall(
+        r'<li\\b(?=[^>]*\\bclass\\s*=\\s*["\\'][^"\\']*\\bb_algo\\b[^"\\']*["\\'])[^>]*>(.*?)</li>',
+        raw or '', re.I | re.S
+    )
+    for block in blocks:
+        match=re.search(
+            r'<h2\\b[^>]*>\\s*<a\\b[^>]*href\\s*=\\s*["\\']([^"\\']+)["\\'][^>]*>(.*?)</a>',
+            block, re.I | re.S
+        )
+        if not match:
+            continue
+        link=html.unescape(match.group(1).replace('&amp;','&')).strip()
+        title=re.sub(r'(?is)<[^>]+>', ' ', match.group(2))
+        title=re.sub(r'\\s+', ' ', html.unescape(title)).strip()
+        paragraphs=re.findall(r'<p\\b[^>]*>(.*?)</p>', block, re.I | re.S)
+        description=' '.join(re.sub(r'(?is)<[^>]+>', ' ', p) for p in paragraphs)
+        description=re.sub(r'\\s+', ' ', html.unescape(description)).strip()
+        link=canonical_url(link)
+        if title and link:
+            out.append({'title':title,'url':link,'description':description,
+                        'source_name':'Bing – öffentliche Websuche','source_url':link})
+    return out
+
+
 def search_artist_rss(artist, search_domains=None):
     """Use public Google News RSS without an API key. Do not filter by publication date:
     an older article can announce a future concert, and after:TODAY was excluding useful results.
@@ -561,7 +590,7 @@ def search_artist_rss(artist, search_domains=None):
 
 
 def search_public_facebook_events(artist):
-    """Search several public Bing-indexed Facebook event queries.
+    """Search several public Bing HTML-indexed Facebook event queries.
     Only public event URLs are retained; all hits stay review-only.
     """
     name=artist['name']
@@ -575,12 +604,13 @@ def search_public_facebook_events(artist):
     ]
     found=[]; seen=set(); errors=0; items_seen=0
     for query in queries:
-        url='https://www.bing.com/search?format=rss&count=50&q='+urllib.parse.quote(query)
-        result=fetch_text(url, 'application/rss+xml, application/xml, text/xml, */*;q=0.5')
+        # Use Bing's regular HTML search page. The RSS endpoint is deliberately not used.
+        url='https://www.bing.com/search?q='+urllib.parse.quote(query)+'&count=50'
+        result=fetch_text(url, 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5')
         if not result.get('ok'):
             errors += 1
             continue
-        items=rss_items(result.get('raw',''))
+        items=bing_html_items(result.get('raw',''))
         items_seen += len(items)
         for item in items:
             link=canonical_url(item.get('url'))
