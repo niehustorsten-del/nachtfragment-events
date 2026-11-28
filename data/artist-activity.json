@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-25T17:45:50+00:00",
+  "updated_at": "2026-11-28T23:21:49+00:00",
   "source": "Nachtfragment published concerts.json + manually approved artist-news.json",
   "artist_count": 131,
-  "event_count": 4,
+  "event_count": 1,
   "news_count": 16,
   "artists": {
     "2dcat": {
@@ -357,39 +357,6 @@
       "name": "Hinfort",
       "url": "https://nachtfragment.de/index.php/artists/hinfort",
       "events": [
-        {
-          "id": "hinfort-diary-of-dreams-2026-11-25",
-          "date": "2026-11-25",
-          "title": "Hinfort live with Diary of Dreams",
-          "venue": "Die Stadtmitte",
-          "city": "Karlsruhe",
-          "category": "concert",
-          "status": "confirmed",
-          "url": "https://hinfortmusic.com/home",
-          "source": "Hinfort official"
-        },
-        {
-          "id": "hinfort-diary-of-dreams-2026-11-26",
-          "date": "2026-11-26",
-          "title": "Hinfort live with Diary of Dreams",
-          "venue": "Kesselhaus",
-          "city": "Wiesbaden",
-          "category": "concert",
-          "status": "confirmed",
-          "url": "https://hinfortmusic.com/home",
-          "source": "Hinfort official"
-        },
-        {
-          "id": "hinfort-diary-of-dreams-2026-11-27",
-          "date": "2026-11-27",
-          "title": "Hinfort live with Diary of Dreams",
-          "venue": "F-Haus",
-          "city": "Jena",
-          "category": "concert",
-          "status": "confirmed",
-          "url": "https://hinfortmusic.com/home",
-          "source": "Hinfort official"
-        },
         {
           "id": "hinfort-diary-of-dreams-2026-11-28",
           "date": "2026-11-28",

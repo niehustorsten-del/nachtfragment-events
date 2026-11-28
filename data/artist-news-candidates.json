@@ -1,12 +1,51 @@
 {
-  "updated_at": "2026-11-25T17:38:10+00:00",
+  "updated_at": "2026-11-28T23:14:16+00:00",
   "lookback_days": 45,
   "artist_count": 131,
-  "candidate_count": 72,
+  "candidate_count": 69,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
   "items": [
+    {
+      "id": "bf99a1606285b16c55b5",
+      "artist": "SINE",
+      "artist_slug": "sine",
+      "title": "Chicago Body Beat Duo X & Stacy Make a Formidable Debut With “Command & Coordination” LP",
+      "summary": "There comes a point in every respectable evening when the human animal grows tired of conversation, good manners, and the exhausting business of maintaining a coherent personality. Give it a…   The post  Chicago Body Beat Duo X & Stacy Make a Formidable Debut With “Command & Coordination” LP  appeared first on  Post-Punk.com .",
+      "date": "2026-11-28T03:26:03+00:00",
+      "category": "Interview",
+      "publisher": "Post-Punk.com",
+      "url": "https://post-punk.com/chicago-body-beat-duo-x-stacy-make-a-formidable-debut-with-command-coordination-lp/",
+      "source": "Post-Punk.com",
+      "status": "needs_review"
+    },
+    {
+      "id": "a928a7675ba434e1e228",
+      "artist": "Frontal Boundary",
+      "artist_slug": "frontal-boundary",
+      "title": "Frontal Boundary release ‘Synthetic’ EP with exclusive Bandcamp bonus track",
+      "summary": "American industrial/EBM act Frontal Boundary releases the \"Synthetic\" EP via Alfa Matrix on 27 November 2026, with a bonus track and five remixes.",
+      "date": "2026-11-27T12:42:33+00:00",
+      "category": "Release",
+      "publisher": "Side-Line Magazine",
+      "url": "https://www.side-line.com/frontal-boundary-synthetic-ep/",
+      "source": "Side-Line Magazine",
+      "status": "needs_review"
+    },
+    {
+      "id": "aedfc7fd745697035647",
+      "artist": "Frontal Boundary",
+      "artist_slug": "frontal-boundary",
+      "title": "Frontal Boundary release 'Synthetic' EP - SIDE-LINE",
+      "summary": "Frontal Boundary release 'Synthetic' EP    SIDE-LINE",
+      "date": "2026-11-27T12:42:33+00:00",
+      "category": "Release",
+      "publisher": "SIDE-LINE",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hbFRyNW5uVUJXcF9yZDZmdnJhN2xqSm1kekgzUFltMFR5MkN0WVVvNEVvT3RGQXJ4b0lMYzJiUS02MGFsZlRtczNnU1pIdHFoc19DWkNkR2dESVFBQUNGRGdfTEdrYzQ?oc=5",
+      "source": "Google News",
+      "status": "needs_review"
+    },
     {
       "id": "c06f93117e3889ffb1d4",
       "artist": "Agent Side Grinder",
@@ -51,77 +90,12 @@
       "artist": "Then Comes Silence",
       "artist_slug": "then-comes-silence",
       "title": "Then Comes Silence – ‘Requiem Ballroom’ (Digital/CD/Vinyl Album – Metropolis Records)",
-      "summary": "Then Comes Silence's \"Requiem Ballroom\" is out on Metropolis Records; Karo Kratochwil reviews the Swedish trio's split-concept eighth album for Side-Line.",
-      "date": "2026-11-23T01:35:58+00:00",
-      "category": "Release",
-      "publisher": "Side-Line Magazine",
-      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-review/",
-      "source": "Side-Line Magazine",
-      "status": "needs_review"
-    },
-    {
-      "id": "7c90fbe45f8643b40a16",
-      "artist": "Then Comes Silence",
-      "artist_slug": "then-comes-silence",
-      "title": "Then Comes Silence – ‘Requiem Ballroom’ (Digital/CD/Vinyl Album – Metropolis Records)",
       "summary": "Then Comes Silence’s “Requiem Ballroom” is out on Metropolis Records; Karo Kratochwil reviews the Swedish trio’s split-concept eighth album for Side-Line. 🇺🇦 Side-Line stands with Ukraine - Show ...",
-      "date": "2026-11-22T16:00:00+00:00",
+      "date": "2026-11-22T17:35:00+00:00",
       "category": "Release",
       "publisher": "Dark scene magazines / Bing News",
       "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-review/",
       "source": "Dark scene magazines / Bing News",
-      "status": "needs_review"
-    },
-    {
-      "id": "62c032b0292eee2575f5",
-      "artist": "Agent Side Grinder",
-      "artist_slug": "agent-side-grinder",
-      "title": "Agent Side Grinder review 'The Choir', 2027 tour - SIDE-LINE",
-      "summary": "Agent Side Grinder review 'The Choir', 2027 tour    SIDE-LINE",
-      "date": "2026-11-22T11:13:34+00:00",
-      "category": "Tour / Live",
-      "publisher": "SIDE-LINE",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZEluQW1PN2FHVkRWRmRGUEVJWUJqOEF1WEpkM3cwQzdUTmpXRmZhV2dfaTByWjQtTkh5LTlvSnRjVUNwV1g2YjlRaGo3dHJYLTF5akRlWGRxaEpiTGVleUJub3lLMDMxUjBDemFVSEpBMjJNYm9Fd29rcW1FRkZuMTRVMWI3eUw3d0lkU0xnQ1RMRWVnV1doYUl2YmhfQnNKMGcxcTJCMEZ2YUhCTFJ4Ymt3WVcydVEzRUhvOE96M1k?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "b224525fb540137da081",
-      "artist": "Ductape",
-      "artist_slug": "ductape",
-      "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
-      "summary": "Eastside Festival returns to Karlsbad, Halle (Saale) on 2-3 July 2027 with Mesh, Kite, Heppner's TanzZwang, TRAITRS, Ductape and Then Comes Silence.",
-      "date": "2026-11-21T18:48:59+00:00",
-      "category": "Tour / Live",
-      "publisher": "Side-Line Magazine",
-      "url": "https://www.side-line.com/eastside-festival-2027/",
-      "source": "Side-Line Magazine",
-      "status": "needs_review"
-    },
-    {
-      "id": "55b4b72431b74b71aa1c",
-      "artist": "Then Comes Silence",
-      "artist_slug": "then-comes-silence",
-      "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
-      "summary": "Eastside Festival returns to Karlsbad, Halle (Saale) on 2-3 July 2027 with Mesh, Kite, Heppner's TanzZwang, TRAITRS, Ductape and Then Comes Silence.",
-      "date": "2026-11-21T18:48:59+00:00",
-      "category": "Tour / Live",
-      "publisher": "Side-Line Magazine",
-      "url": "https://www.side-line.com/eastside-festival-2027/",
-      "source": "Side-Line Magazine",
-      "status": "needs_review"
-    },
-    {
-      "id": "b5ad528249a312411ccc",
-      "artist": "TRAITRS",
-      "artist_slug": "traitrs",
-      "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
-      "summary": "Eastside Festival returns to Karlsbad, Halle (Saale) on 2-3 July 2027 with Mesh, Kite, Heppner's TanzZwang, TRAITRS, Ductape and Then Comes Silence.",
-      "date": "2026-11-21T18:48:59+00:00",
-      "category": "Tour / Live",
-      "publisher": "Side-Line Magazine",
-      "url": "https://www.side-line.com/eastside-festival-2027/",
-      "source": "Side-Line Magazine",
       "status": "needs_review"
     },
     {
@@ -138,15 +112,28 @@
       "status": "needs_review"
     },
     {
-      "id": "3a71c2bb9c138d383c13",
-      "artist": "Dancing Plague",
-      "artist_slug": "dancing-plague",
-      "title": "Dancing Plague Announces New Album ‘Endlessness’, Shares Video For ‘Heart So Close’ - SIDE-LINE",
-      "summary": "Dancing Plague Announces New Album ‘Endlessness’, Shares Video For ‘Heart So Close’    SIDE-LINE",
-      "date": "2026-11-21T05:40:18+00:00",
-      "category": "Video",
-      "publisher": "SIDE-LINE",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTGJkSUJwUEQyN3gtZWVibHVzOWtsUjVPR0RQOVpqVFRMMmlvaFZ5WGZfNXFEZElFSTNoM3JrVmxBSDduU1BmR1hLZkxVZHh5ZVlwT1JTNFpXLS1jdXVxOThQM3lzZ0dPU1dJ?oc=5",
+      "id": "55b4b72431b74b71aa1c",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
+      "summary": "Eastside Festival returns to Karlsbad, Halle (Saale) on 2-3 July 2027 with Mesh, Kite, Heppner’s TanzZwang, TRAITRS, Ductape and Then Comes Silence. Organised by Hamburg-based PLUSWELT PROMOTION in ...",
+      "date": "2026-11-21T10:48:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "Dark scene magazines / Bing News",
+      "url": "https://www.side-line.com/eastside-festival-2027/",
+      "source": "Dark scene magazines / Bing News",
+      "status": "needs_review"
+    },
+    {
+      "id": "3382c5106a6acca2cb79",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "Then Comes Silence release new album ‘Requiem Ballroom’ on Metropolis Records - All Music Magazine UK",
+      "summary": "Then Comes Silence release new album ‘Requiem Ballroom’ on Metropolis Records    All Music Magazine UK",
+      "date": "2026-11-21T08:57:17+00:00",
+      "category": "Release",
+      "publisher": "All Music Magazine UK",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUhzbHY1eXl0YVhqTzE1UnJFU3I2cktjM0xiQk5CaWJSQzBtNm1oVTBSMzhuVGowSG5KTXJMTUdoeTFFZWVoWmhRdXhwRVdvYmsxaHRGaEpQU2w5QUdUMDF1UmVVT2p5cmJfM21ZRXBsb0pWYWdmdEtkZ3F1Sk5sUk1ZRzVrVGlmOVJRSkFjcWc4VGxHVzk3YnZ2SFg2VmRjbnFwNGdCcFdXSFhDYnltYmQ4Y1BEdw?oc=5",
       "source": "Google News",
       "status": "needs_review"
     },
@@ -161,19 +148,6 @@
       "publisher": "SIDE-LINE",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13UFVURTZOaGF3MzBBVXFKbnNEWjZLMEtMZnByQVNQbVdnQWxHYndSeGJMWnE0eEJsRTlwNG54b0Y5UW5TeWUyZUJIemFDd2YzN2ZQWW55TzF3ZUM4SmJfMEpXV2RtX05xTTQzdUJOOXVLNTJsbXc?oc=5",
       "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "d7fe50f9f16735da130d",
-      "artist": "Then Comes Silence",
-      "artist_slug": "then-comes-silence",
-      "title": "Then Comes Silence split ‘Requiem Ballroom’ into two halves for eighth album",
-      "summary": "Then Comes Silence release eighth album \"Requiem Ballroom\" on Metropolis Records, led by focus track \"Witches and Demons\", ahead of a January 2027 EU tour.",
-      "date": "2026-11-20T18:43:14+00:00",
-      "category": "Tour / Live",
-      "publisher": "Side-Line Magazine",
-      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-out-now/",
-      "source": "Side-Line Magazine",
       "status": "needs_review"
     },
     {
@@ -216,6 +190,19 @@
       "status": "needs_review"
     },
     {
+      "id": "d7fe50f9f16735da130d",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "Then Comes Silence split ‘Requiem Ballroom’ into two halves for eighth album",
+      "summary": "Then Comes Silence release eighth album “Requiem Ballroom” on Metropolis Records, led by focus track “Witches and Demons”, ahead of a January 2027 EU tour. 🇺🇦 Side-Line stands with Ukraine - Show ...",
+      "date": "2026-11-20T10:43:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "Dark scene magazines / Bing News",
+      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-out-now/",
+      "source": "Dark scene magazines / Bing News",
+      "status": "needs_review"
+    },
+    {
       "id": "91725ce72d963da64b63",
       "artist": "Years of Denial",
       "artist_slug": "years-of-denial",
@@ -239,6 +226,19 @@
       "publisher": "Electrozombies",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tQ2syZUVLWk5kdy1ZS1Nia05TLUd2bnpWUWxzNEZaclV6Wk9QRVZOQmR3bGpJTGVGOG5VRjNFV1pNN3ZrNjJtS1VDYU9sZU9mNTJmS1hDMVJWRU95VGR2ZFpJcjgwOW4wUTVoM0VNTXVUVGZ3SVNMSm9PbmVqNVk?oc=5",
       "source": "Dark scene magazines / Google News",
+      "status": "needs_review"
+    },
+    {
+      "id": "3a71c2bb9c138d383c13",
+      "artist": "Dancing Plague",
+      "artist_slug": "dancing-plague",
+      "title": "Dancing Plague Announces New Album ‘Endlessness’, Shares Video For ‘Heart So Close’ - SIDE-LINE",
+      "summary": "Dancing Plague Announces New Album ‘Endlessness’, Shares Video For ‘Heart So Close’    SIDE-LINE",
+      "date": "2026-11-19T08:44:35+00:00",
+      "category": "Video",
+      "publisher": "SIDE-LINE",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTGJkSUJwUEQyN3gtZWVibHVzOWtsUjVPR0RQOVpqVFRMMmlvaFZ5WGZfNXFEZElFSTNoM3JrVmxBSDduU1BmR1hLZkxVZHh5ZVlwT1JTNFpXLS1jdXVxOThQM3lzZ0dPU1dJ?oc=5",
+      "source": "Google News",
       "status": "needs_review"
     },
     {
@@ -268,19 +268,6 @@
       "status": "needs_review"
     },
     {
-      "id": "7f2186cfd633d3ea9e41",
-      "artist": "Years of Denial",
-      "artist_slug": "years-of-denial",
-      "title": "“Always a Weirdo” — Darkwave Duo Years of Denial Take a Crowbar to Respectability in Video for “Z.F.G.”",
-      "summary": "The struggle is real but you know how it feels when you just don’t care The world has developed a remarkable talent for turning misery into merchandise and selling rebellion…   The post  “Always a Weirdo” — Darkwave Duo Years of Denial Take a Crowbar to Respectability in Video for “Z.F.G.”  appeared first on  Post-Punk.com .",
-      "date": "2026-11-18T15:28:04+00:00",
-      "category": "Video",
-      "publisher": "Post-Punk.com",
-      "url": "https://post-punk.com/always-a-weirdo-darkwave-duo-years-of-denial-take-a-crowbar-to-respectability-in-video-for-z-f-g/",
-      "source": "Post-Punk.com",
-      "status": "needs_review"
-    },
-    {
       "id": "e107588940b4c1753f3f",
       "artist": "Unverkalt",
       "artist_slug": "unverkalt",
@@ -299,7 +286,7 @@
       "artist_slug": "ductape",
       "title": "\"Reflections in the Night\" — Turkish Darkwave Duo Ductape Hold Moonlight in Their Hands in Video for \"D.E.R.T\" - Post-Punk.com",
       "summary": "\"Reflections in the Night\" — Turkish Darkwave Duo Ductape Hold Moonlight in Their Hands in Video for \"D.E.R.T\"    Post-Punk.com",
-      "date": "2026-11-18T12:54:52+00:00",
+      "date": "2026-11-18T08:00:00+00:00",
       "category": "Video",
       "publisher": "Post-Punk.com",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFo4MWNLUmVYNGg1SUxaenpkS0lpcFJQV1FsbW9FV0pXMG9GV1NZT05UQXlBLVFrY3BtckJ4dGJwQ0Y3OEJsbHVYMzZyUUJZVFM4MXNESFd1QkYxREJBeXIyci1sUTF3UjhTb0JtNVUzRzN3aDRuLXA1OWgtOExraUhDaGpSNFdMQVlPR1R6WUEzN2lkczJESXloQTJSaE9DWG14QmtLY0QxcFN6WEYtTkx6UmN6cjZIX0hhQXJBemZQWmk1MkE?oc=5",
@@ -307,41 +294,15 @@
       "status": "needs_review"
     },
     {
-      "id": "775b3cd64068763b1941",
-      "artist": "Ductape",
-      "artist_slug": "ductape",
-      "title": "“Reflections in the Night” — Turkish Darkwave Duo Ductape Hold Moonlight in Their Hands in Video for “D.E.R.T”",
-      "summary": "In a crowded place I’m still unknown Dancing lights, reflections in the night Empty room just messes with my mind The beat goes on Modern civilization has become a magnificent…   The post  “Reflections in the Night” — Turkish Darkwave Duo Ductape Hold Moonlight in Their Hands in Video for “D.E.R.T”  appeared first on  Post-Punk.com .",
-      "date": "2026-11-18T11:46:23+00:00",
-      "category": "Video",
-      "publisher": "Post-Punk.com",
-      "url": "https://post-punk.com/reflections-in-the-night-turkish-darkwave-duo-ductape-hold-moonlight-in-their-hands-in-video-for-d-e-r-t/",
-      "source": "Post-Punk.com",
-      "status": "needs_review"
-    },
-    {
-      "id": "f6e080f4c619090311eb",
-      "artist": "Horror Vacui",
-      "artist_slug": "horror-vacui",
-      "title": "Horror Vacui – Shadows Sanctuary (Digital/CD/Vinyl Album – Artoffact Records) - SIDE-LINE",
-      "summary": "Horror Vacui – Shadows Sanctuary (Digital/CD/Vinyl Album – Artoffact Records)    SIDE-LINE",
-      "date": "2026-11-18T10:16:36+00:00",
+      "id": "45142d1e2c2131ef35f4",
+      "artist": "DIGITAL ENERGY",
+      "artist_slug": "digital-energy",
+      "title": "Digital Energy – Echoes Of Tomorrow (Digital/CD Album – Infacted Recordings)",
+      "summary": "Founded in 2000 as a duo, put on hold between 2009 and 2014, and returning—now as a solo project helmed by David Erdmann—this German act has arrived at its latest album. For this release, Gerrit ...",
+      "date": "2026-11-18T00:00:00+00:00",
       "category": "Release",
-      "publisher": "SIDE-LINE",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XYm1udTlBc1dkcGpDWjdxMElsZ2NPQm41OWgydG9CX1dEN1gtR1BlMGdVOXJNU0J4WG04UDRuOFVpN3dTODRaVzE2cUtMNWEwRU9xb3F0TlJkaGtxRDc4SFpPZm9tTTBMWVdMcnNGQTJadw?oc=5",
-      "source": "Dark scene magazines / Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "94dedb13e34b2e4097b7",
-      "artist": "Paradox Obscur",
-      "artist_slug": "paradox-obscur",
-      "title": "Cold Hearted Festival 2026: Five Editions, Two Stages and the Art of Divided Attention",
-      "summary": "Karo Kratochwil reviews Cold Hearted Festival’s fifth edition in Dresden on 14 November 2026, with HUIR, Night In Athens and Paradox Obscur among eleven acts. Cold Hearted Festival returned to Dresden ...",
-      "date": "2026-11-16T07:45:00+00:00",
-      "category": "Tour / Live",
       "publisher": "Dark scene magazines / Bing News",
-      "url": "https://www.side-line.com/cold-hearted-festival-2026-review/",
+      "url": "https://www.side-line.com/digital-energy-echoes-of-tomorrow-review/",
       "source": "Dark scene magazines / Bing News",
       "status": "needs_review"
     },
@@ -359,29 +320,16 @@
       "status": "needs_review"
     },
     {
-      "id": "b2f3291aa963552e2f9e",
-      "artist": "Deus Ex Lumina",
-      "artist_slug": "deus-ex-lumina",
-      "title": "AMPHI FESTIVAL 2024: KÆLAN MIKLA, RUINED CONFLICT & DEUS EX LUMINA COMPLETE THE LINE-UP! - Peek-a-Boo Magazine",
-      "summary": "AMPHI FESTIVAL 2024: KÆLAN MIKLA, RUINED CONFLICT & DEUS EX LUMINA COMPLETE THE LINE-UP!    Peek-a-Boo Magazine",
-      "date": "2026-11-14T04:44:44+00:00",
-      "category": "Tour / Live",
-      "publisher": "Peek-a-Boo Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVZPVkI4b1RWNmg3aFNRYzUxX2JDbEt0MlNTd1QwR0ZuMmdWVUtyTmd1WjdCaTB3c3cyWGhIZDZvSVgtR0lPVWNoNF9LaFFVVndUMkZ1bTAtWldCOThTRmxlVVRoNFlWM28waXlHalNxYUtNQjB3aFhEeGJNczdUYk9nZzF4U1JQRzhtV1BqMnU4ZVdtcXBmTVhiU044Y2J5U2Q1RVVtVHFyNlJ4dUJLTW9jWEN3elc4RGZhSFRrNHZoeWdxRTlma1pSSQ?oc=5",
-      "source": "Dark scene magazines / Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "8fc806d9701fe41e66f5",
-      "artist": "Kælan Mikla",
-      "artist_slug": "kaelan-mikla",
-      "title": "AMPHI FESTIVAL 2024: KÆLAN MIKLA, RUINED CONFLICT & DEUS EX LUMINA COMPLETE THE LINE-UP! - Peek-a-Boo Magazine",
-      "summary": "AMPHI FESTIVAL 2024: KÆLAN MIKLA, RUINED CONFLICT & DEUS EX LUMINA COMPLETE THE LINE-UP!    Peek-a-Boo Magazine",
-      "date": "2026-11-14T04:44:44+00:00",
-      "category": "Tour / Live",
-      "publisher": "Peek-a-Boo Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVZPVkI4b1RWNmg3aFNRYzUxX2JDbEt0MlNTd1QwR0ZuMmdWVUtyTmd1WjdCaTB3c3cyWGhIZDZvSVgtR0lPVWNoNF9LaFFVVndUMkZ1bTAtWldCOThTRmxlVVRoNFlWM28waXlHalNxYUtNQjB3aFhEeGJNczdUYk9nZzF4U1JQRzhtV1BqMnU4ZVdtcXBmTVhiU044Y2J5U2Q1RVVtVHFyNlJ4dUJLTW9jWEN3elc4RGZhSFRrNHZoeWdxRTlma1pSSQ?oc=5",
-      "source": "Dark scene magazines / Google News",
+      "id": "4b2c9145bc0d47377455",
+      "artist": "Agent Side Grinder",
+      "artist_slug": "agent-side-grinder",
+      "title": "Agent Side Grinder release single ‘The Choir’ on Metropolis Records - SIDE-LINE",
+      "summary": "Agent Side Grinder release single ‘The Choir’ on Metropolis Records    SIDE-LINE",
+      "date": "2026-11-13T12:57:40+00:00",
+      "category": "Release",
+      "publisher": "SIDE-LINE",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NSkNHdVhocmltMVl3WVVXdkZLMTV2c3JIZEVJZzl4SUc4OE9oeWpjQ3JHZHhqUzBpY3g2N2xncXBienZ3TUhIb0g0U3l1ajUxdWNGLWtHODE0TnB4QXRscThXUWE3UQ?oc=5",
+      "source": "Google News",
       "status": "needs_review"
     },
     {
@@ -395,19 +343,6 @@
       "publisher": "Dark scene magazines / Bing News",
       "url": "https://www.side-line.com/agent-side-grinder-the-choir/",
       "source": "Dark scene magazines / Bing News",
-      "status": "needs_review"
-    },
-    {
-      "id": "4b2c9145bc0d47377455",
-      "artist": "Agent Side Grinder",
-      "artist_slug": "agent-side-grinder",
-      "title": "Agent Side Grinder release single ‘The Choir’ on Metropolis Records - SIDE-LINE",
-      "summary": "Agent Side Grinder release single ‘The Choir’ on Metropolis Records    SIDE-LINE",
-      "date": "2026-11-12T23:10:33+00:00",
-      "category": "Release",
-      "publisher": "SIDE-LINE",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NSkNHdVhocmltMVl3WVVXdkZLMTV2c3JIZEVJZzl4SUc4OE9oeWpjQ3JHZHhqUzBpY3g2N2xncXBienZ3TUhIb0g0U3l1ajUxdWNGLWtHODE0TnB4QXRscThXUWE3UQ?oc=5",
-      "source": "Google News",
       "status": "needs_review"
     },
     {
@@ -502,19 +437,6 @@
       "status": "needs_review"
     },
     {
-      "id": "b0f029d91a7bbbd69782",
-      "artist": "Then Comes Silence",
-      "artist_slug": "then-comes-silence",
-      "title": "Then Comes Silence announces January 2027 tour with Agent Side Grinder",
-      "summary": "Then Comes Silence will tour Germany, France, Belgium and Denmark in January 2027 with Agent Side Grinder, behind the album “Requiem Ballroom”. 🇺🇦 Side-Line stands with Ukraine - Show your Support ...",
-      "date": "2026-11-10T01:16:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "Dark scene magazines / Bing News",
-      "url": "https://www.side-line.com/then-comes-silence-2027-tour-agent-side/",
-      "source": "Dark scene magazines / Bing News",
-      "status": "needs_review"
-    },
-    {
       "id": "883cc6cb1504a9ac41b4",
       "artist": "Ductape",
       "artist_slug": "ductape",
@@ -593,6 +515,19 @@
       "status": "needs_review"
     },
     {
+      "id": "baf530002ebbe9377b33",
+      "artist": "Mitra",
+      "artist_slug": "mitra-mitra",
+      "title": "Indore 311 App Gets Know Your Safai Mitra Feature, Residents Can Now Track Sanitation Workers Attendance - Free Press Journal",
+      "summary": "Indore 311 App Gets Know Your Safai Mitra Feature, Residents Can Now Track Sanitation Workers Attendance    Free Press Journal",
+      "date": "2026-11-01T07:00:00+00:00",
+      "category": "Release",
+      "publisher": "Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQblpPTEJGQnFBQnNhTWxtcDRoR2U4UHZXY3dnTTE4dG9OcVpiYWo0VF9lMFp6WDRyUVdUV2tCMFNWUnBLSEt3dEZ5c3pLQ0hCWEpuejdhY3NOSlVTay1vaXpFd2VpeDBRZDJaQm9hTFpqQUVRaE5ZZkRMdC04N1NfYTJpNEFUeXR3bnBvMWozbkdlUlZ4dnNxUDIxLVVCaEtCUUREbU5mUk1mSXVRX09BVEVYRnk2cXc2N1R1YTJBcnN4YVBiZmYwWXBZMDROdVNvS3pBZFY1Wk52WUdhWGpkM2RpenVXcUs2NEJ4OW53Y3h6TU9G0gH6AUFVX3lxTE1DQ29HLU01a05aTjVjcmxSY3FIS2ZkVW95U2pKaWNxaGNMTVJOTC1zaF9KYnBRdG9seTFiVk0xa1lmYzVPMUJCTDlRS0ctZnh0ZUJaS2pHWll6M0lYdVM3Q2Y1cGRrY3JvbkJTTF9ZVDgzemFpaHliaEZYNzJBUzNWd0xaVHh4eGRRTHM3Wnd3Tmx4b0ZNZWJjcG9rZU5LTkFZQ25hQU5sT24tNVNfZi1zbmlySW11UjZtUDhJNFF0YlFmN2ZzZkw0TmtmaWV1NDJ2UFRHTmlfQ3hoTnVPaTJFUlRzTzlRdEx6UDJIdVhfcnpid1k3SzFfN3c?oc=5",
+      "source": "Google News",
+      "status": "needs_review"
+    },
+    {
       "id": "163ea59473cdb43b9ad7",
       "artist": "D'Arcy",
       "artist_slug": "darcy",
@@ -603,6 +538,19 @@
       "publisher": "Flaunt Magazine",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hOGxnVlB2a21wUjR1Ym9qbnptV1Jrby1XTDNHV0FHbUE2ZmFHNV92UjlMVGN2VWg0Y085Y0hyWXR6aDVBOV92X242UjhYVjJucy02MkxjazQ?oc=5",
       "source": "Google News",
+      "status": "needs_review"
+    },
+    {
+      "id": "ee6fb0e6ec105dbc9c12",
+      "artist": "Years of Denial",
+      "artist_slug": "years-of-denial",
+      "title": "Years Of Denial - Zero Fucks Given (Music video) - Electrozombies",
+      "summary": "Years Of Denial - Zero Fucks Given (Music video)    Electrozombies",
+      "date": "2026-10-31T07:00:00+00:00",
+      "category": "Video",
+      "publisher": "Electrozombies",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTJ5QV9TRXI5Q19wRkFKLTJvbDBHbFlYWmRVSVBNZlcwcjg1bHg0VnotSmRCVUdfNmxIZzZKOTE1SThtSE5KV1pYalFfUmZ4MWh4NUdCcENKczVkaGk2dnFFRGNBVlpGSW1yV2hRMjhuOEJjVFpHMjFoWkNpaGI0dU5YWQ?oc=5",
+      "source": "Dark scene magazines / Google News",
       "status": "needs_review"
     },
     {
@@ -801,19 +749,6 @@
       "status": "needs_review"
     },
     {
-      "id": "1ce6c61b10d723527001",
-      "artist": "Julia Holter",
-      "artist_slug": "julia-holter",
-      "title": "Premiere: Hologram Teen Shares New Julia Holter Remix of “Wolkman” - Under the Radar Magazine",
-      "summary": "Premiere: Hologram Teen Shares New Julia Holter Remix of “Wolkman”    Under the Radar Magazine",
-      "date": "2026-10-19T07:00:00+00:00",
-      "category": "Release",
-      "publisher": "Under the Radar Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFdPaXFXTU13M0M2dDg4cHd6QTJfWGtZOFRjWGd1Q3dOYmRaZkU0NEt2RUtDRG53eFpFZWtXZlEta0c2dk5GNE5sN2c3MHRpREF6RFZremw5eE1laXFfRHk0WmFfNnZrQXhxak55ZkVCNl9MZ05GaUtlQjRqOHg0VS1zeTg1UGNXeUVkY3Q5aFEwQ29WUExydTdBVzR0VUxvTk9JMQ?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
       "id": "1504c68bb85a9c4cf3d0",
       "artist": "Then Comes Silence",
       "artist_slug": "then-comes-silence",
@@ -827,6 +762,19 @@
       "status": "needs_review"
     },
     {
+      "id": "f81a02a53530dd6deecd",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "Then Comes Silence announce new album ‘Requiem Ballroom’",
+      "summary": "Then Comes Silence release “Requiem Ballroom,” a new studio album, on 20 November 2026 via Metropolis Records, led by the single “Bye Bye Land.” Swedish post-punk and gothic rock trio Then Comes ...",
+      "date": "2026-10-19T05:42:00+00:00",
+      "category": "Release",
+      "publisher": "Dark scene magazines / Bing News",
+      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom/",
+      "source": "Dark scene magazines / Bing News",
+      "status": "needs_review"
+    },
+    {
       "id": "feefe30fe17e0b53e75e",
       "artist": "DIGITAL ENERGY",
       "artist_slug": "digital-energy",
@@ -837,6 +785,19 @@
       "publisher": "Electrozombies",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU042bEZDTzRJbHRUTVZ6MUxmZXJVelBtU2FmazI4XzZzakRJYVJseHFtczZucV9XQkVDZjduOFhyWE5aMHBWUjd2dlVyTGVqSFNMTUU1Sk15MkJZVGFwel9zR045aDdQRUNxTzFHaGp4WTUzaFdDWERURHJTRm8weHhYSGo?oc=5",
       "source": "Dark scene magazines / Google News",
+      "status": "needs_review"
+    },
+    {
+      "id": "d0d4e625b4852a032fcc",
+      "artist": "Customs",
+      "artist_slug": "customs",
+      "title": "Mahama to meet officials over Customs Act concerns during industrial tour - Adomonline.com",
+      "summary": "Mahama to meet officials over Customs Act concerns during industrial tour    Adomonline.com",
+      "date": "2026-10-16T07:00:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "Adomonline.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ01GSlZnUW5zYkdUalRFWlpMTlMyd2VCdmxWS0hDSWJpNHJuVkRkNE9malRmZkxLRG12NHlrNHZ5Wm9iS1ZleGo0RnJtc3VOcGNHOGZPVDFzZTZIcEYwUE9qaV9nLV9YeDV3QTllTlBnOGpYWGxEWHh2eTNfdHkwX1NRX0lJVjFnclMzWlM1SG82N2paMzFQdTZYZVVRUFZwTjFB?oc=5",
+      "source": "Google News",
       "status": "needs_review"
     },
     {
