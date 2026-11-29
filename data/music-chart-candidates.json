@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-11-25T18:34:26+00:00",
+  "updated_at": "2026-11-29T00:13:12+00:00",
   "approval_required": true,
   "automatic_publication": false,
   "source_count": 23,
@@ -8,32 +8,30 @@
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 50,
-      "candidates": 6
+      "article_links": 45,
+      "candidates": 8
     },
     {
       "name": "Post-Punk.com – New Releases",
       "url": "https://post-punk.com/category/new-releases/",
-      "article_links": 3,
-      "candidates": 2
+      "article_links": 2,
+      "candidates": 1
     },
     {
       "name": "Post-Punk.com – Singles",
       "url": "https://post-punk.com/category/new-releases/singles/",
-      "article_links": 1,
+      "article_links": 2,
       "candidates": 1
     },
     {
       "name": "ReGen Magazine",
       "url": "https://regenmag.com/",
-      "article_links": 0,
-      "candidates": 0
+      "error": "HTTPError"
     },
     {
       "name": "IDIEY OUDIE",
       "url": "https://www.idieyoudie.com/",
-      "article_links": 0,
-      "candidates": 0
+      "error": "URLError"
     },
     {
       "name": "Brutal Resonance",
@@ -43,7 +41,7 @@
     {
       "name": "Obscure Sound",
       "url": "https://www.obscuresound.com/",
-      "article_links": 3,
+      "article_links": 4,
       "candidates": 0
     },
     {
@@ -55,8 +53,7 @@
     {
       "name": "Dark Entries Records",
       "url": "https://darkentriesrecords.com/collections/all",
-      "article_links": 0,
-      "candidates": 0
+      "error": "RemoteDisconnected"
     },
     {
       "name": "Manic Depression Records",
@@ -131,8 +128,122 @@
       "candidates": 0
     }
   ],
-  "candidate_count": 8,
+  "candidate_count": 10,
   "candidates": [
+    {
+      "id": "9a5f225060e54711",
+      "artist_guess": "Frontal Boundary",
+      "release_title_guess": "Synthetic",
+      "headline": "Frontal Boundary release 'Synthetic' EP",
+      "genre_tags": [
+        "EBM",
+        "Industrial"
+      ],
+      "release_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/frontal-boundary-synthetic-ep/",
+      "primary_release_url": "https://alfamatrix.bandcamp.com/album/synthetic-ep-incl-exclusive-bandcamp-bonus-track",
+      "artist_bandcamp_url": "https://alfamatrix.bandcamp.com/album/synthetic-ep-incl-exclusive-bandcamp-bonus-track",
+      "external_release_links": [
+        "https://alfamatrix.bandcamp.com/album/synthetic-ep-incl-exclusive-bandcamp-bonus-track"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/frontal-boundary-band-photo-scaled.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "fe96efcb8fc11b93",
+      "artist_guess": "Oberfunker",
+      "release_title_guess": "Nobody",
+      "headline": "Oberfunker releases new single 'Nobody' ahead of LP",
+      "genre_tags": [
+        "Dark Electro"
+      ],
+      "release_date": "",
+      "article_date": "2026-11-27",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/oberfunker-nobody-single/",
+      "primary_release_url": "",
+      "artist_bandcamp_url": "",
+      "external_release_links": [],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/oberfunker-nobody-scaled.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "dc4bde83975c9a12",
+      "artist_guess": "ÚMBRIEL",
+      "release_title_guess": "Fallen Down Angel",
+      "headline": "ÚMBRIEL releases 'Fallen Down Angel' single and video",
+      "genre_tags": [
+        "Synthpop"
+      ],
+      "release_date": "2026-11-26",
+      "article_date": "2026-11-27",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/umbriel-fallen-down-angel/",
+      "primary_release_url": "https://open.spotify.com/track/6BuUvAZ8BkKW9VHmNZWouV",
+      "artist_bandcamp_url": "",
+      "external_release_links": [
+        "https://open.spotify.com/track/6BuUvAZ8BkKW9VHmNZWouV"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/umbriel-fallen-down-angel.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "cae1cc965e3bc09f",
+      "artist_guess": "DivE to",
+      "release_title_guess": "The Mire",
+      "headline": "DivE to release debut EP 'The Mire' Nov 26",
+      "genre_tags": [
+        "Synthpop"
+      ],
+      "release_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/dive-the-mire-ep/",
+      "primary_release_url": "https://open.spotify.com/album/24HnrDmAmYRdaikVTdP3kE",
+      "artist_bandcamp_url": "",
+      "external_release_links": [
+        "https://open.spotify.com/album/24HnrDmAmYRdaikVTdP3kE"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/dive-scaled.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "0d5008b911c1c31c",
+      "artist_guess": "DJ Diemme",
+      "release_title_guess": "Finlandia' from 'In tension, AL",
+      "headline": "DJ Diemme releases 'Finlandia' from 'In tension, AL'",
+      "genre_tags": [
+        "Industrial"
+      ],
+      "release_date": "",
+      "article_date": "2026-11-25",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/dj-diemme-finlandia/",
+      "primary_release_url": "https://donmawbey.bandcamp.com/track/finlandia",
+      "artist_bandcamp_url": "https://donmawbey.bandcamp.com/track/finlandia",
+      "external_release_links": [
+        "https://donmawbey.bandcamp.com/track/finlandia"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/dj-diemme-in-tension-al.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
     {
       "id": "2a6dfc88bd99024f",
       "artist_guess": "Neurobash",
@@ -203,75 +314,6 @@
       "already_in_chart": false
     },
     {
-      "id": "eb47a248b9d06f9b",
-      "artist_guess": "Conn.RAR",
-      "release_title_guess": "You Don't Care",
-      "headline": "Conn.RAR releases EBM single 'You Don't Care'",
-      "genre_tags": [
-        "EBM"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-20",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/connrar-you-dont-care/",
-      "primary_release_url": "https://connrar.bandcamp.com/album/you-dont-care",
-      "artist_bandcamp_url": "https://connrar.bandcamp.com/album/you-dont-care",
-      "external_release_links": [
-        "https://connrar.bandcamp.com/album/you-dont-care"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/connrar-you-dont-care-cover.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true
-    },
-    {
-      "id": "d79893e858e16850",
-      "artist_guess": "Pawn Pawn",
-      "release_title_guess": "Silhouette",
-      "headline": "Pawn Pawn releases synthpop single 'Silhouette'",
-      "genre_tags": [
-        "Synthpop"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-20",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/pawn-pawn-silhouette/",
-      "primary_release_url": "https://pawnpawn.bandcamp.com/track/silhouette",
-      "artist_bandcamp_url": "https://pawnpawn.bandcamp.com/track/silhouette",
-      "external_release_links": [
-        "https://pawnpawn.bandcamp.com/track/silhouette"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/pawn-pawn-silhouette-cover.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true
-    },
-    {
-      "id": "ab5be552fabd063f",
-      "artist_guess": "Projekt Ich",
-      "release_title_guess": "The Night Before Christmas",
-      "headline": "Projekt Ich releases 'The Night Before Christmas'",
-      "genre_tags": [
-        "Synthpop"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-20",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/projekt-ich-the-night-before-christmas/",
-      "primary_release_url": "https://projektich.bandcamp.com/album/the-night-before-christmas",
-      "artist_bandcamp_url": "https://projektich.bandcamp.com/album/the-night-before-christmas",
-      "external_release_links": [
-        "https://projektich.bandcamp.com/album/the-night-before-christmas"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/projekt-ich-the-night-before-christmas-cover.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
       "id": "8eb8343244ab9486",
       "artist_guess": "Twin Ion Engine",
       "release_title_guess": "(III) Midsummer Lover",
@@ -308,7 +350,7 @@
       "release_date": "",
       "article_date": "2026-11-13",
       "format_guess": "Single / Track",
-      "publisher": "Post-Punk.com – New Releases",
+      "publisher": "Post-Punk.com – Singles",
       "source_url": "https://post-punk.com/mighty-darkwave-duo-deathday-returns-with-venemous-new-single-hungry-ghosts/",
       "primary_release_url": "",
       "artist_bandcamp_url": "https://deathday.bandcamp.com/",
