@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:32:57+00:00",
+  "updated_at": "2026-11-29T14:40:00+00:00",
   "count": 21,
   "candidates": [
     {
@@ -171,7 +171,7 @@
       "score": 12,
       "status": "needs_review",
       "first_seen": "2026-11-25T16:02:20+00:00",
-      "last_seen": "2026-11-29T00:27:21+00:00",
+      "last_seen": "2026-11-29T14:33:49+00:00",
       "source_type": "public_html_event_card",
       "review_required": true,
       "candidate_type": "html_event_card",
@@ -374,7 +374,7 @@
       "score": 12,
       "status": "needs_review",
       "first_seen": "2026-11-21T00:40:00+00:00",
-      "last_seen": "2026-11-29T00:27:18+00:00",
+      "last_seen": "2026-11-29T14:33:46+00:00",
       "source_type": "public_html_event_card",
       "review_required": true,
       "candidate_type": "html_event_card",
@@ -396,7 +396,7 @@
       "score": 18,
       "status": "needs_review",
       "first_seen": "2026-11-21T00:40:02+00:00",
-      "last_seen": "2026-11-29T00:27:20+00:00",
+      "last_seen": "2026-11-29T14:33:48+00:00",
       "source_type": "public_ical_event",
       "review_required": true,
       "candidate_type": "calendar_feed_event",
@@ -463,7 +463,7 @@
       "score": 18,
       "status": "needs_review",
       "first_seen": "2026-11-21T00:40:02+00:00",
-      "last_seen": "2026-11-29T00:27:20+00:00",
+      "last_seen": "2026-11-29T14:33:48+00:00",
       "source_type": "public_ical_event",
       "review_required": true,
       "candidate_type": "calendar_feed_event",
