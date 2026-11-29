@@ -1,7 +1,7 @@
 {
   "title": "Nachtfragment Music Charts",
   "issue": "Top 50 · laufende Ausgabe",
-  "updated_at": "2026-11-25T16:15:28+01:00",
+  "updated_at": "2026-11-29T15:47:45+01:00",
   "methodology": {
     "scope": "Internationaler Dark Underground – inklusive DIY-, Bandcamp-, Independent- und Kleinstlabel-Veröffentlichungen",
     "genres": [
@@ -180,8 +180,8 @@
     ],
     "source_handling": "Nicht RSS-only arbeiten: Bandcamp-Artist- und Labelseiten, Genre-/Tag-Seiten, Labelkataloge, offizielle Artist-Websites, YouTube- und SoundCloud-Kanäle sowie unabhängige Szenequellen direkt prüfen. RSS darf nur Hinweise liefern. Veröffentlichungsdatum und Format immer an der konkreten Primärquelle prüfen; das Veröffentlichungsdatum eines Artikels nicht mit dem Release-Datum verwechseln. Wenn Bandcamp vor den Streamingdiensten veröffentlicht, das Bandcamp-Datum verwenden und spätere Plattformtermine in release_note dokumentieren.",
     "verification": "Jeder Kandidat benötigt eine konkrete Primärquelle (Artist, Label oder Release-Seite). Soweit verfügbar, zusätzlich eine unabhängige Szenequelle. Artist, Titel, Genre, Format und tatsächliches Veröffentlichungsdatum prüfen. Singles, EPs, Alben und Split-Releases sind zulässig. Keine Preorders ohne bereits verfügbare Musik, bloßen Video-Teaser, Reissues, Remaster, Re-Releases oder Dubletten aufnehmen. Bei unklarer Datierung nicht aufnehmen.",
-    "last_checked": "2026-11-25",
-    "last_check_summary": "Vier zusätzliche Neuaufnahmen anhand direkter Artist-/Labelquellen geprüft; 50 Plätze beibehalten; Primär- und Zweitquellen dokumentiert; Vorbestellungen und Demo-Teaser ausgeschlossen.",
+    "last_checked": "2026-11-29",
+    "last_check_summary": "Sieben zusätzliche Veröffentlichungen anhand direkter Artist-/Labelseiten geprüft; Primärquellen und unabhängige Szenequellen soweit verfügbar abgeglichen; Top 50 auf 50 Plätze begrenzt.",
     "audit_notes": [
       "Entfernt: Anton – Répression (tatsächliche Veröffentlichung im Juni 2026, nicht November).",
       "Entfernt: Charm School – Desolation (tatsächliche Bandcamp-Veröffentlichung im September 2026).",
@@ -202,7 +202,18 @@
       "Neu aufgenommen: Petrified Entity – Deliverance (24.11.2026); Bandcamp-Release mit Datumsabgleich über Amazon Music; dritter Teil einer Death-Industrial-/Power-Electronics-Trilogie.",
       "Neu aufgenommen: Ekoplekz – Kontraflow EP (24.11.2026); direkte Bandcamp-Veröffentlichung. Eine unabhängige Zweitquelle war bei dieser Prüfung nicht auffindbar.",
       "Nicht aufgenommen: Doors In The Labyrinth – Too Young To Know (demo version), da die Seite den Track ausdrücklich als Demo-Vorschau für ein geplantes Album 2027 beschreibt.",
-      "Nicht aufgenommen: TWICE A MAN – Reveries Before Silence und THEN COMES SILENCE – Requiem Ballroom, da die geprüften Bandcamp-Seiten weiterhin Vorbestellungen mit nur einem bzw. zwei vorab verfügbaren Tracks auswiesen."
+      "Nicht aufgenommen: TWICE A MAN – Reveries Before Silence und THEN COMES SILENCE – Requiem Ballroom, da die geprüften Bandcamp-Seiten weiterhin Vorbestellungen mit nur einem bzw. zwei vorab verfügbaren Tracks auswiesen.",
+      "Neu aufgenommen: The Silence Industry – (Take Me) Offline / …and October Awaits! (06.11.2026); vier Tracks in der Bandcamp-Edition, Primärquelle und unabhängige Szenequellen geprüft.",
+      "Neu aufgenommen: Ringfinger – Your Burning Stare (15.11.2026); direkte Bandcamp-Veröffentlichung, zusätzlich in der ElektroSpank-Neuerscheinungsübersicht geführt.",
+      "Neu aufgenommen: XTR HUMAN – Durch die Wand (20.11.2026); Artist-/Label-Bandcamp sowie I Die: You Die und Medienkonverter abgeglichen.",
+      "Neu aufgenommen: Profit Prison – In Memoriam (18.11.2026); verfügbare Single aufgenommen, das zugehörige Album bleibt für Januar 2027 angekündigt.",
+      "Neu aufgenommen: [:S.I.T.D:] – Welt:Ende (20.11.2026); fünf Tracks auf Infacted Recordings Bandcamp, zusätzlich von I Die: You Die besprochen.",
+      "Neu aufgenommen: Dismantled – Endless (20.11.2026); vollständiges Album auf Artist-Bandcamp, durch Side-Line gegengeprüft.",
+      "Neu aufgenommen: THEN COMES SILENCE – Requiem Ballroom (20.11.2026); vollständiges Album ist inzwischen auf Bandcamp verfügbar; die frühere Vorbestellungsprüfung ist damit überholt.",
+      "Nicht aufgenommen: VIPER VAMPIRES – Albumseite weiterhin als Vorbestellung mit nur zwei vorab verfügbaren Titeln.",
+      "Nicht aufgenommen: Calm Within The Storm – Bandcamp-Seite weiterhin als Vorbestellung; widersprüchliche Promo-/Radio-Termine nicht als bestätigte vollständige Veröffentlichung gewertet.",
+      "Nicht aufgenommen: Kommando – Electronic Spasm, da die Veröffentlichung remasterte Aufnahmen aus den Jahren 1993/1994 sammelt.",
+      "Nicht aufgenommen: AUS!Funkt – Back Into The Darkness, Dancing Plague – Heart So Close und Raised by Wolves & Su Eko – THE LAW, da bei dieser Prüfung keine hinreichend abrufbare konkrete Primärquelle mit verifiziertem Release-Datum gesichert werden konnte."
     ]
   },
   "tracks": [
@@ -261,7 +272,6 @@
       "primary_source": "https://manufracturemusic.bandcamp.com/track/iron-breath-2",
       "secondary_source": "https://www.side-line.com/manufracture-music-iron-breath/",
       "note": "Self-released; analog-hardware production",
-      "movement": "new",
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/manufracture-music-iron-breath-1024x1024.webp"
     },
     {
@@ -275,8 +285,7 @@
       "source": "https://aufnahmeundwiedergabe.bandcamp.com/album/ein-sarg",
       "bandcamp": "https://aufnahmeundwiedergabe.bandcamp.com/album/ein-sarg",
       "primary_source": "https://aufnahmeundwiedergabe.bandcamp.com/album/ein-sarg",
-      "note": "Ein Track; veröffentlicht über aufnahme + wiedergabe",
-      "movement": "new"
+      "note": "Ein Track; veröffentlicht über aufnahme + wiedergabe"
     },
     {
       "position": 7,
@@ -345,8 +354,7 @@
       "source": "https://www.medienkonverter.de/artikel/crying-vessel-warnen-mit-social-panic-vor-desinformation",
       "bandcamp": "https://cryingvessel.bandcamp.com/track/social-panic",
       "primary_source": "https://cryingvessel.bandcamp.com/track/social-panic",
-      "secondary_source": "https://www.medienkonverter.de/artikel/crying-vessel-warnen-mit-social-panic-vor-desinformation",
-      "movement": "new"
+      "secondary_source": "https://www.medienkonverter.de/artikel/crying-vessel-warnen-mit-social-panic-vor-desinformation"
     },
     {
       "position": 13,
@@ -396,8 +404,7 @@
       "bandcamp": "https://magnavolt.bandcamp.com/track/crucified-into-static",
       "primary_source": "https://magnavolt.bandcamp.com/track/crucified-into-static",
       "youtube": "https://youtu.be/LUGbRNDTwp4",
-      "artist_url": "https://magnavoltmusic.com/",
-      "movement": "new"
+      "artist_url": "https://magnavoltmusic.com/"
     },
     {
       "position": 17,
@@ -407,7 +414,6 @@
       "release": "2026-11-20",
       "country": "Switzerland",
       "format": "Single",
-      "movement": "new",
       "source": "https://www.side-line.com/coldstar-into-the-void/",
       "bandcamp": "https://coldstarmusic.bandcamp.com/track/into-the-void",
       "primary_source": "https://coldstarmusic.bandcamp.com/track/into-the-void",
@@ -470,8 +476,7 @@
       "bandcamp": "https://seasurfer.bandcamp.com/album/trip",
       "primary_source": "https://seasurfer.bandcamp.com/album/trip",
       "secondary_source": "https://www.side-line.com/seasurfer-trip-ep-hush-now/",
-      "youtube": "https://youtu.be/0BIlyEcXPS0",
-      "movement": "new"
+      "youtube": "https://youtu.be/0BIlyEcXPS0"
     },
     {
       "position": 23,
@@ -522,7 +527,6 @@
         "https://thesanctuarygate.com/en/gazette/2026-11-22/"
       ],
       "release_note": "Bandcamp-Veröffentlichung am 22.11.2026; Streaming-Plattformen ab 24.12.2026.",
-      "movement": "new",
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/deadly-sins-ghosts-single-2026.webp"
     },
     {
@@ -570,6 +574,122 @@
       "bandcamp": "https://lavidaesunmus.bandcamp.com/album/winter-in-a-e"
     },
     {
+      "artist": "The Silence Industry",
+      "title": "(Take Me) Offline / …and October Awaits!",
+      "genre": "Industrial Goth / Deathrock / Post-Punk / Dark Ambient",
+      "release": "2026-11-06",
+      "country": "Canada",
+      "format": "Double Single (4-track Bandcamp edition)",
+      "source": "https://thesilenceindustry.bandcamp.com/album/take-me-offline-and-october-awaits",
+      "bandcamp": "https://thesilenceindustry.bandcamp.com/album/take-me-offline-and-october-awaits",
+      "primary_source": "https://thesilenceindustry.bandcamp.com/album/take-me-offline-and-october-awaits",
+      "secondary_sources": [
+        "https://riot-magazine.com/reviews/the-silence-industry-take-me-offline-and-october-awaits/",
+        "https://thesanctuarygate.com/en/gazette/2026-11-08/",
+        "https://aenaos-records.com/news/the-silence-industry-take-me-offline/"
+      ],
+      "release_note": "Zwei Titel-Singles plus zwei exklusive Bandcamp-Tracks; DIY-Aufnahme und -Mix.",
+      "position": 31
+    },
+    {
+      "artist": "Ringfinger",
+      "title": "Your Burning Stare",
+      "genre": "Darkwave / Coldwave / Post-Punk",
+      "release": "2026-11-15",
+      "country": "Canada",
+      "format": "Single",
+      "source": "https://rngfngr.bandcamp.com/album/your-burning-stare",
+      "bandcamp": "https://rngfngr.bandcamp.com/album/your-burning-stare",
+      "primary_source": "https://rngfngr.bandcamp.com/album/your-burning-stare",
+      "secondary_source": "https://www.elektrospank.com/news/28-flash/900-this-week-in-dark-alternative-new-releases-november-16-20-2026",
+      "movement": "new",
+      "position": 32
+    },
+    {
+      "artist": "XTR HUMAN",
+      "title": "Durch die Wand",
+      "genre": "EBM / Industrial / Coldwave",
+      "release": "2026-11-20",
+      "country": "Germany",
+      "format": "Single",
+      "source": "https://wieeingott.bandcamp.com/track/durch-die-wand",
+      "bandcamp": "https://wieeingott.bandcamp.com/track/durch-die-wand",
+      "primary_source": "https://wieeingott.bandcamp.com/track/durch-die-wand",
+      "secondary_sources": [
+        "https://www.idieyoudie.com/2026/11/23/tracks-november-23rd-2026/",
+        "https://www.medienkonverter.de/artikel/xtr-human-gehen-mit-durch-die-wand-den-naechsten-schritt"
+      ],
+      "movement": "new",
+      "position": 33
+    },
+    {
+      "artist": "Profit Prison",
+      "title": "In Memoriam",
+      "genre": "Dark Synthpop / Darkwave / Minimal Synth",
+      "release": "2026-11-18",
+      "country": "USA",
+      "format": "Single",
+      "source": "https://profitprison.bandcamp.com/track/in-memoriam",
+      "bandcamp": "https://profitprison.bandcamp.com/track/in-memoriam",
+      "primary_source": "https://profitprison.bandcamp.com/track/in-memoriam",
+      "secondary_sources": [
+        "https://www.idieyoudie.com/2026/11/23/tracks-november-23rd-2026/",
+        "https://thesanctuarygate.com/de/gazette/2026-11-20/",
+        "https://www.side-line.com/profit-prison-why-art-thou-wroth-lp/"
+      ],
+      "release_note": "Die Single ist bereits verfügbar; das zugehörige Album ist für Januar 2027 angekündigt.",
+      "movement": "new",
+      "position": 34
+    },
+    {
+      "artist": "[:S.I.T.D:]",
+      "title": "Welt:Ende",
+      "genre": "Dark Electro / EBM / Industrial",
+      "release": "2026-11-20",
+      "country": "Germany",
+      "format": "EP",
+      "source": "https://infactedrecordings.bandcamp.com/album/welt-ende",
+      "bandcamp": "https://infactedrecordings.bandcamp.com/album/welt-ende",
+      "primary_source": "https://infactedrecordings.bandcamp.com/album/welt-ende",
+      "secondary_source": "https://www.idieyoudie.com/2026/11/23/tracks-november-23rd-2026/",
+      "movement": "new",
+      "position": 35
+    },
+    {
+      "artist": "Dismantled",
+      "title": "Endless",
+      "genre": "Electro-Industrial / EBM / Dark Electronic",
+      "release": "2026-11-20",
+      "country": "USA",
+      "format": "Album",
+      "source": "https://dismantled.bandcamp.com/album/endless",
+      "bandcamp": "https://dismantled.bandcamp.com/album/endless",
+      "primary_source": "https://dismantled.bandcamp.com/album/endless",
+      "secondary_sources": [
+        "https://www.side-line.com/dismantled-endless-album/",
+        "https://www.elektrospank.com/news/28-flash/900-this-week-in-dark-alternative-new-releases-november-16-20-2026"
+      ],
+      "movement": "new",
+      "position": 36
+    },
+    {
+      "artist": "THEN COMES SILENCE",
+      "title": "Requiem Ballroom",
+      "genre": "Darkwave / Gothic Rock / Post-Punk",
+      "release": "2026-11-20",
+      "country": "Sweden",
+      "format": "Album",
+      "source": "https://thencomessilence.bandcamp.com/album/requiem-ballroom",
+      "bandcamp": "https://thencomessilence.bandcamp.com/album/requiem-ballroom",
+      "primary_source": "https://thencomessilence.bandcamp.com/album/requiem-ballroom",
+      "secondary_sources": [
+        "https://www.elektrospank.com/reviews/cd-reviews/897-then-comes-silence-requiem-ballroom-review",
+        "https://www.elektrospank.com/news/28-flash/900-this-week-in-dark-alternative-new-releases-november-16-20-2026"
+      ],
+      "movement": "new",
+      "position": 37
+    },
+    {
       "artist": "Silent Impulse",
       "title": "Transmutation",
       "genre": "Industrial / Powernoise / Dark Electronics",
@@ -577,7 +697,7 @@
       "country": "USA",
       "format": "EP",
       "source": "https://www.side-line.com/silent-impulse-transmutation-ep/",
-      "position": 31
+      "position": 38
     },
     {
       "artist": "Boustrophedon",
@@ -587,10 +707,10 @@
       "country": "USA",
       "format": "Album",
       "source": "https://www.side-line.com/boustrophedon-pathos/",
-      "position": 32
+      "position": 39
     },
     {
-      "position": 33,
+      "position": 40,
       "artist": "Kurschatten",
       "title": "Testbild",
       "genre": "Post-Punk / Coldwave / Darkwave",
@@ -608,10 +728,10 @@
       "country": "France",
       "format": "Single",
       "source": "https://www.side-line.com/temet-not-the-same-soul-single/",
-      "position": 34
+      "position": 41
     },
     {
-      "position": 35,
+      "position": 42,
       "artist": "Seven Trees",
       "title": "Dream Collapse",
       "genre": "Dark Electro / Industrial / EBM",
@@ -623,7 +743,7 @@
       "secondary_source": "https://www.idieyoudie.com/2026/11/20/observer-the-devil-the-universe-and-seven-trees/"
     },
     {
-      "position": 36,
+      "position": 43,
       "artist": "Damien Hearse",
       "title": "EXTINCTION EVENT",
       "genre": "Darkwave / EBM / Industrial / Post-Punk",
@@ -635,7 +755,7 @@
       "secondary_source": "https://thesanctuarygate.com/en/gazette/"
     },
     {
-      "position": 37,
+      "position": 44,
       "artist": "The Ordure",
       "title": "Fisch",
       "genre": "Industrial / Tribal Noise / Electro-Industrial / EBM",
@@ -647,11 +767,10 @@
       "primary_source": "https://dresscodeblack.bandcamp.com/album/fisch",
       "secondary_source": "https://www.side-line.com/the-ordure-fisch-single/",
       "release_note": "Bandcamp-Veröffentlichung am 22.11.2026; Streaming-Plattformen ab 04.12.2026.",
-      "movement": "new",
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/the-ordure-fisch-single-2026.webp"
     },
     {
-      "position": 38,
+      "position": 45,
       "artist": "The Devil & The Universe",
       "title": "Nocturnal Transmissions",
       "genre": "Darkwave / Ritual Electronics / Experimental Electronics",
@@ -663,7 +782,7 @@
       "secondary_source": "https://www.idieyoudie.com/2026/11/20/observer-the-devil-the-universe-and-seven-trees/"
     },
     {
-      "position": 39,
+      "position": 46,
       "artist": "MARS",
       "title": "The Scorpion",
       "genre": "Apocalyptic Dark Folk / Neofolk",
@@ -683,7 +802,7 @@
       "format": "Album",
       "source": "https://www.side-line.com/vlimmer-kiemenatmung-album/",
       "bandcamp": "https://blackjackilluministrecords.bandcamp.com/album/kiemenatmung",
-      "position": 40
+      "position": 47
     },
     {
       "artist": "Agent Side Grinder",
@@ -693,10 +812,10 @@
       "country": "Sweden",
       "format": "Single",
       "source": "https://www.side-line.com/agent-side-grinder-the-choir/",
-      "position": 41
+      "position": 48
     },
     {
-      "position": 42,
+      "position": 49,
       "artist": "THE DEPTHS",
       "title": "SOME THINGS LAST FOREVER",
       "genre": "Post-Punk",
@@ -707,7 +826,7 @@
       "bandcamp": "https://thedepthsmusick.bandcamp.com/album/some-things-last-forever"
     },
     {
-      "position": 43,
+      "position": 50,
       "artist": "ABU NEIN",
       "title": "I am The Shadow",
       "genre": "Darkwave / Post-Punk / Coldwave",
@@ -721,106 +840,7 @@
         "https://electrowelt.com/abu-nein-i-am-the-shadow/",
         "https://www.analoguetrash.com/blog/abu-nein-i-am-the-shadow",
         "https://www.medienkonverter.de/artikel/abu-nein-schicken-i-am-the-shadow-vor-ihr-neues-album"
-      ],
-      "movement": "new"
-    },
-    {
-      "artist": "I Ya Toyah",
-      "title": "Error Prospect: Human",
-      "genre": "Industrial Rock / Darkwave / Dark Pop",
-      "release": "2026-11-20",
-      "country": "USA",
-      "format": "EP",
-      "source": "https://www.side-line.com/i-ya-toyah-error-prospect-human/",
-      "bandcamp": "https://iyatoyah.bandcamp.com/album/error-prospect-human",
-      "position": 44
-    },
-    {
-      "position": 45,
-      "artist": "Cardinal & Nun",
-      "title": "SCARS",
-      "genre": "Darkwave / Gothic Synth-Pop / New Wave",
-      "release": "2026-11-24",
-      "country": "France",
-      "format": "Album",
-      "source": "https://liesrecords.bandcamp.com/album/scars",
-      "bandcamp": "https://liesrecords.bandcamp.com/album/scars",
-      "primary_source": "https://liesrecords.bandcamp.com/album/scars",
-      "secondary_source": "https://music.amazon.in/albums/B0HQGG1NKJ",
-      "release_note": "Digitalalbum auf Bandcamp ab 24.11.2026 vollständig verfügbar; Amazon Music listet 20.11.2026. Die 2LP-Vinyl-Ausgabe wird separat für Dezember angekündigt. Für die Charts gilt das Bandcamp-Datum.",
-      "movement": "new"
-    },
-    {
-      "position": 46,
-      "artist": "Petrified Entity",
-      "title": "Deliverance",
-      "genre": "Death Industrial / Dark Ambient / Power Electronics / Drone",
-      "release": "2026-11-24",
-      "country": "USA",
-      "format": "Album",
-      "source": "https://petrifiedentity.bandcamp.com/album/deliverance-album",
-      "bandcamp": "https://petrifiedentity.bandcamp.com/album/deliverance-album",
-      "primary_source": "https://petrifiedentity.bandcamp.com/album/deliverance-album",
-      "secondary_source": "https://music.amazon.com.au/albums/B0HSTXXLF2",
-      "note": "Dritter und abschließender Teil einer Trilogie aus Noise, Power Electronics und Death Industrial",
-      "movement": "new"
-    },
-    {
-      "position": 47,
-      "artist": "Alien Faktor",
-      "title": "Slave Bells",
-      "genre": "Electro-Industrial / EBM / Industrial",
-      "release": "2026-11-24",
-      "country": "USA",
-      "format": "Single",
-      "source": "https://www.side-line.com/alien-faktor-slave-bells/",
-      "bandcamp": "https://alienfaktor.bandcamp.com/track/slave-bells",
-      "primary_source": "https://alienfaktor.bandcamp.com/track/slave-bells",
-      "secondary_sources": [
-        "https://www.side-line.com/alien-faktor-slave-bells/",
-        "https://retrofuturista.com/alien-faktor-preview-stockholm-syndrome-with-slave-bells/",
-        "https://www.bigtakeover.com/recordings/alien-faktor-slave-bells-self-released"
-      ],
-      "youtube": "https://youtu.be/L72ApwZzLwc",
-      "release_note": "Bandcamp-Datum 24.11.2026; Pressemitteilung nennt 25.11.2026.",
-      "movement": "new",
-      "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/alien-faktor-slave-bells-cover-1024x1024.webp"
-    },
-    {
-      "position": 48,
-      "artist": "Ancient Mysticism",
-      "title": "Silent Desolation",
-      "genre": "Dark Ambient / Drone / Experimental Electronics",
-      "release": "2026-11-17",
-      "country": "Finland",
-      "format": "Album",
-      "source": "https://torusdome.bandcamp.com/album/silent-desolation",
-      "bandcamp": "https://torusdome.bandcamp.com/album/silent-desolation"
-    },
-    {
-      "artist": "Anantakara",
-      "title": "True North (Remembered)",
-      "genre": "Dark Ambient / Experimental Electronics",
-      "release": "2026-11-20",
-      "country": "International",
-      "format": "Album",
-      "source": "https://www.side-line.com/anantakara-true-north-remembered/",
-      "bandcamp": "https://cyclicaldreams.bandcamp.com/album/true-north-remembered-cyd-0171",
-      "position": 49
-    },
-    {
-      "position": 50,
-      "artist": "Ekoplekz",
-      "title": "Kontraflow EP",
-      "genre": "Experimental Industrial / Radiophonic Dub / Experimental Electronics",
-      "release": "2026-11-24",
-      "country": "United Kingdom",
-      "format": "EP",
-      "source": "https://ekoplekz.bandcamp.com/album/kontraflow-ep",
-      "bandcamp": "https://ekoplekz.bandcamp.com/album/kontraflow-ep",
-      "primary_source": "https://ekoplekz.bandcamp.com/album/kontraflow-ep",
-      "note": "Fünf Tracks; direkte DIY-Veröffentlichung. Bei dieser Prüfung keine unabhängige Zweitquelle gefunden.",
-      "movement": "new"
+      ]
     }
   ]
 }
