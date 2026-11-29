@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-22T15:19:57.599715+00:00",
+  "updated_at": "2026-11-29T00:07:35.180436+00:00",
   "source": "Live crawl of Nachtfragment public sitemap and artist pages",
-  "count": 131,
+  "count": 132,
   "artists": [
     {
       "name": "2DCAT",
@@ -198,6 +198,10 @@
     {
       "name": "Hinfort",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/hinfort"
+    },
+    {
+      "name": "Hiroszyma",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/hiroszyma"
     },
     {
       "name": "Horror Vacui",

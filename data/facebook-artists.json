@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-22T15:24:01.932675+00:00",
+  "updated_at": "2026-11-29T00:11:39.073132+00:00",
   "source": "Live Nachtfragment artist crawl, official page links and publicly indexed search results",
-  "count": 131,
+  "count": 132,
   "notice": "Facebook matches are suggestions requiring manual verification. Following is always manual; no Facebook login or automated follow actions.",
   "artists": [
     {
@@ -755,6 +755,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/hinfortmusic",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Hiroszyma",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/hiroszyma",
+      "facebook_url": "https://www.facebook.com/Hiroszyma",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/Hiroszyma",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
