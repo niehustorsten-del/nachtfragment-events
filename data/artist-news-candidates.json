@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T23:58:52+00:00",
+  "updated_at": "2026-11-29T15:52:37+00:00",
   "lookback_days": 45,
-  "artist_count": 131,
-  "candidate_count": 67,
+  "artist_count": 132,
+  "candidate_count": 63,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
@@ -177,19 +177,6 @@
       "status": "needs_review"
     },
     {
-      "id": "5da282359625c001a2f9",
-      "artist": "Then Comes Silence",
-      "artist_slug": "then-comes-silence",
-      "title": "Then Comes Silence Release Requiem Ballroom, Exploring Darkness and Light - Портал Експеримент",
-      "summary": "Then Comes Silence Release Requiem Ballroom, Exploring Darkness and Light    Портал Експеримент",
-      "date": "2026-11-20T15:23:00+00:00",
-      "category": "Release",
-      "publisher": "Портал Експеримент",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFh6Wkl4LWJZWS04aG5takc0U3l5bG51MXlBR3ZXaTZHbFhFS2xRRUh1Qnc3QzgxZmRhaHFMd2g0cjIwM1E2LXp4TWd6MDJuWnZyTlNybDFoZm91MXR2UFBQcUdLbUhIMjh3MUkzaG5McjZMRzlDYUJtZVk4ajR1RG4zajdGTWFobEdTSUlsby1Fc0tyeXU2N2Z2VEFVME1LaEpzc1U3RjIzMUJBYkc2OWZ4UFhvR1kwMXI4NQ?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
       "id": "9ecc4aedae5c8e89f2bf",
       "artist": "Then Comes Silence",
       "artist_slug": "then-comes-silence",
@@ -226,19 +213,6 @@
       "publisher": "kool rock radio",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzWTlPZzBEV0NvZi01alRDOVBrNWM3ZXd2RTVGcG4xRFNMcVdfSTVPTVJlaXRGb1dtcDdqSURIVkRRQm45WkUyQTdMNXRGNFA4VHFCdUpLM1dUcWZJRkMtWGM0QUt4RHAxanZpZ3dZUDc1TnRZWlhB?oc=5",
       "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "3cbfc8f3956e0c29853d",
-      "artist": "Dancing Plague",
-      "artist_slug": "dancing-plague",
-      "title": "Dancing Plague - Heart So Close (Music video) - Electrozombies",
-      "summary": "Dancing Plague - Heart So Close (Music video)    Electrozombies",
-      "date": "2026-11-20T08:11:44+00:00",
-      "category": "Video",
-      "publisher": "Electrozombies",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tQ2syZUVLWk5kdy1ZS1Nia05TLUd2bnpWUWxzNEZaclV6Wk9QRVZOQmR3bGpJTGVGOG5VRjNFV1pNN3ZrNjJtS1VDYU9sZU9mNTJmS1hDMVJWRU95VGR2ZFpJcjgwOW4wUTVoM0VNTXVUVGZ3SVNMSm9PbmVqNVk?oc=5",
-      "source": "Dark scene magazines / Google News",
       "status": "needs_review"
     },
     {
@@ -450,6 +424,19 @@
       "status": "needs_review"
     },
     {
+      "id": "d37f2f13c16c8901e224",
+      "artist": "Julia Holter",
+      "artist_slug": "julia-holter",
+      "title": "The 1970s folk album Stevie Nicks and Julia Holter both agree is a masterpiece: “Slightly funky” - Far Out Magazine",
+      "summary": "The 1970s folk album Stevie Nicks and Julia Holter both agree is a masterpiece: “Slightly funky”    Far Out Magazine",
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Release",
+      "publisher": "Far Out Magazine",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3FzMlItMXdFLXRHbmlqbExpZHNyNkd3bWdEaDRmYWhQUWwyNjVDSUM2NXZLYjhDNWJmekpJMHdvZVJtd3ZPVFZmNF9JWVIzQ2ZzS3RYdG5NN2xHblN5YVNUQmU1eVZZVkRQVExaY0JVMDNvbHlxSnNLM05ZNldqbEIyUnY3Zw?oc=5",
+      "source": "Google News",
+      "status": "needs_review"
+    },
+    {
       "id": "5bb2c0670e8d6438b856",
       "artist": "Mouth Ulcers",
       "artist_slug": "mouth-ulcers",
@@ -486,6 +473,19 @@
       "publisher": "vijesti.me",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSk9MWFVMLVRobEwyWFhvN2s4OS1kX0twTEVRVng3aUh3TEtQVFZnLW4xbk9PWFc3bzFDQWROY0V1dXBjX2JxTnA0My1MTHQ3bnJxRWVCUk9ET0NjUi1tS0FzN2RFTmx4MlN2SndtaFVNMWZvcUhqVDdUWnRmZ0Y4TXpLamVKbndKWUt1WU9zeFFhampISHdWOERpX0lzakVZZ19XUmEzX3VSYmNQNG9qONIBpwFBVV95cUxQYmgzc21hczJWWWZCQjFtQXFvSDhBRXNoa2tMaHNrQkwwNDVkQWRRdVNjcVprbG9SdXVGWmtvNFN3UlN3R09BdGloRG9NcTZfLXNSbVh4WjNBQU9rZTBpQnNjTS1HVkNlOXZEZXNMUVppZWRSaVFaeTk5QUJ6NjVRWF9CeFQyWXpKSldSX2pkTzZNV0ljQjJvbkhSZy1IQlZLTzdLM2JMWQ?oc=5",
       "source": "Google News",
+      "status": "needs_review"
+    },
+    {
+      "id": "2fffe184c05320bf636e",
+      "artist": "Anja Huwe",
+      "artist_slug": "anja-huwe",
+      "title": "New Model Army and Anja Huwe to headline Tomorrow’s Ghosts Festival 2027 in Whitby",
+      "summary": "New Model Army and Anja Huwe headline Tomorrow’s Ghosts Festival 2027 at Whitby Pavilion, 29 to 31 October, with Chameleons and David J. 🇺🇦 Side-Line stands with Ukraine - Show your Support Tomorrow ...",
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "Dark scene magazines / Bing News",
+      "url": "https://www.side-line.com/tomorrows-ghosts-festival-2027/",
+      "source": "Dark scene magazines / Bing News",
       "status": "needs_review"
     },
     {
@@ -762,6 +762,19 @@
       "status": "needs_review"
     },
     {
+      "id": "46f14ac13d146bad68b3",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "Then Comes Silence shares 'Bye Bye Land' from new album - SIDE-LINE",
+      "summary": "Then Comes Silence shares 'Bye Bye Land' from new album    SIDE-LINE",
+      "date": "2026-10-17T07:00:00+00:00",
+      "category": "Release",
+      "publisher": "SIDE-LINE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SblQxaEhQQ0dnNVh6a2tqcUdTa0w5eTFaOWFtT0lzSjVhSm1GV0NUWTYza2xLcmltekFKU2VhcDU1S0NtSDg4SXpGaENXZzRNSDVQUDFJczFVUEd2ZEhPektlTHJrNU4yUGc?oc=5",
+      "source": "Google News",
+      "status": "needs_review"
+    },
+    {
       "id": "d0d4e625b4852a032fcc",
       "artist": "Customs",
       "artist_slug": "customs",
@@ -784,19 +797,6 @@
       "category": "Release",
       "publisher": "God Is In The TV",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXVkcFY2RFhhQW1ER21IaDkwRjFGeVBSTlRtRHBLLVU2YUFxZGhvY1FzSi03cXFuV3RnZTR0X1ZubktQRGFZYmlvcm1NbkRXUjVFUzZxMGZGN0R5U2U3eFFuYXlIdHl6WmQzZ2ZHNzR6Z2NvMm1BWi1Vc3BIVDJITldUOTlrSkhfNGdxME5KS2kzM0NTdlpsREZTMDRxTFlCNGVJc19CLUdXaUtiempoTmxOc0QzYWRkVWFGRFItV0hDNzZLcDZZV0lXX0k2SGdnMGFNbVVsQWY?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "a90f5fd629ca262c9df4",
-      "artist": "Mouth Ulcers",
-      "artist_slug": "mouth-ulcers",
-      "title": "Soraya Cinema, Ando San, Alba Akvama, PISS, Bed and Mouth Ulcers lead this week's New Music Discovery playlist - The Line of Best Fit",
-      "summary": "Soraya Cinema, Ando San, Alba Akvama, PISS, Bed and Mouth Ulcers lead this week's New Music Discovery playlist    The Line of Best Fit",
-      "date": "2026-10-16T07:00:00+00:00",
-      "category": "News",
-      "publisher": "The Line of Best Fit",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDgwcWl6TjdiNG5SVm1OQzhlMXZDQ1pzNlBHcHdsSXBOaDlxZXp0OThVS0NDYUxveDRnbWNQcVYwdEhRTXllNVJJYmhZUXZMVDVCSEdQSGl6U1lTcFhCQzh4a3l0R3E1LXBSekxUTXVjUjZ5ZzFBbUV1MHFkb3JQdUxpM2dFWGVUekZ6OE51QVJranhRT20zQUlvLVJ6R1RBZzZZV2g5dnZRaEVzdEhfRUxRdGNQZG1OakphZk1abm4?oc=5",
       "source": "Google News",
       "status": "needs_review"
     },
@@ -824,58 +824,6 @@
       "publisher": "Post-Punk.com",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVHFibWRSbDZmWDc4NlkyVVB1bmJFOEhmQXM3YV9NVHhUZXFQTVFJQjFWVmtmWERTWmpENXpHUjJuNTZ2N3UwbVhwSkFSYmVEYjZmTHJnRnZNZ2M4YnNTSldpczF5bnRHQkxwdTNDWWl4MUhZZ25UZHk1ZUVmU19NZWFCUk9DY3VWV1JhRG1LVFhnQjY4V09heHZNVjdHckVfZU9lMXBienJIS0NDMmRrOG5DdEtWZkpHUWdfOGZtRDRpLUVYeThVam9mU0FZeGRMWEhIQktjOEZpUXphV0JLOTA3d3lVSXhBbmN0WERXOWg?oc=5",
       "source": "Dark scene magazines / Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "a4d13ed0f51dddfbf756",
-      "artist": "Mouth Ulcers",
-      "artist_slug": "mouth-ulcers",
-      "title": "Mouth Ulcers announce debut album, You're Not In Heaven - The Line of Best Fit",
-      "summary": "Mouth Ulcers announce debut album, You're Not In Heaven    The Line of Best Fit",
-      "date": "2026-10-15T07:00:00+00:00",
-      "category": "Release",
-      "publisher": "The Line of Best Fit",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObHc4MVExNjlUN1ZsZW0yM29Xc1IwMlNFRV9PNVJYN2RyblBTdmxsRzJwNXphS1ZJQnljTVV1eTUyZGRrdHNMTWJKeHlmM3FubUZKd3YyV2NyckxIR0taU2xKczRvYkRBWkJSb2RLZmZ3blhPRzlwRDZWNkpGQlUzVjB1MzBQUW9OZ2twWEtMZHRPOTRJVVE?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "5d71c4e2395a7379b508",
-      "artist": "Mouth Ulcers",
-      "artist_slug": "mouth-ulcers",
-      "title": "Mouth Ulcers Share New Single “Lady Rust” - Under the Radar Magazine",
-      "summary": "Mouth Ulcers Share New Single “Lady Rust”    Under the Radar Magazine",
-      "date": "2026-10-15T07:00:00+00:00",
-      "category": "Release",
-      "publisher": "Under the Radar Magazine",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbDFRWE96OTRod0ZfYXBwZ1M2OUpFT3pZT2h6WjRGaTFHTnk2alpSWWV0Q0ktY0FXelhhdnBUcHQtWjRLLXVkZEV6YmNqZUtnblVTeE14RWtrb1pCRVRWMWdWNnZnMXJtZHVpQmVnaTdWQkdfOUZPWDV5blBzZDVZbkxXaFU?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "8e92e00e4abda32f8964",
-      "artist": "Mouth Ulcers",
-      "artist_slug": "mouth-ulcers",
-      "title": "Mouth Ulcers announce debut album - Louder Than War",
-      "summary": "Mouth Ulcers announce debut album    Louder Than War",
-      "date": "2026-10-15T07:00:00+00:00",
-      "category": "Release",
-      "publisher": "Louder Than War",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jaU9wNnJtMTIxUzY3SUpSem9feGRiNWNwWUNlSlFBMjNPSGt0dzdJNklNcjRoRC1wRGNYQWhaOUlSY3h6emJiY2NINlU0RjNlMG4wVUp6Z08zYWE4RUMzYVJtRFlfTW14UjlwaA?oc=5",
-      "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "875e5280350a4955f8b1",
-      "artist": "Mouth Ulcers",
-      "artist_slug": "mouth-ulcers",
-      "title": "MOUTH ULCERS announce debut LP ‘You’re Not In Heaven’ - Soundsphere magazine",
-      "summary": "MOUTH ULCERS announce debut LP ‘You’re Not In Heaven’    Soundsphere magazine",
-      "date": "2026-10-15T07:00:00+00:00",
-      "category": "Release",
-      "publisher": "Soundsphere magazine",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbDNFc3pWb3Y1VHlQZzY1OGhVQ3RfQWpWbWl5NW9GQzFJQ2l2RE5CNW9sdWYyS01BbTlSUGQzNGUtbUhqYWNfUTVITXc1am05ZHhfRFZsaEd3M3VwMmhVMjNIWlFyb0s2VlE?oc=5",
-      "source": "Google News",
       "status": "needs_review"
     }
   ]
