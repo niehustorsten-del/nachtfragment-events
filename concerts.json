@@ -1,44 +1,8 @@
 {
-  "updated_at": "2026-11-28T23:58:38+00:00",
+  "updated_at": "2026-11-29T00:23:14+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 49,
+  "count": 46,
   "events": [
-    {
-      "id": "hinfort-diary-of-dreams-2026-11-28",
-      "artist": "Hinfort / Diary of Dreams",
-      "date": "2026-11-28",
-      "title": "Hinfort live with Diary of Dreams",
-      "url": "https://hinfortmusic.com/home",
-      "venue": "Kulturzentrum Lagerhaus",
-      "city": "Bremen",
-      "source": "Hinfort official",
-      "status": "confirmed",
-      "category": "concert"
-    },
-    {
-      "id": "lorning-2026-11-28",
-      "artist": "Lorning",
-      "date": "2026-11-28",
-      "title": "Dark Wave / Post-Punk / EBM",
-      "url": "https://krach.app/de/artists/lorning",
-      "venue": "Museumskeller",
-      "city": "Erfurt",
-      "source": "KRACH",
-      "status": "listed_check_venue",
-      "category": "concert"
-    },
-    {
-      "id": "pink-turns-blue-2026-11-28",
-      "artist": "Pink Turns Blue",
-      "date": "2026-11-28",
-      "title": "Pink Turns Blue",
-      "url": "https://metaldar.com/genre/goth-industrial",
-      "venue": "Weststadthalle",
-      "city": "Essen",
-      "source": "Metaldar",
-      "status": "needs_verification",
-      "category": "concert"
-    },
     {
       "id": "evanora-unlimited-2026-11-30",
       "artist": "Evanora Unlimited",

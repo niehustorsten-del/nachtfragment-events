@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T00:06:02+00:00",
+  "updated_at": "2026-11-29T00:23:14+00:00",
   "source": "Nachtfragment published concerts.json + manually approved artist-news.json",
-  "artist_count": 131,
+  "artist_count": 132,
   "event_count": 0,
   "news_count": 16,
   "artists": {
@@ -356,6 +356,12 @@
     "hinfort": {
       "name": "Hinfort",
       "url": "https://nachtfragment.de/index.php/artists/hinfort",
+      "events": [],
+      "news": []
+    },
+    "hiroszyma": {
+      "name": "Hiroszyma",
+      "url": "https://nachtfragment.de/index.php/artists/hiroszyma",
       "events": [],
       "news": []
     },
