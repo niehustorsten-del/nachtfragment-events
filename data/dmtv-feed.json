@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-11-25T23:30:34+00:00",
+  "updated_at": "2026-11-29T00:13:28+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -8,7 +8,7 @@
     "charts": "data/music-charts.json"
   },
   "counts": {
-    "artists_in_directory": 131,
+    "artists_in_directory": 132,
     "approved_news": 16,
     "video_news": 4,
     "chart_highlights": 5
