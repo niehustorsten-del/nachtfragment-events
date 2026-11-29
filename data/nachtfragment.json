@@ -7466,7 +7466,7 @@
     "quality_status": "red",
     "quality_label": "🔴 Termin nicht aktuell",
     "quality_note": "Kein aktueller bzw. wiederkehrender Terminindikator vorhanden.",
-    "quality_checked_at": "2026-11-22T12:37:24.735709+00:00"
+    "quality_checked_at": "2026-11-29T13:25:57.241585+00:00"
   },
   {
     "id": "directory-831e2591d0b26f",
@@ -9866,6 +9866,660 @@
     "online_only": false,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Berlin%2C+Deutschland",
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "search-2489ccb9b5a256",
+    "record_type": "event",
+    "name": "Ebm Festivals in Deutschland",
+    "city": "Hildesheim",
+    "country_name": "Deutschland",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🖤 Gothic Core",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "ebm_industrial",
+      "dark_electro_futurepop"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop"
+    ],
+    "url": "https://www.dein-festival.de/festivals/ebm-festivals",
+    "source_url": "https://www.dein-festival.de/festivals/ebm-festivals",
+    "date_text": "08.08.2027",
+    "verified": true,
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 12,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Ort erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://www.dein-festival.de/festivals/ebm-festivals"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "search_query": "Gothic events festival 2027 Germany Darkwave EBM Industrial",
+    "search_snippet": "M'era Luna 2027. 07.08. - 08.08.2027 in Hildesheim. Gothic, EBM, Rock, Dark Electro, Industrial, Mittelalter-Rock, Techno. Gothic-Highlight mit düsterer ...",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ebm+Festivals+in+Deutschland%2C+Hildesheim%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Ebm+Festivals+in+Deutschland%2C+Hildesheim%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false,
+    "verified_date": "2026-11-29",
+    "quality_status": "green",
+    "quality_label": "🟢 geprüft / relevante Veranstaltung",
+    "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
+    "quality_checked_at": "2026-11-29T13:25:57.241585+00:00"
+  },
+  {
+    "id": "directory-b9bed8776281ca",
+    "record_type": "shop",
+    "name": "Store - Gothic Shop Dresden",
+    "city": "Dresden",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://abaddon-mysticstore.de/en/the-store",
+    "source_url": "https://abaddon-mysticstore.de/en/the-store",
+    "description": "On 100 m² we offer you everything for an alternative, individual and dark gothic style, the complete range of gothic clothing, gothic shoes, jewellery, ...",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://abaddon-mysticstore.de/en/the-store"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Store+-+Gothic+Shop+Dresden%2C+Dresden%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Store+-+Gothic+Shop+Dresden%2C+Dresden%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-a0688245ebebc5",
+    "record_type": "shop",
+    "name": "Queen of Darkness | Gothic & Dark Fashion Shop",
+    "city": "Leipzig",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://queen-of-darkness.com",
+    "source_url": "https://queen-of-darkness.com",
+    "description": "Dark Fashion, Gothic und Alternative aus Leipzig. Kleider, Röcke, Hosen und Accessoires von XS bis XXXXL. In Deutschland ab 150 € versandkostenfrei.",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://queen-of-darkness.com"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Queen+of+Darkness+%7C+Gothic+%26+Dark+Fashion+Shop%2C+Leipzig%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Queen+of+Darkness+%7C+Gothic+%26+Dark+Fashion+Shop%2C+Leipzig%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-26eac8c9551551",
+    "record_type": "shop",
+    "name": "Welcome to your Gothic Shop!",
+    "city": "Hamburg",
+    "country_name": null,
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core"
+    ],
+    "url": "https://nyctophilia-shop.de",
+    "source_url": "https://nyctophilia-shop.de",
+    "description": "Nyctophilia is your Gothic Shop in Hamburg! Gothic clothing, boots, accessories, beauty & lifestyle - everything your gothic heart desires!",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 9,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://nyctophilia-shop.de"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Welcome+to+your+Gothic+Shop%21%2C+Hamburg",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Welcome+to+your+Gothic+Shop%21%2C+Hamburg",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-bd68b8eb5e5836",
+    "record_type": "shop",
+    "name": "Gothic Fashion & Gothic Kleidung | Wonderland 13",
+    "city": null,
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core"
+    ],
+    "url": "https://wonderland13-store.de",
+    "source_url": "https://wonderland13-store.de",
+    "description": "In unserem Gothic Shop kannst Du nicht nur Deine neue Gothic Kleidung, schnell, bequem und sicher VERSANDKOSTENFREI innerhalb Deutschlands ...",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://wonderland13-store.de"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Fashion+%26+Gothic+Kleidung+%7C+Wonderland+13%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Fashion+%26+Gothic+Kleidung+%7C+Wonderland+13%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-64b4701c32aa30",
+    "record_type": "shop",
+    "name": "Gothic Punk Rockabilly Shop Gothicshop Startseite",
+    "city": "London",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://the-clash.de",
+    "source_url": "https://the-clash.de",
+    "description": "Bei uns findest Du eine große Auswahl an Kleidung, Schuhen und Accessoires für deine Subkultur. Egal ob Du nach Gothic, Steampunk, Retro, Army, New Wave, Punk ...",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://the-clash.de"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Punk+Rockabilly+Shop+Gothicshop+Startseite%2C+London%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Punk+Rockabilly+Shop+Gothicshop+Startseite%2C+London%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-8f0802911575c6",
+    "record_type": "shop",
+    "name": "Goth & Alternative Clothing UK | Kate's Gothic Fashion ...",
+    "city": "London",
+    "country_name": "Schweiz",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://katesclothing.co.uk",
+    "source_url": "https://katesclothing.co.uk",
+    "description": "Kate's Clothing: UK gothic and alternative clothing since 2004. Goth fashion, punk styles, vibrant hair dye, accessories & homeware.",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://katesclothing.co.uk"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Goth+%26+Alternative+Clothing+UK+%7C+Kate%27s+Gothic+Fashion+...%2C+London%2C+Schweiz",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Goth+%26+Alternative+Clothing+UK+%7C+Kate%27s+Gothic+Fashion+...%2C+London%2C+Schweiz",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-5673fd9c429909",
+    "record_type": "shop",
+    "name": "VampireFreaks Goth Clothes- Emo, Punk, Alternative ...",
+    "city": "Malta",
+    "country_name": "Malta",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://vampirefreaks.com",
+    "source_url": "https://vampirefreaks.com",
+    "description": "Goth, Emo and Alternative Fashion! VampireFreaks has been clothing goths, punk rockers and emo kids with alternative attire since 1999.",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://vampirefreaks.com"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=VampireFreaks+Goth+Clothes-+Emo%2C+Punk%2C+Alternative+...%2C+Malta%2C+Malta",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=VampireFreaks+Goth+Clothes-+Emo%2C+Punk%2C+Alternative+...%2C+Malta%2C+Malta",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-c8f1a827f781ea",
+    "record_type": "club",
+    "name": "Dunkeltanz: Schwarze Clubs und Gothic Partys in ...",
+    "city": "Leipzig",
+    "country_name": "Deutschland",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://spontis.de/dunkeltanz",
+    "source_url": "https://spontis.de/dunkeltanz",
+    "description": "Dunkeltanz ist die deutschlandweite Auflistung aller relevanten und regelmäßigen Gothic-Partys und dauerhaft schwarzen Clubs, sortiert nach Postleitzahlen.",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://spontis.de/dunkeltanz"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dunkeltanz%3A+Schwarze+Clubs+und+Gothic+Partys+in+...%2C+Leipzig%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dunkeltanz%3A+Schwarze+Clubs+und+Gothic+Partys+in+...%2C+Leipzig%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-943579a6049ed9",
+    "record_type": "club",
+    "name": "Dark Party | Das Gothic Party Verzeichnis",
+    "city": "Oberhausen",
+    "country_name": "Deutschland",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://dark-party.de",
+    "source_url": "https://dark-party.de",
+    "description": "Dein Party Kalender für die schwarze Szene. Gothic, Industrial, Electro, EBM, Darkwave und Mittelalter Veranstaltungen.",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://dark-party.de"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Oberhausen%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Oberhausen%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-14c031dea3973a",
+    "record_type": "bar",
+    "name": "Alternative Bars München: Woran du sie erkennst",
+    "city": "München",
+    "country_name": null,
+    "type": [
+      "bar"
+    ],
+    "categories": [
+      "Gothic-Bar"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://boazn.de/blogs/neuigkeiten/alternative-bar-muenchen",
+    "source_url": "https://boazn.de/blogs/neuigkeiten/alternative-bar-muenchen",
+    "description": "Eine alternative Bar macht bei Szene, Haltung, Ort oder Programm etwas anders als der übliche Barabend. Die Boazn ist beim Ort ungewöhnlich: ...",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 9,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://boazn.de/blogs/neuigkeiten/alternative-bar-muenchen"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alternative+Bars+M%C3%BCnchen%3A+Woran+du+sie+erkennst%2C+M%C3%BCnchen",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Alternative+Bars+M%C3%BCnchen%3A+Woran+du+sie+erkennst%2C+M%C3%BCnchen",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-efa65650c43112",
+    "record_type": "magazine",
+    "name": "Life's Decay links",
+    "city": null,
+    "country_name": "Deutschland",
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "http://lifesdecay.com/Links/Zines.html",
+    "source_url": "http://lifesdecay.com/Links/Zines.html",
+    "description": "Gothtronic - Dark music webzine. Reflections Of Darkness - A dark music webzine. Oblivion - Gothic & metal webzine from Germany Feindesland - Dark music ...",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "http://lifesdecay.com/Links/Zines.html"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": true,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Life%27s+Decay+links%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Life%27s+Decay+links%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-87c7588d14fa4c",
+    "record_type": "magazine",
+    "name": "Gothic Rock / Dark Wave Reviews",
+    "city": "Köln",
+    "country_name": "Deutschland",
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://burnyourears.de/reviews/genres/gothic-rock-dark-wave.html",
+    "source_url": "https://burnyourears.de/reviews/genres/gothic-rock-dark-wave.html",
+    "description": "Wave Rock, Goth, Post-Punk Label: Dedstrange. Dark gloomy Alternative Rock Label: Independent Release. Gothic Rock/Doom Metal Label: Season Of Mist VÖ: 31.1. ...",
+    "verified": true,
+    "verified_date": "2026-11-29",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 11,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://burnyourears.de/reviews/genres/gothic-rock-dark-wave.html"
+    ],
+    "discovered_at": "2026-11-29T13:25:57.241585+00:00",
+    "last_source_check": "2026-11-29T13:25:57.241585+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Rock+%2F+Dark+Wave+Reviews%2C+K%C3%B6ln%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Rock+%2F+Dark+Wave+Reviews%2C+K%C3%B6ln%2C+Deutschland",
     "google_maps_status": "search_link",
     "geocoded": false
   }

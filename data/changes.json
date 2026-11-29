@@ -1,5 +1,191 @@
 [
   {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Gothic Rock / Dark Wave Reviews",
+    "city": "Köln",
+    "source": "https://burnyourears.de/reviews/genres/gothic-rock-dark-wave.html",
+    "score": 11
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Life's Decay links",
+    "city": null,
+    "source": "http://lifesdecay.com/Links/Zines.html",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "bar",
+    "name": "Alternative Bars München: Woran du sie erkennst",
+    "city": "München",
+    "source": "https://boazn.de/blogs/neuigkeiten/alternative-bar-muenchen",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Dark Party | Das Gothic Party Verzeichnis",
+    "city": "Oberhausen",
+    "source": "https://dark-party.de",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Dunkeltanz: Schwarze Clubs und Gothic Partys in ...",
+    "city": "Leipzig",
+    "source": "https://spontis.de/dunkeltanz",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "VampireFreaks Goth Clothes- Emo, Punk, Alternative ...",
+    "city": "Malta",
+    "source": "https://vampirefreaks.com",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Goth & Alternative Clothing UK | Kate's Gothic Fashion ...",
+    "city": "London",
+    "source": "https://katesclothing.co.uk",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Gothic Punk Rockabilly Shop Gothicshop Startseite",
+    "city": "London",
+    "source": "https://the-clash.de",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Gothic Fashion & Gothic Kleidung | Wonderland 13",
+    "city": null,
+    "source": "https://wonderland13-store.de",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Welcome to your Gothic Shop!",
+    "city": "Hamburg",
+    "source": "https://nyctophilia-shop.de",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Queen of Darkness | Gothic & Dark Fashion Shop",
+    "city": "Leipzig",
+    "source": "https://queen-of-darkness.com",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Store - Gothic Shop Dresden",
+    "city": "Dresden",
+    "source": "https://abaddon-mysticstore.de/en/the-store",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate_web_search",
+    "name": "Event Page",
+    "city": "",
+    "source": "https://www.festivaloflights.nz/event-page/?event=E32069D3656",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "published_web_search",
+    "name": "Ebm Festivals in Deutschland",
+    "city": "Hildesheim",
+    "source": "https://www.dein-festival.de/festivals/ebm-festivals",
+    "score": 12
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate_web_search",
+    "name": "DARK EAST FESTIVAL 2027 „The Forest AWAKENS\" 27.& ...",
+    "city": "",
+    "source": "https://www.facebook.com/groups/612463968877058/posts/27168035019559925/",
+    "score": 11
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "source_error",
+    "source": "https://www.plage-noire.de/",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate",
+    "name": "Bragolin live - Bielefeld",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate",
+    "name": "Bragolin live - Bremen",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate",
+    "name": "Bragolin live - Rüsselsheim",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate",
+    "name": "Bragolin live - Karlsruhe",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate",
+    "name": "The Chameleons live - Bochum",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-11-29T13:25:57.241585+00:00",
+    "type": "candidate",
+    "name": "Bragolin live - Köln",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
     "timestamp": "2026-11-22T12:37:24.735709+00:00",
     "type": "directory_imported",
     "record_type": "club",
