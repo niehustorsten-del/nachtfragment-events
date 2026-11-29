@@ -70,7 +70,13 @@ header:not(.hero) nav a{display:inline-flex;margin:0!important;border:1px solid 
 header:not(.hero) nav a:hover,header:not(.hero) nav a[aria-current="page"]{border-color:#b9b9c4;background:#1a1c22;color:#fff!important;text-decoration:none}
 @media(max-width:760px){header:not(.hero) nav{gap:6px}header:not(.hero) nav a{font-size:.78rem;padding:7px 9px}}
 
- .brand a{color:inherit;text-decoration:none}.brand a:hover{color:#fff}\n</style>
+ .brand a{color:inherit;text-decoration:none}.brand a:hover{color:#fff}
+
+/* Nachtfragment-Startlink: immer sichtbar und eindeutig als Home-Link */
+.brand a{display:inline-flex;align-items:center;min-height:42px;padding:4px 0;color:var(--text,#e7e7ea)!important;text-decoration:none!important;font:500 1.12rem Georgia,serif;letter-spacing:.13em;text-transform:uppercase;transition:color .18s ease}
+.brand a:hover{color:#fff!important}
+.brand a:focus-visible{outline:2px solid var(--accent,#b9b9c4);outline-offset:5px;border-radius:3px}
+</style>
 </head>
 <body>
 <header class="top"><div class="head">
