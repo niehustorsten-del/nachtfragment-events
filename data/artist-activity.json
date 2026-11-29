@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T23:58:38+00:00",
+  "updated_at": "2026-11-29T00:06:02+00:00",
   "source": "Nachtfragment published concerts.json + manually approved artist-news.json",
   "artist_count": 131,
-  "event_count": 1,
+  "event_count": 0,
   "news_count": 16,
   "artists": {
     "2dcat": {
@@ -356,19 +356,7 @@
     "hinfort": {
       "name": "Hinfort",
       "url": "https://nachtfragment.de/index.php/artists/hinfort",
-      "events": [
-        {
-          "id": "hinfort-diary-of-dreams-2026-11-28",
-          "date": "2026-11-28",
-          "title": "Hinfort live with Diary of Dreams",
-          "venue": "Kulturzentrum Lagerhaus",
-          "city": "Bremen",
-          "category": "concert",
-          "status": "confirmed",
-          "url": "https://hinfortmusic.com/home",
-          "source": "Hinfort official"
-        }
-      ],
+      "events": [],
       "news": []
     },
     "horror-vacui": {

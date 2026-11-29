@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T23:14:16+00:00",
+  "updated_at": "2026-11-28T23:58:52+00:00",
   "lookback_days": 45,
   "artist_count": 131,
-  "candidate_count": 69,
+  "candidate_count": 67,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
@@ -115,6 +115,19 @@
       "id": "55b4b72431b74b71aa1c",
       "artist": "Then Comes Silence",
       "artist_slug": "then-comes-silence",
+      "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
+      "summary": "Eastside Festival returns to Karlsbad, Halle (Saale) on 2-3 July 2027 with Mesh, Kite, Heppner’s TanzZwang, TRAITRS, Ductape and Then Comes Silence. Organised by Hamburg-based PLUSWELT PROMOTION in ...",
+      "date": "2026-11-21T10:48:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "Dark scene magazines / Bing News",
+      "url": "https://www.side-line.com/eastside-festival-2027/",
+      "source": "Dark scene magazines / Bing News",
+      "status": "needs_review"
+    },
+    {
+      "id": "b5ad528249a312411ccc",
+      "artist": "TRAITRS",
+      "artist_slug": "traitrs",
       "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
       "summary": "Eastside Festival returns to Karlsbad, Halle (Saale) on 2-3 July 2027 with Mesh, Kite, Heppner’s TanzZwang, TRAITRS, Ductape and Then Comes Silence. Organised by Hamburg-based PLUSWELT PROMOTION in ...",
       "date": "2026-11-21T10:48:00+00:00",
@@ -424,19 +437,6 @@
       "status": "needs_review"
     },
     {
-      "id": "f0809ab10f5d80e6f8e6",
-      "artist": "Agent Side Grinder",
-      "artist_slug": "agent-side-grinder",
-      "title": "Then Comes Silence announces January 2027 tour with Agent Side Grinder",
-      "summary": "Then Comes Silence will tour Germany, France, Belgium and Denmark in January 2027 with Agent Side Grinder, behind the album “Requiem Ballroom”. 🇺🇦 Side-Line stands with Ukraine - Show your Support ...",
-      "date": "2026-11-10T01:16:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "Dark scene magazines / Bing News",
-      "url": "https://www.side-line.com/then-comes-silence-2027-tour-agent-side/",
-      "source": "Dark scene magazines / Bing News",
-      "status": "needs_review"
-    },
-    {
       "id": "883cc6cb1504a9ac41b4",
       "artist": "Ductape",
       "artist_slug": "ductape",
@@ -447,19 +447,6 @@
       "publisher": "Electrozombies",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ITmlOM2VxeVVxWGxKRGphVEVSczNzSjQzYWM0NW1kYWJ3T0xBa0FzbktVUHZWeHFGUDA1ZzRULTlVTWNqN056eDVzcEh1b0VUN18yQ0ZLWWhUcXhrVm9aZXFpRFhPcGxk?oc=5",
       "source": "Dark scene magazines / Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "d37f2f13c16c8901e224",
-      "artist": "Julia Holter",
-      "artist_slug": "julia-holter",
-      "title": "The 1970s folk album Stevie Nicks and Julia Holter both agree is a masterpiece: “Slightly funky” - Far Out Magazine",
-      "summary": "The 1970s folk album Stevie Nicks and Julia Holter both agree is a masterpiece: “Slightly funky”    Far Out Magazine",
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Release",
-      "publisher": "Far Out Magazine",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3FzMlItMXdFLXRHbmlqbExpZHNyNkd3bWdEaDRmYWhQUWwyNjVDSUM2NXZLYjhDNWJmekpJMHdvZVJtd3ZPVFZmNF9JWVIzQ2ZzS3RYdG5NN2xHblN5YVNUQmU1eVZZVkRQVExaY0JVMDNvbHlxSnNLM05ZNldqbEIyUnY3Zw?oc=5",
-      "source": "Google News",
       "status": "needs_review"
     },
     {
@@ -499,19 +486,6 @@
       "publisher": "vijesti.me",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSk9MWFVMLVRobEwyWFhvN2s4OS1kX0twTEVRVng3aUh3TEtQVFZnLW4xbk9PWFc3bzFDQWROY0V1dXBjX2JxTnA0My1MTHQ3bnJxRWVCUk9ET0NjUi1tS0FzN2RFTmx4MlN2SndtaFVNMWZvcUhqVDdUWnRmZ0Y4TXpLamVKbndKWUt1WU9zeFFhampISHdWOERpX0lzakVZZ19XUmEzX3VSYmNQNG9qONIBpwFBVV95cUxQYmgzc21hczJWWWZCQjFtQXFvSDhBRXNoa2tMaHNrQkwwNDVkQWRRdVNjcVprbG9SdXVGWmtvNFN3UlN3R09BdGloRG9NcTZfLXNSbVh4WjNBQU9rZTBpQnNjTS1HVkNlOXZEZXNMUVppZWRSaVFaeTk5QUJ6NjVRWF9CeFQyWXpKSldSX2pkTzZNV0ljQjJvbkhSZy1IQlZLTzdLM2JMWQ?oc=5",
       "source": "Google News",
-      "status": "needs_review"
-    },
-    {
-      "id": "2fffe184c05320bf636e",
-      "artist": "Anja Huwe",
-      "artist_slug": "anja-huwe",
-      "title": "New Model Army and Anja Huwe to headline Tomorrow’s Ghosts Festival 2027 in Whitby",
-      "summary": "New Model Army and Anja Huwe headline Tomorrow’s Ghosts Festival 2027 at Whitby Pavilion, 29 to 31 October, with Chameleons and David J. 🇺🇦 Side-Line stands with Ukraine - Show your Support Tomorrow ...",
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "Dark scene magazines / Bing News",
-      "url": "https://www.side-line.com/tomorrows-ghosts-festival-2027/",
-      "source": "Dark scene magazines / Bing News",
       "status": "needs_review"
     },
     {
