@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-11-29T00:13:12+00:00",
+  "updated_at": "2026-11-29T16:52:00+00:00",
   "approval_required": true,
   "automatic_publication": false,
   "source_count": 23,
@@ -31,7 +31,8 @@
     {
       "name": "IDIEY OUDIE",
       "url": "https://www.idieyoudie.com/",
-      "error": "URLError"
+      "article_links": 0,
+      "candidates": 0
     },
     {
       "name": "Brutal Resonance",
@@ -311,7 +312,7 @@
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/dismantled-gary-zon-photo.webp",
       "status": "needs_editorial_review",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "already_in_chart": true
     },
     {
       "id": "8eb8343244ab9486",
