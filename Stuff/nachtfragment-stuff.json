@@ -1,13 +1,13 @@
 {
   "title": "Nachtfragment Stuff – Worldwide Dark Culture Directory",
-  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22",
-  "updated": "2026-11-22",
+  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29",
+  "updated": "2026-11-29",
   "scope": "Worldwide dark culture directory: Alternative Fashion, Gothic Shops, Schmuck & Accessoires, Tattoo & Body Art, Ambiente / Home & Living, Clubs & Nightlife, Szene-Verzeichnisse, Labels / Music, Artists / Merch.",
   "excluded": [
     "📰 Magazine & Online-Medien",
     "🎪 Festivals & Events"
   ],
-  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately.",
+  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately.",
   "entries": [
     {
       "name": "Beserk",
@@ -3578,6 +3578,343 @@
         "Alternative"
       ],
       "url": "https://askandembla.net/fr-fr/collections/gothic-jewelry"
+    },
+    {
+      "name": "German Kabirski | Art Jewelry with Natural Gemstones",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Schmuck",
+        "Handmade"
+      ],
+      "url": "https://germankabirski.com"
+    },
+    {
+      "name": "Blackwork Tattoos Frankfurt | Souls & Sinners",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://soulsandsinners.com/en/styles/blackwork-tattoos"
+    },
+    {
+      "name": "Category Archives: post-punk",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "EBM",
+        "Industrial"
+      ],
+      "url": "https://ebm-radio.com/category/post-punk"
+    },
+    {
+      "name": "Gothic Punk Schmuck, Gothic Ringe, Halsketten für Männer",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Schmuck",
+        "Handmade"
+      ],
+      "url": "https://faithheart-jewelry.com/collections/gothic-jewelry"
+    },
+    {
+      "name": "Dark tattoos",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://blackbear.ink/en/dark-tattoos"
+    },
+    {
+      "name": "Best Goth Deals | Gothic Clothing Sale",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "Switzerland",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Mode"
+      ],
+      "url": "https://punkrave.ch/fr/collections/best-goth-deals"
+    },
+    {
+      "name": "Goth Clothing & Alternative Apparel",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Mode"
+      ],
+      "url": "https://gthic.com/it-gb/collections/clothing"
+    },
+    {
+      "name": "Gothic T-Shirts 🖤 Dunkle Motive im EMP Goth Shop!",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "Switzerland",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Mode"
+      ],
+      "url": "https://emp-online.ch/topics/gothic/clothing/t-shirts-tops/t-shirts"
+    },
+    {
+      "name": "Coldwave Archives",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave"
+      ],
+      "url": "https://post-punk.com/tag/coldwave"
+    },
+    {
+      "name": "Record labels tagged with darkwave",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave"
+      ],
+      "url": "https://discoverbandcamplabels.com/genres/darkwave"
+    },
+    {
+      "name": "Exclusive album premiere debut by post-punk/darkwave ...",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Coldwave"
+      ],
+      "url": "https://side-line.com/exclusive-album-premiere-debut-by-post-punk-darkwave-duo-grieving-sea"
+    },
+    {
+      "name": "The Dark Wave Drops Energetic New Post-Punk Single ...",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Netherlands",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Coldwave"
+      ],
+      "url": "https://thoughtswordsaction.com/2025/11/17/the-dark-wave-drops-energetic-new-post-punk-single-and-debut-ep"
+    },
+    {
+      "name": "ALTSTL | Alternative & Gothic Stainless Steel Jewelry",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "Netherlands",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Handmade"
+      ],
+      "url": "https://altsteel.se"
+    },
+    {
+      "name": "RUW Jewelry by Maureen Centen - Handcrafted jewelry ...",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "Netherlands",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Handmade"
+      ],
+      "url": "https://ruwjewelry.com"
+    },
+    {
+      "name": "Mob Dark | Alt Jewelry | Chains, Rings, Bracelets + Earrings",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "Netherlands",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Handmade"
+      ],
+      "url": "https://mobdark.com"
+    },
+    {
+      "name": "Record labels from Belgium",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Belgium",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "url": "https://discoverbandcamplabels.com/locations/Belgium"
+    },
+    {
+      "name": "Darkwave Records: Limited Edition Vinyl Records",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "url": "https://darkwaverecords.com"
+    },
+    {
+      "name": "Lynch Law Records - Belgian Independent Vinyls Label",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "url": "https://lynchlawrecords.com/en"
+    },
+    {
+      "name": "Darkwave - Ghent",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Belgium",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "url": "https://musicmaniarecords.be/genre/darkwave"
+    },
+    {
+      "name": "Bijoux gothiques Paris – Collection Cluny",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "France",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Bijoux",
+        "Alternative"
+      ],
+      "url": "https://witjoaillerie.com/bijoux-gothiques-paris-cluny"
+    },
+    {
+      "name": "La Mandragore – Bijoux, cadeaux, art celte et mythologie – Paris",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "France",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Bijoux",
+        "Alternative"
+      ],
+      "url": "https://la-mandragore.com/index.html"
+    },
+    {
+      "name": "Antre Gothique : Votre Univers de Mode Gothique | L'Antre ...",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "France",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Bijoux",
+        "Alternative"
+      ],
+      "url": "https://antregothique.com"
+    },
+    {
+      "name": "Record labels from Denmark",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Denmark",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Synth",
+        "Post-Punk"
+      ],
+      "url": "https://discoverbandcamplabels.com/locations/Denmark"
+    },
+    {
+      "name": "About – Tambourhinoceros",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Denmark",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Synth",
+        "Post-Punk"
+      ],
+      "url": "https://tambourhinoceros.net/pages/about"
     }
   ]
 }

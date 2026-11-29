@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "description": "Unsichere Treffer, die nicht automatisch veröffentlicht wurden.",
   "candidates": [
     {
@@ -210,6 +210,34 @@
       "name": "Untitled",
       "url": "https://emp-online.ch/on/demandware.store/Sites-GLB-Site/de_CH/Product-RenderCategoryNavContent",
       "query": "Gothic shop alternative fashion Switzerland official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Rock Outfit Switzerland | About us",
+      "url": "https://rockhead.ch/uber-uns",
+      "query": "Gothic shop alternative fashion Switzerland official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "https://artworks.se/utstallningar/darker",
+      "url": "https://artworks.se/utstallningar/darker",
+      "query": "dark art blackwork tattoo studio Sweden official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "The Nordic Synthpop Label: Town And Towers",
+      "url": "https://townandtowers.dk",
+      "query": "Denmark independent darkwave synth post-punk record label official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Rever Records Artists",
+      "url": "https://reverrecords.com/artists",
+      "query": "Denmark independent darkwave synth post-punk record label official",
       "reason": "Official page reachable, but category match is not strong enough for automatic publication."
     }
   ]
