@@ -15,10 +15,11 @@ on:
 permissions:
   contents: write
 
+# Eigene Gruppe: Charts Discovery blockiert keine anderen Nachtfragment-Workflows.
+# Bei neuen Auslösungen wird ein älterer Lauf dieser Recherche ersetzt.
 concurrency:
-  group: nachtfragment-repository-updates
-  cancel-in-progress: false
-  queue: max
+  group: nachtfragment-music-charts-discovery-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   discover:
