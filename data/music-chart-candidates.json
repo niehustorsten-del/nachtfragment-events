@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-12-01T22:02:44+00:00",
+  "updated_at": "2026-12-01T22:22:29+00:00",
   "approval_required": true,
   "automatic_publication": false,
   "source_count": 155,
@@ -8,7 +8,7 @@
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 44,
+      "article_links": 45,
       "candidates": 9
     },
     {
@@ -26,8 +26,7 @@
     {
       "name": "ReGen Magazine",
       "url": "https://regenmag.com/",
-      "article_links": 0,
-      "candidates": 0
+      "error": "HTTPError"
     },
     {
       "name": "IDIEY OUDIE",
@@ -55,8 +54,7 @@
     {
       "name": "Dark Entries Records",
       "url": "https://darkentriesrecords.com/collections/all",
-      "article_links": 0,
-      "candidates": 0
+      "error": "RemoteDisconnected"
     },
     {
       "name": "Manic Depression Records",
@@ -2454,7 +2452,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "RemoteDisconnected"
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -2484,7 +2482,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "URLError"
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -2514,7 +2512,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "URLError"
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -2544,7 +2542,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "URLError"
+          "error": "RemoteDisconnected"
         },
         {
           "provider": "Google News",
@@ -2961,8 +2959,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -3904,8 +3903,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -4021,8 +4021,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
