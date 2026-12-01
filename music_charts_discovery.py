@@ -380,7 +380,7 @@ def load_nachtfragment_artists() -> list[dict]:
         for item in artists:
             if not isinstance(item, dict):
                 continue
-            name = re.sub(r"\\s+", " ", str(item.get("name", "")).strip())
+            name = re.sub(r"\s+", " ", str(item.get("name", "")).strip())
             page = clean_url(item.get("nachtfragment_url", ""))
             key = name.casefold()
             if name and page and key not in seen:
