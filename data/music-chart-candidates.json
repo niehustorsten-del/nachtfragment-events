@@ -1,27 +1,27 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-11-29T16:52:00+00:00",
+  "updated_at": "2026-12-01T21:39:47+00:00",
   "approval_required": true,
   "automatic_publication": false,
-  "source_count": 23,
+  "source_count": 155,
   "sources_checked": [
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 45,
-      "candidates": 8
+      "article_links": 44,
+      "candidates": 10
     },
     {
       "name": "Post-Punk.com – New Releases",
       "url": "https://post-punk.com/category/new-releases/",
-      "article_links": 2,
-      "candidates": 1
+      "article_links": 1,
+      "candidates": 0
     },
     {
       "name": "Post-Punk.com – Singles",
       "url": "https://post-punk.com/category/new-releases/singles/",
-      "article_links": 2,
-      "candidates": 1
+      "article_links": 1,
+      "candidates": 0
     },
     {
       "name": "ReGen Magazine",
@@ -42,7 +42,7 @@
     {
       "name": "Obscure Sound",
       "url": "https://www.obscuresound.com/",
-      "article_links": 4,
+      "article_links": 3,
       "candidates": 0
     },
     {
@@ -127,10 +127,1073 @@
       "name": "Mannequin Records",
       "url": "https://mannequinrecords.bandcamp.com/",
       "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – 2DCAT",
+      "artist": "2DCAT",
+      "artist_url": "https://nachtfragment.de/index.php/artists/2dcat",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Adam Tristar",
+      "artist": "Adam Tristar",
+      "artist_url": "https://nachtfragment.de/index.php/artists/adam-tristar",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Agent Side Grinder",
+      "artist": "Agent Side Grinder",
+      "artist_url": "https://nachtfragment.de/index.php/artists/agent-side-grinder",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Aktion : Fiasko",
+      "artist": "Aktion : Fiasko",
+      "artist_url": "https://nachtfragment.de/index.php/artists/aktion-fiasko",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Anja Huwe",
+      "artist": "Anja Huwe",
+      "artist_url": "https://nachtfragment.de/index.php/artists/anja-huwe",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Archura",
+      "artist": "Archura",
+      "artist_url": "https://nachtfragment.de/index.php/artists/archura",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Athamay",
+      "artist": "Athamay",
+      "artist_url": "https://nachtfragment.de/index.php/artists/athamay",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Ayria",
+      "artist": "Ayria",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ayria",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Black Doldrums",
+      "artist": "Black Doldrums",
+      "artist_url": "https://nachtfragment.de/index.php/artists/black-doldrums",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Bleib Modern",
+      "artist": "Bleib Modern",
+      "artist_url": "https://nachtfragment.de/index.php/artists/bleib-modern",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Blind Delon",
+      "artist": "Blind Delon",
+      "artist_url": "https://nachtfragment.de/index.php/artists/blind-delon",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Blue Forge",
+      "artist": "Blue Forge",
+      "artist_url": "https://nachtfragment.de/index.php/artists/blue-forge",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Boy Deluxe",
+      "artist": "Boy Deluxe",
+      "artist_url": "https://nachtfragment.de/index.php/artists/boy-deluxe",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Brigade Enzephalon",
+      "artist": "Brigade Enzephalon",
+      "artist_url": "https://nachtfragment.de/index.php/artists/brigade-enzephalon",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Brittany Bindrim",
+      "artist": "Brittany Bindrim",
+      "artist_url": "https://nachtfragment.de/index.php/artists/brittany-bindrim",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Buzz Kull",
+      "artist": "Buzz Kull",
+      "artist_url": "https://nachtfragment.de/index.php/artists/buzz-kull",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – CALAVERX",
+      "artist": "CALAVERX",
+      "artist_url": "https://nachtfragment.de/index.php/artists/calaverx",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Crying Vessel",
+      "artist": "Crying Vessel",
+      "artist_url": "https://nachtfragment.de/index.php/artists/crying-vessel",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Cult Noir",
+      "artist": "Cult Noir",
+      "artist_url": "https://nachtfragment.de/index.php/artists/cult-noir",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Customs",
+      "artist": "Customs",
+      "artist_url": "https://nachtfragment.de/index.php/artists/customs",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – D'Arcy",
+      "artist": "D'Arcy",
+      "artist_url": "https://nachtfragment.de/index.php/artists/darcy",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Dance My Darling",
+      "artist": "Dance My Darling",
+      "artist_url": "https://nachtfragment.de/index.php/artists/dance-my-darling",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Dancing Plague",
+      "artist": "Dancing Plague",
+      "artist_url": "https://nachtfragment.de/index.php/artists/dancing-plague",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Dark Minimal Project",
+      "artist": "Dark Minimal Project",
+      "artist_url": "https://nachtfragment.de/index.php/artists/dark-minimal-project",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Darkways",
+      "artist": "Darkways",
+      "artist_url": "https://nachtfragment.de/index.php/artists/darkways",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Das Kelzer",
+      "artist": "Das Kelzer",
+      "artist_url": "https://nachtfragment.de/index.php/artists/das-kelzer",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – DEATH BY LØVE",
+      "artist": "DEATH BY LØVE",
+      "artist_url": "https://nachtfragment.de/index.php/artists/death-by-love",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Deep Imagination",
+      "artist": "Deep Imagination",
+      "artist_url": "https://nachtfragment.de/index.php/artists/deep-imagination",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Denuit",
+      "artist": "Denuit",
+      "artist_url": "https://nachtfragment.de/index.php/artists/denuit",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Destroy Me Again",
+      "artist": "Destroy Me Again",
+      "artist_url": "https://nachtfragment.de/index.php/artists/destroy-me-again",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Deus Ex Lumina",
+      "artist": "Deus Ex Lumina",
+      "artist_url": "https://nachtfragment.de/index.php/artists/deus-ex-lumina",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Deux Ex Lumina",
+      "artist": "Deux Ex Lumina",
+      "artist_url": "https://nachtfragment.de/index.php/artists/deux-ex-lumina",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Devil - M",
+      "artist": "Devil - M",
+      "artist_url": "https://nachtfragment.de/index.php/artists/devil-m",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Diavol Strâin",
+      "artist": "Diavol Strâin",
+      "artist_url": "https://nachtfragment.de/index.php/artists/diavol-strain",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – DIGITAL ENERGY",
+      "artist": "DIGITAL ENERGY",
+      "artist_url": "https://nachtfragment.de/index.php/artists/digital-energy",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Drab Majesty",
+      "artist": "Drab Majesty",
+      "artist_url": "https://nachtfragment.de/index.php/artists/drab-majesty",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Ductape",
+      "artist": "Ductape",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ductape",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Emmon",
+      "artist": "Emmon",
+      "artist_url": "https://nachtfragment.de/index.php/artists/emmon",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Euroshima",
+      "artist": "Euroshima",
+      "artist_url": "https://nachtfragment.de/index.php/artists/euroshima",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Excubitors",
+      "artist": "Excubitors",
+      "artist_url": "https://nachtfragment.de/index.php/artists/excubitors",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Frontal Boundary",
+      "artist": "Frontal Boundary",
+      "artist_url": "https://nachtfragment.de/index.php/artists/frontal-boundary",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Geometric Vision",
+      "artist": "Geometric Vision",
+      "artist_url": "https://nachtfragment.de/index.php/artists/geometric-vision",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Ghost Cop",
+      "artist": "Ghost Cop",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ghost-cop",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – ghostbells",
+      "artist": "ghostbells",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ghostbells",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Ground Nero",
+      "artist": "Ground Nero",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ground-nero",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Gürel",
+      "artist": "Gürel",
+      "artist_url": "https://nachtfragment.de/index.php/artists/guerel",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Harsh Symmetry",
+      "artist": "Harsh Symmetry",
+      "artist_url": "https://nachtfragment.de/index.php/artists/harsh-symmetry",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Haruka",
+      "artist": "Haruka",
+      "artist_url": "https://nachtfragment.de/index.php/artists/haruka",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Hinfort",
+      "artist": "Hinfort",
+      "artist_url": "https://nachtfragment.de/index.php/artists/hinfort",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Hiroszyma",
+      "artist": "Hiroszyma",
+      "artist_url": "https://nachtfragment.de/index.php/artists/hiroszyma",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Horror Vacui",
+      "artist": "Horror Vacui",
+      "artist_url": "https://nachtfragment.de/index.php/artists/horror-vacui",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – House of Harm",
+      "artist": "House of Harm",
+      "artist_url": "https://nachtfragment.de/index.php/artists/house-of-harm",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Iamnoone",
+      "artist": "Iamnoone",
+      "artist_url": "https://nachtfragment.de/index.php/artists/iamnoone",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – In Mitra Medusa Inri",
+      "artist": "In Mitra Medusa Inri",
+      "artist_url": "https://nachtfragment.de/index.php/artists/in-mitra-medusa-inri",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – IST IST",
+      "artist": "IST IST",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ist-ist",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – IżoL",
+      "artist": "IżoL",
+      "artist_url": "https://nachtfragment.de/index.php/artists/izol",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – J'ean-Luc Loret",
+      "artist": "J'ean-Luc Loret",
+      "artist_url": "https://nachtfragment.de/index.php/artists/jean-luc-loret",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – J-LMusic",
+      "artist": "J-LMusic",
+      "artist_url": "https://nachtfragment.de/index.php/artists/j-lmusic",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Jahrund",
+      "artist": "Jahrund",
+      "artist_url": "https://nachtfragment.de/index.php/artists/jahrund",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Julia Holter",
+      "artist": "Julia Holter",
+      "artist_url": "https://nachtfragment.de/index.php/artists/julia-holter",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Julien-K",
+      "artist": "Julien-K",
+      "artist_url": "https://nachtfragment.de/index.php/artists/julien-k",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Kiss of the Whip",
+      "artist": "Kiss of the Whip",
+      "artist_url": "https://nachtfragment.de/index.php/artists/kiss-of-the-whip",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Kontravoid",
+      "artist": "Kontravoid",
+      "artist_url": "https://nachtfragment.de/index.php/artists/kontravoid",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Kopetti",
+      "artist": "Kopetti",
+      "artist_url": "https://nachtfragment.de/index.php/artists/kopetti",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Korine",
+      "artist": "Korine",
+      "artist_url": "https://nachtfragment.de/index.php/artists/korine",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Kurs Valüt",
+      "artist": "Kurs Valüt",
+      "artist_url": "https://nachtfragment.de/index.php/artists/kurs-valuet",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Kælan Mikla",
+      "artist": "Kælan Mikla",
+      "artist_url": "https://nachtfragment.de/index.php/artists/kaelan-mikla",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – La Rissa uk",
+      "artist": "La Rissa uk",
+      "artist_url": "https://nachtfragment.de/index.php/artists/la-rissa-uk",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Lana Del Rabies",
+      "artist": "Lana Del Rabies",
+      "artist_url": "https://nachtfragment.de/index.php/artists/lana-del-rabies",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Last Grasp",
+      "artist": "Last Grasp",
+      "artist_url": "https://nachtfragment.de/index.php/artists/last-grasp",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – LOWSUNDAY",
+      "artist": "LOWSUNDAY",
+      "artist_url": "https://nachtfragment.de/index.php/artists/lowsunday",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – LÖNA",
+      "artist": "LÖNA",
+      "artist_url": "https://nachtfragment.de/index.php/artists/loena",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – MARTINÉ",
+      "artist": "MARTINÉ",
+      "artist_url": "https://nachtfragment.de/index.php/artists/martine",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Mercy Girl",
+      "artist": "Mercy Girl",
+      "artist_url": "https://nachtfragment.de/index.php/artists/mercy-girl",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Midnight Poetry",
+      "artist": "Midnight Poetry",
+      "artist_url": "https://nachtfragment.de/index.php/artists/midnight-poetry",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Mila nervt Berlin",
+      "artist": "Mila nervt Berlin",
+      "artist_url": "https://nachtfragment.de/index.php/artists/mila-nervt-berlin",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Mildrea",
+      "artist": "Mildrea",
+      "artist_url": "https://nachtfragment.de/index.php/artists/mildrea",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Minuit Machine",
+      "artist": "Minuit Machine",
+      "artist_url": "https://nachtfragment.de/index.php/artists/minuit-machine",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Mitra Mitra",
+      "artist": "Mitra Mitra",
+      "artist_url": "https://nachtfragment.de/index.php/artists/mitra-mitra",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Modele",
+      "artist": "Modele",
+      "artist_url": "https://nachtfragment.de/index.php/artists/modele",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Mona Mur",
+      "artist": "Mona Mur",
+      "artist_url": "https://nachtfragment.de/index.php/artists/mona-mur",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Moons In Retrograde",
+      "artist": "Moons In Retrograde",
+      "artist_url": "https://nachtfragment.de/index.php/artists/moons-in-retrograde",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Mouth Ulcers",
+      "artist": "Mouth Ulcers",
+      "artist_url": "https://nachtfragment.de/index.php/artists/mouth-ulcers",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Musikprojekt 1G4SH0",
+      "artist": "Musikprojekt 1G4SH0",
+      "artist_url": "https://nachtfragment.de/index.php/artists/musikprojekt-1g4sh0",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – NCTRL Music",
+      "artist": "NCTRL Music",
+      "artist_url": "https://nachtfragment.de/index.php/artists/nctrl-music",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Neila Invo",
+      "artist": "Neila Invo",
+      "artist_url": "https://nachtfragment.de/index.php/artists/neila-invo",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Ocinn",
+      "artist": "Ocinn",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ocinn",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Paradox Obscur",
+      "artist": "Paradox Obscur",
+      "artist_url": "https://nachtfragment.de/index.php/artists/paradox-obscur",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Pentastone",
+      "artist": "Pentastone",
+      "artist_url": "https://nachtfragment.de/index.php/artists/pentastone",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Pixel Grip",
+      "artist": "Pixel Grip",
+      "artist_url": "https://nachtfragment.de/index.php/artists/pixel-grip",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Potochkine",
+      "artist": "Potochkine",
+      "artist_url": "https://nachtfragment.de/index.php/artists/potochkine",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – R. Missing",
+      "artist": "R. Missing",
+      "artist_url": "https://nachtfragment.de/index.php/artists/r-missing",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Raskolnikov",
+      "artist": "Raskolnikov",
+      "artist_url": "https://nachtfragment.de/index.php/artists/raskolnikov",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – REIN",
+      "artist": "REIN",
+      "artist_url": "https://nachtfragment.de/index.php/artists/rein",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sacred Skin",
+      "artist": "Sacred Skin",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sacred-skin",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Scarrow",
+      "artist": "Scarrow",
+      "artist_url": "https://nachtfragment.de/index.php/artists/scarrow",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Scheitan",
+      "artist": "Scheitan",
+      "artist_url": "https://nachtfragment.de/index.php/artists/scheitan",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Schwarzes Fragment",
+      "artist": "Schwarzes Fragment",
+      "artist_url": "https://nachtfragment.de/index.php/artists/schwarzes-fragment",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Selofan",
+      "artist": "Selofan",
+      "artist_url": "https://nachtfragment.de/index.php/artists/selofan",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Seraphya",
+      "artist": "Seraphya",
+      "artist_url": "https://nachtfragment.de/index.php/artists/seraphya",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sexual Purity",
+      "artist": "Sexual Purity",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – SIIE",
+      "artist": "SIIE",
+      "artist_url": "https://nachtfragment.de/index.php/artists/siie",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – SINE",
+      "artist": "SINE",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sine",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sinister Seduction",
+      "artist": "Sinister Seduction",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sinister-seduction",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Skulptura",
+      "artist": "Skulptura",
+      "artist_url": "https://nachtfragment.de/index.php/artists/skulptura",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sleek Teeth",
+      "artist": "Sleek Teeth",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sleek-teeth",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sleeping Witch & Saturn",
+      "artist": "Sleeping Witch & Saturn",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sleeping-witch-saturn",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Soft Vein",
+      "artist": "Soft Vein",
+      "artist_url": "https://nachtfragment.de/index.php/artists/soft-vein",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – SORT - the band",
+      "artist": "SORT - the band",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sort-the-band",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sotiria",
+      "artist": "Sotiria",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sotiria",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Sugartin",
+      "artist": "Sugartin",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sugartin",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – SYNAPSYCHE",
+      "artist": "SYNAPSYCHE",
+      "artist_url": "https://nachtfragment.de/index.php/artists/synapsyche",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – T!ANA",
+      "artist": "T!ANA",
+      "artist_url": "https://nachtfragment.de/index.php/artists/t-ana",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Thalie Némésis",
+      "artist": "Thalie Némésis",
+      "artist_url": "https://nachtfragment.de/index.php/artists/thalie-nemesis",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – The Drug Apostles",
+      "artist": "The Drug Apostles",
+      "artist_url": "https://nachtfragment.de/index.php/artists/the-drug-apostles",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – The Electrozixx",
+      "artist": "The Electrozixx",
+      "artist_url": "https://nachtfragment.de/index.php/artists/the-electrozigxx",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – The Memory Of Snow",
+      "artist": "The Memory Of Snow",
+      "artist_url": "https://nachtfragment.de/index.php/artists/the-memory-of-snow",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Then Comes Silence",
+      "artist": "Then Comes Silence",
+      "artist_url": "https://nachtfragment.de/index.php/artists/then-comes-silence",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – They Die",
+      "artist": "They Die",
+      "artist_url": "https://nachtfragment.de/index.php/artists/they-die",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Total Resistance",
+      "artist": "Total Resistance",
+      "artist_url": "https://nachtfragment.de/index.php/artists/total-resistance",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – TRAITRS",
+      "artist": "TRAITRS",
+      "artist_url": "https://nachtfragment.de/index.php/artists/traitrs",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Twin Tribes",
+      "artist": "Twin Tribes",
+      "artist_url": "https://nachtfragment.de/index.php/artists/twin-tribes",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Unverkalt",
+      "artist": "Unverkalt",
+      "artist_url": "https://nachtfragment.de/index.php/artists/unverkalt",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – VeRa",
+      "artist": "VeRa",
+      "artist_url": "https://nachtfragment.de/index.php/artists/vera",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Videotraum",
+      "artist": "Videotraum",
+      "artist_url": "https://nachtfragment.de/index.php/artists/videotraum",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Vioflesh",
+      "artist": "Vioflesh",
+      "artist_url": "https://nachtfragment.de/index.php/artists/vioflesh",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – VIOLENT VICKIE",
+      "artist": "VIOLENT VICKIE",
+      "artist_url": "https://nachtfragment.de/index.php/artists/violent-vickie",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Vitrais Mortos",
+      "artist": "Vitrais Mortos",
+      "artist_url": "https://nachtfragment.de/index.php/artists/vitrais-mortos",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Vox Umbra",
+      "artist": "Vox Umbra",
+      "artist_url": "https://nachtfragment.de/index.php/artists/vox-umbra",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Years of Denial",
+      "artist": "Years of Denial",
+      "artist_url": "https://nachtfragment.de/index.php/artists/years-of-denial",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Zabriskie",
+      "artist": "Zabriskie",
+      "artist_url": "https://nachtfragment.de/index.php/artists/zabriskie",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Zanias",
+      "artist": "Zanias",
+      "artist_url": "https://nachtfragment.de/index.php/artists/zanias",
+      "results_checked": 0,
+      "candidates": 0
     }
   ],
+  "nachtfragment_artist_count": 132,
+  "nachtfragment_artist_candidates": 0,
   "candidate_count": 10,
   "candidates": [
+    {
+      "id": "566d1cec1edf3bf2",
+      "artist_guess": "Suburban Spell",
+      "release_title_guess": "Wintergarden",
+      "headline": "Suburban Spell releases dark synthpop album 'Wintergarden'",
+      "genre_tags": [
+        "Dark Synth",
+        "Synthpop"
+      ],
+      "release_date": "",
+      "article_date": "2026-11-30",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/suburban-spell-wintergarden/",
+      "primary_release_url": "https://suburbanspell.bandcamp.com/album/wintergarden",
+      "artist_bandcamp_url": "https://suburbanspell.bandcamp.com/album/wintergarden",
+      "external_release_links": [
+        "https://suburbanspell.bandcamp.com/album/wintergarden"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/suburban-spell-wintergarden.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "af0a55ac18f0cfd9",
+      "artist_guess": "Korinthians",
+      "release_title_guess": "Make It Happen",
+      "headline": "Korinthians release 'Make It Happen' video and single",
+      "genre_tags": [
+        "Post-Punk"
+      ],
+      "release_date": "2026-11-30",
+      "article_date": "2026-11-30",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/korinthians-make-it-happen/",
+      "primary_release_url": "",
+      "artist_bandcamp_url": "",
+      "external_release_links": [],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/korinthians-make-it-happen-live-2026-scaled.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "d021e8cb2ffc59bd",
+      "artist_guess": "Tazer",
+      "release_title_guess": "Taze Like Me",
+      "headline": "Tazer releases 'Taze Like Me' single and video",
+      "genre_tags": [
+        "Industrial"
+      ],
+      "release_date": "",
+      "article_date": "2026-11-30",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/tazer-taze-like-me/",
+      "primary_release_url": "",
+      "artist_bandcamp_url": "",
+      "external_release_links": [],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/tazer-taze-like-me-band-2026-scaled.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "e2f82cff48261dd4",
+      "artist_guess": "Winter Severity Index",
+      "release_title_guess": "The Brightest Days",
+      "headline": "Winter Severity Index release 'The Brightest Days' album",
+      "genre_tags": [
+        "Coldwave"
+      ],
+      "release_date": "2026-11-30",
+      "article_date": "2026-11-30",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/winter-severity-index-brightest-days-out/",
+      "primary_release_url": "https://winterseverityindex.bandcamp.com/album/the-brightest-days",
+      "artist_bandcamp_url": "https://winterseverityindex.bandcamp.com/album/the-brightest-days",
+      "external_release_links": [
+        "https://winterseverityindex.bandcamp.com/album/the-brightest-days"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/winter-severity-index-brightest-days.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "bdad658016dc0b78",
+      "artist_guess": "X & Stacy",
+      "release_title_guess": "Command & Coordination",
+      "headline": "X & Stacy release debut album 'Command & Coordination'",
+      "genre_tags": [
+        "EBM",
+        "Industrial",
+        "Synthpop"
+      ],
+      "release_date": "2026-11-30",
+      "article_date": "2026-11-30",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/x-and-stacy-command-coordination/",
+      "primary_release_url": "https://xandstacy.bandcamp.com/album/command-coordination",
+      "artist_bandcamp_url": "https://xandstacy.bandcamp.com/album/command-coordination",
+      "external_release_links": [
+        "https://xandstacy.bandcamp.com/album/command-coordination"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/x-and-stacy-command-coordination.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "3a431b7f1daedff9",
+      "artist_guess": "Ex-Hyena",
+      "release_title_guess": "Wild Dance",
+      "headline": "Ex-Hyena share new single 'Wild Dance'",
+      "genre_tags": [
+        "Dark Synth"
+      ],
+      "release_date": "2026-11-27",
+      "article_date": "2026-11-30",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/ex-hyena-wild-dance/",
+      "primary_release_url": "https://ex-hyena.bandcamp.com/album/wild-dance",
+      "artist_bandcamp_url": "https://ex-hyena.bandcamp.com/album/wild-dance",
+      "external_release_links": [
+        "https://ex-hyena.bandcamp.com/album/wild-dance"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/ex-hyena-wild-dance.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
     {
       "id": "9a5f225060e54711",
       "artist_guess": "Frontal Boundary",
@@ -221,145 +1284,6 @@
       "status": "needs_editorial_review",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
       "already_in_chart": false
-    },
-    {
-      "id": "0d5008b911c1c31c",
-      "artist_guess": "DJ Diemme",
-      "release_title_guess": "Finlandia' from 'In tension, AL",
-      "headline": "DJ Diemme releases 'Finlandia' from 'In tension, AL'",
-      "genre_tags": [
-        "Industrial"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-25",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/dj-diemme-finlandia/",
-      "primary_release_url": "https://donmawbey.bandcamp.com/track/finlandia",
-      "artist_bandcamp_url": "https://donmawbey.bandcamp.com/track/finlandia",
-      "external_release_links": [
-        "https://donmawbey.bandcamp.com/track/finlandia"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/dj-diemme-in-tension-al.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "2a6dfc88bd99024f",
-      "artist_guess": "Neurobash",
-      "release_title_guess": "Unjustified",
-      "headline": "Neurobash returns with 'Unjustified' single",
-      "genre_tags": [
-        "EBM"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-23",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/neurobash-unjustified-single/",
-      "primary_release_url": "https://open.spotify.com/album/7uPUWb5BrlNsD1lTv2qAnR",
-      "artist_bandcamp_url": "",
-      "external_release_links": [
-        "https://open.spotify.com/album/7uPUWb5BrlNsD1lTv2qAnR"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/neurobash-unjustified-single.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "94907218fc9676ef",
-      "artist_guess": "Melting Rust Opera",
-      "release_title_guess": "Dark Light Damage",
-      "headline": "Melting Rust Opera releases 'Dark Light Damage' album",
-      "genre_tags": [
-        "Industrial"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-22",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/melting-rust-opera-dark-light-damage/",
-      "primary_release_url": "https://open.spotify.com/album/62La4fqb1Ug8ZjEwtZLtk2",
-      "artist_bandcamp_url": "",
-      "external_release_links": [
-        "https://open.spotify.com/album/62La4fqb1Ug8ZjEwtZLtk2"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/melting-rust-opera-dark-light-damage.jpg",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "5a68da0138809d49",
-      "artist_guess": "Dismantled",
-      "release_title_guess": "Endless",
-      "headline": "Dismantled releases sixth album 'Endless'",
-      "genre_tags": [
-        "Industrial"
-      ],
-      "release_date": "2026-11-20",
-      "article_date": "2026-11-23",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/dismantled-endless-album/",
-      "primary_release_url": "https://dismantled.bandcamp.com/album/endless",
-      "artist_bandcamp_url": "https://dismantled.bandcamp.com/album/endless",
-      "external_release_links": [
-        "https://dismantled.bandcamp.com/album/endless"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/dismantled-gary-zon-photo.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true
-    },
-    {
-      "id": "8eb8343244ab9486",
-      "artist_guess": "Twin Ion Engine",
-      "release_title_guess": "(III) Midsummer Lover",
-      "headline": "San Diego Post-Punk Duo Twin Ion Engine Explores Romance and Ruin on Third Album \"(III) Midsummer Lover\" — Post-Punk.com",
-      "genre_tags": [
-        "Post-Punk",
-        "Industrial"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-17",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Post-Punk.com – New Releases",
-      "source_url": "https://post-punk.com/san-diego-post-punk-duo-twin-ion-engine-explore-romance-and-ruin-on-third-album-iii-midsummer-lover/",
-      "primary_release_url": "https://tie-music.bandcamp.com/album/iii-midsummer-lover",
-      "artist_bandcamp_url": "https://tie-music.bandcamp.com/album/iii-midsummer-lover",
-      "external_release_links": [
-        "https://tie-music.bandcamp.com/album/iii-midsummer-lover"
-      ],
-      "artwork": "https://post-punk.com/wp-content/uploads/2026/11/Twin-Ion-Engine.jpg",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "23f219610414fa93",
-      "artist_guess": "Deathday",
-      "release_title_guess": "Hungry Ghosts",
-      "headline": "Mighty Darkwave Duo Deathday Returns with Venemous New Single \"Hungry Ghosts\" — Post-Punk.com",
-      "genre_tags": [
-        "Darkwave",
-        "Post-Punk",
-        "Industrial"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-13",
-      "format_guess": "Single / Track",
-      "publisher": "Post-Punk.com – Singles",
-      "source_url": "https://post-punk.com/mighty-darkwave-duo-deathday-returns-with-venemous-new-single-hungry-ghosts/",
-      "primary_release_url": "",
-      "artist_bandcamp_url": "https://deathday.bandcamp.com/",
-      "external_release_links": [],
-      "artwork": "https://post-punk.com/wp-content/uploads/2026/11/0048482412_10.jpg",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true
     }
   ],
   "note": "Recherche aus öffentlichen HTML-Seiten. Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
