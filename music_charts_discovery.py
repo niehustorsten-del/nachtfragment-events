@@ -291,7 +291,7 @@ def parse_article(url: str, publisher: str, source_kind: str, expected_artist: s
         primary_release_url = external_links[0]
     artwork = page.meta.get("og:image", "")
     key = hashlib.sha256((clean_url(final_url) or url).encode()).hexdigest()[:16]
-    return {
+    candidate = {
         "id": key,
         "artist_guess": artist,
         "release_title_guess": release,
