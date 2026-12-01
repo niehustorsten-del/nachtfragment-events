@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-12-01T21:39:47+00:00",
+  "updated_at": "2026-12-01T21:42:02+00:00",
   "approval_required": true,
   "automatic_publication": false,
   "source_count": 155,
@@ -9,7 +9,7 @@
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
       "article_links": 44,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "name": "Post-Punk.com – New Releases",
@@ -1055,7 +1055,7 @@
   ],
   "nachtfragment_artist_count": 132,
   "nachtfragment_artist_candidates": 0,
-  "candidate_count": 10,
+  "candidate_count": 9,
   "candidates": [
     {
       "id": "566d1cec1edf3bf2",
@@ -1258,29 +1258,6 @@
         "https://open.spotify.com/track/6BuUvAZ8BkKW9VHmNZWouV"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/umbriel-fallen-down-angel.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "cae1cc965e3bc09f",
-      "artist_guess": "DivE to",
-      "release_title_guess": "The Mire",
-      "headline": "DivE to release debut EP 'The Mire' Nov 26",
-      "genre_tags": [
-        "Synthpop"
-      ],
-      "release_date": "2026-11-26",
-      "article_date": "2026-11-26",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/dive-the-mire-ep/",
-      "primary_release_url": "https://open.spotify.com/album/24HnrDmAmYRdaikVTdP3kE",
-      "artist_bandcamp_url": "",
-      "external_release_links": [
-        "https://open.spotify.com/album/24HnrDmAmYRdaikVTdP3kE"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/dive-scaled.webp",
       "status": "needs_editorial_review",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
       "already_in_chart": false
