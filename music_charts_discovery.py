@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent
 CHART_FILE = ROOT / "data" / "music-charts.json"
 OUTPUT_FILE = ROOT / "data" / "music-chart-candidates.json"
 ARTISTS_FILE = ROOT / "data" / "artists.json"
-MAX_ARTIST_RESULTS = 2
+MAX_ARTIST_RESULTS = 4
 MAX_ARTIST_ARTICLES = 4
 UA = "Mozilla/5.0 (compatible; Nachtfragment-MusicCharts/1.0; +https://nachtfragment.de)"
 MAX_BYTES = 2_000_000
@@ -231,7 +231,8 @@ def duckduckgo_artist_links(artist_name):
     ))
 
 def google_news_artist_links(artist_name):
-    query = f'"{artist_name}" (single OR album OR EP OR release) (darkwave OR post-punk OR gothic OR EBM OR industrial)'
+    # Avoid genre conjunctions: they hide legitimate releases and smaller DIY acts.
+    query = f'"{artist_name}" (single OR album OR EP OR release OR Bandcamp OR track)'
     url = "https://news.google.com/rss/search?" + urlencode({
         "q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"
     })
@@ -244,9 +245,11 @@ def google_news_artist_links(artist_name):
     for item in root.findall(".//item")[:8]:
         raw.append({"href": (item.findtext("link") or "").strip(),
                     "text": (item.findtext("title") or "").strip()})
+    # Google News RSS links are redirect URLs on news.google.com. Keep them:
+    # urllib follows the redirect to the original publisher when parse_article fetches them.
     return normalize_search_links(raw, final_url, (
-        "news.google.com", "google.com", "facebook.com", "instagram.com",
-        "tiktok.com", "youtube.com", "spotify.com", "music.apple.com"
+        "facebook.com", "instagram.com", "tiktok.com", "youtube.com",
+        "spotify.com", "music.apple.com"
     ))
 
 def bing_artist_links(artist_name):
@@ -262,10 +265,32 @@ def bing_artist_links(artist_name):
         "tiktok.com", "youtube.com", "spotify.com", "music.apple.com"
     ))
 
+def bing_news_artist_links(artist_name):
+    """Use Bing News RSS as a separate feed; unlike HTML search it needs no page parser."""
+    query = f'"{artist_name}" (single OR album OR EP OR release OR track)'
+    url = "https://www.bing.com/news/search?" + urlencode({"q": query, "format": "rss", "setlang": "en"})
+    request = Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml,application/xml,text/xml"})
+    with urlopen(request, timeout=15) as response:
+        body = response.read(MAX_BYTES).decode("utf-8", "replace")
+        final_url = response.geturl()
+    root = ET.fromstring(body)
+    raw = []
+    for item in root.findall(".//item")[:10]:
+        raw.append({
+            "href": (item.findtext("link") or "").strip(),
+            "text": (item.findtext("title") or "").strip(),
+        })
+    return normalize_search_links(raw, final_url, (
+        "facebook.com", "instagram.com", "tiktok.com", "youtube.com",
+        "spotify.com", "music.apple.com"
+    ))
+
+
 def artist_search_sources(artist_name):
     providers = [
         ("DuckDuckGo", duckduckgo_artist_links),
         ("Google News", google_news_artist_links),
+        ("Bing News RSS", bing_news_artist_links),
         ("Bing", bing_artist_links),
     ]
     combined, status, seen = [], [], set()
