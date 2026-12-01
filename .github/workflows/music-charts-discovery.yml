@@ -82,5 +82,22 @@ jobs:
             exit 0
           fi
           git commit -m "Update Music Charts discovery candidates"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # Andere Nachtfragment-Automationen können main gleichzeitig aktualisieren.
+          # Bei Konflikten bleibt der gerade erzeugte Discovery-Datensatz maßgeblich.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase -X theirs origin/main || {
+              git rebase --abort || true
+              echo "Rebase-Konflikt; erneuter Versuch ($attempt/3)."
+              sleep 2
+              continue
+            }
+            if git push origin HEAD:main; then
+              echo "Kandidaten erfolgreich gespeichert."
+              exit 0
+            fi
+            echo "main wurde parallel aktualisiert; erneuter Versuch ($attempt/3)."
+            sleep 2
+          done
+          echo "Kandidaten konnten nach drei Versuchen nicht gespeichert werden."
+          exit 1
