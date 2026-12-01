@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Nachtfragment Music Charts discovery.
 
-Collects public HTML pages (no RSS, API key, account or paid search service).
-Findings are review candidates only: this script never changes the Top 50.
+Collects public editorial pages, Bandcamp pages, public search results and Google News RSS.
+No API key, account or paid search service is required. Findings are review candidates only:
+this script never changes the Top 50.
 """
 from __future__ import annotations
 
