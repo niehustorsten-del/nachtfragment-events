@@ -20,6 +20,8 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent
 CHART_FILE = ROOT / "data" / "music-charts.json"
 OUTPUT_FILE = ROOT / "data" / "music-chart-candidates.json"
+ARTISTS_FILE = ROOT / "data" / "artists.json"
+MAX_ARTIST_RESULTS = 3
 UA = "Mozilla/5.0 (compatible; Nachtfragment-MusicCharts/1.0; +https://nachtfragment.de)"
 MAX_BYTES = 2_000_000
 MAX_ARTICLES_PER_SOURCE = 35
@@ -96,9 +98,9 @@ def clean_url(url: str) -> str:
     except Exception:
         return ""
 
-def fetch(url: str) -> tuple[str, str]:
+def fetch(url: str, timeout: int = 20) -> tuple[str, str]:
     req = Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5"})
-    with urlopen(req, timeout=20) as response:
+    with urlopen(req, timeout=timeout) as response:
         content_type = (response.headers.get("Content-Type") or "").lower()
         body = response.read(MAX_BYTES).decode("utf-8", "replace")
         return response.geturl(), body if ("html" in content_type or not content_type) else ""
@@ -139,6 +141,37 @@ class PageParser(HTMLParser):
             self._anchor = None
         if tag.lower() == "title":
             self._title = False
+
+
+class BingResultsParser(HTMLParser):
+    """Extract external organic result links from Bing's public HTML results."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.in_result = 0
+        self.anchor = None
+        self.results = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag.lower() == "li" and "b_algo" in (attrs.get("class") or "").split():
+            self.in_result += 1
+        elif self.in_result and tag.lower() == "a" and attrs.get("href"):
+            self.anchor = {"href": attrs["href"], "text": []}
+
+    def handle_data(self, data):
+        if self.anchor is not None:
+            value = " ".join(data.split())
+            if value:
+                self.anchor["text"].append(value)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.anchor is not None:
+            item = self.anchor
+            item["text"] = " ".join(item["text"]).strip()
+            self.results.append(item)
+            self.anchor = None
+        elif tag.lower() == "li" and self.in_result:
+            self.in_result -= 1
 
 def extract_date(text: str) -> str:
     text = html.unescape(text or "")
@@ -182,7 +215,7 @@ def guess_release(headline: str) -> str:
     match = re.search(r"[“\"'](.+)[”\"']", html.unescape(headline))
     return match.group(1).strip() if match else ""
 
-def parse_article(url: str, publisher: str, source_kind: str) -> dict | None:
+def parse_article(url: str, publisher: str, source_kind: str, expected_artist: str = "", artist_page_url: str = "") -> dict | None:
     try:
         final_url, body = fetch(url)
     except Exception as exc:
@@ -228,7 +261,12 @@ def parse_article(url: str, publisher: str, source_kind: str) -> dict | None:
         content[:9000], re.I | re.S)
     if release_match:
         release_date = extract_date(release_match.group(1))
-    artist = guess_artist(headline)
+    if expected_artist:
+        if expected_artist.casefold() not in combined.casefold():
+            return None
+        artist = expected_artist
+    else:
+        artist = guess_artist(headline)
     release = guess_release(headline)
     if not artist or not release:
         return None
@@ -271,6 +309,10 @@ def parse_article(url: str, publisher: str, source_kind: str) -> dict | None:
         "status": "needs_editorial_review",
         "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen."
     }
+    if expected_artist:
+        candidate["nachtfragment_artist"] = True
+        candidate["nachtfragment_artist_url"] = artist_page_url
+    return candidate
 
 def bandcamp_candidates(page_url: str, publisher: str) -> list[dict]:
     try:
@@ -325,6 +367,118 @@ def load_existing_chart_ids() -> set[str]:
     except Exception:
         return set()
 
+
+def load_nachtfragment_artists() -> list[dict]:
+    """Load the current, maintained Nachtfragment artist directory."""
+    try:
+        data = json.loads(ARTISTS_FILE.read_text(encoding="utf-8"))
+        artists = data.get("artists", [])
+        if not isinstance(artists, list):
+            raise ValueError("artists must be a list")
+        clean = []
+        seen = set()
+        for item in artists:
+            if not isinstance(item, dict):
+                continue
+            name = re.sub(r"\\s+", " ", str(item.get("name", "")).strip())
+            page = clean_url(item.get("nachtfragment_url", ""))
+            key = name.casefold()
+            if name and page and key not in seen:
+                clean.append({"name": name, "url": page})
+                seen.add(key)
+        return clean
+    except Exception as exc:
+        print("ARTIST_DIRECTORY_ERROR", type(exc).__name__, str(exc)[:180])
+        return []
+
+
+def artist_search_links(artist_name: str) -> list[dict]:
+    """Search public web results for recent releases by one listed artist."""
+    query = (
+        f'"{artist_name}" ("new single" OR "new album" OR "new EP" OR '
+        f'"out now" OR "released")'
+    )
+    search_url = "https://www.bing.com/search?" + urlencode({
+        "q": query,
+        "count": 8,
+        "setlang": "en",
+    })
+    final_url, body = fetch(search_url, timeout=15)
+    if not body:
+        return []
+    parser = BingResultsParser()
+    parser.feed(body)
+    results = []
+    seen = set()
+    blocked_hosts = (
+        "bing.com", "microsoft.com", "google.com", "facebook.com",
+        "instagram.com", "tiktok.com", "youtube.com", "spotify.com",
+        "music.apple.com",
+    )
+    for link in parser.results:
+        target = clean_url(urljoin(final_url, link.get("href", "")))
+        host = urlsplit(target).netloc.lower()
+        if not target or not host or any(host == d or host.endswith("." + d) for d in blocked_hosts):
+            continue
+        if target in seen:
+            continue
+        seen.add(target)
+        results.append({"url": target, "title": link.get("text", "")})
+        if len(results) >= MAX_ARTIST_RESULTS:
+            break
+    return results
+
+
+def discover_nachtfragment_artist_releases(found: dict, existing: set[str]) -> list[dict]:
+    """Search every listed Nachtfragment artist; only strict release candidates pass."""
+    artists = load_nachtfragment_artists()
+    status = []
+    print("NACHTFRAGMENT_ARTISTS", len(artists))
+    for index, artist in enumerate(artists, 1):
+        name = artist["name"]
+        print(f"ARTIST_SEARCH {index}/{len(artists)} {name}")
+        try:
+            links = artist_search_links(name)
+            accepted = 0
+            checked = 0
+            for result in links:
+                checked += 1
+                candidate = parse_article(
+                    result["url"],
+                    f"Nachtfragment Artist – {name}",
+                    "artist_search",
+                    expected_artist=name,
+                    artist_page_url=artist["url"],
+                )
+                if candidate:
+                    pair = (candidate["artist_guess"].strip().casefold() + "|" +
+                            candidate["release_title_guess"].strip().casefold())
+                    candidate["already_in_chart"] = pair in existing
+                    found.setdefault(candidate["id"], candidate)
+                    accepted += 1
+                time.sleep(0.12)
+            status.append({
+                "name": f"Nachtfragment Artist – {name}",
+                "artist": name,
+                "artist_url": artist["url"],
+                "results_checked": checked,
+                "candidates": accepted,
+            })
+        except Exception as exc:
+            print("ARTIST_SEARCH_ERROR", name, type(exc).__name__, str(exc)[:160])
+            status.append({
+                "name": f"Nachtfragment Artist – {name}",
+                "artist": name,
+                "artist_url": artist["url"],
+                "error": type(exc).__name__,
+                "candidates": 0,
+            })
+        time.sleep(0.25)
+    print("ARTIST_SOURCES_CHECKED", len(status))
+    print("ARTIST_CANDIDATES", sum(x.get("candidates", 0) for x in status))
+    return status
+
+
 def main():
     found = {}
     source_status = []
@@ -377,6 +531,7 @@ def main():
         time.sleep(0.6)
 
     existing = load_existing_chart_ids()
+    artist_status = discover_nachtfragment_artist_releases(found, existing)
     candidates = list(found.values())
     for item in candidates:
         pair = (item.get("artist_guess", "").strip().casefold() + "|" +
@@ -388,8 +543,10 @@ def main():
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "approval_required": True,
         "automatic_publication": False,
-        "source_count": len(SOURCES),
-        "sources_checked": source_status,
+        "source_count": len(SOURCES) + len(artist_status),
+        "sources_checked": source_status + artist_status,
+        "nachtfragment_artist_count": len(artist_status),
+        "nachtfragment_artist_candidates": sum(x.get("candidates", 0) for x in artist_status),
         "candidate_count": len(candidates),
         "candidates": candidates,
         "note": "Recherche aus öffentlichen HTML-Seiten. Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
