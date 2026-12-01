@@ -503,6 +503,42 @@ def load_nachtfragment_artists() -> list[dict]:
         return []
 
 
+
+def discover_artist_bandcamp(artist: dict) -> tuple[list[dict], list[str], str]:
+    """Follow Bandcamp links published on the artist's own Nachtfragment profile."""
+    try:
+        profile_url, body = fetch(artist["url"], timeout=15)
+        if not body:
+            return [], [], "profile_unavailable"
+        parser = PageParser()
+        parser.feed(body)
+        profile_genres = genre_tags(" ".join(parser.text))
+        bandcamp_profiles = []
+        for link in parser.links:
+            target = clean_url(urljoin(profile_url, link.get("href", "")))
+            host = urlsplit(target).netloc.lower()
+            if host.endswith(".bandcamp.com") and host != "bandcamp.com":
+                if target not in bandcamp_profiles:
+                    bandcamp_profiles.append(target)
+        results = []
+        checked = []
+        for bandcamp_url in bandcamp_profiles[:2]:
+            checked.append(bandcamp_url)
+            for item in bandcamp_candidates(bandcamp_url, f"Bandcamp Artist-Profil – {artist['name']}"):
+                item["artist_guess"] = artist["name"]
+                item["genre_tags"] = profile_genres or item.get("genre_tags", [])
+                item["nachtfragment_artist"] = True
+                item["nachtfragment_artist_url"] = artist["url"]
+                item["primary_release_url"] = item.get("source_url", "")
+                item["artist_bandcamp_url"] = bandcamp_url
+                item["verification_note"] = "Direkter Release-Link vom verknüpften Bandcamp-Profil des Nachtfragment-Artists; Datum, Genre und Reissue-Status redaktionell prüfen."
+                results.append(item)
+        return results, checked, "ok"
+    except Exception as exc:
+        print("ARTIST_BANDCAMP_ERROR", artist.get("name", ""), type(exc).__name__, str(exc)[:120])
+        return [], [], type(exc).__name__
+
+
 def discover_nachtfragment_artist_releases(found: dict, existing: set[str]) -> list[dict]:
     """Search every listed Nachtfragment artist; only strict release candidates pass."""
     artists = load_nachtfragment_artists()
@@ -532,11 +568,20 @@ def discover_nachtfragment_artist_releases(found: dict, existing: set[str]) -> l
                     found.setdefault(candidate["id"], candidate)
                     accepted += 1
                 time.sleep(0.12)
+            bandcamp_items, bandcamp_profiles, bandcamp_status = discover_artist_bandcamp(artist)
+            for item in bandcamp_items:
+                pair = (item["artist_guess"].strip().casefold() + "|" +
+                        item["release_title_guess"].strip().casefold())
+                item["already_in_chart"] = pair in existing
+                found.setdefault(item["id"], item)
+                accepted += 1
             status.append({
                 "name": f"Nachtfragment Artist – {name}",
                 "artist": name,
                 "artist_url": artist["url"],
                 "providers": provider_status,
+                "bandcamp_profiles": bandcamp_profiles,
+                "bandcamp_status": bandcamp_status,
                 "results_checked": checked,
                 "candidates": accepted,
             })
@@ -625,7 +670,7 @@ def main():
         "nachtfragment_artist_candidates": sum(x.get("candidates", 0) for x in artist_status),
         "candidate_count": len(candidates),
         "candidates": candidates,
-        "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
+        "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
     }
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUTPUT_FILE.with_suffix(".json.tmp")
