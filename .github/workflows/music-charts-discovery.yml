@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "music_charts_discovery.py"
+      - "data/artists.json"
       - ".github/workflows/music-charts-discovery.yml"
   schedule:
     # Mittwoch und Sonntag, 08:00 UTC
@@ -45,7 +46,10 @@ jobs:
           from pathlib import Path
           chart = json.loads(Path("data/music-charts.json").read_text(encoding="utf-8"))
           assert isinstance(chart.get("tracks"), list) and len(chart["tracks"]) == 50
+          artists = json.loads(Path("data/artists.json").read_text(encoding="utf-8"))
+          assert isinstance(artists.get("artists"), list) and artists["artists"]
           print("Bestehende Top 50:", len(chart["tracks"]), "Einträge")
+          print("Nachtfragment Artists:", len(artists["artists"]))
           PY
 
       - name: Öffentliche HTML-Quellen durchsuchen
