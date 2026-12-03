@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-12-01T23:21:09+00:00",
+  "updated_at": "2026-12-03T10:25:53+00:00",
   "approval_required": true,
   "automatic_publication": false,
   "source_count": 155,
@@ -8,8 +8,8 @@
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 45,
-      "candidates": 9
+      "article_links": 50,
+      "candidates": 8
     },
     {
       "name": "Post-Punk.com – New Releases",
@@ -42,7 +42,7 @@
     {
       "name": "Obscure Sound",
       "url": "https://www.obscuresound.com/",
-      "article_links": 3,
+      "article_links": 0,
       "candidates": 0
     },
     {
@@ -219,8 +219,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -256,9 +256,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -328,9 +327,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -363,9 +361,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -505,15 +502,13 @@
         },
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -526,7 +521,7 @@
         "https://blind-delon.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -548,9 +543,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -583,9 +577,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -620,9 +613,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -655,9 +647,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -838,9 +829,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -980,9 +970,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1011,8 +1000,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -1032,7 +1021,7 @@
         "https://darkways.bandcamp.com/album/hollow-nightcrawler-remixes"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -1231,15 +1220,14 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1250,7 +1238,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -1412,8 +1400,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -1432,7 +1421,7 @@
         "https://drabmajesty.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -1448,8 +1437,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -1468,7 +1458,7 @@
         "https://ductape.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -1593,8 +1583,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -1613,7 +1604,7 @@
         "https://frontalboundary.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -1888,8 +1879,8 @@
         },
         {
           "provider": "Google News",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -1909,7 +1900,7 @@
         "https://hinfort.bandcamp.com/music"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 1,
       "candidates": 0
     },
     {
@@ -2003,9 +1994,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2075,9 +2065,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2143,9 +2132,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2288,9 +2276,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2427,9 +2414,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2674,9 +2660,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2921,9 +2906,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2957,9 +2941,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -3029,9 +3012,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -3101,8 +3083,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -3135,9 +3117,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -3169,9 +3150,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -3236,9 +3216,8 @@
         },
         {
           "provider": "Google News",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
@@ -3308,8 +3287,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -3327,7 +3306,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -3492,8 +3471,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3662,8 +3641,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -3684,7 +3663,7 @@
         "https://selofan.bandcamp.com/music"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -3877,8 +3856,8 @@
         },
         {
           "provider": "Google News",
-          "results": 1,
-          "unique_results": 1,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -3896,7 +3875,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 1,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -4193,9 +4172,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -4520,9 +4498,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -4554,9 +4531,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -4626,9 +4602,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -4656,8 +4631,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -4675,7 +4650,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -4861,8 +4836,75 @@
   ],
   "nachtfragment_artist_count": 132,
   "nachtfragment_artist_candidates": 0,
-  "candidate_count": 9,
+  "candidate_count": 8,
   "candidates": [
+    {
+      "id": "1330ddd0d2a97243",
+      "artist_guess": "Klymt",
+      "release_title_guess": "Daniel Holden",
+      "headline": "Klymt releases new single 'Daniel Holden'",
+      "genre_tags": [
+        "Coldwave"
+      ],
+      "release_date": "2026-12-04",
+      "article_date": "2026-12-02",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/klymt-daniel-holden/",
+      "primary_release_url": "",
+      "artist_bandcamp_url": "https://klymt.bandcamp.com/",
+      "external_release_links": [],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/klymt-daniel-holden.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "62a4bd627632b524",
+      "artist_guess": "Paul Quin sets 'Hivemind' album",
+      "release_title_guess": "Hivemind",
+      "headline": "Paul Quin sets 'Hivemind' album release for December 4",
+      "genre_tags": [
+        "Synthpop"
+      ],
+      "release_date": "2026-12-03",
+      "article_date": "2026-12-03",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/paul-quin-hivemind/",
+      "primary_release_url": "https://open.spotify.com/album/0cYgmRZfKuXxTyrzLlpYSL",
+      "artist_bandcamp_url": "",
+      "external_release_links": [
+        "https://open.spotify.com/album/0cYgmRZfKuXxTyrzLlpYSL"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/paul-quin-hivemind-cover-1.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "32f0c24c608ba834",
+      "artist_guess": "Anomaly Report",
+      "release_title_guess": "Hits Harder",
+      "headline": "Anomaly Report release 'Hits Harder' with Martin Atkins",
+      "genre_tags": [
+        "Industrial"
+      ],
+      "release_date": "2026-12-02",
+      "article_date": "2026-12-02",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/anomaly-report-time-to-riot/",
+      "primary_release_url": "https://anomalyreport.bandcamp.com/album/hits-harder-naked-ambitions-and-brutal-truths",
+      "artist_bandcamp_url": "https://anomalyreport.bandcamp.com/album/hits-harder-naked-ambitions-and-brutal-truths",
+      "external_release_links": [
+        "https://anomalyreport.bandcamp.com/album/hits-harder-naked-ambitions-and-brutal-truths"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/anomaly-report-time-to-riot.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
     {
       "id": "566d1cec1edf3bf2",
       "artist_guess": "Suburban Spell",
@@ -4953,120 +4995,27 @@
       "already_in_chart": false
     },
     {
-      "id": "bdad658016dc0b78",
-      "artist_guess": "X & Stacy",
-      "release_title_guess": "Command & Coordination",
-      "headline": "X & Stacy release debut album 'Command & Coordination'",
+      "id": "e4bbd32b41f91fab",
+      "artist_guess": "Crying Vessel",
+      "release_title_guess": "Social Panic",
+      "headline": "Crying Vessel releases 'Social Panic' single and video",
       "genre_tags": [
-        "EBM",
-        "Industrial",
-        "Synthpop"
+        "Post-Punk"
       ],
-      "release_date": "2026-11-30",
-      "article_date": "2026-11-30",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/x-and-stacy-command-coordination/",
-      "primary_release_url": "https://xandstacy.bandcamp.com/album/command-coordination",
-      "artist_bandcamp_url": "https://xandstacy.bandcamp.com/album/command-coordination",
-      "external_release_links": [
-        "https://xandstacy.bandcamp.com/album/command-coordination"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/x-and-stacy-command-coordination.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "3a431b7f1daedff9",
-      "artist_guess": "Ex-Hyena",
-      "release_title_guess": "Wild Dance",
-      "headline": "Ex-Hyena share new single 'Wild Dance'",
-      "genre_tags": [
-        "Dark Synth"
-      ],
-      "release_date": "2026-11-27",
-      "article_date": "2026-11-30",
+      "release_date": "2026-11-20",
+      "article_date": "2026-12-02",
       "format_guess": "Single / Track",
       "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/ex-hyena-wild-dance/",
-      "primary_release_url": "https://ex-hyena.bandcamp.com/album/wild-dance",
-      "artist_bandcamp_url": "https://ex-hyena.bandcamp.com/album/wild-dance",
+      "source_url": "https://www.side-line.com/crying-vessel-social-panic/",
+      "primary_release_url": "https://cryingvessel.bandcamp.com/track/social-panic",
+      "artist_bandcamp_url": "https://cryingvessel.bandcamp.com/track/social-panic",
       "external_release_links": [
-        "https://ex-hyena.bandcamp.com/album/wild-dance"
+        "https://cryingvessel.bandcamp.com/track/social-panic"
       ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/ex-hyena-wild-dance.webp",
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/crying-vessel-social-panic.webp",
       "status": "needs_editorial_review",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "9a5f225060e54711",
-      "artist_guess": "Frontal Boundary",
-      "release_title_guess": "Synthetic",
-      "headline": "Frontal Boundary release 'Synthetic' EP",
-      "genre_tags": [
-        "EBM",
-        "Industrial"
-      ],
-      "release_date": "2026-11-27",
-      "article_date": "2026-11-27",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/frontal-boundary-synthetic-ep/",
-      "primary_release_url": "https://alfamatrix.bandcamp.com/album/synthetic-ep-incl-exclusive-bandcamp-bonus-track",
-      "artist_bandcamp_url": "https://alfamatrix.bandcamp.com/album/synthetic-ep-incl-exclusive-bandcamp-bonus-track",
-      "external_release_links": [
-        "https://alfamatrix.bandcamp.com/album/synthetic-ep-incl-exclusive-bandcamp-bonus-track"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/frontal-boundary-band-photo-scaled.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "fe96efcb8fc11b93",
-      "artist_guess": "Oberfunker",
-      "release_title_guess": "Nobody",
-      "headline": "Oberfunker releases new single 'Nobody' ahead of LP",
-      "genre_tags": [
-        "Dark Electro"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-27",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/oberfunker-nobody-single/",
-      "primary_release_url": "",
-      "artist_bandcamp_url": "",
-      "external_release_links": [],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/oberfunker-nobody-scaled.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "dc4bde83975c9a12",
-      "artist_guess": "ÚMBRIEL",
-      "release_title_guess": "Fallen Down Angel",
-      "headline": "ÚMBRIEL releases 'Fallen Down Angel' single and video",
-      "genre_tags": [
-        "Synthpop"
-      ],
-      "release_date": "2026-11-26",
-      "article_date": "2026-11-27",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/umbriel-fallen-down-angel/",
-      "primary_release_url": "https://open.spotify.com/track/6BuUvAZ8BkKW9VHmNZWouV",
-      "artist_bandcamp_url": "",
-      "external_release_links": [
-        "https://open.spotify.com/track/6BuUvAZ8BkKW9VHmNZWouV"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/umbriel-fallen-down-angel.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "already_in_chart": true
     }
   ],
   "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
