@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-11-29T17:12:40+00:00",
+  "updated_at": "2026-12-03T10:43:12+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -15,52 +15,52 @@
   },
   "underground_artists": [
     {
-      "name": "R. Missing",
-      "url": "https://nachtfragment.de/index.php/artists/r-missing"
+      "name": "Excubitors",
+      "url": "https://nachtfragment.de/index.php/artists/excubitors"
     },
     {
-      "name": "The Drug Apostles",
-      "url": "https://nachtfragment.de/index.php/artists/the-drug-apostles"
+      "name": "Total Resistance",
+      "url": "https://nachtfragment.de/index.php/artists/total-resistance"
     },
     {
-      "name": "Iamnoone",
-      "url": "https://nachtfragment.de/index.php/artists/iamnoone"
+      "name": "D'Arcy",
+      "url": "https://nachtfragment.de/index.php/artists/darcy"
     },
     {
-      "name": "T!ANA",
-      "url": "https://nachtfragment.de/index.php/artists/t-ana"
+      "name": "VIOLENT VICKIE",
+      "url": "https://nachtfragment.de/index.php/artists/violent-vickie"
+    },
+    {
+      "name": "Minuit Machine",
+      "url": "https://nachtfragment.de/index.php/artists/minuit-machine"
+    },
+    {
+      "name": "Ocinn",
+      "url": "https://nachtfragment.de/index.php/artists/ocinn"
+    },
+    {
+      "name": "NCTRL Music",
+      "url": "https://nachtfragment.de/index.php/artists/nctrl-music"
     },
     {
       "name": "Brittany Bindrim",
       "url": "https://nachtfragment.de/index.php/artists/brittany-bindrim"
     },
     {
-      "name": "Sinister Seduction",
-      "url": "https://nachtfragment.de/index.php/artists/sinister-seduction"
+      "name": "Agent Side Grinder",
+      "url": "https://nachtfragment.de/index.php/artists/agent-side-grinder"
     },
     {
-      "name": "Raskolnikov",
-      "url": "https://nachtfragment.de/index.php/artists/raskolnikov"
+      "name": "Drab Majesty",
+      "url": "https://nachtfragment.de/index.php/artists/drab-majesty"
     },
     {
-      "name": "Bleib Modern",
-      "url": "https://nachtfragment.de/index.php/artists/bleib-modern"
+      "name": "LÖNA",
+      "url": "https://nachtfragment.de/index.php/artists/loena"
     },
     {
-      "name": "Customs",
-      "url": "https://nachtfragment.de/index.php/artists/customs"
-    },
-    {
-      "name": "Mouth Ulcers",
-      "url": "https://nachtfragment.de/index.php/artists/mouth-ulcers"
-    },
-    {
-      "name": "Mildrea",
-      "url": "https://nachtfragment.de/index.php/artists/mildrea"
-    },
-    {
-      "name": "Then Comes Silence",
-      "url": "https://nachtfragment.de/index.php/artists/then-comes-silence"
+      "name": "Soft Vein",
+      "url": "https://nachtfragment.de/index.php/artists/soft-vein"
     }
   ],
   "videos": [
