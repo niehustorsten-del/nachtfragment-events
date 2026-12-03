@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-11-29T14:40:00+00:00",
+  "updated_at": "2026-12-03T05:40:29+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 46,
+  "count": 45,
   "events": [
-    {
-      "id": "evanora-unlimited-2026-11-30",
-      "artist": "Evanora Unlimited",
-      "date": "2026-11-30",
-      "title": "Live at Hafenklang",
-      "url": "https://events.musicofourdesire.com/de/events/Hamburg/genre/darkwave",
-      "venue": "Hafenklang",
-      "city": "Hamburg",
-      "source": "Music of Our Desire",
-      "status": "listed_check_venue",
-      "category": "concert"
-    },
     {
       "id": "d64a3898c67c67df",
       "artist": "Hinfort",
