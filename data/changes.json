@@ -1,5 +1,91 @@
 [
   {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Inverted Audio | Underground Electronic Music Magazine",
+    "city": "Bristol",
+    "source": "https://inverted-audio.com",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "31 Best Industrial Music Blogs to Follow in 2026",
+    "city": null,
+    "source": "https://bloggers.feedspot.com/industrial_music_blogs",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Virus G Webzine 2017 Best Goth Rock, Post-Punk and Wave ...",
+    "city": "Berlin",
+    "source": "https://billyphobia.com/support/2017BestGothRockPostPunkWaveAlbums.html",
+    "score": 12
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "bar",
+    "name": "On the Rock(s): Berlin's Best Punk Rock Bars",
+    "city": "Berlin",
+    "source": "https://the-berliner.com/guides/berlins-best-punk-bars",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "bar",
+    "name": "Gothic bars or clubs in London or Camden?",
+    "city": "London",
+    "source": "https://facebook.com/groups/473293957022577/posts/663181618033809",
+    "score": 7
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "bar",
+    "name": "gothic_bar Gothic Bar London One of my favorite places ever to ...",
+    "city": "London",
+    "source": "https://instagram.com/reel/DIUMBS3PbNP",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Goth and industrial club night with 2 dancefloors : ...",
+    "city": null,
+    "source": "https://instagram.com/reel/Dfkq0KdgLNQ",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Gothic Club 2000 am 21.03.2026! Einlass: ab 22.00 Uhr ...",
+    "city": null,
+    "source": "https://instagram.com/p/DWHUDiZDWRi",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "source_error",
+    "source": "https://www.plage-noire.de/",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-06T13:32:58.557953+00:00",
+    "type": "candidate",
+    "name": "Dans le Noir - 3 Jahre Jubiläumsfeier: Party (Beginn ca. 22:15 Uhr)",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
     "timestamp": "2026-11-29T13:25:57.241585+00:00",
     "type": "directory_imported",
     "record_type": "magazine",

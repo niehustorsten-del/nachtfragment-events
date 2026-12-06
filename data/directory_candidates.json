@@ -1594,5 +1594,47 @@
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Event+Page%2C+Europa",
     "google_maps_status": "search_link",
     "geocoded": false
+  },
+  {
+    "id": "auto-296e7ee0c3429b",
+    "record_type": "event",
+    "name": "Dans le Noir - 3 Jahre Jubiläumsfeier: Party (Beginn ca. 22:15 Uhr)",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/dans-le-noir-3-jahre-jubilaeumsfeier-party-bayreuth-2026-12-12/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2026-12-12",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-06T13:32:58.557953+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dans+le+Noir+-+3+Jahre+Jubil%C3%A4umsfeier%3A+Party+%28Beginn+ca.+22%3A15+Uhr%29%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dans+le+Noir+-+3+Jahre+Jubil%C3%A4umsfeier%3A+Party+%28Beginn+ca.+22%3A15+Uhr%29%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
   }
 ]
