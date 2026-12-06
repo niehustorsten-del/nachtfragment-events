@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T16:22:52.873863+00:00",
+  "updated_at": "2026-12-06T16:29:36.519784+00:00",
   "source": "Live Nachtfragment artist crawl, official page links and publicly indexed search results",
-  "count": 132,
+  "count": 139,
   "notice": "Facebook matches are suggestions requiring manual verification. Following is always manual; no Facebook login or automated follow actions.",
   "artists": [
     {
@@ -275,6 +275,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/calaverx",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Child of Night",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/child-of-night",
+      "facebook_url": "https://www.facebook.com/childofnight666",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/childofnight666",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
@@ -636,6 +653,32 @@
       "notes": ""
     },
     {
+      "name": "Feyleux",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/feyleux",
+      "facebook_url": "",
+      "match_status": "not_found",
+      "candidates": [],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Fixed Lens",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/fixed-lens",
+      "facebook_url": "https://www.facebook.com/fixedlens",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/fixedlens",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
       "name": "Frontal Boundary",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/frontal-boundary",
       "facebook_url": "https://www.facebook.com/FrontalBoundaryOfficial",
@@ -677,6 +720,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/ghostc0p",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Ghost Enclave",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ghost-enclave",
+      "facebook_url": "https://www.facebook.com/ghostenclave",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/ghostenclave",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
@@ -772,6 +832,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/Hiroszyma",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "HORMONICA",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/hormonica",
+      "facebook_url": "https://www.facebook.com/HORMONICAband",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/HORMONICAband",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
@@ -1159,6 +1236,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/officialmildreda",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Minakim",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/minakim",
+      "facebook_url": "https://www.facebook.com/Minakim.music",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/Minakim.music",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
@@ -1670,6 +1764,15 @@
           "source": "nachtfragment"
         }
       ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Svaj.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/svaj",
+      "facebook_url": "",
+      "match_status": "not_found",
+      "candidates": [],
       "follow_status": "not_checked",
       "notes": ""
     },

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T16:18:49.225583+00:00",
+  "updated_at": "2026-12-06T16:25:22.753669+00:00",
   "source": "Live crawl of Nachtfragment public sitemap and artist pages",
-  "count": 132,
+  "count": 139,
   "artists": [
     {
       "name": "2DCAT",
@@ -70,6 +70,10 @@
     {
       "name": "CALAVERX",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/calaverx"
+    },
+    {
+      "name": "Child of Night",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/child-of-night"
     },
     {
       "name": "Crying Vessel",
@@ -164,6 +168,14 @@
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/excubitors"
     },
     {
+      "name": "Feyleux",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/feyleux"
+    },
+    {
+      "name": "Fixed Lens",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/fixed-lens"
+    },
+    {
       "name": "Frontal Boundary",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/frontal-boundary"
     },
@@ -174,6 +186,10 @@
     {
       "name": "Ghost Cop",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ghost-cop"
+    },
+    {
+      "name": "Ghost Enclave",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ghost-enclave"
     },
     {
       "name": "ghostbells",
@@ -202,6 +218,10 @@
     {
       "name": "Hiroszyma",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/hiroszyma"
+    },
+    {
+      "name": "HORMONICA",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/hormonica"
     },
     {
       "name": "Horror Vacui",
@@ -310,6 +330,10 @@
     {
       "name": "Mildrea",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/mildrea"
+    },
+    {
+      "name": "Minakim",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/minakim"
     },
     {
       "name": "Minuit Machine",
@@ -446,6 +470,10 @@
     {
       "name": "Sugartin",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sugartin"
+    },
+    {
+      "name": "Svaj.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/svaj"
     },
     {
       "name": "SYNAPSYCHE",
