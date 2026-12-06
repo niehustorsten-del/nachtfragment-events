@@ -3,7 +3,7 @@
   "channel_id": "UCgj8BhboawF7XYodLL_7peg",
   "channel_title": "Torsten Niehus",
   "channel_url": "https://www.youtube.com/channel/UCgj8BhboawF7XYodLL_7peg",
-  "updated_at": "2026-12-03T11:41:12+00:00",
+  "updated_at": "2026-12-06T17:55:46+00:00",
   "playlist_count": 2,
   "playlists": [
     {
@@ -11,15 +11,47 @@
       "title": "Nachtfragment",
       "description": "https://nachtfragment.de/",
       "published_at": "2026-04-14T15:51:12.248101Z",
-      "item_count_reported": 127,
+      "item_count_reported": 131,
       "track_count_loaded": 99,
       "url": "https://www.youtube.com/playlist?list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh",
       "tracks": [
         {
+          "video_id": "6PnRirbAhGE",
+          "title": "HORMONICA - Wybuchy Na Słońcu",
+          "channel_title": "Hormonica",
+          "position": 0,
+          "published_at": "2019-02-21T19:23:58Z",
+          "url": "https://www.youtube.com/watch?v=6PnRirbAhGE&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
+        },
+        {
+          "video_id": "oGpYtDNAErg",
+          "title": "Svaj. – Portent (Official music video)",
+          "channel_title": "Svaj.",
+          "position": 1,
+          "published_at": "2025-05-11T17:41:23Z",
+          "url": "https://www.youtube.com/watch?v=oGpYtDNAErg&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
+        },
+        {
+          "video_id": "BY78B3Fw0vM",
+          "title": "alan is waiting – where you disappear (Svaj. Rebuild) – Visualizer",
+          "channel_title": "Svaj.",
+          "position": 2,
+          "published_at": "2026-10-01T22:00:08Z",
+          "url": "https://www.youtube.com/watch?v=BY78B3Fw0vM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
+        },
+        {
+          "video_id": "pb5_SESKC04",
+          "title": "FIXED LENS - Swept Out to Sea (Official Video)",
+          "channel_title": "Fixed Lens",
+          "position": 3,
+          "published_at": "2023-03-10T18:37:07Z",
+          "url": "https://www.youtube.com/watch?v=pb5_SESKC04&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
+        },
+        {
           "video_id": "xfpZsr5cq0U",
           "title": "Minakim - Slicer (Lyric Video)",
           "channel_title": "Minakim",
-          "position": 0,
+          "position": 4,
           "published_at": "2026-07-31T06:00:29Z",
           "url": "https://www.youtube.com/watch?v=xfpZsr5cq0U&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -27,7 +59,7 @@
           "video_id": "Hxj5NloHnNc",
           "title": "Feyleux - \" Phantoma\" Official Video",
           "channel_title": "Feyleux",
-          "position": 1,
+          "position": 5,
           "published_at": "2025-09-19T04:00:05Z",
           "url": "https://www.youtube.com/watch?v=Hxj5NloHnNc&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -35,7 +67,7 @@
           "video_id": "GdaSIBQQ5u8",
           "title": "Child of Night - Quiet (Official Video)",
           "channel_title": "Child of Night",
-          "position": 2,
+          "position": 6,
           "published_at": "2026-05-15T11:52:31Z",
           "url": "https://www.youtube.com/watch?v=GdaSIBQQ5u8&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -43,7 +75,7 @@
           "video_id": "9ekXerpmdgI",
           "title": "Seraphya - After The Silence (Official Lyric Video) // Synthwave Darkwave",
           "channel_title": "Seraphya",
-          "position": 3,
+          "position": 7,
           "published_at": "2026-03-17T18:00:09Z",
           "url": "https://www.youtube.com/watch?v=9ekXerpmdgI&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -51,7 +83,7 @@
           "video_id": "pNTfb64ZuLY",
           "title": "Seraphya - Stay With Me (Official Lyric Video) // Synthwave Darkpop",
           "channel_title": "Seraphya",
-          "position": 4,
+          "position": 8,
           "published_at": "2026-05-04T17:01:04Z",
           "url": "https://www.youtube.com/watch?v=pNTfb64ZuLY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -59,7 +91,7 @@
           "video_id": "GrDnkFsPd8E",
           "title": "Seraphya - Surface Crowd (Official Lyric Video) // Darkwave Synthwave",
           "channel_title": "Seraphya",
-          "position": 5,
+          "position": 9,
           "published_at": "2026-07-30T21:45:01Z",
           "url": "https://www.youtube.com/watch?v=GrDnkFsPd8E&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -67,7 +99,7 @@
           "video_id": "qyLtZhRftk0",
           "title": "Seraphya - Ghost Agent (Official Lyric Video) // Darkpop Darkwave",
           "channel_title": "Seraphya",
-          "position": 6,
+          "position": 10,
           "published_at": "2026-11-05T23:00:35Z",
           "url": "https://www.youtube.com/watch?v=qyLtZhRftk0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -75,7 +107,7 @@
           "video_id": "oZr8P1-19I0",
           "title": "DEUS EX LUMINA - DARK DAYS (Official Video)",
           "channel_title": "Deus Ex Lumina",
-          "position": 7,
+          "position": 11,
           "published_at": "2022-08-12T14:38:33Z",
           "url": "https://www.youtube.com/watch?v=oZr8P1-19I0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -83,7 +115,7 @@
           "video_id": "QUK1gBQxcMA",
           "title": "Vacíos Cuerpos - Amanece En Mi Tumba (VIDEO OFICIAL)",
           "channel_title": "Vacíos Cuerpos",
-          "position": 8,
+          "position": 12,
           "published_at": "2026-01-04T04:00:06Z",
           "url": "https://www.youtube.com/watch?v=QUK1gBQxcMA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -91,7 +123,7 @@
           "video_id": "xXc3khiOLjk",
           "title": "Slower Avenue - Black Rose (Official Video)",
           "channel_title": "Slower Avenue",
-          "position": 9,
+          "position": 13,
           "published_at": "2024-06-07T12:00:07Z",
           "url": "https://www.youtube.com/watch?v=xXc3khiOLjk&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -99,7 +131,7 @@
           "video_id": "Ky5EhWOQSSs",
           "title": "Tout Debord - ВСЁ ЭТО НЕ ТО",
           "channel_title": "Tout Debord",
-          "position": 10,
+          "position": 14,
           "published_at": "2026-01-19T17:00:37Z",
           "url": "https://www.youtube.com/watch?v=Ky5EhWOQSSs&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -107,7 +139,7 @@
           "video_id": "-cBeTtv-Urk",
           "title": "Neila Invo - Madonne Elettriche  (Official Video)",
           "channel_title": "Neila Invo",
-          "position": 11,
+          "position": 15,
           "published_at": "2025-01-26T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=-cBeTtv-Urk&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -115,7 +147,7 @@
           "video_id": "d2zO8HJM3yE",
           "title": "DUNKELWALD - These Black Lies (Official Video) 4k",
           "channel_title": "PilatusVideos",
-          "position": 12,
+          "position": 16,
           "published_at": "2025-07-09T18:00:06Z",
           "url": "https://www.youtube.com/watch?v=d2zO8HJM3yE&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -123,7 +155,7 @@
           "video_id": "ExGxTM28lEA",
           "title": "LAST GRASP - SILENCED (Official Video)",
           "channel_title": "Last Grasp",
-          "position": 13,
+          "position": 17,
           "published_at": "2025-12-16T17:43:19Z",
           "url": "https://www.youtube.com/watch?v=ExGxTM28lEA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -131,7 +163,7 @@
           "video_id": "imsbFwtEXbw",
           "title": "Ductape - Fine (Official Video)",
           "channel_title": "Ductape",
-          "position": 14,
+          "position": 18,
           "published_at": "2025-10-10T17:00:06Z",
           "url": "https://www.youtube.com/watch?v=imsbFwtEXbw&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -139,7 +171,7 @@
           "video_id": "1ToHWdkVBBg",
           "title": "Night Hexe - Black Sun (Official Video)",
           "channel_title": "Yami Spechie",
-          "position": 15,
+          "position": 19,
           "published_at": "2022-07-29T14:00:11Z",
           "url": "https://www.youtube.com/watch?v=1ToHWdkVBBg&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -147,7 +179,7 @@
           "video_id": "JcEQ0nS7qH8",
           "title": "Fangs on Fur, \"Counting in 3's\"",
           "channel_title": "Fangs on Fur",
-          "position": 16,
+          "position": 20,
           "published_at": "2025-04-07T08:06:04Z",
           "url": "https://www.youtube.com/watch?v=JcEQ0nS7qH8&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -155,7 +187,7 @@
           "video_id": "Ofws1Xy4Ri0",
           "title": "Black Angel 'Christine' (Gothic Rock)",
           "channel_title": "Black Angel",
-          "position": 17,
+          "position": 21,
           "published_at": "2023-01-06T02:00:44Z",
           "url": "https://www.youtube.com/watch?v=Ofws1Xy4Ri0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -163,7 +195,7 @@
           "video_id": "1m326m1upOs",
           "title": "Black Stick of Trees",
           "channel_title": "Witch Will Die - Topic",
-          "position": 18,
+          "position": 22,
           "published_at": "2022-09-23T12:52:07Z",
           "url": "https://www.youtube.com/watch?v=1m326m1upOs&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -171,7 +203,7 @@
           "video_id": "svsoRjjaVSU",
           "title": "Fear.ing's 30m Po3 Model | Determining Probability | +119.25 Point (Trade Review)",
           "channel_title": "Fearing",
-          "position": 19,
+          "position": 23,
           "published_at": "2026-03-25T19:10:32Z",
           "url": "https://www.youtube.com/watch?v=svsoRjjaVSU&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -179,7 +211,7 @@
           "video_id": "YRrYHFx2ayc",
           "title": "Rosegarden Funeral Party - \"Blame and Burden\" (Official Music Video)",
           "channel_title": "Rosegarden Funeral Party",
-          "position": 20,
+          "position": 24,
           "published_at": "2025-08-29T05:24:57Z",
           "url": "https://www.youtube.com/watch?v=YRrYHFx2ayc&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -187,7 +219,7 @@
           "video_id": "Yibmu-F_Qxs",
           "title": "Pixel Grip - Reason To Stay (Official Video)",
           "channel_title": "Pixel Grip",
-          "position": 21,
+          "position": 25,
           "published_at": "2025-06-12T04:00:42Z",
           "url": "https://www.youtube.com/watch?v=Yibmu-F_Qxs&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -195,7 +227,7 @@
           "video_id": "vDo4PFZrxow",
           "title": "Zanias - Cataclysm (Official Music Video)",
           "channel_title": "Zanias",
-          "position": 22,
+          "position": 26,
           "published_at": "2025-05-26T19:00:06Z",
           "url": "https://www.youtube.com/watch?v=vDo4PFZrxow&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -203,7 +235,7 @@
           "video_id": "go0-qdmi8QE",
           "title": "Local Suicide & Skelesys - Moustache (Official Video)",
           "channel_title": "Local Suicide",
-          "position": 23,
+          "position": 27,
           "published_at": "2022-07-18T21:36:27Z",
           "url": "https://www.youtube.com/watch?v=go0-qdmi8QE&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -211,7 +243,7 @@
           "video_id": "MLaUjqR23B8",
           "title": "Corlyx - The Letdown (Official Music Video)",
           "channel_title": "Out Of Line Music",
-          "position": 24,
+          "position": 28,
           "published_at": "2024-09-26T10:00:32Z",
           "url": "https://www.youtube.com/watch?v=MLaUjqR23B8&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -219,7 +251,7 @@
           "video_id": "V8TmTxwIkHc",
           "title": "Mildreda - Friendly Fire [Official Visualizer]",
           "channel_title": "Dependent",
-          "position": 25,
+          "position": 29,
           "published_at": "2023-09-28T09:45:09Z",
           "url": "https://www.youtube.com/watch?v=V8TmTxwIkHc&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -227,7 +259,7 @@
           "video_id": "Od5oMVXydDU",
           "title": "MARTINÉ - Doppelgänger (official music video)",
           "channel_title": "Thomas Martiné",
-          "position": 26,
+          "position": 30,
           "published_at": "2026-05-07T22:00:25Z",
           "url": "https://www.youtube.com/watch?v=Od5oMVXydDU&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -235,7 +267,7 @@
           "video_id": "yJQOsfEGHPk",
           "title": "\"Stormbreaker\", Thalie Némésis, Official Video",
           "channel_title": "Thalie Némésis",
-          "position": 27,
+          "position": 31,
           "published_at": "2026-05-05T17:49:24Z",
           "url": "https://www.youtube.com/watch?v=yJQOsfEGHPk&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -243,7 +275,7 @@
           "video_id": "n_eIl8cHFko",
           "title": "Mila nervt Berlin - Bipolare Störung",
           "channel_title": "Mila Nervt Berlin",
-          "position": 28,
+          "position": 32,
           "published_at": "2026-04-08T13:58:04Z",
           "url": "https://www.youtube.com/watch?v=n_eIl8cHFko&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -251,7 +283,7 @@
           "video_id": "PdJ_zJkZ9o4",
           "title": "Zanias - The Spire (Official Music Video)",
           "channel_title": "Zanias",
-          "position": 29,
+          "position": 33,
           "published_at": "2026-01-05T21:00:06Z",
           "url": "https://www.youtube.com/watch?v=PdJ_zJkZ9o4&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -259,7 +291,7 @@
           "video_id": "JHYLidoTgyA",
           "title": "Sugartin - Dreamlike",
           "channel_title": "Sugartin",
-          "position": 30,
+          "position": 34,
           "published_at": "2025-11-14T17:00:40Z",
           "url": "https://www.youtube.com/watch?v=JHYLidoTgyA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -267,7 +299,7 @@
           "video_id": "dFJXk54Kssw",
           "title": "The Memory Of Snow - A Man In Every Monster",
           "channel_title": "The Memory Of Snow",
-          "position": 31,
+          "position": 35,
           "published_at": "2026-04-07T12:24:40Z",
           "url": "https://www.youtube.com/watch?v=dFJXk54Kssw&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -275,7 +307,7 @@
           "video_id": "MPD3hodeZvE",
           "title": "Mona Mur vs Miron Zownir  -  Don't turn on the news      2. Single",
           "channel_title": "Mona Mur Official",
-          "position": 32,
+          "position": 36,
           "published_at": "2026-03-20T11:32:34Z",
           "url": "https://www.youtube.com/watch?v=MPD3hodeZvE&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -283,7 +315,7 @@
           "video_id": "VNuxZgyp0TY",
           "title": "Anja Huwe / Xmal Deutschland - PolarForest (Official Video)",
           "channel_title": "Sacred Bones Records",
-          "position": 33,
+          "position": 37,
           "published_at": "2025-04-29T13:46:45Z",
           "url": "https://www.youtube.com/watch?v=VNuxZgyp0TY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -291,7 +323,7 @@
           "video_id": "mG2dvjh5djY",
           "title": "Euroshima - Sin destino y Perdidos",
           "channel_title": "Euroshima Oficial",
-          "position": 34,
+          "position": 38,
           "published_at": "2025-02-07T18:03:08Z",
           "url": "https://www.youtube.com/watch?v=mG2dvjh5djY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -299,7 +331,7 @@
           "video_id": "kcmdWewJfU8",
           "title": "EXTASIS",
           "channel_title": "Euroshima - Topic",
-          "position": 35,
+          "position": 39,
           "published_at": "2026-04-07T10:03:56Z",
           "url": "https://www.youtube.com/watch?v=kcmdWewJfU8&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -307,7 +339,7 @@
           "video_id": "lr_fV4cfa6s",
           "title": "Customs - LOVE IS THE FUTURE (Official Lyric Video)",
           "channel_title": "CUSTOMS",
-          "position": 36,
+          "position": 40,
           "published_at": "2026-01-23T06:07:00Z",
           "url": "https://www.youtube.com/watch?v=lr_fV4cfa6s&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -315,7 +347,7 @@
           "video_id": "BwtNqvEv3zE",
           "title": "Destroy Me Again - Wish There Was A Drug (Official Video)",
           "channel_title": "DestroyMeAgain",
-          "position": 37,
+          "position": 41,
           "published_at": "2026-05-07T17:00:06Z",
           "url": "https://www.youtube.com/watch?v=BwtNqvEv3zE&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -323,7 +355,7 @@
           "video_id": "sQm0q8SkL5k",
           "title": "Destroy Me Again - The Shards (Official Video)",
           "channel_title": "DestroyMeAgain",
-          "position": 38,
+          "position": 42,
           "published_at": "2025-11-06T18:00:06Z",
           "url": "https://www.youtube.com/watch?v=sQm0q8SkL5k&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -331,7 +363,7 @@
           "video_id": "fKM8ouADJpM",
           "title": "Salz",
           "channel_title": "Zweite Jugend - Topic",
-          "position": 39,
+          "position": 43,
           "published_at": "2026-05-28T10:03:02Z",
           "url": "https://www.youtube.com/watch?v=fKM8ouADJpM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -339,7 +371,7 @@
           "video_id": "sdfdVwB0TXQ",
           "title": "1G4SH0 - Atmen (Offizielles Musikvideo)",
           "channel_title": "1G4SH0",
-          "position": 40,
+          "position": 44,
           "published_at": "2026-02-23T18:31:24Z",
           "url": "https://www.youtube.com/watch?v=sdfdVwB0TXQ&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -347,7 +379,7 @@
           "video_id": "jE-LJ2y5S40",
           "title": "How's It Gonna Be?",
           "channel_title": "Rein - Topic",
-          "position": 41,
+          "position": 45,
           "published_at": "2023-11-29T10:02:20Z",
           "url": "https://www.youtube.com/watch?v=jE-LJ2y5S40&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -355,7 +387,7 @@
           "video_id": "425TYJg9WoM",
           "title": "Snakes",
           "channel_title": "Rein - Topic",
-          "position": 42,
+          "position": 46,
           "published_at": "2023-11-29T10:01:38Z",
           "url": "https://www.youtube.com/watch?v=425TYJg9WoM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -363,7 +395,7 @@
           "video_id": "8H6WjsDLAfU",
           "title": "Electric waves",
           "channel_title": "The Electrozixx - Topic",
-          "position": 43,
+          "position": 47,
           "published_at": "2025-11-02T10:03:30Z",
           "url": "https://www.youtube.com/watch?v=8H6WjsDLAfU&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -371,7 +403,7 @@
           "video_id": "QdIMla6ziiA",
           "title": "SYNAPSYCHE - Muteness (official video)",
           "channel_title": "Synapsyche",
-          "position": 44,
+          "position": 48,
           "published_at": "2025-06-06T12:00:06Z",
           "url": "https://www.youtube.com/watch?v=QdIMla6ziiA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -379,7 +411,7 @@
           "video_id": "Who8UTx9vHM",
           "title": "Mildreda - A Dog From Hell",
           "channel_title": "Dependent",
-          "position": 45,
+          "position": 49,
           "published_at": "2023-12-01T06:15:47Z",
           "url": "https://www.youtube.com/watch?v=Who8UTx9vHM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -387,7 +419,7 @@
           "video_id": "GkVrSUDzgxQ",
           "title": "Mildreda - End Of The Line (Lyric Video) [Official Lyric Video]",
           "channel_title": "Dependent",
-          "position": 46,
+          "position": 50,
           "published_at": "2026-06-03T09:45:06Z",
           "url": "https://www.youtube.com/watch?v=GkVrSUDzgxQ&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -395,7 +427,7 @@
           "video_id": "gOgU_iAJNWA",
           "title": "Vox Umbra | On The Right -- Official Music Video",
           "channel_title": "Vox Umbra Music",
-          "position": 47,
+          "position": 51,
           "published_at": "2025-11-14T07:31:35Z",
           "url": "https://www.youtube.com/watch?v=gOgU_iAJNWA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -403,7 +435,7 @@
           "video_id": "oF0tThOyRCM",
           "title": "DEATĦ B¥ LØVE  Cosmic Power  [Official Music Video]  2026",
           "channel_title": "DeathByLove",
-          "position": 48,
+          "position": 52,
           "published_at": "2026-02-20T18:00:07Z",
           "url": "https://www.youtube.com/watch?v=oF0tThOyRCM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -411,7 +443,7 @@
           "video_id": "x9d_845vPG0",
           "title": "Latex",
           "channel_title": "Neila Invo - Topic",
-          "position": 49,
+          "position": 53,
           "published_at": "2026-06-06T10:03:22Z",
           "url": "https://www.youtube.com/watch?v=x9d_845vPG0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -419,7 +451,7 @@
           "video_id": "2dljYV1nxhI",
           "title": "Minuit Machine - Queendom (Official Video)",
           "channel_title": "Minuit Machine",
-          "position": 50,
+          "position": 54,
           "published_at": "2025-07-08T15:00:06Z",
           "url": "https://www.youtube.com/watch?v=2dljYV1nxhI&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -427,7 +459,7 @@
           "video_id": "9WG1Y69Gu6Y",
           "title": "Vioflesh - Intuition (Official Video)",
           "channel_title": "Vioflesh",
-          "position": 51,
+          "position": 55,
           "published_at": "2026-06-10T01:30:33Z",
           "url": "https://www.youtube.com/watch?v=9WG1Y69Gu6Y&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -435,7 +467,7 @@
           "video_id": "qdpBiNz7ABY",
           "title": "The Heiress",
           "channel_title": "Drab Majesty - Topic",
-          "position": 52,
+          "position": 56,
           "published_at": "2026-02-09T21:35:33Z",
           "url": "https://www.youtube.com/watch?v=qdpBiNz7ABY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -443,7 +475,7 @@
           "video_id": "pL-gbhQ3NZE",
           "title": "Bleib Modern - Fremder Junge ( Official Music Video )",
           "channel_title": "Black Verb Records",
-          "position": 53,
+          "position": 57,
           "published_at": "2025-11-19T12:45:07Z",
           "url": "https://www.youtube.com/watch?v=pL-gbhQ3NZE&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -451,7 +483,7 @@
           "video_id": "MrhHTEgRt8M",
           "title": "Jahrund - Fiction World (Full Album mix)",
           "channel_title": "Jahrund",
-          "position": 54,
+          "position": 58,
           "published_at": "2024-10-03T10:12:33Z",
           "url": "https://www.youtube.com/watch?v=MrhHTEgRt8M&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -459,7 +491,7 @@
           "video_id": "0UvE_nZkaP0",
           "title": "hinfort - no way out (Full Album + Lyrics | Post-Punk, Darkwave)",
           "channel_title": "hinfort",
-          "position": 55,
+          "position": 59,
           "published_at": "2025-10-19T04:23:21Z",
           "url": "https://www.youtube.com/watch?v=0UvE_nZkaP0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -467,7 +499,7 @@
           "video_id": "1xQJM7TGIBY",
           "title": "D'Arcy - hold still (Official Music Video)",
           "channel_title": "D'Arcy",
-          "position": 56,
+          "position": 60,
           "published_at": "2024-05-03T16:43:01Z",
           "url": "https://www.youtube.com/watch?v=1xQJM7TGIBY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -475,7 +507,7 @@
           "video_id": "CmSW8oOMBDs",
           "title": "Subterior - Weather for a Dead City | Progressive Melodic Post-Punk",
           "channel_title": "Subterior",
-          "position": 57,
+          "position": 61,
           "published_at": "2026-06-18T12:00:28Z",
           "url": "https://www.youtube.com/watch?v=CmSW8oOMBDs&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -483,7 +515,7 @@
           "video_id": "PJaIVRkKOCg",
           "title": "IST IST - I Am The Fear",
           "channel_title": "IST IST",
-          "position": 58,
+          "position": 62,
           "published_at": "2025-09-18T23:00:33Z",
           "url": "https://www.youtube.com/watch?v=PJaIVRkKOCg&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -491,7 +523,7 @@
           "video_id": "Gzw7NhDC_3g",
           "title": "I Put A Spell On You",
           "channel_title": "Then Comes Silence - Topic",
-          "position": 59,
+          "position": 63,
           "published_at": "2025-03-25T10:01:48Z",
           "url": "https://www.youtube.com/watch?v=Gzw7NhDC_3g&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -499,7 +531,7 @@
           "video_id": "O_u8swi4u0k",
           "title": "THEN COMES SILENCE - Stay Strange (Feat. Dusty Gannon \"Goth Dad\") Official Video",
           "channel_title": "Metropolis Records",
-          "position": 60,
+          "position": 64,
           "published_at": "2024-09-13T07:00:21Z",
           "url": "https://www.youtube.com/watch?v=O_u8swi4u0k&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -507,7 +539,7 @@
           "video_id": "sXOgDZGmu58",
           "title": "Unverkalt - Oath Ov Prometheus (Official Music Video)",
           "channel_title": "Season of Mist",
-          "position": 61,
+          "position": 65,
           "published_at": "2026-01-14T14:45:07Z",
           "url": "https://www.youtube.com/watch?v=sXOgDZGmu58&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -515,7 +547,7 @@
           "video_id": "HSEbH_jb-Uk",
           "title": "Nowhere",
           "channel_title": "Cult Noir - Topic",
-          "position": 62,
+          "position": 66,
           "published_at": "2025-07-08T15:03:08Z",
           "url": "https://www.youtube.com/watch?v=HSEbH_jb-Uk&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -523,7 +555,7 @@
           "video_id": "B2Glh5QcD_w",
           "title": "Cult Noir - Nowhere",
           "channel_title": "world off",
-          "position": 63,
+          "position": 67,
           "published_at": "2025-09-08T14:22:27Z",
           "url": "https://www.youtube.com/watch?v=B2Glh5QcD_w&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -531,7 +563,7 @@
           "video_id": "cdFeenmqyB8",
           "title": "Denuit - Faceless (Official Video)",
           "channel_title": "Denuit Band",
-          "position": 64,
+          "position": 68,
           "published_at": "2026-03-02T18:00:06Z",
           "url": "https://www.youtube.com/watch?v=cdFeenmqyB8&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -539,7 +571,7 @@
           "video_id": "SrsT1DKO3r0",
           "title": "Geometric Vision - Luna (Official Video)",
           "channel_title": "Geometric Vision",
-          "position": 65,
+          "position": 69,
           "published_at": "2022-07-03T20:35:44Z",
           "url": "https://www.youtube.com/watch?v=SrsT1DKO3r0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -547,7 +579,7 @@
           "video_id": "n8htqF0gUkM",
           "title": "POTOCHKINE - Pénurie de Larmes (Official video)",
           "channel_title": "Potochkine",
-          "position": 66,
+          "position": 70,
           "published_at": "2025-11-15T10:00:06Z",
           "url": "https://www.youtube.com/watch?v=n8htqF0gUkM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -555,7 +587,7 @@
           "video_id": "aD5UxWJK_Ks",
           "title": "Mouth Ulcers - Space (Official Music Video)",
           "channel_title": "Mouth Ulcers",
-          "position": 67,
+          "position": 71,
           "published_at": "2026-06-03T23:00:06Z",
           "url": "https://www.youtube.com/watch?v=aD5UxWJK_Ks&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -563,7 +595,7 @@
           "video_id": "_gJ6RyFxeeA",
           "title": "IżoL - The Party Is Over  (Official Video)",
           "channel_title": "IżoL",
-          "position": 68,
+          "position": 72,
           "published_at": "2025-05-14T17:30:06Z",
           "url": "https://www.youtube.com/watch?v=_gJ6RyFxeeA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -571,7 +603,7 @@
           "video_id": "wWx6TSNsUbU",
           "title": "IżoL - The Crime of Love  (Official Video)",
           "channel_title": "IżoL",
-          "position": 69,
+          "position": 73,
           "published_at": "2026-07-07T15:41:50Z",
           "url": "https://www.youtube.com/watch?v=wWx6TSNsUbU&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -579,7 +611,7 @@
           "video_id": "FIx35FyW5g0",
           "title": "Faith (Official Music Video)",
           "channel_title": "Frontal Boundary",
-          "position": 70,
+          "position": 74,
           "published_at": "2025-09-25T06:01:24Z",
           "url": "https://www.youtube.com/watch?v=FIx35FyW5g0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -587,7 +619,7 @@
           "video_id": "sC7HaVwww5o",
           "title": "LÖNA - I Never Wanna Be In Love (Music Video)",
           "channel_title": "LÖNA",
-          "position": 71,
+          "position": 75,
           "published_at": "2025-05-30T08:00:57Z",
           "url": "https://www.youtube.com/watch?v=sC7HaVwww5o&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -595,7 +627,7 @@
           "video_id": "zfnNpIjmebc",
           "title": "GRIND UR TEETH",
           "channel_title": "Archura - Topic",
-          "position": 72,
+          "position": 76,
           "published_at": "2026-06-11T10:03:46Z",
           "url": "https://www.youtube.com/watch?v=zfnNpIjmebc&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -603,7 +635,7 @@
           "video_id": "MCcGZN4S750",
           "title": "digital ENERGY - Eternity (official video)",
           "channel_title": "digital ENERGY official",
-          "position": 73,
+          "position": 77,
           "published_at": "2026-07-10T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=MCcGZN4S750&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -611,7 +643,7 @@
           "video_id": "fxaEniLvDVY",
           "title": "Mirror Obscura (Official Music Video)",
           "channel_title": "Moons In Retrograde",
-          "position": 74,
+          "position": 78,
           "published_at": "2025-09-05T03:29:41Z",
           "url": "https://www.youtube.com/watch?v=fxaEniLvDVY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -619,7 +651,7 @@
           "video_id": "fZxHOFeKjko",
           "title": "In The Blood",
           "channel_title": "Ground Nero - Topic",
-          "position": 75,
+          "position": 79,
           "published_at": "2024-07-25T10:04:01Z",
           "url": "https://www.youtube.com/watch?v=fZxHOFeKjko&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -627,7 +659,7 @@
           "video_id": "VVcJV2olmms",
           "title": "Brittany Bindrim - Ever So Slowly (Official Music Video)",
           "channel_title": "Brittany Bindrim",
-          "position": 76,
+          "position": 80,
           "published_at": "2025-08-15T13:00:06Z",
           "url": "https://www.youtube.com/watch?v=VVcJV2olmms&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -635,7 +667,7 @@
           "video_id": "S89mH224UHA",
           "title": "La Rissa - Surrender",
           "channel_title": "La Rissa uk",
-          "position": 77,
+          "position": 81,
           "published_at": "2026-07-15T21:40:24Z",
           "url": "https://www.youtube.com/watch?v=S89mH224UHA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -643,7 +675,7 @@
           "video_id": "7kthmUvbvJo",
           "title": "DANCE MY DARLING - Imitation (OFFICIAL VIDEO) | darkTunes Music Group",
           "channel_title": "darkTunes Music Group",
-          "position": 79,
+          "position": 83,
           "published_at": "2025-11-21T11:00:07Z",
           "url": "https://www.youtube.com/watch?v=7kthmUvbvJo&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -651,7 +683,7 @@
           "video_id": "N2aG6Xd0d5k",
           "title": "Scheitan | The Last Time | Official video 2024 | Goth Music | Gothic Rock",
           "channel_title": "SCHEITAN",
-          "position": 80,
+          "position": 84,
           "published_at": "2024-05-23T07:33:10Z",
           "url": "https://www.youtube.com/watch?v=N2aG6Xd0d5k&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -659,7 +691,7 @@
           "video_id": "MZGRBqASi1M",
           "title": "VIOLENT VICKIE - OPEN THE DOOR (Official Music Video)",
           "channel_title": "VIOLENT VICKIE",
-          "position": 81,
+          "position": 85,
           "published_at": "2025-12-05T14:43:21Z",
           "url": "https://www.youtube.com/watch?v=MZGRBqASi1M&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -667,7 +699,7 @@
           "video_id": "hMFnjQODGso",
           "title": "Sort Album Teaser",
           "channel_title": "SORT",
-          "position": 82,
+          "position": 86,
           "published_at": "2025-12-10T07:19:35Z",
           "url": "https://www.youtube.com/watch?v=hMFnjQODGso&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -675,7 +707,7 @@
           "video_id": "K__opm7lJzw",
           "title": "GHOST",
           "channel_title": "SORT",
-          "position": 83,
+          "position": 87,
           "published_at": "2025-12-10T07:13:43Z",
           "url": "https://www.youtube.com/watch?v=K__opm7lJzw&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -683,7 +715,7 @@
           "video_id": "omEGnW3w_aM",
           "title": "Last Grasp - Dance Back Into The Web (Official Video)",
           "channel_title": "Last Grasp",
-          "position": 84,
+          "position": 88,
           "published_at": "2026-07-13T04:01:06Z",
           "url": "https://www.youtube.com/watch?v=omEGnW3w_aM&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -691,7 +723,7 @@
           "video_id": "8Ee2yoTkxGw",
           "title": "Modele - Under The Starlight - Lyric Video",
           "channel_title": "Modele",
-          "position": 85,
+          "position": 89,
           "published_at": "2026-07-04T04:45:10Z",
           "url": "https://www.youtube.com/watch?v=8Ee2yoTkxGw&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -699,7 +731,7 @@
           "video_id": "EfCos-s3fhQ",
           "title": "Pentastone - Not All Men (Official Video)",
           "channel_title": "Pentastone",
-          "position": 86,
+          "position": 90,
           "published_at": "2025-06-14T10:00:06Z",
           "url": "https://www.youtube.com/watch?v=EfCos-s3fhQ&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -707,7 +739,7 @@
           "video_id": "LH6VF2I74UY",
           "title": "AYRIA \"Vicious World\" OFFICIAL VIDEO #ARTOFFACT #EBM #synthpop #futurepop #electropop #Ayria",
           "channel_title": "Artoffact Records",
-          "position": 87,
+          "position": 91,
           "published_at": "2026-04-08T14:00:36Z",
           "url": "https://www.youtube.com/watch?v=LH6VF2I74UY&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -715,7 +747,7 @@
           "video_id": "FNIuj2QB6zs",
           "title": "17. Up on the mountain",
           "channel_title": "Mario Famularo - C.L.B. - Haruka",
-          "position": 88,
+          "position": 92,
           "published_at": "2026-02-18T10:31:28Z",
           "url": "https://www.youtube.com/watch?v=FNIuj2QB6zs&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -723,7 +755,7 @@
           "video_id": "iwILBU11kR0",
           "title": "Devil-M - Human Being (2025 Re-Upload)",
           "channel_title": "Devil-M",
-          "position": 89,
+          "position": 93,
           "published_at": "2025-10-28T08:44:06Z",
           "url": "https://www.youtube.com/watch?v=iwILBU11kR0&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -731,7 +763,7 @@
           "video_id": "CCzdZj-KTbo",
           "title": "Devil-M - Savior Self (2025 Re-Upload)",
           "channel_title": "Devil-M",
-          "position": 90,
+          "position": 94,
           "published_at": "2025-12-07T10:52:03Z",
           "url": "https://www.youtube.com/watch?v=CCzdZj-KTbo&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -739,7 +771,7 @@
           "video_id": "fuHhI3mdmeg",
           "title": "Kopetti - Abendland",
           "channel_title": "Kopetti",
-          "position": 91,
+          "position": 95,
           "published_at": "2026-05-07T15:36:15Z",
           "url": "https://www.youtube.com/watch?v=fuHhI3mdmeg&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -747,7 +779,7 @@
           "video_id": "rrjNQ5yxuB4",
           "title": "Ritual // Julien-K Live From The Void",
           "channel_title": "Julien-K",
-          "position": 92,
+          "position": 96,
           "published_at": "2025-09-01T01:00:06Z",
           "url": "https://www.youtube.com/watch?v=rrjNQ5yxuB4&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -755,7 +787,7 @@
           "video_id": "_ElPYtdi2gA",
           "title": "Blood+Wine by SINE (Official Video)",
           "channel_title": "SINE",
-          "position": 93,
+          "position": 97,
           "published_at": "2026-05-22T13:09:42Z",
           "url": "https://www.youtube.com/watch?v=_ElPYtdi2gA&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -763,7 +795,7 @@
           "video_id": "9UtKIPS9sP4",
           "title": "Kælan Mikla – Stjörnuljós",
           "channel_title": "Kælan Mikla",
-          "position": 94,
+          "position": 98,
           "published_at": "2024-11-01T00:00:06Z",
           "url": "https://www.youtube.com/watch?v=9UtKIPS9sP4&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         },
@@ -771,41 +803,9 @@
           "video_id": "ucLch6RRuag",
           "title": "eXcubitors – Let Me Dance (Official Music Video) | Synthpop / Futurepop",
           "channel_title": "eXcubitors",
-          "position": 95,
+          "position": 99,
           "published_at": "2026-03-01T10:00:00Z",
           "url": "https://www.youtube.com/watch?v=ucLch6RRuag&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
-        },
-        {
-          "video_id": "XSdhLHjPbC4",
-          "title": "Diamonds",
-          "channel_title": "Zabriskie Band",
-          "position": 96,
-          "published_at": "2025-10-01T16:00:59Z",
-          "url": "https://www.youtube.com/watch?v=XSdhLHjPbC4&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
-        },
-        {
-          "video_id": "mL7ihzEA_FU",
-          "title": "Julia Holter - Fantasy (Official Video)",
-          "channel_title": "Julia Holter",
-          "position": 97,
-          "published_at": "2026-06-23T14:01:34Z",
-          "url": "https://www.youtube.com/watch?v=mL7ihzEA_FU&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
-        },
-        {
-          "video_id": "9OQxXlo2b_A",
-          "title": "Diavol Strâin - Eterno Retorno (Full Album 2026)",
-          "channel_title": "Diavol Strâin",
-          "position": 98,
-          "published_at": "2026-03-29T14:00:06Z",
-          "url": "https://www.youtube.com/watch?v=9OQxXlo2b_A&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
-        },
-        {
-          "video_id": "7bPSxOS06mU",
-          "title": "SIIE - Indigo (Official Music Video)",
-          "channel_title": "SIIE",
-          "position": 99,
-          "published_at": "2026-07-17T15:00:06Z",
-          "url": "https://www.youtube.com/watch?v=7bPSxOS06mU&list=PLIMnCFRRiQYB3vzMm52KzJ9jukQ3l1Ybh"
         }
       ]
     },
