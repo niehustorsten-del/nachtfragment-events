@@ -1,13 +1,13 @@
 {
   "title": "Nachtfragment Stuff – Worldwide Dark Culture Directory",
-  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29",
-  "updated": "2026-11-29",
+  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29-auto-2026-12-06",
+  "updated": "2026-12-06",
   "scope": "Worldwide dark culture directory: Alternative Fashion, Gothic Shops, Schmuck & Accessoires, Tattoo & Body Art, Ambiente / Home & Living, Clubs & Nightlife, Szene-Verzeichnisse, Labels / Music, Artists / Merch.",
   "excluded": [
     "📰 Magazine & Online-Medien",
     "🎪 Festivals & Events"
   ],
-  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately.",
+  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately. Weekly automatic discovery added 8 reachable, category-matched entries on 2026-12-06; uncertain hits are logged separately.",
   "entries": [
     {
       "name": "Beserk",
@@ -3915,6 +3915,118 @@
         "Post-Punk"
       ],
       "url": "https://tambourhinoceros.net/pages/about"
+    },
+    {
+      "name": "Alternative Clothing | Alt & Goth Clothes from Leading Brands",
+      "category": [
+        "Alternative Fashion"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative Fashion",
+        "Punk"
+      ],
+      "url": "https://attitudeclothing.co.uk"
+    },
+    {
+      "name": "Black Tea Tattoo & Design Atelier - Tattoo Shop in Munich",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://tattoodo.com/tattoo-shops/blackteatattoo"
+    },
+    {
+      "name": "Macabre Gadgets | Gothic & Mythological Jewelry | Marble ...",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "Austria",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Schmuck",
+        "Handmade"
+      ],
+      "url": "https://macabregadgets.com"
+    },
+    {
+      "name": "Alternative clothing ethically handmade by Psylo Fashion ...",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "Switzerland",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Mode"
+      ],
+      "url": "https://psylofashion.com"
+    },
+    {
+      "name": "Gothic Clothing for Men & Women | Devil Fashion Official",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "Switzerland",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Mode"
+      ],
+      "url": "https://devilfashion-official.com"
+    },
+    {
+      "name": "Top 10 Post-Punk Record Labels in 2026",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "url": "https://blog.listn.live/top-post-punk-record-labels-2026"
+    },
+    {
+      "name": "Blackwork Tattoos in Stockholm",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "Sweden",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://studio75stockholm.com/blackwork"
+    },
+    {
+      "name": "Wintry Nordic Darkwave Visions // An Interview with TORCH",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Denmark",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Synth",
+        "Post-Punk"
+      ],
+      "url": "https://whitelight-whiteheat.com/p94onm-ilk"
     }
   ]
 }

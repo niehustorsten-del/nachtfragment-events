@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "description": "Unsichere Treffer, die nicht automatisch veröffentlicht wurden.",
   "candidates": [
     {
@@ -237,6 +237,34 @@
       "type": "stuff",
       "name": "Rever Records Artists",
       "url": "https://reverrecords.com/artists",
+      "query": "Denmark independent darkwave synth post-punk record label official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "EBM records",
+      "url": "https://ebmrecords.com/mainsite/home.htm",
+      "query": "independent darkwave post-punk EBM record label Germany official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "the Otherist | a modern wunderkammer in Amsterdam",
+      "url": "https://otherist.com",
+      "query": "gothic jewelry handmade alternative designer Netherlands official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Dark Tattoos Sweden – Tatuering & Piercing i Borås och ...",
+      "url": "https://darktattoo.se",
+      "query": "dark art blackwork tattoo studio Sweden official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Post-punk and darkwave for a new age: A Projection ...",
+      "url": "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed",
       "query": "Denmark independent darkwave synth post-punk record label official",
       "reason": "Official page reachable, but category match is not strong enough for automatic publication."
     }
