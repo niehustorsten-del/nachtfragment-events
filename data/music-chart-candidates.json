@@ -1,26 +1,26 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-12-03T10:25:53+00:00",
+  "updated_at": "2026-12-06T17:20:44+00:00",
   "approval_required": true,
   "automatic_publication": false,
-  "source_count": 155,
+  "source_count": 162,
   "sources_checked": [
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 50,
-      "candidates": 8
+      "article_links": 49,
+      "candidates": 9
     },
     {
       "name": "Post-Punk.com – New Releases",
       "url": "https://post-punk.com/category/new-releases/",
-      "article_links": 2,
+      "article_links": 3,
       "candidates": 0
     },
     {
       "name": "Post-Punk.com – Singles",
       "url": "https://post-punk.com/category/new-releases/singles/",
-      "article_links": 2,
+      "article_links": 3,
       "candidates": 0
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Obscure Sound",
       "url": "https://www.obscuresound.com/",
-      "article_links": 0,
+      "article_links": 2,
       "candidates": 0
     },
     {
@@ -256,8 +256,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -327,8 +328,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -361,8 +363,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -465,8 +468,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -486,7 +489,7 @@
         "https://bleibmodern.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -502,13 +505,15 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -521,7 +526,7 @@
         "https://blind-delon.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -543,8 +548,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -577,8 +583,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -613,8 +620,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -647,8 +655,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -736,6 +745,43 @@
       ],
       "bandcamp_status": "ok",
       "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Child of Night",
+      "artist": "Child of Night",
+      "artist_url": "https://nachtfragment.de/index.php/artists/child-of-night",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Google News",
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [
+        "https://childofnight.bandcamp.com/"
+      ],
+      "bandcamp_status": "ok",
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -829,8 +875,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 1,
+          "unique_results": 1,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -970,8 +1017,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -1220,14 +1268,15 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -1238,7 +1287,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -1546,8 +1595,8 @@
         },
         {
           "provider": "Google News",
-          "results": 1,
-          "unique_results": 1,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -1567,7 +1616,79 @@
         "https://excubitors.bandcamp.com/track/feel-again"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 1,
+      "results_checked": 2,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Feyleux",
+      "artist": "Feyleux",
+      "artist_url": "https://nachtfragment.de/index.php/artists/feyleux",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Google News",
+          "results": 2,
+          "unique_results": 2,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [
+        "https://feyleux.bandcamp.com/"
+      ],
+      "bandcamp_status": "ok",
+      "results_checked": 2,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Fixed Lens",
+      "artist": "Fixed Lens",
+      "artist_url": "https://nachtfragment.de/index.php/artists/fixed-lens",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Google News",
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [],
+      "bandcamp_status": "ok",
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -1679,6 +1800,41 @@
       ],
       "bandcamp_status": "ok",
       "results_checked": 4,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – Ghost Enclave",
+      "artist": "Ghost Enclave",
+      "artist_url": "https://nachtfragment.de/index.php/artists/ghost-enclave",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Google News",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [],
+      "bandcamp_status": "ok",
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -1798,9 +1954,8 @@
       "providers": [
         {
           "provider": "DuckDuckGo",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -1836,9 +1991,8 @@
       "providers": [
         {
           "provider": "DuckDuckGo",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -1873,9 +2027,8 @@
       "providers": [
         {
           "provider": "DuckDuckGo",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -1910,9 +2063,8 @@
       "providers": [
         {
           "provider": "DuckDuckGo",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Google News",
@@ -1935,6 +2087,42 @@
       ],
       "bandcamp_profiles": [
         "https://hiroszyma.bandcamp.com/"
+      ],
+      "bandcamp_status": "ok",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Nachtfragment Artist – HORMONICA",
+      "artist": "HORMONICA",
+      "artist_url": "https://nachtfragment.de/index.php/artists/hormonica",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "status": "error",
+          "error": "HTTPError"
+        },
+        {
+          "provider": "Google News",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [
+        "https://hormonica.bandcamp.com/album/test"
       ],
       "bandcamp_status": "ok",
       "results_checked": 0,
@@ -1994,8 +2182,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2059,14 +2248,15 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2077,7 +2267,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -2132,8 +2322,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2276,8 +2467,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2337,9 +2529,8 @@
         },
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
@@ -2356,7 +2547,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -2408,14 +2599,14 @@
         },
         {
           "provider": "Google News",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2660,8 +2851,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2796,8 +2988,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -2817,7 +3009,7 @@
         "https://midnightpoetrygr.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -2828,7 +3020,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "HTTPError"
+          "error": "RemoteDisconnected"
         },
         {
           "provider": "Google News",
@@ -2862,7 +3054,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "HTTPError"
+          "error": "URLError"
         },
         {
           "provider": "Google News",
@@ -2889,6 +3081,42 @@
       "candidates": 0
     },
     {
+      "name": "Nachtfragment Artist – Minakim",
+      "artist": "Minakim",
+      "artist_url": "https://nachtfragment.de/index.php/artists/minakim",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "status": "error",
+          "error": "URLError"
+        },
+        {
+          "provider": "Google News",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [
+        "https://minakim.bandcamp.com/track/slicer"
+      ],
+      "bandcamp_status": "ok",
+      "results_checked": 0,
+      "candidates": 0
+    },
+    {
       "name": "Nachtfragment Artist – Minuit Machine",
       "artist": "Minuit Machine",
       "artist_url": "https://nachtfragment.de/index.php/artists/minuit-machine",
@@ -2896,7 +3124,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "HTTPError"
+          "error": "URLError"
         },
         {
           "provider": "Google News",
@@ -2906,8 +3134,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2931,7 +3160,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "HTTPError"
+          "error": "URLError"
         },
         {
           "provider": "Google News",
@@ -2941,8 +3170,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2966,7 +3196,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "HTTPError"
+          "error": "URLError"
         },
         {
           "provider": "Google News",
@@ -3002,7 +3232,7 @@
         {
           "provider": "DuckDuckGo",
           "status": "error",
-          "error": "RemoteDisconnected"
+          "error": "URLError"
         },
         {
           "provider": "Google News",
@@ -3012,8 +3242,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -3083,8 +3314,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 2,
-          "unique_results": 2,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -3117,8 +3348,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -3150,8 +3382,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -3216,8 +3449,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -3471,8 +3705,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -3605,8 +3839,8 @@
         },
         {
           "provider": "Google News",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3626,7 +3860,7 @@
         "https://schwarzesfragment.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 1,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -3790,8 +4024,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3856,8 +4090,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -3875,7 +4109,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -4085,6 +4319,42 @@
       "candidates": 0
     },
     {
+      "name": "Nachtfragment Artist – Svaj.",
+      "artist": "Svaj.",
+      "artist_url": "https://nachtfragment.de/index.php/artists/svaj",
+      "providers": [
+        {
+          "provider": "DuckDuckGo",
+          "status": "error",
+          "error": "URLError"
+        },
+        {
+          "provider": "Google News",
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [
+        "https://svaj.bandcamp.com/"
+      ],
+      "bandcamp_status": "ok",
+      "results_checked": 4,
+      "candidates": 0
+    },
+    {
       "name": "Nachtfragment Artist – SYNAPSYCHE",
       "artist": "SYNAPSYCHE",
       "artist_url": "https://nachtfragment.de/index.php/artists/synapsyche",
@@ -4166,14 +4436,15 @@
         },
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -4187,7 +4458,7 @@
         "https://thalie.bandcamp.com/album/n-m-sis-2"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -4498,8 +4769,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -4531,8 +4803,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -4602,8 +4875,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -4834,10 +5108,102 @@
       "candidates": 0
     }
   ],
-  "nachtfragment_artist_count": 132,
+  "nachtfragment_artist_count": 139,
   "nachtfragment_artist_candidates": 0,
-  "candidate_count": 8,
+  "candidate_count": 9,
   "candidates": [
+    {
+      "id": "f450d666d04d6352",
+      "artist_guess": "Svaj.",
+      "release_title_guess": "Radiola",
+      "headline": "Svaj. returns with 'Radiola' single on lathe-cut 10-inch",
+      "genre_tags": [
+        "Post-Punk"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-05",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/svaj-radiola-single/",
+      "primary_release_url": "https://svaj.bandcamp.com/album/radiola",
+      "artist_bandcamp_url": "https://svaj.bandcamp.com/album/radiola",
+      "external_release_links": [
+        "https://svaj.bandcamp.com/album/radiola"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "3690ff029bf179f6",
+      "artist_guess": "Irîs",
+      "release_title_guess": "The Earth Looked Up And Cried",
+      "headline": "Irîs releases 'The Earth Looked Up And Cried' album",
+      "genre_tags": [
+        "Ethereal"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-05",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/iris-the-earth-looked-up-and-cried/",
+      "primary_release_url": "https://etherealprojector.bandcamp.com/album/the-earth-looked-up-and-cried",
+      "artist_bandcamp_url": "https://etherealprojector.bandcamp.com/album/the-earth-looked-up-and-cried",
+      "external_release_links": [
+        "https://etherealprojector.bandcamp.com/album/the-earth-looked-up-and-cried"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/iris-band-photo-scaled.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "04f6624a599cf524",
+      "artist_guess": "Schonwald",
+      "release_title_guess": "Everything",
+      "headline": "Schonwald share video for 'Everything' single",
+      "genre_tags": [
+        "Darkwave"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-05",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/schonwald-everything-video/",
+      "primary_release_url": "https://schonwald.bandcamp.com/album/absolute",
+      "artist_bandcamp_url": "https://schonwald.bandcamp.com/album/absolute",
+      "external_release_links": [
+        "https://schonwald.bandcamp.com/album/absolute"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/schonwald-absolute-band.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
+    {
+      "id": "4419675ec80601c5",
+      "artist_guess": "Pyrroline",
+      "release_title_guess": "Remixuity",
+      "headline": "Pyrroline releases 'Remixuity' remix album",
+      "genre_tags": [
+        "Dark Electro"
+      ],
+      "release_date": "2026-12-04",
+      "article_date": "2026-12-04",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/pyrroline-remixuity-album/",
+      "primary_release_url": "https://electroaggressionrecords.bandcamp.com/album/remixuity",
+      "artist_bandcamp_url": "https://electroaggressionrecords.bandcamp.com/album/remixuity",
+      "external_release_links": [
+        "https://electroaggressionrecords.bandcamp.com/album/remixuity"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/pyrroline-remixuity-cover-2026.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
+    },
     {
       "id": "1330ddd0d2a97243",
       "artist_guess": "Klymt",
@@ -4906,95 +5272,6 @@
       "already_in_chart": false
     },
     {
-      "id": "566d1cec1edf3bf2",
-      "artist_guess": "Suburban Spell",
-      "release_title_guess": "Wintergarden",
-      "headline": "Suburban Spell releases dark synthpop album 'Wintergarden'",
-      "genre_tags": [
-        "Dark Synth",
-        "Synthpop"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-30",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/suburban-spell-wintergarden/",
-      "primary_release_url": "https://suburbanspell.bandcamp.com/album/wintergarden",
-      "artist_bandcamp_url": "https://suburbanspell.bandcamp.com/album/wintergarden",
-      "external_release_links": [
-        "https://suburbanspell.bandcamp.com/album/wintergarden"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/suburban-spell-wintergarden.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "af0a55ac18f0cfd9",
-      "artist_guess": "Korinthians",
-      "release_title_guess": "Make It Happen",
-      "headline": "Korinthians release 'Make It Happen' video and single",
-      "genre_tags": [
-        "Post-Punk"
-      ],
-      "release_date": "2026-11-30",
-      "article_date": "2026-11-30",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/korinthians-make-it-happen/",
-      "primary_release_url": "",
-      "artist_bandcamp_url": "",
-      "external_release_links": [],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/korinthians-make-it-happen-live-2026-scaled.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "d021e8cb2ffc59bd",
-      "artist_guess": "Tazer",
-      "release_title_guess": "Taze Like Me",
-      "headline": "Tazer releases 'Taze Like Me' single and video",
-      "genre_tags": [
-        "Industrial"
-      ],
-      "release_date": "",
-      "article_date": "2026-11-30",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/tazer-taze-like-me/",
-      "primary_release_url": "",
-      "artist_bandcamp_url": "",
-      "external_release_links": [],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/tazer-taze-like-me-band-2026-scaled.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "e2f82cff48261dd4",
-      "artist_guess": "Winter Severity Index",
-      "release_title_guess": "The Brightest Days",
-      "headline": "Winter Severity Index release 'The Brightest Days' album",
-      "genre_tags": [
-        "Coldwave"
-      ],
-      "release_date": "2026-11-30",
-      "article_date": "2026-11-30",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/winter-severity-index-brightest-days-out/",
-      "primary_release_url": "https://winterseverityindex.bandcamp.com/album/the-brightest-days",
-      "artist_bandcamp_url": "https://winterseverityindex.bandcamp.com/album/the-brightest-days",
-      "external_release_links": [
-        "https://winterseverityindex.bandcamp.com/album/the-brightest-days"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/11/winter-severity-index-brightest-days.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
       "id": "e4bbd32b41f91fab",
       "artist_guess": "Crying Vessel",
       "release_title_guess": "Social Panic",
@@ -5016,6 +5293,29 @@
       "status": "needs_editorial_review",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
       "already_in_chart": true
+    },
+    {
+      "id": "85f0649dc8dca280",
+      "artist_guess": "Eletrya",
+      "release_title_guess": "Let Life Begin",
+      "headline": "Eletrya releases 'Let Life Begin' EP",
+      "genre_tags": [
+        "Darkwave"
+      ],
+      "release_date": "2026-11-04",
+      "article_date": "2026-12-04",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/eletrya-let-life-begin-ep/",
+      "primary_release_url": "https://eletrya.bandcamp.com/album/let-life-begin-ep",
+      "artist_bandcamp_url": "https://eletrya.bandcamp.com/album/let-life-begin-ep",
+      "external_release_links": [
+        "https://eletrya.bandcamp.com/album/let-life-begin-ep"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/eletrya-let-life-begin-ep-2026.webp",
+      "status": "needs_editorial_review",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false
     }
   ],
   "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
