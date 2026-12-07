@@ -10,7 +10,7 @@ import hashlib
 import html
 import json
 import re
-import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -23,8 +23,8 @@ CANDIDATES_FILE = ROOT / "data" / "artist-news-candidates.json"
 SOURCE_CONFIG = ROOT / "artist_news_sources.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentActivity/1.0"
 LOOKBACK_DAYS = 45
-PAUSE = 0.2
-TIMEOUT = 8
+TIMEOUT = 6
+MAX_WORKERS = 8
 MAX_RESULTS_PER_ARTIST = 10
 
 MUSIC_WORDS = re.compile(
@@ -181,18 +181,64 @@ def category(text):
 
 
 def build_queries(name, source_config):
-    queries = [
-        f'("{name}" (music OR band OR album OR single OR video OR tour OR festival OR concert OR interview)) OR (site:facebook.com/events "{name}")'
-    ]
     domains = []
     for group in source_config.get("search_domain_groups", []):
         for domain in group.get("domains", []):
             if domain not in domains:
                 domains.append(domain)
-    if domains:
-        site_filter = " OR ".join("site:" + domain for domain in domains[:24])
-        queries.append(f'"{name}" ({site_filter})')
-    return queries
+    site_filter = " OR ".join("site:" + domain for domain in domains[:18])
+    query = f'"{name}" (music OR band OR album OR single OR video OR tour OR festival OR concert OR interview OR review OR release)'
+    if site_filter:
+        query += f' OR ("{name}" ({site_filter}))'
+    query += f' OR (site:facebook.com/events "{name}")'
+    return [query]
+
+
+def discover_artist(row, source_config, cutoff, now):
+    if not isinstance(row, dict):
+        return None
+    name = str(row.get("name") or row.get("artist") or "").strip()
+    page = str(row.get("nachtfragment_url") or row.get("url") or "").strip()
+    match = re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
+    if not name or not match:
+        return None
+    slug = match.group(1).lower()
+    found = []
+    checked = 0
+    for query in build_queries(name, source_config):
+        for result in search(query):
+            checked += 1
+            title = html.unescape(result.get("title", "")).strip()
+            summary = html.unescape(result.get("summary", "")).strip()
+            url = canonical_url(result.get("url"))
+            combined = title + " " + summary
+            if not title or not url or not contains_artist(name, combined):
+                continue
+            if not MUSIC_WORDS.search(combined) or NOISE.search(title):
+                continue
+            published = parse_date(combined)
+            if published:
+                try:
+                    published_dt = datetime.fromisoformat(published).timestamp()
+                    if published_dt < cutoff or published_dt > now.timestamp() + 2 * 86400:
+                        continue
+                except ValueError:
+                    published = ""
+            host = urlsplit(url).netloc.lower().removeprefix("www.")
+            digest = hashlib.sha256((slug + "|" + url).encode()).hexdigest()[:20]
+            found.append({
+                "id": digest, "artist": name, "artist_slug": slug,
+                "title": title[:300], "summary": summary[:700],
+                "date": published, "discovered_at": now.isoformat(timespec="seconds"),
+                "category": category(combined), "publisher": host, "url": url,
+                "source": "DuckDuckGo HTML", "source_type": "public_html_search",
+                "status": "needs_review",
+                "date_note": "Publication date not visible in search result" if not published else "",
+            })
+    unique = {}
+    for item in found:
+        unique.setdefault(item["url"], item)
+    return {"slug": slug, "name": name, "items": list(unique.values())[:MAX_RESULTS_PER_ARTIST], "checked": checked}
 
 
 def main():
@@ -215,66 +261,31 @@ def main():
     added = 0
     checked = 0
 
-    for row in artists:
-        if not isinstance(row, dict):
-            continue
-        name = str(row.get("name") or row.get("artist") or "").strip()
-        page = str(row.get("nachtfragment_url") or row.get("url") or "").strip()
-        match = re.search(r"/index\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
-        if not name or not match:
-            continue
-        slug = match.group(1).lower()
-        artist_count += 1
-        found = []
-        for query in build_queries(name, source_config):
-            for result in search(query):
-                checked += 1
-                title = html.unescape(result.get("title", "")).strip()
-                summary = html.unescape(result.get("summary", "")).strip()
-                url = canonical_url(result.get("url"))
-                combined = title + " " + summary
-                if not title or not url or not contains_artist(name, combined):
-                    continue
-                if not MUSIC_WORDS.search(combined) or NOISE.search(title):
-                    continue
-                published = parse_date(combined)
-                if published:
-                    try:
-                        published_dt = datetime.fromisoformat(published).timestamp()
-                        if published_dt < cutoff or published_dt > now.timestamp() + 2 * 86400:
-                            continue
-                    except ValueError:
-                        published = ""
-                host = urlsplit(url).netloc.lower().removeprefix("www.")
-                publisher = host
-                digest = hashlib.sha256((slug + "|" + url).encode()).hexdigest()[:20]
-                item = {
-                    "id": digest,
-                    "artist": name,
-                    "artist_slug": slug,
-                    "title": title[:300],
-                    "summary": summary[:700],
-                    "date": published,
-                    "discovered_at": now.isoformat(timespec="seconds"),
-                    "category": category(combined),
-                    "publisher": publisher,
-                    "url": url,
-                    "source": "DuckDuckGo HTML",
-                    "source_type": "public_html_search",
-                    "status": "needs_review",
-                    "date_note": "Publication date not visible in search result" if not published else "",
-                }
-                found.append(item)
-            time.sleep(PAUSE)
+    valid_artists = [row for row in artists if isinstance(row, dict)]
+    artist_count = 0
+    added = 0
+    checked = 0
 
-        unique = {}
-        for item in found:
-            unique.setdefault(item["url"], item)
-        for key, item in list(unique.items())[:MAX_RESULTS_PER_ARTIST]:
-            if (slug, key) not in by_key:
-                by_key[(slug, key)] = item
-                added += 1
-        print(f"[{artist_count}/{len(artists)}] {name}: {len(unique)} HTML-Treffer")
+    # Bounded parallelism: one combined query per artist, with isolated timeouts.
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        futures = [pool.submit(discover_artist, row, source_config, cutoff, now) for row in valid_artists]
+        for future in as_completed(futures):
+            try:
+                result = future.result()
+            except Exception as exc:
+                print("ARTIST_DISCOVERY_ERROR", type(exc).__name__, str(exc)[:120], flush=True)
+                continue
+            if not result:
+                continue
+            artist_count += 1
+            checked += result["checked"]
+            slug = result["slug"]
+            for item in result["items"]:
+                key = (slug, item["url"])
+                if key not in by_key:
+                    by_key[key] = item
+                    added += 1
+            print(f"[{artist_count}/{len(valid_artists)}] {result['name']}: {len(result['items'])} HTML-Treffer", flush=True)
 
     merged = list(by_key.values())
     merged.sort(key=lambda x: (x.get("date") or x.get("discovered_at") or ""), reverse=True)
@@ -291,7 +302,7 @@ def main():
     temp = CANDIDATES_FILE.with_suffix(".json.tmp")
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(CANDIDATES_FILE)
-    print(f"HTML_SOURCE_DISCOVERY_DONE artists={artist_count} checked={checked} added={added} total={len(merged)}")
+    print(f"HTML_SOURCE_DISCOVERY_DONE artists={artist_count} checked={checked} added={added} total={len(merged)} workers={MAX_WORKERS}")
     print("Alle HTML-Suchtreffer bleiben needs_review; keine News wurden automatisch veröffentlicht.")
 
 
