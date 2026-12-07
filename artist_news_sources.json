@@ -78,7 +78,7 @@
   "html_search": {
     "engine": "DuckDuckGo HTML",
     "enabled": true,
-    "queries_per_artist": 2,
+    "queries_per_artist": 1,
     "includes_public_facebook_events": true,
     "login_or_api_key_required": false,
     "candidate_only": true,
