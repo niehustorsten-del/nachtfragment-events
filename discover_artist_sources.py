@@ -29,7 +29,7 @@ MAX_RESULTS_PER_ARTIST = 10
 
 MUSIC_WORDS = re.compile(
     r"\b(album|ep|lp|single|song|track|release|released|music video|video|"
-    r"premiere|tour|festival|concert|gig|interview|darkwave|gothic|post.?punk|"
+    r"premiere|tour|festival|concert|gig|interview|review|reviewed|rezension|darkwave|gothic|post.?punk|"
     r"industrial|ebm|synth|coldwave|new wave|bandcamp|label|remix|"
     r"konzert|veröffentlich|musikvideo|tournee|auftritt)\b", re.I
 )
