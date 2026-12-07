@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T22:41:33+00:00",
-  "source": "Nachtfragment published concerts.json + manually approved artist-news.json",
+  "updated_at": "2026-12-07T22:47:07+00:00",
+  "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 139,
   "event_count": 0,
-  "news_count": 16,
+  "news_count": 21,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -168,6 +168,15 @@
       "url": "https://nachtfragment.de/index.php/artists/dancing-plague",
       "events": [],
       "news": [
+        {
+          "id": "4909d92cfea7f5f8ee74",
+          "title": "Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced!",
+          "summary": "Falling in love can make a perfectly rational individual behave like somebody under electronic surveillance. Every telephone call acquires enormous significance, every silence becomes suspicious, and an innocent walk around… The post Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced! appeared first on Post-Punk.com .",
+          "date": "2026-12-03T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "post-punk.com",
+          "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
+        },
         {
           "id": "dancing-plague-endlessness-2026-11-19",
           "title": "Dancing Plague kündigen neues Album „Endlessness“ an und veröffentlichen Video",
@@ -626,7 +635,26 @@
       "name": "Mouth Ulcers",
       "url": "https://nachtfragment.de/index.php/artists/mouth-ulcers",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "6562222d1e0051fe2c27",
+          "title": "Mouth Ulcers Share Video For ‘The Figure’",
+          "summary": "<img width=\"640\" height=\"512\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-1024x819.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Mouth Ulcers press photo for the single \"The Figure\"\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-1024x819.webp 1024w, https://www.side-line.com/wp-content/uploads/2026/12/mouth-ul",
+          "date": "2026-12-05T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/mouth-ulcers-the-figure/"
+        },
+        {
+          "id": "cfc090c84a8eb3afbae8",
+          "title": "London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure”",
+          "summary": "You said we could see the angels together But what does that mean, if we cannot die together Death presents certain logistical problems for the average romantic, particularly the sort… The post London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure” appeared first on Post-Punk.com .",
+          "date": "2026-12-03T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "post-punk.com",
+          "url": "https://post-punk.com/londons-mouth-ulcers-share-a-gothic-romance-from-beyond-the-grave-in-video-for-the-figure/"
+        }
+      ]
     },
     "musikprojekt-1g4sh0": {
       "name": "Musikprojekt 1G4SH0",
@@ -800,7 +828,17 @@
       "name": "Svaj.",
       "url": "https://nachtfragment.de/index.php/artists/svaj",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "cc8918662863fb7d91b8",
+          "title": "Svaj. returns with ‘Radiola’ single on limited lathe-cut 10-inch vinyl",
+          "summary": "<img width=\"640\" height=\"640\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-1024x1024.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Svaj. 'Radiola' single cover artwork\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-1024x1024.webp 1024w, https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-300x300.webp 300w, http",
+          "date": "2026-12-05T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/svaj-radiola-single/"
+        }
+      ]
     },
     "synapsyche": {
       "name": "SYNAPSYCHE",
@@ -837,6 +875,15 @@
       "url": "https://nachtfragment.de/index.php/artists/the-memory-of-snow",
       "events": [],
       "news": [
+        {
+          "id": "3ab045ad3dc2e9718d30",
+          "title": "The Memory Of Snow – Obsidian Dust (Digital Album – Transmission Nova)",
+          "summary": "<img width=\"640\" height=\"640\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-1024x1024.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"The Memory Of Snow – \"Obsidian Dust\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-1024x1024.jpg 1024w, https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-300x300.jpg 3",
+          "date": "2026-12-04T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/the-memory-of-snow-obsidian-dust-review/"
+        },
         {
           "id": "memory-of-snow-dark-christmas-ep-2026-10-26",
           "title": "The Memory Of Snow kündigen „The Dark Christmas EP“ an",
