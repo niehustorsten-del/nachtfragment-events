@@ -14,6 +14,8 @@ import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from html.parser import HTMLParser
+from urllib.parse import urlencode
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import parse_qs, quote_plus, unquote, urlsplit
 from urllib.request import Request, urlopen
@@ -27,6 +29,7 @@ LOOKBACK_DAYS = 45
 TIMEOUT = 6
 MAX_WORKERS = 5
 MAX_RESULTS_PER_ARTIST = 10
+MAX_FEED_ITEMS = 500
 
 MUSIC_WORDS = re.compile(
     r"\b(album|ep|lp|single|song|track|release|released|music video|video|"
@@ -140,29 +143,84 @@ class SearchResults(HTMLParser):
             self.in_result = False
 
 
-def search(query):
-    providers = (
-        ("Bing HTML", "https://www.bing.com/search?q=" + quote_plus(query) + "&count=10&setlang=en-US"),
-        ("Mojeek HTML", "https://www.mojeek.com/search?q=" + quote_plus(query)),
-    )
-    for provider, url in providers:
-        request = Request(url, headers={
-            "User-Agent": UA,
-            "Accept": "text/html,application/xhtml+xml",
-            "Accept-Language": "en-US,en;q=0.9,de;q=0.7",
+def xml_search(url, provider):
+    request = Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/json, */*"})
+    with urlopen(request, timeout=TIMEOUT) as response:
+        raw = response.read(2_000_000).decode("utf-8", "replace")
+    if provider == "GDELT":
+        data = json.loads(raw)
+        rows = data.get("articles", []) if isinstance(data, dict) else []
+        return [{
+            "url": row.get("url", ""), "title": row.get("title", ""),
+            "summary": row.get("socialimage", "") or row.get("domain", ""),
+            "date_text": row.get("seendate", "")
+        } for row in rows if isinstance(row, dict)]
+    root = ET.fromstring(raw)
+    items = []
+    for node in root.iter():
+        tag = node.tag.rsplit("}", 1)[-1].lower()
+        if tag not in ("item", "entry"):
+            continue
+        row = {}
+        for child in list(node):
+            key = child.tag.rsplit("}", 1)[-1].lower()
+            value = (child.text or "").strip()
+            if key == "link" and not value:
+                value = child.attrib.get("href", "")
+            row[key] = value
+        items.append({
+            "url": row.get("link", ""), "title": row.get("title", ""),
+            "summary": row.get("description", "") or row.get("summary", ""),
+            "date_text": row.get("pubdate", "") or row.get("published", "") or row.get("updated", "")
         })
+    return items
+
+
+def search(query):
+    encoded = quote_plus(query)
+    providers = [
+        ("Google News RSS", "https://news.google.com/rss/search?q=" + encoded + "&hl=en-US&gl=US&ceid=US:en", "xml"),
+        ("GDELT global news index", "https://api.gdeltproject.org/api/v2/doc/doc?" + urlencode({
+            "query": query, "mode": "ArtList", "format": "json", "maxrecords": "15",
+            "sort": "datedesc", "timespan": "45d"
+        }), "json"),
+        ("Bing HTML", "https://www.bing.com/search?q=" + encoded + "&count=10&setlang=en-US", "html"),
+        ("DuckDuckGo Lite", "https://lite.duckduckgo.com/lite/?q=" + encoded, "html"),
+        ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
+        ("Ecosia HTML", "https://www.ecosia.org/search?q=" + encoded, "html"),
+    ]
+    combined = []
+    for provider, url, kind in providers:
         try:
-            with urlopen(request, timeout=TIMEOUT) as response:
-                raw = response.read(2_000_000).decode("utf-8", "replace")
-            parser = SearchResults()
-            parser.feed(raw)
-            results = [x for x in parser.items if x.get("url") and x.get("title")]
+            if kind in ("xml", "json"):
+                results = xml_search(url, "GDELT" if kind == "json" else provider)
+            else:
+                request = Request(url, headers={
+                    "User-Agent": UA,
+                    "Accept": "text/html,application/xhtml+xml",
+                    "Accept-Language": "en-US,en;q=0.9,de;q=0.7",
+                })
+                with urlopen(request, timeout=TIMEOUT) as response:
+                    raw = response.read(2_000_000).decode("utf-8", "replace")
+                parser = SearchResults()
+                parser.feed(raw)
+                results = [x for x in parser.items if x.get("url") and x.get("title")]
             if results:
-                return results
-            print(f"HTML_SEARCH_EMPTY provider={provider}", flush=True)
+                for item in results:
+                    item["search_provider"] = provider
+                combined.extend(results)
+                print(f"SEARCH_PROVIDER_OK provider={provider} results={len(results)}", flush=True)
+            else:
+                print(f"SEARCH_PROVIDER_EMPTY provider={provider}", flush=True)
         except Exception as exc:
-            print(f"HTML_SEARCH_ERROR provider={provider} {type(exc).__name__} {str(exc)[:120]}", flush=True)
-    return []
+            print(f"SEARCH_PROVIDER_ERROR provider={provider} {type(exc).__name__} {str(exc)[:100]}", flush=True)
+    unique = {}
+    for item in combined:
+        url = canonical_url(item.get("url"))
+        if url:
+            item["url"] = url
+            unique.setdefault(url, item)
+    return list(unique.values())
 
 
 def parse_date(text):
@@ -237,7 +295,7 @@ def discover_artist(row, source_config, cutoff, now):
                 continue
             if not MUSIC_WORDS.search(combined) or NOISE.search(title):
                 continue
-            published = parse_date(combined)
+            published = parse_date(combined + " " + str(result.get("date_text", "")))
             if published:
                 try:
                     published_dt = datetime.fromisoformat(published).timestamp()
@@ -252,7 +310,7 @@ def discover_artist(row, source_config, cutoff, now):
                 "title": title[:300], "summary": summary[:700],
                 "date": published, "discovered_at": now.isoformat(timespec="seconds"),
                 "category": category(combined), "publisher": host, "url": url,
-                "source": "Bing/Mojeek public HTML search", "source_type": "public_html_search",
+                "source": result.get("search_provider", "multi-source public web search"), "source_type": "multi_source_web_search",
                 "status": "needs_review",
                 "date_note": "Publication date not visible in search result" if not published else "",
             })
@@ -324,7 +382,8 @@ def main():
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(CANDIDATES_FILE)
     print(f"HTML_SOURCE_DISCOVERY_DONE artists={artist_count} checked={checked} added={added} total={len(merged)} workers={MAX_WORKERS}")
-    print("Alle HTML-Suchtreffer bleiben needs_review; keine News wurden automatisch veröffentlicht.")
+    print("Mehrquellen-Suche: Google News, GDELT, Bing, DuckDuckGo Lite, Google und Ecosia; Treffer bleiben needs_review.")
+    print("Keine News wurden automatisch freigegeben oder veröffentlicht.")
 
 
 if __name__ == "__main__":
