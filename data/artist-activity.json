@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T16:05:30+00:00",
+  "updated_at": "2026-12-07T21:53:23+00:00",
   "source": "Nachtfragment published concerts.json + manually approved artist-news.json",
-  "artist_count": 132,
+  "artist_count": 139,
   "event_count": 0,
   "news_count": 16,
   "artists": {
@@ -114,6 +114,12 @@
     "calaverx": {
       "name": "CALAVERX",
       "url": "https://nachtfragment.de/index.php/artists/calaverx",
+      "events": [],
+      "news": []
+    },
+    "child-of-night": {
+      "name": "Child of Night",
+      "url": "https://nachtfragment.de/index.php/artists/child-of-night",
       "events": [],
       "news": []
     },
@@ -295,6 +301,18 @@
       "events": [],
       "news": []
     },
+    "feyleux": {
+      "name": "Feyleux",
+      "url": "https://nachtfragment.de/index.php/artists/feyleux",
+      "events": [],
+      "news": []
+    },
+    "fixed-lens": {
+      "name": "Fixed Lens",
+      "url": "https://nachtfragment.de/index.php/artists/fixed-lens",
+      "events": [],
+      "news": []
+    },
     "frontal-boundary": {
       "name": "Frontal Boundary",
       "url": "https://nachtfragment.de/index.php/artists/frontal-boundary",
@@ -310,6 +328,12 @@
     "ghost-cop": {
       "name": "Ghost Cop",
       "url": "https://nachtfragment.de/index.php/artists/ghost-cop",
+      "events": [],
+      "news": []
+    },
+    "ghost-enclave": {
+      "name": "Ghost Enclave",
+      "url": "https://nachtfragment.de/index.php/artists/ghost-enclave",
       "events": [],
       "news": []
     },
@@ -362,6 +386,12 @@
     "hiroszyma": {
       "name": "Hiroszyma",
       "url": "https://nachtfragment.de/index.php/artists/hiroszyma",
+      "events": [],
+      "news": []
+    },
+    "hormonica": {
+      "name": "HORMONICA",
+      "url": "https://nachtfragment.de/index.php/artists/hormonica",
       "events": [],
       "news": []
     },
@@ -553,6 +583,12 @@
     "mildrea": {
       "name": "Mildrea",
       "url": "https://nachtfragment.de/index.php/artists/mildrea",
+      "events": [],
+      "news": []
+    },
+    "minakim": {
+      "name": "Minakim",
+      "url": "https://nachtfragment.de/index.php/artists/minakim",
       "events": [],
       "news": []
     },
@@ -757,6 +793,12 @@
     "sugartin": {
       "name": "Sugartin",
       "url": "https://nachtfragment.de/index.php/artists/sugartin",
+      "events": [],
+      "news": []
+    },
+    "svaj": {
+      "name": "Svaj.",
+      "url": "https://nachtfragment.de/index.php/artists/svaj",
       "events": [],
       "news": []
     },
