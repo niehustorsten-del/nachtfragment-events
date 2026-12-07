@@ -199,7 +199,7 @@ def discover_artist(row, source_config, cutoff, now):
         return None
     name = str(row.get("name") or row.get("artist") or "").strip()
     page = str(row.get("nachtfragment_url") or row.get("url") or "").strip()
-    match = re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
+    match = re.search(r"/index\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
     if not name or not match:
         return None
     slug = match.group(1).lower()
