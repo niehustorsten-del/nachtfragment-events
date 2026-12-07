@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "description": "Public, no-login source inventory for Nachtfragment Artist Activity. Bing and Mojeek public HTML search are used as primary/fallback search providers; direct publisher feeds and underground directories remain configured. All search hits stay editorial candidates.",
+  "version": "1.2",
+  "description": "Multi-source public discovery for Nachtfragment Artist Activity: independent global news indexing, Google News, multiple public web search engines, publisher feeds and underground scene directories. All results remain editorial candidates.",
   "direct_feeds": [
     {
       "name": "Post-Punk.com",
@@ -76,7 +76,7 @@
     "approval_required": true
   },
   "html_search": {
-    "engine": "Bing HTML with Mojeek fallback",
+    "engine": "Multi-provider public web search",
     "enabled": true,
     "queries_per_artist": 1,
     "includes_public_facebook_events": true,
@@ -84,8 +84,11 @@
     "candidate_only": true,
     "publication_date_required": false,
     "providers": [
-      "Bing HTML",
-      "Mojeek HTML"
+      "Google News RSS",
+      "GDELT global news index",
+      "DuckDuckGo Lite",
+      "Google HTML",
+      "Ecosia HTML"
     ]
   }
 }
