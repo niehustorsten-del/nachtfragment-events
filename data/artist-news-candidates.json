@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T22:09:27+00:00",
+  "updated_at": "2026-12-07T22:17:53+00:00",
   "lookback_days": 45,
   "artist_count": 0,
-  "candidate_count": 20,
+  "candidate_count": 19,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
@@ -44,19 +44,6 @@
       "publisher": "Post-Punk.com",
       "url": "https://post-punk.com/londons-mouth-ulcers-share-a-gothic-romance-from-beyond-the-grave-in-video-for-the-figure/",
       "source": "Post-Punk.com",
-      "status": "needs_review"
-    },
-    {
-      "id": "a928a7675ba434e1e228",
-      "artist": "Frontal Boundary",
-      "artist_slug": "frontal-boundary",
-      "title": "Frontal Boundary release ‘Synthetic’ EP with exclusive Bandcamp bonus track",
-      "summary": "The title track leans on pounding industrial electronics and distorted textures, built around a theme of digital disconnection: people growing detached from empathy and from each other while living ...",
-      "date": "2026-11-27T04:42:00+00:00",
-      "category": "Release",
-      "publisher": "Dark scene magazines / Bing News",
-      "url": "https://www.side-line.com/frontal-boundary-synthetic-ep/",
-      "source": "Dark scene magazines / Bing News",
       "status": "needs_review"
     },
     {
