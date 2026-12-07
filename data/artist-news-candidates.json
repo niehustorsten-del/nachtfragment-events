@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:53:23+00:00",
+  "updated_at": "2026-12-07T22:09:27+00:00",
   "lookback_days": 45,
   "artist_count": 0,
   "candidate_count": 20,
@@ -216,6 +216,19 @@
       "status": "needs_review"
     },
     {
+      "id": "d356c24933b2a4114139",
+      "artist": "ghostbells",
+      "artist_slug": "ghostbells",
+      "title": "Ghostbells release ‘Phantoms’ single and video via Out Of Line Music",
+      "summary": "Darkwave/EBM duo Ghostbells released the single and video “Phantoms” via Out Of Line Music on October 30, 2026, following “Curses” and “The Silence”. Darkwave/EBM duo Ghostbells released the single ...",
+      "date": "2026-10-30T13:36:00+00:00",
+      "category": "Video",
+      "publisher": "Dark scene magazines / Bing News",
+      "url": "https://www.side-line.com/ghostbells-phantoms/",
+      "source": "Dark scene magazines / Bing News",
+      "status": "needs_review"
+    },
+    {
       "id": "850bf7b5f1d6a12af58b",
       "artist": "Black Doldrums",
       "artist_slug": "black-doldrums",
@@ -251,19 +264,6 @@
       "category": "Release",
       "publisher": "Dark scene magazines / Bing News",
       "url": "https://www.side-line.com/the-memory-of-snow-dark-christmas-ep/",
-      "source": "Dark scene magazines / Bing News",
-      "status": "needs_review"
-    },
-    {
-      "id": "d9fe0662705dff794933",
-      "artist": "Scheitan",
-      "artist_slug": "scheitan",
-      "title": "Scheitan release goth rock single ‘In The Dead of Night’",
-      "summary": "Swedish gothic rock band Scheitan release the single “In The Dead of Night,” mixed by Daniel Bergstrand, ahead of a new album due spring 2027. 🇺🇦 Side-Line stands with Ukraine - Show your Support ...",
-      "date": "2026-10-23T02:47:00+00:00",
-      "category": "Release",
-      "publisher": "Dark scene magazines / Bing News",
-      "url": "https://www.side-line.com/scheitan-in-the-dead-of-night/",
       "source": "Dark scene magazines / Bing News",
       "status": "needs_review"
     }
