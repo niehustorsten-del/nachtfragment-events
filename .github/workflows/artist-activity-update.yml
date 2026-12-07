@@ -37,7 +37,7 @@ jobs:
 
       - name: Python-Syntax prüfen
         run: python -m py_compile discover_artist_sources.py build_artist_activity.py
-      - name: Mehrquellen-Recherche: Websuche, Nachrichtenindex, Publisher-Feeds und Underground-Verzeichnisse
+      - name: "Mehrquellen-Recherche: Websuche, Nachrichtenindex, Publisher-Feeds und Underground-Verzeichnisse"
         run: python discover_artist_sources.py
       - name: Aktivitätsfeed erzeugen
         run: python build_artist_activity.py
