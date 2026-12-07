@@ -231,7 +231,7 @@ def collect_direct_sources(source_config, artists, now):
                         continue
                     name = str(artist.get("name") or artist.get("artist") or "").strip()
                     page = str(artist.get("nachtfragment_url") or artist.get("url") or "").strip()
-                    match = re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
+                    match = re.search(r"/index\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
                     if not name or not match or not contains_artist(name, combined):
                         continue
                     if kind == "directory" and not MUSIC_WORDS.search(combined) and urlsplit(url).netloc == urlsplit(source_url).netloc:
