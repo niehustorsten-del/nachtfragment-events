@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "description": "Multi-source public discovery for Nachtfragment Artist Activity: independent global news indexing, Google News, multiple public web search engines, publisher feeds and underground scene directories. All results remain editorial candidates.",
+  "version": "1.3",
+  "description": "Multi-source public discovery of dated editorial music news only. Directory pages are reference material and are excluded from the news queue.",
   "direct_feeds": [
     {
       "name": "Post-Punk.com",
@@ -15,14 +15,16 @@
     {
       "name": "Wilting Flesh Scene Hub – artists",
       "url": "https://wiltingflesh.org/scene/artist/",
-      "role": "artist_directory",
-      "note": "Independent artist directory for witch house, wave, darkwave and dark electronic underground."
+      "role": "reference_only",
+      "note": "Independent artist directory for witch house, wave, darkwave and dark electronic underground. Not ingested as news; reference context only.",
+      "include_in_news": false
     },
     {
       "name": "Wilting Flesh Scene Hub – scene map",
       "url": "https://wiltingflesh.org/scene/",
-      "role": "scene_directory",
-      "note": "Labels, collectives, curators, playlists, channels, radio, blogs, zines, booking agencies and festivals."
+      "role": "reference_only",
+      "note": "Labels, collectives, curators, playlists, channels, radio, blogs, zines, booking agencies and festivals. Not ingested as news; reference context only.",
+      "include_in_news": false
     }
   ],
   "search_domain_groups": [
@@ -73,7 +75,8 @@
     "lookback_days": 45,
     "public_sources_only": true,
     "login_or_api_key_required": false,
-    "approval_required": true
+    "approval_required": true,
+    "publication_date_required": true
   },
   "html_search": {
     "engine": "Multi-provider public web search",
@@ -82,7 +85,7 @@
     "includes_public_facebook_events": true,
     "login_or_api_key_required": false,
     "candidate_only": true,
-    "publication_date_required": false,
+    "publication_date_required": true,
     "providers": [
       "Google News RSS",
       "GDELT global news index",
