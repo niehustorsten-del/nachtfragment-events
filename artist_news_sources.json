@@ -1,6 +1,6 @@
 {
-  "version": "1.3",
-  "description": "Multi-source public discovery of dated editorial music news only. Directory pages are reference material and are excluded from the news queue.",
+  "version": "1.4",
+  "description": "Mixed editorial approval: dated relevant articles from trusted editorial feeds can be auto-approved; general search results and uncertain sources remain in review.",
   "direct_feeds": [
     {
       "name": "Post-Punk.com",
@@ -76,7 +76,12 @@
     "public_sources_only": true,
     "login_or_api_key_required": false,
     "approval_required": true,
-    "publication_date_required": true
+    "publication_date_required": true,
+    "auto_approval": "trusted_publisher_feeds_only",
+    "auto_approval_hosts": [
+      "side-line.com",
+      "post-punk.com"
+    ]
   },
   "html_search": {
     "engine": "Multi-provider public web search",
@@ -92,6 +97,7 @@
       "DuckDuckGo Lite",
       "Google HTML",
       "Ecosia HTML"
-    ]
+    ],
+    "approval_required": true
   }
 }
