@@ -87,7 +87,7 @@ def main():
     for artist in artists.values():
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
-    output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + manually approved artist-news.json","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
+    output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
     OUTPUT_FILE.parent.mkdir(parents=True,exist_ok=True)
     temp=OUTPUT_FILE.with_suffix(".json.tmp")
     temp.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
