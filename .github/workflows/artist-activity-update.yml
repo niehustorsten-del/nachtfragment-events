@@ -24,7 +24,7 @@ concurrency:
 jobs:
   build-feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v5
@@ -37,7 +37,7 @@ jobs:
 
       - name: Python-Syntax prüfen
         run: python -m py_compile discover_artist_sources.py build_artist_activity.py
-      - name: Zusätzliche öffentliche HTML-Quellen durchsuchen (ohne RSS oder Login)
+      - name: Mehrquellen-Recherche: Websuche, Nachrichtenindex, Publisher-Feeds und Underground-Verzeichnisse
         run: python discover_artist_sources.py
       - name: Aktivitätsfeed erzeugen
         run: python build_artist_activity.py
