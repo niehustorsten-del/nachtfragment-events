@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "discover_artist_news.py"
+      - "discover_artist_sources.py"
       - "artist_news_sources.json"
       - "build_artist_activity.py"
       - ".github/workflows/artist-activity-update.yml"
@@ -37,11 +38,13 @@ jobs:
           python-version: "3.12"
 
       - name: Python-Syntax prüfen
-        run: python -m py_compile discover_artist_news.py build_artist_activity.py
+        run: python -m py_compile discover_artist_news.py discover_artist_sources.py build_artist_activity.py
       - name: Öffentliche Künstlernews für alle Artists suchen
         env:
           ARTIST_NEWS_MAX_ARTISTS: "0"
         run: python discover_artist_news.py
+      - name: Zusätzliche öffentliche HTML-Quellen durchsuchen (ohne RSS oder Login)
+        run: python discover_artist_sources.py
       - name: Aktivitätsfeed erzeugen
         run: python build_artist_activity.py
       - name: JSON validieren
