@@ -465,6 +465,9 @@ def main():
             if key[0] and key[1]:
                 approved_by_key[key] = approved
 
+    # Keep already approved stories out of the editorial review queue.
+    by_key = {key: item for key, item in by_key.items() if key not in approved_by_key}
+
     auto_approved = 0
     direct_added = 0
     for item in direct_hits:
@@ -520,7 +523,7 @@ def main():
             slug = result["slug"]
             for item in result["items"]:
                 key = (slug, item["url"])
-                if key not in by_key:
+                if key not in by_key and key not in approved_by_key:
                     by_key[key] = item
                     added += 1
             print(f"[{artist_count}/{len(valid_artists)}] {result['name']}: {len(result['items'])} HTML-Treffer", flush=True)
