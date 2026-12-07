@@ -18,14 +18,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: nachtfragment-repository-updates
-  cancel-in-progress: false
-  queue: max
+  group: nachtfragment-artist-activity
+  cancel-in-progress: true
 
 jobs:
   build-feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 15
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v5
