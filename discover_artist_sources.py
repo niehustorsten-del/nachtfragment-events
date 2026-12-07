@@ -6,6 +6,7 @@ this script never edits the approved-news file or publishes anything.
 """
 from __future__ import annotations
 
+import base64
 import hashlib
 import html
 import json
@@ -24,7 +25,7 @@ SOURCE_CONFIG = ROOT / "artist_news_sources.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentActivity/1.0"
 LOOKBACK_DAYS = 45
 TIMEOUT = 6
-MAX_WORKERS = 8
+MAX_WORKERS = 5
 MAX_RESULTS_PER_ARTIST = 10
 
 MUSIC_WORDS = re.compile(
@@ -75,6 +76,16 @@ def canonical_url(raw):
     if "duckduckgo.com" in parts.netloc and query.get("uddg"):
         raw = unquote(query["uddg"][0])
         parts = urlsplit(raw)
+    if "bing.com" in parts.netloc and query.get("u"):
+        wrapped = query["u"][0]
+        if wrapped.startswith("a1"):
+            try:
+                decoded = base64.urlsafe_b64decode(wrapped[2:] + "=" * (-len(wrapped[2:]) % 4)).decode("utf-8", "ignore")
+                if decoded.startswith(("http://", "https://")):
+                    raw = decoded
+                    parts = urlsplit(raw)
+            except Exception:
+                pass
     if parts.scheme not in ("http", "https") or not parts.netloc:
         return ""
     host = parts.netloc.lower()
@@ -84,64 +95,74 @@ def canonical_url(raw):
 
 
 class SearchResults(HTMLParser):
+    """Tolerant parser for Bing and Mojeek server-rendered result pages."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.items = []
+        self.in_result = False
+        self.in_title = False
+        self.in_snippet = False
         self.current = None
-        self.capture = None
         self.buffer = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         classes = set((attrs.get("class") or "").split())
-        if tag == "a" and "result__a" in classes:
-            href = canonical_url(attrs.get("href", ""))
-            self.current = {"url": href, "title": ""}
-            self.capture = "title"
-            self.buffer = []
-        elif self.current and ("result__snippet" in classes or "result__url" in classes):
-            self.capture = "summary"
+        if tag in ("li", "div") and ("b_algo" in classes or "result" in classes or "web-result" in classes):
+            self.in_result = True
+        if self.in_result and tag == "h2":
+            self.in_title = True
+            self.current = {"url": "", "title": "", "summary": ""}
+        if self.in_title and tag == "a" and self.current:
+            self.current["url"] = canonical_url(attrs.get("href", ""))
+        if self.in_result and tag in ("p", "div") and ("b_caption" in classes or "snippet" in classes or "description" in classes):
+            self.in_snippet = True
             self.buffer = []
 
     def handle_data(self, data):
-        if self.capture:
+        if self.in_title and self.current:
+            self.current["title"] += data
+        elif self.in_snippet:
             self.buffer.append(data)
 
     def handle_endtag(self, tag):
-        if self.capture and tag in ("a", "div", "td", "span"):
-            value = " ".join(" ".join(self.buffer).split())
-            if self.current and value:
-                key = "title" if self.capture == "title" else "summary"
-                self.current[key] = (self.current.get(key, "") + " " + value).strip()
-            self.capture = None
-            self.buffer = []
-        if tag == "a" and self.current:
-            if self.current.get("url") and self.current.get("title"):
+        if tag == "h2" and self.in_title:
+            self.in_title = False
+            if self.current and self.current.get("url") and self.current.get("title", "").strip():
                 self.items.append(self.current)
-            self.current = None
-            self.capture = None
+                self.current = None
+        if tag in ("p", "div") and self.in_snippet:
+            if self.items:
+                self.items[-1]["summary"] = " ".join(" ".join(self.buffer).split())
+            self.in_snippet = False
             self.buffer = []
+        if tag in ("li", "div") and self.in_result and not self.in_title:
+            self.in_result = False
 
 
 def search(query):
-    url = "https://html.duckduckgo.com/html/?q=" + quote_plus(query)
-    request = Request(url, headers={
-        "User-Agent": UA,
-        "Accept": "text/html,application/xhtml+xml",
-        "Accept-Language": "en-US,en;q=0.9,de;q=0.7",
-    })
-    try:
-        with urlopen(request, timeout=TIMEOUT) as response:
-            raw = response.read(2_000_000).decode("utf-8", "replace")
-    except Exception as exc:
-        print("HTML_SEARCH_ERROR", type(exc).__name__, str(exc)[:140])
-        return []
-    parser = SearchResults()
-    try:
-        parser.feed(raw)
-    except Exception:
-        return []
-    return parser.items
+    providers = (
+        ("Bing HTML", "https://www.bing.com/search?q=" + quote_plus(query) + "&count=10&setlang=en-US"),
+        ("Mojeek HTML", "https://www.mojeek.com/search?q=" + quote_plus(query)),
+    )
+    for provider, url in providers:
+        request = Request(url, headers={
+            "User-Agent": UA,
+            "Accept": "text/html,application/xhtml+xml",
+            "Accept-Language": "en-US,en;q=0.9,de;q=0.7",
+        })
+        try:
+            with urlopen(request, timeout=TIMEOUT) as response:
+                raw = response.read(2_000_000).decode("utf-8", "replace")
+            parser = SearchResults()
+            parser.feed(raw)
+            results = [x for x in parser.items if x.get("url") and x.get("title")]
+            if results:
+                return results
+            print(f"HTML_SEARCH_EMPTY provider={provider}", flush=True)
+        except Exception as exc:
+            print(f"HTML_SEARCH_ERROR provider={provider} {type(exc).__name__} {str(exc)[:120]}", flush=True)
+    return []
 
 
 def parse_date(text):
@@ -231,7 +252,7 @@ def discover_artist(row, source_config, cutoff, now):
                 "title": title[:300], "summary": summary[:700],
                 "date": published, "discovered_at": now.isoformat(timespec="seconds"),
                 "category": category(combined), "publisher": host, "url": url,
-                "source": "DuckDuckGo HTML", "source_type": "public_html_search",
+                "source": "Bing/Mojeek public HTML search", "source_type": "public_html_search",
                 "status": "needs_review",
                 "date_note": "Publication date not visible in search result" if not published else "",
             })
@@ -266,7 +287,7 @@ def main():
     added = 0
     checked = 0
 
-    # Bounded parallelism: one combined query per artist, with isolated timeouts.
+    # Bounded parallelism: one combined query per artist, with provider fallback and isolated timeouts.
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         futures = [pool.submit(discover_artist, row, source_config, cutoff, now) for row in valid_artists]
         for future in as_completed(futures):
