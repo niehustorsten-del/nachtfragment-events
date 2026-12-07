@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import html
+import email.utils
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -201,13 +202,12 @@ class DirectoryLinks(HTMLParser):
 
 def collect_direct_sources(source_config, artists, now):
     found = []
+    # Only editorial publisher feeds are allowed to create news candidates.
+    # Artist directories and scene maps are reference material, never news.
     sources = []
     for item in source_config.get("direct_feeds", []):
         if isinstance(item, dict) and item.get("url"):
             sources.append((item.get("name", "Publisher feed"), item["url"], "feed"))
-    for item in source_config.get("directories", []):
-        if isinstance(item, dict) and item.get("url"):
-            sources.append((item.get("name", "Scene directory"), item["url"], "directory"))
     for source_name, source_url, kind in sources:
         try:
             request = Request(source_url, headers={"User-Agent": UA, "Accept": "text/html,application/rss+xml,application/atom+xml,*/*"})
@@ -304,6 +304,21 @@ def search(query):
 
 def parse_date(text):
     text = str(text or "")
+    # Parse common RSS/Atom (RFC 2822), ISO and GDELT timestamps.
+    try:
+        parsed = email.utils.parsedate_to_datetime(text.strip())
+        if parsed:
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return parsed.astimezone(timezone.utc).isoformat(timespec="seconds")
+    except (TypeError, ValueError, OverflowError):
+        pass
+    compact = re.search(r"\b(20\d{6})T", text)
+    if compact:
+        try:
+            return datetime.strptime(compact.group(1), "%Y%m%d").replace(tzinfo=timezone.utc).isoformat(timespec="seconds")
+        except ValueError:
+            pass
     patterns = (
         r"\b(20\d{2}-\d{2}-\d{2})\b",
         r"\b([A-Z][a-z]{2,8}\s+\d{1,2},?\s+20\d{2})\b",
@@ -374,14 +389,16 @@ def discover_artist(row, source_config, cutoff, now):
                 continue
             if not MUSIC_WORDS.search(combined) or NOISE.search(title):
                 continue
-            published = parse_date(combined + " " + str(result.get("date_text", "")))
-            if published:
-                try:
-                    published_dt = datetime.fromisoformat(published).timestamp()
-                    if published_dt < cutoff or published_dt > now.timestamp() + 2 * 86400:
-                        continue
-                except ValueError:
-                    published = ""
+            published = parse_date(str(result.get("date_text", "")) + " " + combined)
+            # No undated snippets: a real news item must have a verifiable publication date.
+            if not published:
+                continue
+            try:
+                published_dt = datetime.fromisoformat(published).timestamp()
+                if published_dt < cutoff or published_dt > now.timestamp() + 2 * 86400:
+                    continue
+            except ValueError:
+                continue
             host = urlsplit(url).netloc.lower().removeprefix("www.")
             digest = hashlib.sha256((slug + "|" + url).encode()).hexdigest()[:20]
             found.append({
