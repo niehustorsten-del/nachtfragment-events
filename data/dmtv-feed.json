@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-06T17:28:44+00:00",
+  "updated_at": "2026-12-07T22:55:28+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,62 +9,92 @@
   },
   "counts": {
     "artists_in_directory": 139,
-    "approved_news": 16,
-    "video_news": 4,
+    "approved_news": 29,
+    "video_news": 6,
     "chart_highlights": 5
   },
   "underground_artists": [
     {
-      "name": "Excubitors",
-      "url": "https://nachtfragment.de/index.php/artists/excubitors"
+      "name": "T!ANA",
+      "url": "https://nachtfragment.de/index.php/artists/t-ana"
     },
     {
-      "name": "Total Resistance",
-      "url": "https://nachtfragment.de/index.php/artists/total-resistance"
+      "name": "ghostbells",
+      "url": "https://nachtfragment.de/index.php/artists/ghostbells"
     },
     {
-      "name": "D'Arcy",
-      "url": "https://nachtfragment.de/index.php/artists/darcy"
+      "name": "Thalie Némésis",
+      "url": "https://nachtfragment.de/index.php/artists/thalie-nemesis"
     },
     {
-      "name": "VIOLENT VICKIE",
-      "url": "https://nachtfragment.de/index.php/artists/violent-vickie"
+      "name": "Mila nervt Berlin",
+      "url": "https://nachtfragment.de/index.php/artists/mila-nervt-berlin"
     },
     {
-      "name": "Minuit Machine",
-      "url": "https://nachtfragment.de/index.php/artists/minuit-machine"
+      "name": "Kontravoid",
+      "url": "https://nachtfragment.de/index.php/artists/kontravoid"
     },
     {
-      "name": "Ocinn",
-      "url": "https://nachtfragment.de/index.php/artists/ocinn"
+      "name": "Skulptura",
+      "url": "https://nachtfragment.de/index.php/artists/skulptura"
     },
     {
-      "name": "NCTRL Music",
-      "url": "https://nachtfragment.de/index.php/artists/nctrl-music"
-    },
-    {
-      "name": "Brittany Bindrim",
-      "url": "https://nachtfragment.de/index.php/artists/brittany-bindrim"
-    },
-    {
-      "name": "Agent Side Grinder",
-      "url": "https://nachtfragment.de/index.php/artists/agent-side-grinder"
-    },
-    {
-      "name": "Drab Majesty",
-      "url": "https://nachtfragment.de/index.php/artists/drab-majesty"
-    },
-    {
-      "name": "LÖNA",
-      "url": "https://nachtfragment.de/index.php/artists/loena"
+      "name": "Pixel Grip",
+      "url": "https://nachtfragment.de/index.php/artists/pixel-grip"
     },
     {
       "name": "Soft Vein",
       "url": "https://nachtfragment.de/index.php/artists/soft-vein"
+    },
+    {
+      "name": "Iamnoone",
+      "url": "https://nachtfragment.de/index.php/artists/iamnoone"
+    },
+    {
+      "name": "Destroy Me Again",
+      "url": "https://nachtfragment.de/index.php/artists/destroy-me-again"
+    },
+    {
+      "name": "Anja Huwe",
+      "url": "https://nachtfragment.de/index.php/artists/anja-huwe"
+    },
+    {
+      "name": "MARTINÉ",
+      "url": "https://nachtfragment.de/index.php/artists/martine"
     }
   ],
   "videos": [
     {
+      "id": "6562222d1e0051fe2c27",
+      "artist": "Mouth Ulcers",
+      "title": "Mouth Ulcers Share Video For ‘The Figure’",
+      "summary": "<img width=\"640\" height=\"512\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-1024x819.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Mouth Ulcers press photo for the single \"The Figure\"\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-10",
+      "date": "2026-12-05T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/mouth-ulcers-the-figure/"
+    },
+    {
+      "id": "4909d92cfea7f5f8ee74",
+      "artist": "Dancing Plague",
+      "title": "Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced!",
+      "summary": "Falling in love can make a perfectly rational individual behave like somebody under electronic surveillance. Every telephone call acquires enormous significance, every silence becomes suspicious, and an innocent walk around… The post Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced! appeared first on Post-Punk.com .",
+      "date": "2026-12-03T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
+    },
+    {
+      "id": "cfc090c84a8eb3afbae8",
+      "artist": "Mouth Ulcers",
+      "title": "London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure”",
+      "summary": "You said we could see the angels together But what does that mean, if we cannot die together Death presents certain logistical problems for the average romantic, particularly the sort… The post London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure” appeared first on Post-Punk.com .",
+      "date": "2026-12-03T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/londons-mouth-ulcers-share-a-gothic-romance-from-beyond-the-grave-in-video-for-the-figure/"
+    },
+    {
       "id": "dancing-plague-endlessness-2026-11-19",
       "artist": "Dancing Plague",
       "title": "Dancing Plague kündigen neues Album „Endlessness“ an und veröffentlichen Video",
@@ -93,98 +123,88 @@
       "category": "Video",
       "publisher": "SIDE-LINE",
       "url": "https://www.side-line.com/ductape-dert-video/"
-    },
-    {
-      "id": "ghostbells-phantoms-2026-10-30",
-      "artist": "ghostbells",
-      "title": "ghostbells veröffentlichen „Phantoms“ mit Musikvideo über Out Of Line Music",
-      "summary": "Das Darkwave-/EBM-Duo veröffentlicht die Single samt Video. SIDE-LINE berichtet außerdem über weitere Festival- und Konzerttermine sowie die Arbeit am Debütalbum.",
-      "date": "2026-10-30T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/ghostbells-phantoms/"
     }
   ],
   "news": [
     {
-      "id": "then-comes-silence-requiem-ballroom-out-now-2026-11-20",
-      "artist": "Then Comes Silence",
-      "title": "Then Comes Silence veröffentlichen „Requiem Ballroom“",
-      "summary": "Das achte Studioalbum der schwedischen Post-Punk-Band ist am 20. November 2026 über Metropolis Records erschienen. Das 12-Track-Album ist in zwei Teile gegliedert: „Requiem“ und „Ballroom“; als Fokus-Track wird „Witches and Demons“ hervorgehoben.",
-      "date": "2026-11-20T00:00:00+00:00",
+      "id": "cc8918662863fb7d91b8",
+      "artist": "Svaj.",
+      "title": "Svaj. returns with ‘Radiola’ single on limited lathe-cut 10-inch vinyl",
+      "summary": "<img width=\"640\" height=\"640\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-1024x1024.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Svaj. 'Radiola' single cover artwork\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-1024x1024.webp 1024w, https://www.sid",
+      "date": "2026-12-05T00:00:00+00:00",
       "category": "Release",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-out-now/"
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/svaj-radiola-single/"
     },
     {
-      "id": "dancing-plague-endlessness-2026-11-19",
-      "artist": "Dancing Plague",
-      "title": "Dancing Plague kündigen neues Album „Endlessness“ an und veröffentlichen Video",
-      "summary": "Das Dark-Electro-Projekt von Conor Knowles veröffentlicht am 5. Februar 2027 über Artoffact Records das neue Album „Endlessness“. Zur Ankündigung erschien das Video zum Albumtrack „Heart So Close“.",
-      "date": "2026-11-19T00:00:00+00:00",
-      "category": "Release / Video",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/dancing-plague-endlessness-album/"
-    },
-    {
-      "id": "digital-energy-echoes-of-tomorrow-review-2026-11-18",
-      "artist": "DIGITAL ENERGY",
-      "title": "Digital Energy – „Echoes Of Tomorrow“: Albumreview",
-      "summary": "SIDE-LINE bespricht das im August 2026 über Infacted Recordings erschienene Album. Die Rezension hebt den melodischen Electro-Pop-Sound, die prägnante Produktion und die Zusammenarbeit mit Produzent Gerrit Thomas hervor.",
-      "date": "2026-11-18T00:00:00+00:00",
-      "category": "Review",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/digital-energy-echoes-of-tomorrow-review/"
-    },
-    {
-      "id": "unverkalt-penumbrian-lament-live-session-2026-11-16",
-      "artist": "Unverkalt",
-      "title": "Unverkalt veröffentlichen Live-Session-Video zu „Penumbrian Lament“",
-      "summary": "Die Band veröffentlicht eine im RAWBITE Studio aufgenommene Live-Session zu „Penumbrian Lament“ aus dem Album „Héréditaire“. Gleichzeitig gibt Unverkalt die Zusammenarbeit mit The Flaming Arts Agency bekannt.",
-      "date": "2026-11-16T00:00:00+00:00",
+      "id": "6562222d1e0051fe2c27",
+      "artist": "Mouth Ulcers",
+      "title": "Mouth Ulcers Share Video For ‘The Figure’",
+      "summary": "<img width=\"640\" height=\"512\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-1024x819.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Mouth Ulcers press photo for the single \"The Figure\"\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-10",
+      "date": "2026-12-05T00:00:00+00:00",
       "category": "Video",
-      "publisher": "Season of Mist",
-      "url": "https://www.season-of-mist.com/news/unverkalt-2026-11-16/"
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/mouth-ulcers-the-figure/"
     },
     {
-      "id": "horror-vacui-shadows-sanctuary-review-2026-11-15",
-      "artist": "Horror Vacui",
-      "title": "Horror Vacui – Shadows Sanctuary: Albumreview",
-      "summary": "SIDE-LINE bespricht das neue Album „Shadows Sanctuary“. Die Rezension hebt den Dark-Wave- und Post-Punk-Sound, die markanten Gitarren und die düstere Atmosphäre hervor.",
-      "date": "2026-11-15T00:00:00+00:00",
-      "category": "Review",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/horror-vacui-shadows-sanctuary-review/"
-    },
-    {
-      "id": "agent-side-grinder-the-choir-2026-11-13",
-      "artist": "Agent Side Grinder",
-      "title": "Agent Side Grinder veröffentlichen „The Choir“ über Metropolis Records",
-      "summary": "Die schwedische Post-Punk- und Elektronik-Band veröffentlicht mit „The Choir“ ihre erste neue Original-Single seit 2023 und zugleich den Einstand bei Metropolis Records. Für März 2027 ist außerdem eine neue EP angekündigt.",
-      "date": "2026-11-13T00:00:00+00:00",
+      "id": "3ab045ad3dc2e9718d30",
+      "artist": "The Memory Of Snow",
+      "title": "The Memory Of Snow – Obsidian Dust (Digital Album – Transmission Nova)",
+      "summary": "<img width=\"640\" height=\"640\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-1024x1024.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"The Memory Of Snow – \"Obsidian Dust\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-1024x1024.jpg 1024w, https",
+      "date": "2026-12-04T00:00:00+00:00",
       "category": "Release",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/agent-side-grinder-the-choir/"
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/the-memory-of-snow-obsidian-dust-review/"
     },
     {
-      "id": "then-comes-silence-2027-tour-2026-11-10",
-      "artist": "Then Comes Silence",
-      "title": "Then Comes Silence kündigen Januar-2027-Tour mit Agent Side Grinder an",
-      "summary": "Für Januar 2027 ist eine gemeinsame Tour durch Deutschland, Frankreich, Belgien und Dänemark angekündigt. Auf dem Plan stehen unter anderem Hamburg, Detmold, Oberhausen und Hannover.",
-      "date": "2026-11-10T00:00:00+00:00",
+      "id": "4909d92cfea7f5f8ee74",
+      "artist": "Dancing Plague",
+      "title": "Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced!",
+      "summary": "Falling in love can make a perfectly rational individual behave like somebody under electronic surveillance. Every telephone call acquires enormous significance, every silence becomes suspicious, and an innocent walk around… The post Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced! appeared first on Post-Punk.com .",
+      "date": "2026-12-03T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
+    },
+    {
+      "id": "cfc090c84a8eb3afbae8",
+      "artist": "Mouth Ulcers",
+      "title": "London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure”",
+      "summary": "You said we could see the angels together But what does that mean, if we cannot die together Death presents certain logistical problems for the average romantic, particularly the sort… The post London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure” appeared first on Post-Punk.com .",
+      "date": "2026-12-03T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/londons-mouth-ulcers-share-a-gothic-romance-from-beyond-the-grave-in-video-for-the-figure/"
+    },
+    {
+      "id": "c06f93117e3889ffb1d4",
+      "artist": "Agent Side Grinder",
+      "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",
+      "summary": "Agent Side Grinder veröffentlichen die Single „The Choir“ und kündigen für 2027 eine Europatour gemeinsam mit Then Comes Silence an. Die Single erschien am 13. November 2026 über Metropolis Records; die Tour begleitet neues Material und eine kommende EP.",
+      "date": "2026-11-24T00:00:00+00:00",
       "category": "Tour / Live",
       "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/then-comes-silence-2027-tour-agent-side/"
+      "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
     },
     {
-      "id": "ductape-dert-video-2026-11-10",
-      "artist": "Ductape",
-      "title": "Ductape veröffentlichen neues Video zu „D.E.R.T“",
-      "summary": "Das Darkwave-/Post-Punk-Duo veröffentlicht ein weiteres Video aus dem Album „Faded Flowers“. „D.E.R.T“ ist der sechste Clip aus dem Album; Regie führte Begüm Koçum.",
-      "date": "2026-11-10T00:00:00+00:00",
-      "category": "Video",
+      "id": "d53aa82eac4481668848",
+      "artist": "Then Comes Silence",
+      "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",
+      "summary": "Then Comes Silence gehen 2027 gemeinsam mit Agent Side Grinder auf Europatour. SIDE-LINE berichtet über die gemeinsame Tour und die neue Single „The Choir“ von Agent Side Grinder.",
+      "date": "2026-11-24T00:00:00+00:00",
+      "category": "Tour / Live",
       "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/ductape-dert-video/"
+      "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
+    },
+    {
+      "id": "7c90fbe45f8643b40a16",
+      "artist": "Then Comes Silence",
+      "title": "Then Comes Silence – ‘Requiem Ballroom’ (Digital/CD/Vinyl Album – Metropolis Records)",
+      "summary": "SIDE-LINE bespricht das achte Album „Requiem Ballroom“ von Then Comes Silence. Das Album ist über Metropolis Records erschienen und verbindet ein zweiteiliges Konzept mit dem charakteristischen Post-Punk-Sound der schwedischen Band.",
+      "date": "2026-11-23T00:00:00+00:00",
+      "category": "Review",
+      "publisher": "SIDE-LINE",
+      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-review/"
     }
   ],
   "chart_highlights": [
