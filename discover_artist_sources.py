@@ -26,8 +26,8 @@ CANDIDATES_FILE = ROOT / "data" / "artist-news-candidates.json"
 SOURCE_CONFIG = ROOT / "artist_news_sources.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentActivity/1.0"
 LOOKBACK_DAYS = 45
-TIMEOUT = 6
-MAX_WORKERS = 5
+TIMEOUT = 5
+MAX_WORKERS = 8
 MAX_RESULTS_PER_ARTIST = 10
 MAX_FEED_ITEMS = 500
 
@@ -176,6 +176,86 @@ def xml_search(url, provider):
     return items
 
 
+class DirectoryLinks(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.href = ""
+        self.text = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.href = dict(attrs).get("href", "")
+            self.text = []
+
+    def handle_data(self, data):
+        if self.href:
+            self.text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.href:
+            self.links.append({"url": self.href, "title": " ".join(" ".join(self.text).split()), "summary": ""})
+            self.href = ""
+            self.text = []
+
+
+def collect_direct_sources(source_config, artists, now):
+    found = []
+    sources = []
+    for item in source_config.get("direct_feeds", []):
+        if isinstance(item, dict) and item.get("url"):
+            sources.append((item.get("name", "Publisher feed"), item["url"], "feed"))
+    for item in source_config.get("directories", []):
+        if isinstance(item, dict) and item.get("url"):
+            sources.append((item.get("name", "Scene directory"), item["url"], "directory"))
+    for source_name, source_url, kind in sources:
+        try:
+            request = Request(source_url, headers={"User-Agent": UA, "Accept": "text/html,application/rss+xml,application/atom+xml,*/*"})
+            with urlopen(request, timeout=TIMEOUT) as response:
+                raw = response.read(2_000_000).decode("utf-8", "replace")
+            if kind == "feed":
+                rows = xml_search(source_url, source_name)
+            else:
+                parser = DirectoryLinks()
+                parser.feed(raw)
+                rows = parser.links
+            for row in rows[:MAX_FEED_ITEMS]:
+                title = html.unescape(row.get("title", "")).strip()
+                summary = html.unescape(row.get("summary", "")).strip()
+                url = canonical_url(row.get("url"))
+                combined = title + " " + summary
+                if not title or not url:
+                    continue
+                for artist in artists:
+                    if not isinstance(artist, dict):
+                        continue
+                    name = str(artist.get("name") or artist.get("artist") or "").strip()
+                    page = str(artist.get("nachtfragment_url") or artist.get("url") or "").strip()
+                    match = re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
+                    if not name or not match or not contains_artist(name, combined):
+                        continue
+                    if kind == "directory" and not MUSIC_WORDS.search(combined) and urlsplit(url).netloc == urlsplit(source_url).netloc:
+                        # Directory artist listings are useful leads, but remain clearly labelled for review.
+                        pass
+                    slug = match.group(1).lower()
+                    published = parse_date(combined + " " + str(row.get("date_text", "")))
+                    digest = hashlib.sha256((slug + "|" + url).encode()).hexdigest()[:20]
+                    found.append({
+                        "id": digest, "artist": name, "artist_slug": slug,
+                        "title": title[:300], "summary": summary[:700], "date": published,
+                        "discovered_at": now.isoformat(timespec="seconds"),
+                        "category": category(combined), "publisher": urlsplit(url).netloc.lower().removeprefix("www."),
+                        "url": url, "source": source_name,
+                        "source_type": "publisher_feed" if kind == "feed" else "scene_directory",
+                        "status": "needs_review",
+                        "date_note": "Publication date not visible at source" if not published else "",
+                    })
+            print(f"DIRECT_SOURCE_OK source={source_name} kind={kind} items={len(rows)}", flush=True)
+        except Exception as exc:
+            print(f"DIRECT_SOURCE_ERROR source={source_name} {type(exc).__name__} {str(exc)[:100]}", flush=True)
+    return found
+
+
 def search(query):
     encoded = quote_plus(query)
     providers = [
@@ -184,7 +264,6 @@ def search(query):
             "query": query, "mode": "ArtList", "format": "json", "maxrecords": "15",
             "sort": "datedesc", "timespan": "45d"
         }), "json"),
-        ("Bing HTML", "https://www.bing.com/search?q=" + encoded + "&count=10&setlang=en-US", "html"),
         ("DuckDuckGo Lite", "https://lite.duckduckgo.com/lite/?q=" + encoded, "html"),
         ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
         ("Ecosia HTML", "https://www.ecosia.org/search?q=" + encoded, "html"),
@@ -336,6 +415,14 @@ def main():
 
     now = datetime.now(timezone.utc)
     cutoff = now.timestamp() - LOOKBACK_DAYS * 86400
+    direct_hits = collect_direct_sources(source_config, artists, now)
+    direct_added = 0
+    for item in direct_hits:
+        key = (item["artist_slug"], item["url"])
+        if key not in by_key:
+            by_key[key] = item
+            direct_added += 1
+    print(f"DIRECT_SOURCES_DONE hits={len(direct_hits)} added={direct_added}", flush=True)
     artist_count = 0
     added = 0
     checked = 0
@@ -382,7 +469,7 @@ def main():
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(CANDIDATES_FILE)
     print(f"HTML_SOURCE_DISCOVERY_DONE artists={artist_count} checked={checked} added={added} total={len(merged)} workers={MAX_WORKERS}")
-    print("Mehrquellen-Suche: Google News, GDELT, Bing, DuckDuckGo Lite, Google und Ecosia; Treffer bleiben needs_review.")
+    print("Mehrquellen-Suche: Google News, GDELT, DuckDuckGo Lite, Google und Ecosia plus Publisher-Feeds und Szene-Verzeichnisse; Treffer bleiben needs_review.")
     print("Keine News wurden automatisch freigegeben oder veröffentlicht.")
 
 
