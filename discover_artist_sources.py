@@ -416,6 +416,29 @@ def discover_artist(row, source_config, cutoff, now):
     return {"slug": slug, "name": name, "items": list(unique.values())[:MAX_RESULTS_PER_ARTIST], "checked": checked}
 
 
+def is_auto_approvable(item, cutoff, now):
+    """Only dated, relevant articles from explicitly trusted editorial feeds qualify."""
+    trusted_hosts = {"side-line.com", "post-punk.com"}
+    if item.get("source_type") != "publisher_feed":
+        return False
+    host = urlsplit(str(item.get("url") or "")).netloc.lower().removeprefix("www.")
+    if host not in trusted_hosts:
+        return False
+    title = str(item.get("title") or "")
+    summary = re.sub(r"<[^>]+>", " ", str(item.get("summary") or ""))
+    combined = title + " " + html.unescape(summary)
+    if not title or not MUSIC_WORDS.search(combined) or NOISE.search(title):
+        return False
+    if not contains_artist(str(item.get("artist") or ""), title + " " + summary):
+        return False
+    published = str(item.get("date") or "")
+    try:
+        published_dt = datetime.fromisoformat(published).timestamp()
+    except (TypeError, ValueError):
+        return False
+    return cutoff <= published_dt <= now.timestamp() + 2 * 86400
+
+
 def main():
     artist_data = load_json(ARTISTS_FILE, {})
     artists = artist_data.get("artists", []) if isinstance(artist_data, dict) else []
@@ -433,13 +456,45 @@ def main():
     now = datetime.now(timezone.utc)
     cutoff = now.timestamp() - LOOKBACK_DAYS * 86400
     direct_hits = collect_direct_sources(source_config, artists, now)
+    approved_data = load_json(ROOT / "data" / "artist-news.json", {"items": []})
+    approved_items = approved_data.get("items", []) if isinstance(approved_data, dict) else []
+    approved_by_key = {}
+    for approved in approved_items:
+        if isinstance(approved, dict):
+            key = (str(approved.get("artist_slug") or ""), canonical_url(approved.get("url")))
+            if key[0] and key[1]:
+                approved_by_key[key] = approved
+
+    auto_approved = 0
     direct_added = 0
     for item in direct_hits:
         key = (item["artist_slug"], item["url"])
-        if key not in by_key:
+        if is_auto_approvable(item, cutoff, now):
+            if key not in approved_by_key:
+                clean_item = dict(item)
+                clean_item["summary"] = re.sub(r"\\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
+                clean_item["status"] = "approved"
+                clean_item["approval_method"] = "automatic_trusted_publisher_feed"
+                clean_item["approved_at"] = now.isoformat(timespec="seconds")
+                approved_items.append(clean_item)
+                approved_by_key[key] = clean_item
+                auto_approved += 1
+            by_key.pop(key, None)
+        elif key not in by_key and key not in approved_by_key:
             by_key[key] = item
             direct_added += 1
-    print(f"DIRECT_SOURCES_DONE hits={len(direct_hits)} added={direct_added}", flush=True)
+
+    if auto_approved:
+        approved_data = dict(approved_data) if isinstance(approved_data, dict) else {}
+        approved_data["updated_at"] = now.isoformat(timespec="seconds")
+        approved_data["instructions"] = "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte Beiträge aus vertrauenswürdigen Publisher-Feeds. Nur status=approved wird veröffentlicht."
+        approved_data["auto_approval_policy"] = "Automatische Freigabe ausschließlich für datierte, thematisch passende Artikel aus Side-Line Magazine und Post-Punk.com innerhalb der letzten 45 Tage; Suchtreffer, Verzeichnisse und unsichere Meldungen bleiben ungeprüft."
+        approved_data["items"] = approved_items
+        temp_approved = (ROOT / "data" / "artist-news.json").with_suffix(".json.tmp")
+        temp_approved.write_text(json.dumps(approved_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temp_approved.replace(ROOT / "data" / "artist-news.json")
+
+    print(f"DIRECT_SOURCES_DONE hits={len(direct_hits)} added={direct_added} auto_approved={auto_approved}", flush=True)
     artist_count = 0
     added = 0
     checked = 0
@@ -478,6 +533,8 @@ def main():
         "artist_count": artist_count,
         "candidate_count": len(merged),
         "approval_required": True,
+        "approval_mode": "mixed",
+        "auto_approval_policy": "Nur datierte, thematisch passende Beiträge aus Side-Line Magazine und Post-Punk.com werden automatisch freigegeben; alle Suchtreffer und unklaren Quellen bleiben needs_review.",
         "html_search_added": added,
         "html_search_checked_results": checked,
         "items": merged,
@@ -486,8 +543,7 @@ def main():
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(CANDIDATES_FILE)
     print(f"HTML_SOURCE_DISCOVERY_DONE artists={artist_count} checked={checked} added={added} total={len(merged)} workers={MAX_WORKERS}")
-    print("Mehrquellen-Suche: Google News, GDELT, DuckDuckGo Lite, Google und Ecosia plus Publisher-Feeds und Szene-Verzeichnisse; Treffer bleiben needs_review.")
-    print("Keine News wurden automatisch freigegeben oder veröffentlicht.")
+    print("Mehrquellen-Suche: Suchtreffer und unklare Quellen bleiben needs_review; qualifizierte datierte Beiträge aus Side-Line und Post-Punk.com werden automatisch freigegeben.")
 
 
 if __name__ == "__main__":
