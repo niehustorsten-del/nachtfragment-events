@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T22:47:07+00:00",
+  "updated_at": "2026-12-07T22:57:17+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 139,
   "event_count": 0,
-  "news_count": 21,
+  "news_count": 29,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -23,6 +23,15 @@
       "events": [],
       "news": [
         {
+          "id": "c06f93117e3889ffb1d4",
+          "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",
+          "summary": "Agent Side Grinder veröffentlichen die Single „The Choir“ und kündigen für 2027 eine Europatour gemeinsam mit Then Comes Silence an. Die Single erschien am 13. November 2026 über Metropolis Records; die Tour begleitet neues Material und eine kommende EP.",
+          "date": "2026-11-24T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
+        },
+        {
           "id": "agent-side-grinder-the-choir-2026-11-13",
           "title": "Agent Side Grinder veröffentlichen „The Choir“ über Metropolis Records",
           "summary": "Die schwedische Post-Punk- und Elektronik-Band veröffentlicht mit „The Choir“ ihre erste neue Original-Single seit 2023 und zugleich den Einstand bei Metropolis Records. Für März 2027 ist außerdem eine neue EP angekündigt.",
@@ -30,6 +39,15 @@
           "category": "Release",
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/agent-side-grinder-the-choir/"
+        },
+        {
+          "id": "f0809ab10f5d80e6f8e6",
+          "title": "Then Comes Silence announces January 2027 tour with Agent Side Grinder",
+          "summary": "Then Comes Silence kündigen eine gemeinsame Tour mit Agent Side Grinder für Januar 2027 an. Die Konzerte führen durch Deutschland, Frankreich, Belgien und Dänemark und begleiten das Album „Requiem Ballroom“.",
+          "date": "2026-11-10T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/then-comes-silence-2027-tour-agent-side/"
         }
       ]
     },
@@ -43,7 +61,17 @@
       "name": "Anja Huwe",
       "url": "https://nachtfragment.de/index.php/artists/anja-huwe",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "2fffe184c05320bf636e",
+          "title": "New Model Army and Anja Huwe to headline Tomorrow’s Ghosts Festival 2027 in Whitby",
+          "summary": "Anja Huwe ist als Headliner für das Tomorrow’s Ghosts Festival 2027 in Whitby angekündigt. Das Festival findet vom 29. bis 31. Oktober 2027 statt; ebenfalls angekündigt sind New Model Army, Chameleons und David J.",
+          "date": "2026-11-03T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/tomorrows-ghosts-festival-2027/"
+        }
+      ]
     },
     "archura": {
       "name": "Archura",
@@ -67,7 +95,17 @@
       "name": "Black Doldrums",
       "url": "https://nachtfragment.de/index.php/artists/black-doldrums",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "850bf7b5f1d6a12af58b",
+          "title": "Black Doldrums confirm mainland European tour for ‘Repetition Compulsion’",
+          "summary": "Black Doldrums kündigen Europa-Tourdaten für April und Mai 2027 an. Die Konzerte begleiten das Album „Repetition Compulsion“, das am 13. November 2026 erschienen ist.",
+          "date": "2026-10-29T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/black-doldrums-european-tour-dates/"
+        }
+      ]
     },
     "bleib-modern": {
       "name": "Bleib Modern",
@@ -296,7 +334,17 @@
       "name": "Emmon",
       "url": "https://nachtfragment.de/index.php/artists/emmon",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "d8e3cae17f8df34652a7",
+          "title": "EMMON – ICONMIXED (Digital Album – Icons Creating Evil Art)",
+          "summary": "SIDE-LINE bespricht „ICONMIXED“, das 15-Track-Remixalbum der schwedischen EBM-Künstlerin EMMON. Das Album interpretiert Stücke ihres 2025 erschienenen Albums „ICON“ neu und wurde am 23. Oktober 2026 veröffentlicht.",
+          "date": "2026-10-27T00:00:00+00:00",
+          "category": "Review",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/emmon-iconmixed-digital-album/"
+        }
+      ]
     },
     "euroshima": {
       "name": "Euroshima",
@@ -901,6 +949,24 @@
       "events": [],
       "news": [
         {
+          "id": "d53aa82eac4481668848",
+          "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",
+          "summary": "Then Comes Silence gehen 2027 gemeinsam mit Agent Side Grinder auf Europatour. SIDE-LINE berichtet über die gemeinsame Tour und die neue Single „The Choir“ von Agent Side Grinder.",
+          "date": "2026-11-24T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
+        },
+        {
+          "id": "7c90fbe45f8643b40a16",
+          "title": "Then Comes Silence – ‘Requiem Ballroom’ (Digital/CD/Vinyl Album – Metropolis Records)",
+          "summary": "SIDE-LINE bespricht das achte Album „Requiem Ballroom“ von Then Comes Silence. Das Album ist über Metropolis Records erschienen und verbindet ein zweiteiliges Konzept mit dem charakteristischen Post-Punk-Sound der schwedischen Band.",
+          "date": "2026-11-23T00:00:00+00:00",
+          "category": "Review",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-review/"
+        },
+        {
           "id": "then-comes-silence-requiem-ballroom-out-now-2026-11-20",
           "title": "Then Comes Silence veröffentlichen „Requiem Ballroom“",
           "summary": "Das achte Studioalbum der schwedischen Post-Punk-Band ist am 20. November 2026 über Metropolis Records erschienen. Das 12-Track-Album ist in zwei Teile gegliedert: „Requiem“ und „Ballroom“; als Fokus-Track wird „Witches and Demons“ hervorgehoben.",
@@ -954,7 +1020,17 @@
       "name": "TRAITRS",
       "url": "https://nachtfragment.de/index.php/artists/traitrs",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "b5ad528249a312411ccc",
+          "title": "‘Eastside Festival’ 2027 lineup brings Mesh, Kite and Heppner’s TanzZwang to Halle",
+          "summary": "TRAITRS stehen im Line-up des Eastside Festival 2027. Das Festival findet am 2. und 3. Juli 2027 in Halle (Saale) statt; angekündigt sind außerdem Mesh, Kite, Ductape und Then Comes Silence.",
+          "date": "2026-11-21T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/eastside-festival-2027/"
+        }
+      ]
     },
     "twin-tribes": {
       "name": "Twin Tribes",
