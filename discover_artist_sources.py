@@ -23,8 +23,8 @@ CANDIDATES_FILE = ROOT / "data" / "artist-news-candidates.json"
 SOURCE_CONFIG = ROOT / "artist_news_sources.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentActivity/1.0"
 LOOKBACK_DAYS = 45
-PAUSE = 0.35
-TIMEOUT = 14
+PAUSE = 0.2
+TIMEOUT = 8
 MAX_RESULTS_PER_ARTIST = 10
 
 MUSIC_WORDS = re.compile(
@@ -64,6 +64,10 @@ def canonical_url(raw):
     raw = html.unescape(str(raw or "")).strip()
     if not raw:
         return ""
+    if raw.startswith("//"):
+        raw = "https:" + raw
+    elif raw.startswith("/"):
+        raw = "https://duckduckgo.com" + raw
     parts = urlsplit(raw)
     if parts.scheme not in ("http", "https") or not parts.netloc:
         return ""
@@ -178,7 +182,7 @@ def category(text):
 
 def build_queries(name, source_config):
     queries = [
-        f'"{name}" (music OR band OR album OR single OR video OR tour OR festival OR concert OR interview)'
+        f'("{name}" (music OR band OR album OR single OR video OR tour OR festival OR concert OR interview)) OR (site:facebook.com/events "{name}")'
     ]
     domains = []
     for group in source_config.get("search_domain_groups", []):
@@ -188,7 +192,6 @@ def build_queries(name, source_config):
     if domains:
         site_filter = " OR ".join("site:" + domain for domain in domains[:24])
         queries.append(f'"{name}" ({site_filter})')
-    queries.append(f'site:facebook.com/events "{name}" (band OR music OR concert OR festival)')
     return queries
 
 
