@@ -472,7 +472,7 @@ def main():
         if is_auto_approvable(item, cutoff, now):
             if key not in approved_by_key:
                 clean_item = dict(item)
-                clean_item["summary"] = re.sub(r"\\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
+                clean_item["summary"] = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
                 clean_item["status"] = "approved"
                 clean_item["approval_method"] = "automatic_trusted_publisher_feed"
                 clean_item["approved_at"] = now.isoformat(timespec="seconds")
