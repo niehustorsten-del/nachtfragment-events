@@ -1,15 +1,17 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-12-06T17:20:44+00:00",
-  "approval_required": true,
-  "automatic_publication": false,
+  "updated_at": "2026-12-08T22:17:39+00:00",
+  "approval_required": false,
+  "automatic_approval": true,
+  "automatic_publication": true,
+  "auto_approved_count": 5,
   "source_count": 162,
   "sources_checked": [
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 49,
-      "candidates": 9
+      "article_links": 45,
+      "candidates": 13
     },
     {
       "name": "Post-Punk.com – New Releases",
@@ -42,7 +44,7 @@
     {
       "name": "Obscure Sound",
       "url": "https://www.obscuresound.com/",
-      "article_links": 2,
+      "article_links": 3,
       "candidates": 0
     },
     {
@@ -875,8 +877,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -1048,8 +1050,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -1069,7 +1071,7 @@
         "https://darkways.bandcamp.com/album/hollow-nightcrawler-remixes"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -1128,9 +1130,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1202,9 +1203,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1566,9 +1566,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1595,8 +1594,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -1616,7 +1615,7 @@
         "https://excubitors.bandcamp.com/track/feel-again"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -1632,8 +1631,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -1653,7 +1652,7 @@
         "https://feyleux.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -1675,9 +1674,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1741,9 +1739,8 @@
         },
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
@@ -1762,7 +1759,7 @@
         "https://geometricvisionband.bandcamp.com/track/stella"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -1784,9 +1781,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -1888,8 +1884,8 @@
         },
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -1909,7 +1905,7 @@
         "https://groundnero.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -2002,9 +1998,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2110,9 +2105,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2248,8 +2242,8 @@
         },
         {
           "provider": "Google News",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -2267,7 +2261,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 1,
       "candidates": 0
     },
     {
@@ -2322,9 +2316,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2467,8 +2460,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -2529,14 +2522,14 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2547,7 +2540,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -2599,8 +2592,9 @@
         },
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -2817,9 +2811,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -2882,8 +2875,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -2903,7 +2896,7 @@
         "https://lonamusiclona.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 1,
       "candidates": 0
     },
     {
@@ -2988,8 +2981,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -3009,7 +3002,7 @@
         "https://midnightpoetrygr.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -3413,8 +3406,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -3434,7 +3427,7 @@
         "https://neilainvo.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -3705,8 +3698,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3739,9 +3732,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -3875,8 +3867,8 @@
         },
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -3897,7 +3889,7 @@
         "https://selofan.bandcamp.com/music"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -3988,9 +3980,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
+          "status": "error",
+          "error": "ParseError"
         },
         {
           "provider": "Bing",
@@ -4024,8 +4015,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -4090,8 +4081,8 @@
         },
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -4109,7 +4100,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -4803,8 +4794,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -4905,8 +4896,8 @@
         },
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -4924,7 +4915,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -5110,8 +5101,153 @@
   ],
   "nachtfragment_artist_count": 139,
   "nachtfragment_artist_candidates": 0,
-  "candidate_count": 9,
+  "candidate_count": 13,
   "candidates": [
+    {
+      "id": "e4fed36a8663d34f",
+      "artist_guess": "Partikul",
+      "release_title_guess": "Depression",
+      "headline": "Partikul shares 'Depression' single and video",
+      "genre_tags": [
+        "Darkwave",
+        "Post-Punk"
+      ],
+      "release_date": "2027-01-01",
+      "article_date": "2026-12-07",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/partikul-depression-single/",
+      "primary_release_url": "",
+      "artist_bandcamp_url": "",
+      "external_release_links": [],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/partikul-cover.webp",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Veröffentlichungsdatum liegt außerhalb des aktuellen Recherchefensters."
+    },
+    {
+      "id": "a670b48f11cb1341",
+      "artist_guess": "Vexagon",
+      "release_title_guess": "Children Without A God",
+      "headline": "Vexagon releases 'Children Without A God'",
+      "genre_tags": [
+        "Darkwave"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-07",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/vexagon-children-without-a-god/",
+      "primary_release_url": "https://vexagon.bandcamp.com/album/children-without-a-god",
+      "artist_bandcamp_url": "https://vexagon.bandcamp.com/album/children-without-a-god",
+      "external_release_links": [
+        "https://vexagon.bandcamp.com/album/children-without-a-god"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/vexagon-children-without-a-god.webp",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
+    },
+    {
+      "id": "b3362ea4d440dfbd",
+      "artist_guess": "And One",
+      "release_title_guess": "Nordhausen",
+      "headline": "And One release 'Nordhausen' digitally for first time",
+      "genre_tags": [
+        "Synthpop"
+      ],
+      "release_date": "2026-12-07",
+      "article_date": "2026-12-07",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/and-one-nordhausen-digital/",
+      "primary_release_url": "https://andoneband.bandcamp.com/album/nordhausen",
+      "artist_bandcamp_url": "https://andoneband.bandcamp.com/album/nordhausen",
+      "external_release_links": [
+        "https://andoneband.bandcamp.com/album/nordhausen"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/and-one-nordhausen-cover.webp",
+      "status": "auto_approved_and_published",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Alle automatischen Prüfungen bestanden; in die Top 50 übernommen.",
+      "published_position": 2
+    },
+    {
+      "id": "0ac3351be3960920",
+      "artist_guess": "Torture of Hypocrisy",
+      "release_title_guess": "Reset the Universe",
+      "headline": "Torture of Hypocrisy release 'Reset the Universe' single",
+      "genre_tags": [
+        "Industrial"
+      ],
+      "release_date": "2026-12-07",
+      "article_date": "2026-12-07",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/torture-of-hypocrisy-reset-the-universe/",
+      "primary_release_url": "https://tortureofhypocrisy.bandcamp.com/album/reset-the-universe-single",
+      "artist_bandcamp_url": "https://tortureofhypocrisy.bandcamp.com/album/reset-the-universe-single",
+      "external_release_links": [
+        "https://tortureofhypocrisy.bandcamp.com/album/reset-the-universe-single"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/torture-of-hypocrisy-reset-the-universe-cover.webp",
+      "status": "auto_approved_and_published",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Alle automatischen Prüfungen bestanden; in die Top 50 übernommen.",
+      "published_position": 1
+    },
+    {
+      "id": "d05c6baaad28f417",
+      "artist_guess": "Txefas",
+      "release_title_guess": "Regresión",
+      "headline": "Txefas releases debut album 'Regresión'",
+      "genre_tags": [
+        "Post-Punk"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-07",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/txefas-regresion-debut-album/",
+      "primary_release_url": "https://txefas.bandcamp.com/album/regresi-n",
+      "artist_bandcamp_url": "https://txefas.bandcamp.com/album/regresi-n",
+      "external_release_links": [
+        "https://txefas.bandcamp.com/album/regresi-n"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/txefas-regresion-cover-scaled.webp",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
+    },
+    {
+      "id": "efbbd8026f5f8cb3",
+      "artist_guess": "Mass Minor",
+      "release_title_guess": "Always Honesty",
+      "headline": "Mass Minor releases 'Always Honesty' single",
+      "genre_tags": [
+        "Darkwave"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-06",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/mass-minor-always-honesty/",
+      "primary_release_url": "https://massminor.bandcamp.com/album/always-honesty",
+      "artist_bandcamp_url": "https://massminor.bandcamp.com/album/always-honesty",
+      "external_release_links": [
+        "https://massminor.bandcamp.com/album/always-honesty"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/mass-minor-always-honesty-cover.webp",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
+    },
     {
       "id": "f450d666d04d6352",
       "artist_guess": "Svaj.",
@@ -5120,7 +5256,7 @@
       "genre_tags": [
         "Post-Punk"
       ],
-      "release_date": "2026-12-04",
+      "release_date": "",
       "article_date": "2026-12-05",
       "format_guess": "Single / Track",
       "publisher": "Side-Line",
@@ -5131,10 +5267,10 @@
         "https://svaj.bandcamp.com/album/radiola"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover.webp",
-      "status": "approved_and_published",
-      "verification_note": "Redaktionell freigegeben und am 08.12.2026 in die veröffentlichte Nachtfragment Top 50 übernommen; Primär- und unabhängige Quellen geprüft.",
-      "already_in_chart": false,
-      "published_position": 3
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": true,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
     },
     {
       "id": "3690ff029bf179f6",
@@ -5155,9 +5291,10 @@
         "https://etherealprojector.bandcamp.com/album/the-earth-looked-up-and-cried"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/iris-band-photo-scaled.webp",
-      "status": "needs_editorial_review",
+      "status": "not_auto_approved",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "already_in_chart": false,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
     },
     {
       "id": "04f6624a599cf524",
@@ -5167,7 +5304,7 @@
       "genre_tags": [
         "Darkwave"
       ],
-      "release_date": "2026-12-04",
+      "release_date": "",
       "article_date": "2026-12-05",
       "format_guess": "Single / Track",
       "publisher": "Side-Line",
@@ -5178,10 +5315,10 @@
         "https://schonwald.bandcamp.com/album/absolute"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/schonwald-absolute-band.webp",
-      "status": "approved_and_published",
-      "verification_note": "Redaktionell freigegeben und am 08.12.2026 in die veröffentlichte Nachtfragment Top 50 übernommen; Primär- und unabhängige Quellen geprüft.",
-      "already_in_chart": false,
-      "published_position": 1
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": true,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
     },
     {
       "id": "4419675ec80601c5",
@@ -5202,31 +5339,10 @@
         "https://electroaggressionrecords.bandcamp.com/album/remixuity"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/pyrroline-remixuity-cover-2026.webp",
-      "status": "needs_editorial_review",
+      "status": "not_auto_approved",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "1330ddd0d2a97243",
-      "artist_guess": "Klymt",
-      "release_title_guess": "Daniel Holden",
-      "headline": "Klymt releases new single 'Daniel Holden'",
-      "genre_tags": [
-        "Coldwave"
-      ],
-      "release_date": "2026-12-04",
-      "article_date": "2026-12-02",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/klymt-daniel-holden/",
-      "primary_release_url": "",
-      "artist_bandcamp_url": "https://klymt.bandcamp.com/",
-      "external_release_links": [],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/klymt-daniel-holden.webp",
-      "status": "approved_and_published",
-      "verification_note": "Redaktionell freigegeben und am 08.12.2026 in die veröffentlichte Nachtfragment Top 50 übernommen; Primär- und unabhängige Quellen geprüft.",
       "already_in_chart": false,
-      "published_position": 2
+      "automatic_review_reason": "Remix, Reissue, Remaster, Compilation oder Tribute – automatisch ausgeschlossen."
     },
     {
       "id": "62a4bd627632b524",
@@ -5247,55 +5363,11 @@
         "https://open.spotify.com/album/0cYgmRZfKuXxTyrzLlpYSL"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/paul-quin-hivemind-cover-1.webp",
-      "status": "needs_editorial_review",
+      "status": "auto_approved_and_published",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "32f0c24c608ba834",
-      "artist_guess": "Anomaly Report",
-      "release_title_guess": "Hits Harder",
-      "headline": "Anomaly Report release 'Hits Harder' with Martin Atkins",
-      "genre_tags": [
-        "Industrial"
-      ],
-      "release_date": "2026-12-02",
-      "article_date": "2026-12-02",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/anomaly-report-time-to-riot/",
-      "primary_release_url": "https://anomalyreport.bandcamp.com/album/hits-harder-naked-ambitions-and-brutal-truths",
-      "artist_bandcamp_url": "https://anomalyreport.bandcamp.com/album/hits-harder-naked-ambitions-and-brutal-truths",
-      "external_release_links": [
-        "https://anomalyreport.bandcamp.com/album/hits-harder-naked-ambitions-and-brutal-truths"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/anomaly-report-time-to-riot.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
-    },
-    {
-      "id": "e4bbd32b41f91fab",
-      "artist_guess": "Crying Vessel",
-      "release_title_guess": "Social Panic",
-      "headline": "Crying Vessel releases 'Social Panic' single and video",
-      "genre_tags": [
-        "Post-Punk"
-      ],
-      "release_date": "2026-11-20",
-      "article_date": "2026-12-02",
-      "format_guess": "Single / Track",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/crying-vessel-social-panic/",
-      "primary_release_url": "https://cryingvessel.bandcamp.com/track/social-panic",
-      "artist_bandcamp_url": "https://cryingvessel.bandcamp.com/track/social-panic",
-      "external_release_links": [
-        "https://cryingvessel.bandcamp.com/track/social-panic"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/crying-vessel-social-panic.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true
+      "already_in_chart": false,
+      "automatic_review_reason": "Alle automatischen Prüfungen bestanden; in die Top 50 übernommen.",
+      "published_position": 3
     },
     {
       "id": "85f0649dc8dca280",
@@ -5316,10 +5388,37 @@
         "https://eletrya.bandcamp.com/album/let-life-begin-ep"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/eletrya-let-life-begin-ep-2026.webp",
-      "status": "needs_editorial_review",
+      "status": "auto_approved_and_published",
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "already_in_chart": false,
+      "automatic_review_reason": "Alle automatischen Prüfungen bestanden; in die Top 50 übernommen.",
+      "published_position": 4
+    },
+    {
+      "id": "c704360f00e4e597",
+      "artist_guess": "Lilinanna",
+      "release_title_guess": "Vampire Desire",
+      "headline": "Lilinanna releases 'Vampire Desire' single",
+      "genre_tags": [
+        "Darkwave"
+      ],
+      "release_date": "2026-10-29",
+      "article_date": "2026-12-08",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/lilinanna-vampire-desire/",
+      "primary_release_url": "https://lilinanna.bandcamp.com/track/vampire-desire",
+      "artist_bandcamp_url": "https://lilinanna.bandcamp.com/track/vampire-desire",
+      "external_release_links": [
+        "https://lilinanna.bandcamp.com/track/vampire-desire"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/lilinanna-vampire-desire-cover.webp",
+      "status": "auto_approved_and_published",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Alle automatischen Prüfungen bestanden; in die Top 50 übernommen.",
+      "published_position": 5
     }
   ],
-  "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen. Drei Kandidaten (Schonwald – Everything, Klymt – Daniel Holden, Svaj. – Radiola) wurden am 08.12.2026 redaktionell freigegeben und in die Top 50 übernommen. approval_required bleibt für künftige Veröffentlichungen aktiv; automatic_publication bleibt false."
+  "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Automatische Freigabe und Veröffentlichung nur bei eindeutig erkanntem Artist und Titel, explizitem Veröffentlichungsdatum im 45-Tage-Fenster, passendem Genre und freigegebener Quelle. Reissues, Remixe, Remaster, Compilations, Dubletten und undatierte Kandidaten werden ausgeschlossen."
 }
