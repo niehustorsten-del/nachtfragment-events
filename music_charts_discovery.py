@@ -626,6 +626,137 @@ def discover_nachtfragment_artist_releases(found: dict, existing: set[str]) -> l
     return status
 
 
+
+AUTO_APPROVAL_SOURCE_HOSTS = {
+    "side-line.com", "post-punk.com", "regenmag.com", "idieyoudie.com",
+    "brutalresonance.com", "obscuresound.com", "coldtransmission.com",
+    "medienkonverter.de", "thesanctuarygate.com", "thequietus.com",
+}
+AUTO_REJECT_WORDS = re.compile(
+    r"\b(remix(?:es|ed|ing)?|rework|reworked|reissue|re-issue|re-release|"
+    r"rerelease|remaster(?:ed)?|anniversary edition|compilation|tribute album)\b",
+    re.I,
+)
+
+def auto_publish_candidates(candidates: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Automatically approve only dated, genre-matched releases from trusted sources."""
+    try:
+        chart = json.loads(CHART_FILE.read_text(encoding="utf-8"))
+    except Exception as exc:
+        raise RuntimeError(f"Existing chart cannot be read safely: {exc}") from exc
+    tracks = chart.get("tracks")
+    if not isinstance(tracks, list) or len(tracks) != 50:
+        raise RuntimeError("Automatic publication stopped: existing Top 50 must contain exactly 50 tracks.")
+
+    known = {
+        str(row.get("artist", "")).strip().casefold() + "|" +
+        str(row.get("title", "")).strip().casefold()
+        for row in tracks if isinstance(row, dict)
+    }
+    eligible = []
+    seen = set(known)
+    for item in candidates:
+        artist = re.sub(r"\s+", " ", str(item.get("artist_guess", "")).strip())
+        title = re.sub(r"\s+", " ", str(item.get("release_title_guess", "")).strip())
+        release_text = " ".join([
+            str(item.get("headline", "")), artist, title,
+            str(item.get("format_guess", "")),
+        ])
+        release_date = str(item.get("release_date", "")).strip()
+        tags = item.get("genre_tags") or []
+        source_url = clean_url(item.get("source_url", ""))
+        host = urlsplit(source_url).netloc.lower()
+        trusted_source = any(host == domain or host.endswith("." + domain)
+                             for domain in AUTO_APPROVAL_SOURCE_HOSTS)
+        reason = ""
+        if not artist or not title:
+            reason = "Artist oder Titel nicht eindeutig erkannt."
+        elif not release_date:
+            reason = "Kein eindeutig belegtes Veröffentlichungsdatum."
+        else:
+            try:
+                released = date.fromisoformat(release_date)
+            except ValueError:
+                released = None
+                reason = "Veröffentlichungsdatum ist nicht gültig."
+            if released and (released > TODAY or released < TODAY - timedelta(days=DAYS_BACK)):
+                reason = "Veröffentlichungsdatum liegt außerhalb des aktuellen Recherchefensters."
+        if not reason and not tags:
+            reason = "Kein passendes Dark-Music-Genre erkannt."
+        if not reason and not trusted_source:
+            reason = "Quelle gehört nicht zu den freigegebenen Szene-/Musikquellen."
+        if not reason and AUTO_REJECT_WORDS.search(release_text):
+            reason = "Remix, Reissue, Remaster, Compilation oder Tribute – automatisch ausgeschlossen."
+        pair = artist.casefold() + "|" + title.casefold()
+        if not reason and pair in seen:
+            reason = "Titel ist bereits in den Charts oder in dieser Recherche vorhanden."
+        if reason:
+            item["status"] = "not_auto_approved"
+            item["automatic_review_reason"] = reason
+            continue
+
+        fmt = str(item.get("format_guess", "Release"))
+        if re.search(r"\balbum\b", release_text, re.I):
+            fmt = "Album"
+        elif re.search(r"\bep\b", release_text, re.I):
+            fmt = "EP"
+        elif re.search(r"\bsingle|track|song\b", release_text, re.I):
+            fmt = "Single"
+        primary = clean_url(item.get("primary_release_url", ""))
+        entry = {
+            "position": 0,
+            "artist": artist,
+            "title": title,
+            "genre": " / ".join(tags),
+            "release": release_date,
+            "format": fmt,
+            "source": source_url,
+            "primary_source": primary or source_url,
+            "secondary_source": source_url,
+            "movement": "new",
+            "automatic_approval": True,
+        }
+        bandcamp = primary if "bandcamp.com" in urlsplit(primary).netloc.lower() else clean_url(item.get("artist_bandcamp_url", ""))
+        if bandcamp:
+            entry["bandcamp"] = bandcamp
+        eligible.append((release_date, artist.casefold(), title.casefold(), entry, item))
+        seen.add(pair)
+
+    eligible.sort(key=lambda row: (row[0], row[1], row[2]), reverse=True)
+    published = [row[3] for row in eligible]
+    if published:
+        combined = published + tracks
+        chart["tracks"] = combined[:50]
+        for position, row in enumerate(chart["tracks"], 1):
+            row["position"] = position
+            row.pop("automatic_approval", None)
+        chart["updated_at"] = datetime.now().astimezone().isoformat(timespec="seconds")
+        methodology = chart.setdefault("methodology", {})
+        methodology["last_checked"] = TODAY.isoformat()
+        methodology["last_check_summary"] = (
+            f"{len(published)} automatisch geprüfte Neuveröffentlichung(en) aufgenommen. "
+            "Sortierung der Neuzugänge nach belegtem Veröffentlichungsdatum; Top 50 auf 50 Titel begrenzt."
+        )
+        notes = methodology.setdefault("audit_notes", [])
+        notes.append(
+            f"{TODAY.isoformat()}: {len(published)} Neuveröffentlichung(en) nach automatischen "
+            "Quellen-, Genre-, Datums-, Dubletten- und Reissue-Prüfungen aufgenommen."
+        )
+        tmp = CHART_FILE.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(chart, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(CHART_FILE)
+
+    for release_date, artist_key, title_key, entry, item in eligible:
+        item["status"] = "auto_approved_and_published"
+        item["automatic_review_reason"] = "Alle automatischen Prüfungen bestanden; in die Top 50 übernommen."
+        item["published_position"] = next(
+            row["position"] for row in json.loads(CHART_FILE.read_text(encoding="utf-8"))["tracks"]
+            if str(row.get("artist", "")).casefold() == entry["artist"].casefold()
+            and str(row.get("title", "")).casefold() == entry["title"].casefold()
+        )
+    return published, candidates
+
+
 def main():
     found = {}
     source_status = []
@@ -685,18 +816,21 @@ def main():
                 item.get("release_title_guess", "").strip().casefold())
         item["already_in_chart"] = bool(pair != "|" and pair in existing)
     candidates.sort(key=lambda x: (x.get("release_date") or x.get("article_date") or "", x.get("publisher", "")), reverse=True)
+    published, candidates = auto_publish_candidates(candidates)
     payload = {
         "title": "Nachtfragment Music Charts – Recherchekandidaten",
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "approval_required": True,
-        "automatic_publication": False,
+        "approval_required": False,
+        "automatic_approval": True,
+        "automatic_publication": True,
+        "auto_approved_count": len(published),
         "source_count": len(SOURCES) + len(artist_status),
         "sources_checked": source_status + artist_status,
         "nachtfragment_artist_count": len(artist_status),
         "nachtfragment_artist_candidates": sum(x.get("candidates", 0) for x in artist_status),
         "candidate_count": len(candidates),
         "candidates": candidates,
-        "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
+        "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Automatische Freigabe und Veröffentlichung nur bei eindeutig erkanntem Artist und Titel, explizitem Veröffentlichungsdatum im 45-Tage-Fenster, passendem Genre und freigegebener Quelle. Reissues, Remixe, Remaster, Compilations, Dubletten und undatierte Kandidaten werden ausgeschlossen."
     }
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUTPUT_FILE.with_suffix(".json.tmp")
