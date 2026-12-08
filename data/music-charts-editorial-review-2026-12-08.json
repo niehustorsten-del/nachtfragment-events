@@ -3,13 +3,13 @@
   "reviewed_at": "2026-12-08",
   "based_on": "data/music-chart-candidates.json (Recherche vom 2026-12-06)",
   "current_chart_file": "data/music-charts.json",
-  "current_chart_unchanged": true,
+  "current_chart_unchanged": false,
   "approval_required": true,
   "automatic_publication": false,
   "automatic_top50_changes": false,
   "summary": {
     "checked": 9,
-    "recommended_for_editorial_consideration": 3,
+    "approved_and_published": 3,
     "pending_editorial_or_date_check": 3,
     "not_recommended": 3
   },
@@ -20,13 +20,15 @@
       "release": "2026-12-04",
       "format": "Single",
       "genre": "Electronic Post-Punk",
-      "reason": "Neue Zwei-Track-Single; Veröffentlichung und Datum werden durch Amazon Music und Side-Line gestützt.",
+      "reason": "Neue Zwei-Track-Single; Veröffentlichung und Datum werden durch Amazon Music und Side-Line gestützt. Veröffentlichungsdatum 04.12.2026 anhand Artist-Bandcamp und unabhängiger Szenequellen bestätigt.",
       "source_urls": [
         "https://www.side-line.com/svaj-radiola-single/",
-        "https://music.amazon.com/artists/B09V3C99J8/svaj"
+        "https://music.amazon.com/artists/B09V3C99J8/svaj",
+        "https://thesanctuarygate.com/en/gazette/2026-12-06/"
       ],
       "bandcamp": "https://svaj.bandcamp.com/album/radiola",
-      "editorial_status": "needs_human_approval"
+      "editorial_status": "approved_and_published",
+      "published_position": 3
     },
     {
       "artist": "Klymt",
@@ -39,21 +41,25 @@
         "https://www.side-line.com/klymt-daniel-holden/"
       ],
       "bandcamp": "https://klymt.bandcamp.com/",
-      "editorial_status": "needs_human_approval"
+      "editorial_status": "approved_and_published",
+      "published_position": 2
     },
     {
       "artist": "Schonwald",
       "title": "Everything",
-      "release": null,
+      "release": "2026-12-04",
       "format": "Single / Vorab-Single",
       "genre": "Darkwave",
-      "reason": "Side-Line bezeichnet den Titel als erste Single des Albums Absolute; das Album erscheint erst am 18. Dezember. Ein eigenständiges Single-Veröffentlichungsdatum ist in den geprüften Quellen nicht eindeutig angegeben.",
+      "reason": "Side-Line bezeichnet den Titel als erste Single des Albums Absolute; das Album erscheint erst am 18. Dezember. Ein eigenständiges Single-Veröffentlichungsdatum ist in den geprüften Quellen nicht eindeutig angegeben. Veröffentlichungsdatum 04.12.2026 zusätzlich durch Post-Punk.com und Amazon Music bestätigt.",
       "source_urls": [
         "https://www.side-line.com/schonwald-everything-video/",
-        "https://manicdepressionrecords.bandcamp.com/track/everything"
+        "https://manicdepressionrecords.bandcamp.com/track/everything",
+        "https://post-punk.com/let-me-be-your-shelter-italian-darkwavers-schonwald-channel-60s-psychedelia-in-video-for-everything/",
+        "https://music.amazon.com.au/albums/B0HQV947PX"
       ],
       "bandcamp": "https://manicdepressionrecords.bandcamp.com/track/everything",
-      "editorial_status": "needs_human_approval_and_release_date"
+      "editorial_status": "approved_and_published",
+      "published_position": 1
     }
   ],
   "pending_editorial_or_date_check": [
@@ -135,5 +141,7 @@
       "existing_position": 12
     }
   ],
-  "editorial_note": "Diese Datei ist eine Prüfliste und keine Veröffentlichung. Die bestehende Top 50 wurde nicht verändert. Keine automatische Freigabe, Sortierung oder Veröffentlichung."
+  "editorial_note": "Die drei freigegebenen Titel wurden direkt in data/music-charts.json übernommen (Plätze 1–3). Die Top 50 bleibt auf 50 Einträge begrenzt; die bisherigen Plätze 48–50 entfielen. Die übrigen Kandidaten bleiben unverändert in Prüfung bzw. abgelehnt. Die Freigabe gilt nur für diese drei Titel; die automatische Veröffentlichung und automatische Änderung künftiger Top-50-Ausgaben bleiben deaktiviert.",
+  "published_at": "2026-12-08T22:00:00+01:00",
+  "published_chart_commit": "9a97455ede6eac726e99324085266c0ef53399c7"
 }
