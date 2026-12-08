@@ -1,7 +1,7 @@
 {
   "title": "Nachtfragment Music Charts",
   "issue": "Top 50 · laufende Ausgabe",
-  "updated_at": "2026-11-29T15:47:45+01:00",
+  "updated_at": "2026-12-08T22:00:00+01:00",
   "methodology": {
     "scope": "Internationaler Dark Underground – inklusive DIY-, Bandcamp-, Independent- und Kleinstlabel-Veröffentlichungen",
     "genres": [
@@ -180,8 +180,8 @@
     ],
     "source_handling": "Nicht RSS-only arbeiten: Bandcamp-Artist- und Labelseiten, Genre-/Tag-Seiten, Labelkataloge, offizielle Artist-Websites, YouTube- und SoundCloud-Kanäle sowie unabhängige Szenequellen direkt prüfen. RSS darf nur Hinweise liefern. Veröffentlichungsdatum und Format immer an der konkreten Primärquelle prüfen; das Veröffentlichungsdatum eines Artikels nicht mit dem Release-Datum verwechseln. Wenn Bandcamp vor den Streamingdiensten veröffentlicht, das Bandcamp-Datum verwenden und spätere Plattformtermine in release_note dokumentieren.",
     "verification": "Jeder Kandidat benötigt eine konkrete Primärquelle (Artist, Label oder Release-Seite). Soweit verfügbar, zusätzlich eine unabhängige Szenequelle. Artist, Titel, Genre, Format und tatsächliches Veröffentlichungsdatum prüfen. Singles, EPs, Alben und Split-Releases sind zulässig. Keine Preorders ohne bereits verfügbare Musik, bloßen Video-Teaser, Reissues, Remaster, Re-Releases oder Dubletten aufnehmen. Bei unklarer Datierung nicht aufnehmen.",
-    "last_checked": "2026-11-29",
-    "last_check_summary": "Sieben zusätzliche Veröffentlichungen anhand direkter Artist-/Labelseiten geprüft; Primärquellen und unabhängige Szenequellen soweit verfügbar abgeglichen; Top 50 auf 50 Plätze begrenzt.",
+    "last_checked": "2026-12-08",
+    "last_check_summary": "Drei neue Singles vom 04.12.2026 nach Prüfung der Artist-/Label-Releases und unabhängiger Szenequellen aufgenommen: Schonwald – Everything, Klymt – Daniel Holden und Svaj. – Radiola. Die Top 50 bleibt auf 50 Einträge begrenzt; die drei ältesten bisherigen Plätze wurden entfernt.",
     "audit_notes": [
       "Entfernt: Anton – Répression (tatsächliche Veröffentlichung im Juni 2026, nicht November).",
       "Entfernt: Charm School – Desolation (tatsächliche Bandcamp-Veröffentlichung im September 2026).",
@@ -213,12 +213,64 @@
       "Nicht aufgenommen: VIPER VAMPIRES – Albumseite weiterhin als Vorbestellung mit nur zwei vorab verfügbaren Titeln.",
       "Nicht aufgenommen: Calm Within The Storm – Bandcamp-Seite weiterhin als Vorbestellung; widersprüchliche Promo-/Radio-Termine nicht als bestätigte vollständige Veröffentlichung gewertet.",
       "Nicht aufgenommen: Kommando – Electronic Spasm, da die Veröffentlichung remasterte Aufnahmen aus den Jahren 1993/1994 sammelt.",
-      "Nicht aufgenommen: AUS!Funkt – Back Into The Darkness, Dancing Plague – Heart So Close und Raised by Wolves & Su Eko – THE LAW, da bei dieser Prüfung keine hinreichend abrufbare konkrete Primärquelle mit verifiziertem Release-Datum gesichert werden konnte."
+      "Nicht aufgenommen: AUS!Funkt – Back Into The Darkness, Dancing Plague – Heart So Close und Raised by Wolves & Su Eko – THE LAW, da bei dieser Prüfung keine hinreichend abrufbare konkrete Primärquelle mit verifiziertem Release-Datum gesichert werden konnte.",
+      "Neu aufgenommen am 08.12.2026: Schonwald – Everything (04.12.2026; Bandcamp-Trackseite, Post-Punk.com, Side-Line und Amazon Music geprüft).",
+      "Neu aufgenommen am 08.12.2026: Klymt – Daniel Holden (04.12.2026; Side-Line bestätigt die neue Coldwave-Single).",
+      "Neu aufgenommen am 08.12.2026: Svaj. – Radiola (04.12.2026; Artist-Bandcamp, Side-Line und The Sanctuary Gazette abgeglichen).",
+      "Für die Top-50-Begrenzung wurden die bisherigen Plätze 48 bis 50 entfernt; die übrigen 47 Titel behalten ihre relative Reihenfolge."
     ]
   },
   "tracks": [
     {
       "position": 1,
+      "artist": "Schonwald",
+      "title": "Everything",
+      "genre": "Darkwave",
+      "release": "2026-12-04",
+      "country": "Italy",
+      "format": "Single",
+      "source": "https://manicdepressionrecords.bandcamp.com/track/everything",
+      "primary_source": "https://manicdepressionrecords.bandcamp.com/track/everything",
+      "secondary_sources": [
+        "https://post-punk.com/let-me-be-your-shelter-italian-darkwavers-schonwald-channel-60s-psychedelia-in-video-for-everything/",
+        "https://www.side-line.com/schonwald-everything-video/",
+        "https://music.amazon.com.au/albums/B0HQV947PX"
+      ],
+      "bandcamp": "https://manicdepressionrecords.bandcamp.com/track/everything",
+      "movement": "new",
+      "release_note": "Single am 04.12.2026 veröffentlicht; das Album Absolute folgt am 18.12.2026."
+    },
+    {
+      "position": 2,
+      "artist": "Klymt",
+      "title": "Daniel Holden",
+      "genre": "Coldwave",
+      "release": "2026-12-04",
+      "format": "Single",
+      "source": "https://www.side-line.com/klymt-daniel-holden/",
+      "secondary_source": "https://www.side-line.com/klymt-daniel-holden/",
+      "bandcamp": "https://klymt.bandcamp.com/",
+      "movement": "new"
+    },
+    {
+      "position": 3,
+      "artist": "Svaj.",
+      "title": "Radiola",
+      "genre": "Electronic Post-Punk",
+      "release": "2026-12-04",
+      "country": "Sweden",
+      "format": "Single (2-track)",
+      "source": "https://svaj.bandcamp.com/album/radiola",
+      "primary_source": "https://svaj.bandcamp.com/album/radiola",
+      "secondary_sources": [
+        "https://www.side-line.com/svaj-radiola-single/",
+        "https://thesanctuarygate.com/en/gazette/2026-12-06/"
+      ],
+      "bandcamp": "https://svaj.bandcamp.com/album/radiola",
+      "movement": "new"
+    },
+    {
+      "position": 4,
       "artist": "John X Belmonte",
       "title": "A Sky Full of Black Stars",
       "genre": "Darkwave",
@@ -228,7 +280,7 @@
       "format": "Single"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Deathday",
       "title": "Hungry Ghosts",
       "genre": "Darkwave",
@@ -238,7 +290,7 @@
       "format": "Single"
     },
     {
-      "position": 3,
+      "position": 6,
       "artist": "Corlyx",
       "title": "Die Young",
       "genre": "Gothic Rock / Death Pop",
@@ -249,7 +301,7 @@
       "format": "Single"
     },
     {
-      "position": 4,
+      "position": 7,
       "artist": "Kind Kid",
       "title": "Bleed",
       "genre": "Dark Synthpop",
@@ -260,7 +312,7 @@
       "format": "Single"
     },
     {
-      "position": 5,
+      "position": 8,
       "artist": "Manufracture Music",
       "title": "Iron Breath",
       "genre": "Industrial / EBM / Darkwave",
@@ -275,7 +327,7 @@
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/manufracture-music-iron-breath-1024x1024.webp"
     },
     {
-      "position": 6,
+      "position": 9,
       "artist": "Todtensonntag",
       "title": "Ein Sarg",
       "genre": "Coldwave / Minimal Synth / Industrial / Post-Punk / Experimental",
@@ -288,7 +340,7 @@
       "note": "Ein Track; veröffentlicht über aufnahme + wiedergabe"
     },
     {
-      "position": 7,
+      "position": 10,
       "artist": "The Fair Attempts",
       "title": "Doomscroller",
       "genre": "Industrial Rock",
@@ -299,7 +351,7 @@
       "format": "Single"
     },
     {
-      "position": 8,
+      "position": 11,
       "artist": "MNÆ",
       "title": "Hunt Them All",
       "genre": "Electro / EBM",
@@ -311,7 +363,7 @@
       "format": "Single"
     },
     {
-      "position": 9,
+      "position": 12,
       "artist": "Angelzoom",
       "title": "Borrowed Light",
       "genre": "Darkwave",
@@ -322,7 +374,7 @@
       "format": "Single"
     },
     {
-      "position": 10,
+      "position": 13,
       "artist": "Tobias Bernstrup",
       "title": "Love Machines",
       "genre": "Synthpop / Darkwave",
@@ -333,7 +385,7 @@
       "source": "https://tobiasbernstruphq.bandcamp.com/track/love-machines"
     },
     {
-      "position": 11,
+      "position": 14,
       "artist": "Rosa Damask",
       "title": "Crygirl",
       "genre": "Darkwave / Electronic",
@@ -344,7 +396,7 @@
       "source": "https://rosadamask.bandcamp.com/track/crygirl"
     },
     {
-      "position": 12,
+      "position": 15,
       "artist": "Crying Vessel",
       "title": "Social Panic",
       "genre": "Darkwave / Coldwave / EBM / Industrial",
@@ -357,7 +409,7 @@
       "secondary_source": "https://www.medienkonverter.de/artikel/crying-vessel-warnen-mit-social-panic-vor-desinformation"
     },
     {
-      "position": 13,
+      "position": 16,
       "artist": "Last Moon In Moscow",
       "title": "Falling Down",
       "genre": "Post-Punk / New Wave",
@@ -369,7 +421,7 @@
       "format": "Single"
     },
     {
-      "position": 14,
+      "position": 17,
       "artist": "In Strict Confidence",
       "title": "Heartbreaker",
       "genre": "EBM / Electro-Industrial",
@@ -382,7 +434,7 @@
       "format": "Single"
     },
     {
-      "position": 15,
+      "position": 18,
       "artist": "The Halo Trees",
       "title": "Until I Disappear",
       "genre": "Post-Punk",
@@ -393,7 +445,7 @@
       "format": "Single"
     },
     {
-      "position": 16,
+      "position": 19,
       "artist": "MAGNAVOLT",
       "title": "Crucified Into Static",
       "genre": "Dark Electro / Darksynth / Darkwave / Cyberpunk",
@@ -407,7 +459,7 @@
       "artist_url": "https://magnavoltmusic.com/"
     },
     {
-      "position": 17,
+      "position": 20,
       "artist": "CØLDSTAR",
       "title": "Into The Void",
       "genre": "Darkwave / Synthpop / Dark Electro / New Wave",
@@ -425,7 +477,7 @@
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/coldstar-into-the-void-cover.webp"
     },
     {
-      "position": 18,
+      "position": 21,
       "artist": "Eden Script",
       "title": "Humans Remain",
       "genre": "Dark Electro",
@@ -435,7 +487,7 @@
       "format": "Single"
     },
     {
-      "position": 19,
+      "position": 22,
       "artist": "Conn.RAR",
       "title": "You Don't Care",
       "genre": "EBM",
@@ -445,7 +497,7 @@
       "format": "Single"
     },
     {
-      "position": 20,
+      "position": 23,
       "artist": "Pawn Pawn",
       "title": "Silhouette",
       "genre": "Synthpop",
@@ -455,7 +507,7 @@
       "format": "Single"
     },
     {
-      "position": 21,
+      "position": 24,
       "artist": "BERMUD",
       "title": "Lost And Anxious",
       "genre": "Dark Electronic",
@@ -465,7 +517,7 @@
       "format": "Single"
     },
     {
-      "position": 22,
+      "position": 25,
       "artist": "SEASURFER",
       "title": "Trip",
       "genre": "Darkwave / Post-Punk / Dreampop / Shoegaze",
@@ -479,7 +531,7 @@
       "youtube": "https://youtu.be/0BIlyEcXPS0"
     },
     {
-      "position": 23,
+      "position": 26,
       "artist": "Claquedent",
       "title": "Vexare",
       "genre": "Industrial / EBM",
@@ -490,7 +542,7 @@
       "bandcamp": "https://phagetapes.bandcamp.com/track/vexare"
     },
     {
-      "position": 24,
+      "position": 27,
       "artist": "HAEZL",
       "title": "Whistleblower",
       "genre": "Dark Electronic",
@@ -500,7 +552,7 @@
       "format": "Single"
     },
     {
-      "position": 25,
+      "position": 28,
       "artist": "Bitumen",
       "title": "Reality Red",
       "genre": "Gothic Rock / Post-Punk / Synth-Punk / Darkwave / Industrial",
@@ -512,7 +564,7 @@
       "primary_source": "https://bitumenbitumen.bandcamp.com/album/reality-red"
     },
     {
-      "position": 26,
+      "position": 29,
       "artist": "DEADLY SINS",
       "title": "Ghosts",
       "genre": "Dark Electro / EBM / Electro-Industrial",
@@ -530,7 +582,7 @@
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/deadly-sins-ghosts-single-2026.webp"
     },
     {
-      "position": 27,
+      "position": 30,
       "artist": "In Atlas",
       "title": "Hyperreal",
       "genre": "Darkwave / Industrial / Post-Punk / Dark Disco",
@@ -542,7 +594,7 @@
       "primary_source": "https://inatlas.bandcamp.com/album/hyperreal"
     },
     {
-      "position": 28,
+      "position": 31,
       "artist": "Night Nail",
       "title": "Feelings Are Monsters",
       "genre": "Darkwave",
@@ -553,7 +605,7 @@
       "bandcamp": "https://nightnail.bandcamp.com/track/feelings-are-monsters"
     },
     {
-      "position": 29,
+      "position": 32,
       "artist": "Lucifers Bathroom",
       "title": "Cursed",
       "genre": "Dark Alternative / Industrial",
@@ -563,7 +615,7 @@
       "format": "Single"
     },
     {
-      "position": 30,
+      "position": 33,
       "artist": "Secrecy",
       "title": "Winter In A&E",
       "genre": "Post-Punk",
@@ -589,7 +641,7 @@
         "https://aenaos-records.com/news/the-silence-industry-take-me-offline/"
       ],
       "release_note": "Zwei Titel-Singles plus zwei exklusive Bandcamp-Tracks; DIY-Aufnahme und -Mix.",
-      "position": 31,
+      "position": 34,
       "movement": "new"
     },
     {
@@ -604,7 +656,7 @@
       "primary_source": "https://rngfngr.bandcamp.com/album/your-burning-stare",
       "secondary_source": "https://www.elektrospank.com/news/28-flash/900-this-week-in-dark-alternative-new-releases-november-16-20-2026",
       "movement": "new",
-      "position": 32
+      "position": 35
     },
     {
       "artist": "XTR HUMAN",
@@ -621,7 +673,7 @@
         "https://www.medienkonverter.de/artikel/xtr-human-gehen-mit-durch-die-wand-den-naechsten-schritt"
       ],
       "movement": "new",
-      "position": 33
+      "position": 36
     },
     {
       "artist": "Profit Prison",
@@ -640,7 +692,7 @@
       ],
       "release_note": "Die Single ist bereits verfügbar; das zugehörige Album ist für Januar 2027 angekündigt.",
       "movement": "new",
-      "position": 34
+      "position": 37
     },
     {
       "artist": "[:S.I.T.D:]",
@@ -654,7 +706,7 @@
       "primary_source": "https://infactedrecordings.bandcamp.com/album/welt-ende",
       "secondary_source": "https://www.idieyoudie.com/2026/11/23/tracks-november-23rd-2026/",
       "movement": "new",
-      "position": 35
+      "position": 38
     },
     {
       "artist": "Dismantled",
@@ -671,7 +723,7 @@
         "https://www.elektrospank.com/news/28-flash/900-this-week-in-dark-alternative-new-releases-november-16-20-2026"
       ],
       "movement": "new",
-      "position": 36
+      "position": 39
     },
     {
       "artist": "THEN COMES SILENCE",
@@ -688,7 +740,7 @@
         "https://www.elektrospank.com/news/28-flash/900-this-week-in-dark-alternative-new-releases-november-16-20-2026"
       ],
       "movement": "new",
-      "position": 37
+      "position": 40
     },
     {
       "artist": "Silent Impulse",
@@ -698,7 +750,7 @@
       "country": "USA",
       "format": "EP",
       "source": "https://www.side-line.com/silent-impulse-transmutation-ep/",
-      "position": 38
+      "position": 41
     },
     {
       "artist": "Boustrophedon",
@@ -708,10 +760,10 @@
       "country": "USA",
       "format": "Album",
       "source": "https://www.side-line.com/boustrophedon-pathos/",
-      "position": 39
+      "position": 42
     },
     {
-      "position": 40,
+      "position": 43,
       "artist": "Kurschatten",
       "title": "Testbild",
       "genre": "Post-Punk / Coldwave / Darkwave",
@@ -729,10 +781,10 @@
       "country": "France",
       "format": "Single",
       "source": "https://www.side-line.com/temet-not-the-same-soul-single/",
-      "position": 41
+      "position": 44
     },
     {
-      "position": 42,
+      "position": 45,
       "artist": "Seven Trees",
       "title": "Dream Collapse",
       "genre": "Dark Electro / Industrial / EBM",
@@ -744,7 +796,7 @@
       "secondary_source": "https://www.idieyoudie.com/2026/11/20/observer-the-devil-the-universe-and-seven-trees/"
     },
     {
-      "position": 43,
+      "position": 46,
       "artist": "Damien Hearse",
       "title": "EXTINCTION EVENT",
       "genre": "Darkwave / EBM / Industrial / Post-Punk",
@@ -756,7 +808,7 @@
       "secondary_source": "https://thesanctuarygate.com/en/gazette/"
     },
     {
-      "position": 44,
+      "position": 47,
       "artist": "The Ordure",
       "title": "Fisch",
       "genre": "Industrial / Tribal Noise / Electro-Industrial / EBM",
@@ -771,7 +823,7 @@
       "artwork": "https://sideline.b-cdn.net/wp-content/uploads/2026/11/the-ordure-fisch-single-2026.webp"
     },
     {
-      "position": 45,
+      "position": 48,
       "artist": "The Devil & The Universe",
       "title": "Nocturnal Transmissions",
       "genre": "Darkwave / Ritual Electronics / Experimental Electronics",
@@ -783,7 +835,7 @@
       "secondary_source": "https://www.idieyoudie.com/2026/11/20/observer-the-devil-the-universe-and-seven-trees/"
     },
     {
-      "position": 46,
+      "position": 49,
       "artist": "MARS",
       "title": "The Scorpion",
       "genre": "Apocalyptic Dark Folk / Neofolk",
@@ -803,45 +855,7 @@
       "format": "Album",
       "source": "https://www.side-line.com/vlimmer-kiemenatmung-album/",
       "bandcamp": "https://blackjackilluministrecords.bandcamp.com/album/kiemenatmung",
-      "position": 47
-    },
-    {
-      "artist": "Agent Side Grinder",
-      "title": "The Choir",
-      "genre": "Electronic Post-Punk / Industrial",
-      "release": "2026-11-13",
-      "country": "Sweden",
-      "format": "Single",
-      "source": "https://www.side-line.com/agent-side-grinder-the-choir/",
-      "position": 48
-    },
-    {
-      "position": 49,
-      "artist": "THE DEPTHS",
-      "title": "SOME THINGS LAST FOREVER",
-      "genre": "Post-Punk",
-      "release": "2026-11-20",
-      "country": "Greece",
-      "format": "Double Single",
-      "source": "https://thedepthsmusick.bandcamp.com/album/some-things-last-forever",
-      "bandcamp": "https://thedepthsmusick.bandcamp.com/album/some-things-last-forever"
-    },
-    {
-      "position": 50,
-      "artist": "ABU NEIN",
-      "title": "I am The Shadow",
-      "genre": "Darkwave / Post-Punk / Coldwave",
-      "release": "2026-11-20",
-      "country": "Sweden",
-      "format": "Single",
-      "source": "https://abunein.bandcamp.com/",
-      "bandcamp": "https://abunein.bandcamp.com/",
-      "primary_source": "https://abunein.bandcamp.com/",
-      "secondary_sources": [
-        "https://electrowelt.com/abu-nein-i-am-the-shadow/",
-        "https://www.analoguetrash.com/blog/abu-nein-i-am-the-shadow",
-        "https://www.medienkonverter.de/artikel/abu-nein-schicken-i-am-the-shadow-vor-ihr-neues-album"
-      ]
+      "position": 50
     }
   ]
 }
