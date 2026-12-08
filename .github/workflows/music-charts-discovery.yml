@@ -53,7 +53,7 @@ jobs:
           print("Nachtfragment Artists:", len(artists["artists"]))
           PY
 
-      - name: Öffentliche HTML-Quellen durchsuchen
+      - name: Öffentliche Quellen durchsuchen und geeignete Neuveröffentlichungen automatisch freigeben
         run: python music_charts_discovery.py
 
       - name: Rechercheergebnisse validieren
@@ -63,20 +63,25 @@ jobs:
           from pathlib import Path
           p = Path("data/music-chart-candidates.json")
           data = json.loads(p.read_text(encoding="utf-8"))
-          assert data.get("approval_required") is True
-          assert data.get("automatic_publication") is False
+          assert data.get("approval_required") is False
+          assert data.get("automatic_approval") is True
+          assert data.get("automatic_publication") is True
           assert isinstance(data.get("candidates"), list)
           assert data.get("candidate_count") == len(data["candidates"])
+          chart = json.loads(Path("data/music-charts.json").read_text(encoding="utf-8"))
+          assert isinstance(chart.get("tracks"), list) and len(chart["tracks"]) == 50
+          approved = [x for x in data["candidates"] if x.get("status") == "auto_approved_and_published"]
           print("Quellen geprüft:", len(data.get("sources_checked", [])))
           print("Kandidaten:", data["candidate_count"])
-          print("Top 50 bleibt unverändert.")
+          print("Automatisch freigegeben und veröffentlicht:", len(approved))
+          print("Top 50:", len(chart["tracks"]), "Einträge.")
           PY
 
-      - name: Kandidaten speichern
+      - name: Kandidaten und aktualisierte Top 50 speichern
         run: |
           git config user.name "Nachtfragment Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/music-chart-candidates.json
+          git add data/music-chart-candidates.json data/music-charts.json
           if git diff --cached --quiet; then
             echo "Keine neuen oder geänderten Kandidaten."
             exit 0
