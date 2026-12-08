@@ -1,0 +1,139 @@
+{
+  "title": "Nachtfragment Music Charts – redaktionelle Kandidatenprüfung",
+  "reviewed_at": "2026-12-08",
+  "based_on": "data/music-chart-candidates.json (Recherche vom 2026-12-06)",
+  "current_chart_file": "data/music-charts.json",
+  "current_chart_unchanged": true,
+  "approval_required": true,
+  "automatic_publication": false,
+  "automatic_top50_changes": false,
+  "summary": {
+    "checked": 9,
+    "recommended_for_editorial_consideration": 3,
+    "pending_editorial_or_date_check": 3,
+    "not_recommended": 3
+  },
+  "recommended_for_editorial_consideration": [
+    {
+      "artist": "Svaj.",
+      "title": "Radiola",
+      "release": "2026-12-04",
+      "format": "Single",
+      "genre": "Electronic Post-Punk",
+      "reason": "Neue Zwei-Track-Single; Veröffentlichung und Datum werden durch Amazon Music und Side-Line gestützt.",
+      "source_urls": [
+        "https://www.side-line.com/svaj-radiola-single/",
+        "https://music.amazon.com/artists/B09V3C99J8/svaj"
+      ],
+      "bandcamp": "https://svaj.bandcamp.com/album/radiola",
+      "editorial_status": "needs_human_approval"
+    },
+    {
+      "artist": "Klymt",
+      "title": "Daniel Holden",
+      "release": "2026-12-04",
+      "format": "Single",
+      "genre": "Coldwave",
+      "reason": "Neue Single; Side-Line bestätigt Veröffentlichung am 4. Dezember und ordnet sie dem kommenden Album zu.",
+      "source_urls": [
+        "https://www.side-line.com/klymt-daniel-holden/"
+      ],
+      "bandcamp": "https://klymt.bandcamp.com/",
+      "editorial_status": "needs_human_approval"
+    },
+    {
+      "artist": "Schonwald",
+      "title": "Everything",
+      "release": null,
+      "format": "Single / Vorab-Single",
+      "genre": "Darkwave",
+      "reason": "Side-Line bezeichnet den Titel als erste Single des Albums Absolute; das Album erscheint erst am 18. Dezember. Ein eigenständiges Single-Veröffentlichungsdatum ist in den geprüften Quellen nicht eindeutig angegeben.",
+      "source_urls": [
+        "https://www.side-line.com/schonwald-everything-video/",
+        "https://manicdepressionrecords.bandcamp.com/track/everything"
+      ],
+      "bandcamp": "https://manicdepressionrecords.bandcamp.com/track/everything",
+      "editorial_status": "needs_human_approval_and_release_date"
+    }
+  ],
+  "pending_editorial_or_date_check": [
+    {
+      "artist": "Irîs",
+      "title": "The Earth Looked Up And Cried",
+      "release": "2026-12-04",
+      "format": "Album",
+      "genre": "Dark Ambient / Drone / Experimental",
+      "reason": "Veröffentlichung am 4. Dezember bestätigt. Klanglich eher Dark Ambient/Drone als die enger gefassten Chart-Genres; Aufnahme nur nach redaktioneller Genreentscheidung.",
+      "source_urls": [
+        "https://etherealprojector.bandcamp.com/album/the-earth-looked-up-and-cried",
+        "https://www.side-line.com/iris-the-earth-looked-up-and-cried/"
+      ],
+      "editorial_status": "genre_fit_review"
+    },
+    {
+      "artist": "Paul Quin",
+      "title": "Hivemind",
+      "release": "2026-12-04",
+      "format": "Album",
+      "genre": "Synthpop / New Romantic / Electronic Pop",
+      "reason": "Veröffentlichung am 4. Dezember bestätigt. Die Quellen beschreiben Synthpop, New Romantic, Disco und Electronic Pop; die Passung zum Dark-Music-Profil ist nicht eindeutig.",
+      "source_urls": [
+        "https://www.side-line.com/paul-quin-hivemind/",
+        "https://music.apple.com/us/album/hivemind/6833479122"
+      ],
+      "editorial_status": "genre_fit_review"
+    },
+    {
+      "artist": "Eletrya",
+      "title": "Let Life Begin",
+      "release": "2026-11-04",
+      "alternate_release_date": "2026-11-19",
+      "format": "EP",
+      "genre": "Darkwave / EBM / Synthpop",
+      "reason": "Neue sieben-Track-EP mit vier Originalstücken und drei Remixen. Bandcamp-Datum und begleitende Pressemitteilung weichen voneinander ab (4. bzw. 19. November); beide Daten liegen im Recherchefenster. Datum vor Aufnahme redaktionell festlegen.",
+      "source_urls": [
+        "https://www.side-line.com/eletrya-let-life-begin-ep/"
+      ],
+      "bandcamp": "https://eletrya.bandcamp.com/album/let-life-begin-ep",
+      "editorial_status": "release_date_confirmation"
+    }
+  ],
+  "not_recommended": [
+    {
+      "artist": "Pyrroline",
+      "title": "Remixuity",
+      "release": "2026-12-04",
+      "format": "Remix album",
+      "reason": "Neue Veröffentlichung, aber überwiegend Remixe des bereits erschienenen Albums Ambiguity; zwei zuvor unveröffentlichte Instrumentals. Wegen des Charts-Grundsatzes neuer eigenständiger Musik nicht in die vorgeschlagene Auswahl übernommen.",
+      "source_urls": [
+        "https://www.side-line.com/pyrroline-remixuity-album/",
+        "https://electroaggressionrecords.bandcamp.com/album/remixuity"
+      ]
+    },
+    {
+      "artist": "Anomaly Report",
+      "title": "Hits Harder: Naked Ambitions and Brutal Truths",
+      "release": "2026-12-01",
+      "format": "Remix EP",
+      "reason": "Die fünf Titel sind neue Mixe von Stücken aus dem Backkatalog; keine eigenständige neue Songveröffentlichung. Daher nicht empfohlen.",
+      "source_urls": [
+        "https://www.side-line.com/anomaly-report-time-to-riot/",
+        "https://www.medienkonverter.de/artikel/anomaly-report-martin-atkins-trommelt-fuer-das-post-punk-museum"
+      ]
+    },
+    {
+      "artist": "Crying Vessel",
+      "title": "Social Panic",
+      "release": "2026-11-20",
+      "format": "Single",
+      "reason": "Echte Neuveröffentlichung, aber bereits in der bestehenden Top 50 enthalten (Position 12). Kein zweiter Eintrag.",
+      "source_urls": [
+        "https://cryingvessel.bandcamp.com/track/social-panic",
+        "https://coldtransmission.com/NEWS/"
+      ],
+      "already_in_chart": true,
+      "existing_position": 12
+    }
+  ],
+  "editorial_note": "Diese Datei ist eine Prüfliste und keine Veröffentlichung. Die bestehende Top 50 wurde nicht verändert. Keine automatische Freigabe, Sortierung oder Veröffentlichung."
+}
