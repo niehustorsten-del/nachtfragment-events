@@ -5120,7 +5120,7 @@
       "genre_tags": [
         "Post-Punk"
       ],
-      "release_date": "",
+      "release_date": "2026-12-04",
       "article_date": "2026-12-05",
       "format_guess": "Single / Track",
       "publisher": "Side-Line",
@@ -5131,9 +5131,10 @@
         "https://svaj.bandcamp.com/album/radiola"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "status": "approved_and_published",
+      "verification_note": "Redaktionell freigegeben und am 08.12.2026 in die veröffentlichte Nachtfragment Top 50 übernommen; Primär- und unabhängige Quellen geprüft.",
+      "already_in_chart": false,
+      "published_position": 3
     },
     {
       "id": "3690ff029bf179f6",
@@ -5166,7 +5167,7 @@
       "genre_tags": [
         "Darkwave"
       ],
-      "release_date": "",
+      "release_date": "2026-12-04",
       "article_date": "2026-12-05",
       "format_guess": "Single / Track",
       "publisher": "Side-Line",
@@ -5177,9 +5178,10 @@
         "https://schonwald.bandcamp.com/album/absolute"
       ],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/schonwald-absolute-band.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "status": "approved_and_published",
+      "verification_note": "Redaktionell freigegeben und am 08.12.2026 in die veröffentlichte Nachtfragment Top 50 übernommen; Primär- und unabhängige Quellen geprüft.",
+      "already_in_chart": false,
+      "published_position": 1
     },
     {
       "id": "4419675ec80601c5",
@@ -5221,9 +5223,10 @@
       "artist_bandcamp_url": "https://klymt.bandcamp.com/",
       "external_release_links": [],
       "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/klymt-daniel-holden.webp",
-      "status": "needs_editorial_review",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": false
+      "status": "approved_and_published",
+      "verification_note": "Redaktionell freigegeben und am 08.12.2026 in die veröffentlichte Nachtfragment Top 50 übernommen; Primär- und unabhängige Quellen geprüft.",
+      "already_in_chart": false,
+      "published_position": 2
     },
     {
       "id": "62a4bd627632b524",
@@ -5318,5 +5321,5 @@
       "already_in_chart": false
     }
   ],
-  "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen."
+  "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Kandidaten sind keine bestätigten Chart-Neuzugänge; Veröffentlichungsdatum, Reissue-Status, Artist, Titel und Primärquelle redaktionell prüfen. Drei Kandidaten (Schonwald – Everything, Klymt – Daniel Holden, Svaj. – Radiola) wurden am 08.12.2026 redaktionell freigegeben und in die Top 50 übernommen. approval_required bleibt für künftige Veröffentlichungen aktiv; automatic_publication bleibt false."
 }
