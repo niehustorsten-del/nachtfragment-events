@@ -6,8 +6,13 @@
     #nf-directory-embed .nf-kicker{color:var(--nf-accent);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
     #nf-directory-embed h1{font:400 clamp(2.1rem,6vw,4.2rem)/1.04 Georgia,serif;letter-spacing:-.03em;margin:12px 0 15px;color:var(--nf-text)}
     #nf-directory-embed .nf-hero p{max-width:760px;color:var(--nf-muted);font-size:1.02rem;margin:0}
-    #nf-directory-embed .nf-quicknav{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
-    #nf-directory-embed .nf-quicknav a,#nf-directory-embed .nf-links a{display:inline-flex;align-items:center;border:1px solid var(--nf-line);background:#111318;border-radius:999px;padding:7px 11px;color:var(--nf-text);text-decoration:none;font-size:.82rem}
+    #nf-directory-embed .nf-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+    #nf-directory-embed .nf-category-tile{display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:112px;padding:18px 20px;border:1px solid var(--nf-line);border-radius:12px;background:linear-gradient(145deg,#1b1e25,#111318);color:var(--nf-text);text-decoration:none;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+    #nf-directory-embed .nf-category-tile:hover{border-color:var(--nf-accent);background:linear-gradient(145deg,#252832,#15171d);color:#fff;transform:translateY(-2px)}
+    #nf-directory-embed .nf-category-tile strong{font:400 1.35rem Georgia,serif;letter-spacing:.01em}
+    #nf-directory-embed .nf-category-tile span{color:var(--nf-muted);font-size:.82rem;line-height:1.4}
+    #nf-directory-embed .nf-quicknav{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+    #nf-directory-embed .nf-quicknav a,#nf-directory-embed .nf-links a{display:inline-flex;align-items:center;border:1px solid var(--nf-line);background:#111318;border-radius:8px;padding:8px 11px;color:var(--nf-text);text-decoration:none;font-size:.82rem}
     #nf-directory-embed .nf-quicknav a:hover,#nf-directory-embed .nf-links a:hover{border-color:var(--nf-accent);background:#1b1e24;color:#fff}
     #nf-directory-embed .nf-controls{background:linear-gradient(150deg,#17191f,#111318 72%);border:1px solid var(--nf-line);border-radius:12px;padding:16px;margin:20px 0;box-shadow:0 8px 24px #0002}
     #nf-directory-embed .nf-filters{display:grid;grid-template-columns:minmax(220px,2fr) repeat(4,minmax(0,1fr));gap:10px}
@@ -34,14 +39,19 @@
     #nf-directory-embed .nf-sources{padding:0 0 30px}
     #nf-directory-embed .nf-error{color:#f0c6c6}
     @media(max-width:950px){#nf-directory-embed .nf-filters{grid-template-columns:repeat(2,minmax(0,1fr))}#nf-directory-embed .nf-filters input{grid-column:1/-1}#nf-directory-embed .nf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:650px){#nf-directory-embed .nf-filters{grid-template-columns:1fr}#nf-directory-embed .nf-filters input{grid-column:auto}#nf-directory-embed .nf-grid{grid-template-columns:1fr}#nf-directory-embed .nf-card{min-height:0;padding:16px}#nf-directory-embed .nf-stats{align-items:flex-start;flex-direction:column}#nf-directory-embed .nf-hero{padding-top:25px}}
+    @media(max-width:650px){#nf-directory-embed .nf-category-grid{grid-template-columns:1fr;gap:9px}#nf-directory-embed .nf-category-tile{min-height:86px;padding:15px 17px}#nf-directory-embed .nf-filters{grid-template-columns:1fr}#nf-directory-embed .nf-filters input{grid-column:auto}#nf-directory-embed .nf-grid{grid-template-columns:1fr}#nf-directory-embed .nf-card{min-height:0;padding:16px}#nf-directory-embed .nf-stats{align-items:flex-start;flex-direction:column}#nf-directory-embed .nf-hero{padding-top:25px}}
   </style>
   <section class="nf-hero">
     <div class="nf-kicker">Nachtfragment · Dark Music &amp; Culture</div>
     <h1>Dark Scene Directory</h1>
     <p>Ein internationales Verzeichnis für Gothic, Darkwave, EBM, Industrial, Post-Punk und die dunklen Zwischenräume der Szene. Clubs, Shops, Bars, Veranstaltungen und Festivals – übersichtlich an einem Ort.</p>
-    <div class="nf-quicknav" aria-label="Verzeichnisbereiche">
-      <a href="#nf-directory-list">Alle Einträge</a><a href="#nf-directory-list" data-nf-type="shop">Shops</a><a href="#nf-directory-list" data-nf-type="club">Clubs</a><a href="#nf-directory-list" data-nf-type="bar">Bars</a>
+    <div class="nf-category-grid" aria-label="Direkt zu den Kategorien">
+      <a class="nf-category-tile" href="#nf-directory-list" data-nf-filter-type="shop"><strong>Shops</strong><span>Dark Fashion, Platten, Labels und Szene-Stores entdecken.</span></a>
+      <a class="nf-category-tile" href="#nf-directory-list" data-nf-filter-type="club"><strong>Clubs</strong><span>Clubs, Partys und Orte für die dunkle Szene finden.</span></a>
+      <a class="nf-category-tile" href="#nf-directory-list" data-nf-filter-type="bar"><strong>Bars</strong><span>Szene-Bars und Treffpunkte entdecken.</span></a>
+    </div>
+    <div class="nf-quicknav" aria-label="Weitere Verzeichnisbereiche">
+      <a href="#nf-directory-list" data-nf-reset-type>Alle Einträge anzeigen</a>
       <a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html" target="_blank" rel="noopener noreferrer">Konzerte &amp; Gigs ↗</a>
     </div>
   </section>
@@ -77,7 +87,7 @@
     const root=document.getElementById('nf-directory-embed');if(!root||root.dataset.nfReady)return;root.dataset.nfReady='1';
     const base='https://raw.githubusercontent.com/niehustorsten-del/nachtfragment-events/main/';
     const urls={main:base+'data/nachtfragment.json',candidates:base+'data/candidates.json',directory:base+'data/directory_candidates.json'};
-    const $=s=>root.querySelector(s),q=$('[data-nf-q]'),country=$('[data-nf-country]'),type=$('[data-nf-type]'),scene=$('[data-nf-scene]'),activity=$('[data-nf-activity]'),show=$('[data-nf-show-candidates]'),list=$('[data-nf-list]'),count=$('[data-nf-count]');
+    const $=s=>root.querySelector(s),q=$('[data-nf-q]'),country=$('[data-nf-country]'),type=$('select[data-nf-type]'),scene=$('[data-nf-scene]'),activity=$('[data-nf-activity]'),show=$('[data-nf-show-candidates]'),list=$('[data-nf-list]'),count=$('[data-nf-count]');
     let all=[],candidates=[];
     const icons={active:'🟢',event_based:'🟡',change_announced:'🟠',closed:'🔴',unchecked:'⚪'};
     const labels={active:'aktuell aktiv',event_based:'unregelmäßig / Event-basiert',change_announced:'angekündigte Veränderung',closed:'geschlossen',unchecked:'nicht ausreichend geprüft'};
@@ -93,7 +103,8 @@
       .then(([j,c,dc])=>{const d=Array.isArray(j)?j:j.shops_and_venues;if(!Array.isArray(d))throw Error('Unbekanntes JSON-Format');all=d.map(x=>normalize(x,false));candidates=[...arr(c),...arr(dc)].map(x=>normalize(x,true));$('[data-nf-candidate-count]').textContent=candidates.length;$('[data-nf-event-count]').textContent=all.filter(x=>x.record_type==='event'||x.veranstaltung).length;$('[data-nf-festival-count]').textContent=all.filter(x=>arr(x.type).includes('festival')).length;fillCountries();render();})
       .catch(e=>{count.textContent='Fehler beim Laden';list.innerHTML='<div class="nf-empty nf-error"><b>Die Daten konnten nicht geladen werden.</b><br><br>'+esc(e.message)+'<br><br>Bitte die öffentlichen JSON-Dateien im GitHub-Repository prüfen.</div>';});
     [q,country,type,scene,activity,show].forEach(el=>el.addEventListener('input',render));
-    root.querySelectorAll('[data-nf-type]').forEach(a=>a.addEventListener('click',()=>{type.value=a.dataset.nfType;render();}));
+    root.querySelectorAll('[data-nf-filter-type]').forEach(a=>a.addEventListener('click',()=>{type.value=a.dataset.nfFilterType;render();}));
+    root.querySelectorAll('[data-nf-reset-type]').forEach(a=>a.addEventListener('click',()=>{type.value='';render();}));
   })();
   </script>
 </div>
