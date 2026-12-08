@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-07T22:55:28+00:00",
+  "updated_at": "2026-12-08T21:47:33+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -210,6 +210,30 @@
   "chart_highlights": [
     {
       "position": 1,
+      "artist": "Schonwald",
+      "title": "Everything",
+      "genre": "Darkwave",
+      "release": "2026-12-04",
+      "url": "https://manicdepressionrecords.bandcamp.com/track/everything"
+    },
+    {
+      "position": 2,
+      "artist": "Klymt",
+      "title": "Daniel Holden",
+      "genre": "Coldwave",
+      "release": "2026-12-04",
+      "url": "https://klymt.bandcamp.com/"
+    },
+    {
+      "position": 3,
+      "artist": "Svaj.",
+      "title": "Radiola",
+      "genre": "Electronic Post-Punk",
+      "release": "2026-12-04",
+      "url": "https://svaj.bandcamp.com/album/radiola"
+    },
+    {
+      "position": 4,
       "artist": "John X Belmonte",
       "title": "A Sky Full of Black Stars",
       "genre": "Darkwave",
@@ -217,36 +241,12 @@
       "url": "https://www.side-line.com/john-x-belmonte-sky-full-black-stars/"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Deathday",
       "title": "Hungry Ghosts",
       "genre": "Darkwave",
       "release": "2026-11-14",
       "url": "https://www.side-line.com/deathday-hungry-ghosts-single/"
-    },
-    {
-      "position": 3,
-      "artist": "Corlyx",
-      "title": "Die Young",
-      "genre": "Gothic Rock / Death Pop",
-      "release": "2026-11-14",
-      "url": "https://www.metalcountdown.com/video/01a1de41-91c3-70af-b387-58c1bb3fad89"
-    },
-    {
-      "position": 4,
-      "artist": "Kind Kid",
-      "title": "Bleed",
-      "genre": "Dark Synthpop",
-      "release": "2026-11-12",
-      "url": "https://kindkid.bandcamp.com/track/bleed"
-    },
-    {
-      "position": 5,
-      "artist": "Manufracture Music",
-      "title": "Iron Breath",
-      "genre": "Industrial / EBM / Darkwave",
-      "release": "2026-11-24",
-      "url": "https://manufracturemusic.bandcamp.com/track/iron-breath-2"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
