@@ -217,6 +217,43 @@
         "Coldwave"
       ],
       "query": "independent international darkwave gothic post-punk webzine reviews interviews"
+    },
+    {
+      "type": "stuff",
+      "category": "Gothic Shops",
+      "country": "Germany",
+      "language": "Deutsch",
+      "tags": [
+        "Gothic",
+        "Dark Fashion",
+        "Alternative"
+      ],
+      "query": "Gothic Laden Szene Boutique Alternative Fashion Deutschland Städte offizieller Shop"
+    },
+    {
+      "type": "stuff",
+      "category": "Ambiente / Home & Living",
+      "country": "Germany",
+      "language": "Deutsch",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "query": "Gothic Wohnaccessoires Dark Living düstere Dekoration Deutschland offizieller Shop"
+    },
+    {
+      "type": "stuff",
+      "category": "Tattoo & Body Art",
+      "country": "Germany",
+      "language": "Deutsch",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "query": "Gothic Tattoo Studio Blackwork Dark Art Deutschland offizielle Studio Website"
     }
   ],
   "note": "Search queries are intentionally curated; only reachable, relevant official sites are auto-published."
