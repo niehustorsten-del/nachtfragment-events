@@ -1,13 +1,13 @@
 {
   "title": "Nachtfragment Stuff – Worldwide Dark Culture Directory",
-  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29-auto-2026-12-06",
-  "updated": "2026-12-06",
+  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29-auto-2026-12-06-germany-expanded-2026-12-08",
+  "updated": "2026-12-08",
   "scope": "Worldwide dark culture directory: Alternative Fashion, Gothic Shops, Schmuck & Accessoires, Tattoo & Body Art, Ambiente / Home & Living, Clubs & Nightlife, Szene-Verzeichnisse, Labels / Music, Artists / Merch.",
   "excluded": [
     "📰 Magazine & Online-Medien",
     "🎪 Festivals & Events"
   ],
-  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately. Weekly automatic discovery added 8 reachable, category-matched entries on 2026-12-06; uncertain hits are logged separately.",
+  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately. Weekly automatic discovery added 8 reachable, category-matched entries on 2026-12-06; uncertain hits are logged separately. German entries were expanded on 2026-12-08 using reachable official business websites; country labels 'Deutschland' were standardized to 'Germany'.",
   "entries": [
     {
       "name": "Beserk",
@@ -2274,7 +2274,7 @@
         "Schmuck & Accessoires",
         "Artists / Merch"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Alternative",
@@ -2440,7 +2440,7 @@
         "Gothic Fashion",
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Gothic",
@@ -2473,7 +2473,7 @@
         "Alternative Fashion",
         "Gothic Shops"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Gothic",
@@ -2489,7 +2489,7 @@
       "category": [
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Handmade",
@@ -2505,7 +2505,7 @@
       "category": [
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Handmade",
@@ -2521,7 +2521,7 @@
       "category": [
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Designschmuck",
@@ -2537,7 +2537,7 @@
       "category": [
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Handmade",
@@ -2553,7 +2553,7 @@
       "category": [
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Independent Label",
@@ -2570,7 +2570,7 @@
         "Alternative Fashion",
         "Schmuck & Accessoires"
       ],
-      "country": "Deutschland",
+      "country": "Germany",
       "status": "verified",
       "tags": [
         "Handmade",
@@ -4027,6 +4027,139 @@
         "Post-Punk"
       ],
       "url": "https://whitelight-whiteheat.com/p94onm-ilk"
+    },
+    {
+      "name": "The Underground Factory",
+      "category": [
+        "Gothic Shops",
+        "Alternative Fashion",
+        "Tattoo & Body Art"
+      ],
+      "country": "Germany",
+      "city": "Bielefeld",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative Fashion",
+        "Piercing",
+        "Dark Lifestyle"
+      ],
+      "url": "https://www.theundergroundfactory.de/"
+    },
+    {
+      "name": "My Black Style",
+      "category": [
+        "Gothic Shops",
+        "Alternative Fashion",
+        "Schmuck & Accessoires",
+        "Ambiente / Home & Living"
+      ],
+      "country": "Germany",
+      "city": "Ettlingen",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Rockabilly",
+        "Dark Fashion",
+        "Schmuck",
+        "Dekoration"
+      ],
+      "url": "https://www.myblackstyle.de/"
+    },
+    {
+      "name": "Sündige Mode",
+      "category": [
+        "Alternative Fashion",
+        "Gothic Shops",
+        "Schmuck & Accessoires"
+      ],
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "status": "verified",
+      "tags": [
+        "Dark Wear",
+        "Clubwear",
+        "Gothic",
+        "Steampunk",
+        "Korsetts"
+      ],
+      "url": "https://www.suendige-mode.de/"
+    },
+    {
+      "name": "Dark Desires & Ihr Rosengarten",
+      "category": [
+        "Gothic Shops",
+        "Alternative Fashion",
+        "Schmuck & Accessoires",
+        "Ambiente / Home & Living"
+      ],
+      "country": "Germany",
+      "city": "Görlitz",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Dark Romantic",
+        "Vintage",
+        "Wohnaccessoires",
+        "Second Hand"
+      ],
+      "url": "https://www.darkdesires.de/"
+    },
+    {
+      "name": "Culturebel",
+      "category": [
+        "Gothic Shops",
+        "Alternative Fashion"
+      ],
+      "country": "Germany",
+      "city": "Hanau",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Steampunk",
+        "Dark Style",
+        "Industrial",
+        "Cyberpunk"
+      ],
+      "url": "https://culturebel.de/"
+    },
+    {
+      "name": "Queen of Darkness",
+      "category": [
+        "Gothic Shops",
+        "Alternative Fashion",
+        "Schmuck & Accessoires",
+        "Ambiente / Home & Living"
+      ],
+      "country": "Germany",
+      "city": "Leipzig",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Dark Fashion",
+        "Accessoires",
+        "Dekoration"
+      ],
+      "url": "https://queen-of-darkness.com/"
+    },
+    {
+      "name": "Obscene Store",
+      "category": [
+        "Gothic Shops",
+        "Alternative Fashion",
+        "Schmuck & Accessoires"
+      ],
+      "country": "Germany",
+      "city": "Kiel",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Steampunk",
+        "Vintage",
+        "Rockabilly",
+        "Alternative"
+      ],
+      "url": "https://www.obscene-store.de/"
     }
   ]
 }
