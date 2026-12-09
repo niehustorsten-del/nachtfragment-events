@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-12-06T14:48:02+00:00",
+  "updated_at": "2026-12-09T19:31:08+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 37,
+  "count": 35,
   "events": [
-    {
-      "id": "desinteresse---crush-of-souls-2026-12-06",
-      "artist": "Desinteresse / Crush of Souls",
-      "date": "2026-12-06",
-      "title": "Desinteresse / Crush of Souls",
-      "url": "https://events.musicofourdesire.com/de/events/Hamburg/genre/darkwave",
-      "venue": "MS Stubnitz",
-      "city": "Hamburg",
-      "source": "Music of Our Desire",
-      "status": "needs_verification",
-      "category": "concert"
-    },
-    {
-      "id": "kontravoid-2026-12-08",
-      "artist": "Kontravoid",
-      "date": "2026-12-08",
-      "title": "Kontravoid + Spike Hellis",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kontravoid-us-spike-hellis-us/",
-      "venue": "MS Stubnitz",
-      "city": "Hamburg",
-      "source": "Hamburg Tourismus",
-      "status": "listed_check_venue",
-      "category": "concert"
-    },
     {
       "id": "kontravoid-2026-12-10",
       "artist": "Kontravoid",
