@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-08T21:47:33+00:00",
+  "updated_at": "2026-12-09T23:44:10+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "artists_in_directory": 139,
-    "approved_news": 29,
+    "approved_news": 30,
     "video_news": 6,
     "chart_highlights": 5
   },
@@ -127,6 +127,16 @@
   ],
   "news": [
     {
+      "id": "bf3338e597306e9823c3",
+      "artist": "Agent Side Grinder",
+      "title": "Agent Side Grinder interview: ‘The Choir’, Metropolis Records and the road to 2027",
+      "summary": "<img width=\"1080\" height=\"834\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/agent-side-grinder-press-haris-mlivic.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Agent Side Grinder band photo by Haris Mlivic\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/agent-side-grinder-pres",
+      "date": "2026-12-08T00:00:00+00:00",
+      "category": "Interview",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/agent-side-grinder-interview/"
+    },
+    {
       "id": "cc8918662863fb7d91b8",
       "artist": "Svaj.",
       "title": "Svaj. returns with ‘Radiola’ single on limited lathe-cut 10-inch vinyl",
@@ -195,58 +205,48 @@
       "category": "Tour / Live",
       "publisher": "SIDE-LINE",
       "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
-    },
-    {
-      "id": "7c90fbe45f8643b40a16",
-      "artist": "Then Comes Silence",
-      "title": "Then Comes Silence – ‘Requiem Ballroom’ (Digital/CD/Vinyl Album – Metropolis Records)",
-      "summary": "SIDE-LINE bespricht das achte Album „Requiem Ballroom“ von Then Comes Silence. Das Album ist über Metropolis Records erschienen und verbindet ein zweiteiliges Konzept mit dem charakteristischen Post-Punk-Sound der schwedischen Band.",
-      "date": "2026-11-23T00:00:00+00:00",
-      "category": "Review",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-review/"
     }
   ],
   "chart_highlights": [
     {
       "position": 1,
-      "artist": "Schonwald",
-      "title": "Everything",
-      "genre": "Darkwave",
-      "release": "2026-12-04",
-      "url": "https://manicdepressionrecords.bandcamp.com/track/everything"
+      "artist": "Torture of Hypocrisy",
+      "title": "Reset the Universe",
+      "genre": "Industrial",
+      "release": "2026-12-07",
+      "url": "https://tortureofhypocrisy.bandcamp.com/album/reset-the-universe-single"
     },
     {
       "position": 2,
-      "artist": "Klymt",
-      "title": "Daniel Holden",
-      "genre": "Coldwave",
-      "release": "2026-12-04",
-      "url": "https://klymt.bandcamp.com/"
+      "artist": "And One",
+      "title": "Nordhausen",
+      "genre": "Synthpop",
+      "release": "2026-12-07",
+      "url": "https://andoneband.bandcamp.com/album/nordhausen"
     },
     {
       "position": 3,
-      "artist": "Svaj.",
-      "title": "Radiola",
-      "genre": "Electronic Post-Punk",
-      "release": "2026-12-04",
-      "url": "https://svaj.bandcamp.com/album/radiola"
+      "artist": "Paul Quin sets 'Hivemind' album",
+      "title": "Hivemind",
+      "genre": "Synthpop",
+      "release": "2026-12-03",
+      "url": "https://www.side-line.com/paul-quin-hivemind/"
     },
     {
       "position": 4,
-      "artist": "John X Belmonte",
-      "title": "A Sky Full of Black Stars",
+      "artist": "Eletrya",
+      "title": "Let Life Begin",
       "genre": "Darkwave",
-      "release": "2026-11-14",
-      "url": "https://www.side-line.com/john-x-belmonte-sky-full-black-stars/"
+      "release": "2026-11-04",
+      "url": "https://eletrya.bandcamp.com/album/let-life-begin-ep"
     },
     {
       "position": 5,
-      "artist": "Deathday",
-      "title": "Hungry Ghosts",
+      "artist": "Lilinanna",
+      "title": "Vampire Desire",
       "genre": "Darkwave",
-      "release": "2026-11-14",
-      "url": "https://www.side-line.com/deathday-hungry-ghosts-single/"
+      "release": "2026-10-29",
+      "url": "https://lilinanna.bandcamp.com/track/vampire-desire"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
