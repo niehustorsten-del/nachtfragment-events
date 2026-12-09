@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T23:10:00+00:00",
-  "instructions": "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen, ausdrücklich im redaktionellen Auftrag geprüfte Batch-Freigaben und automatisch geprüfte Beiträge aus vertrauenswürdigen Publisher-Feeds. Nur status=approved wird veröffentlicht.",
+  "updated_at": "2026-12-09T21:44:37+00:00",
+  "instructions": "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte Beiträge aus vertrauenswürdigen Publisher-Feeds. Nur status=approved wird veröffentlicht.",
   "items": [
     {
       "id": "horror-vacui-shadows-sanctuary-review-2026-11-15",
@@ -411,6 +411,24 @@
       "source_type": "editorially_verified_publisher_article",
       "approval_method": "explicit_user_batch_approval",
       "approved_at": "2026-12-07T23:10:00+00:00"
+    },
+    {
+      "id": "bf3338e597306e9823c3",
+      "artist": "Agent Side Grinder",
+      "artist_slug": "agent-side-grinder",
+      "title": "Agent Side Grinder interview: ‘The Choir’, Metropolis Records and the road to 2027",
+      "summary": "<img width=\"1080\" height=\"834\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/agent-side-grinder-press-haris-mlivic.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Agent Side Grinder band photo by Haris Mlivic\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/agent-side-grinder-press-haris-mlivic.webp 1080w, https://www.side-line.com/wp-content/uploads/2026/12/",
+      "date": "2026-12-08T00:00:00+00:00",
+      "discovered_at": "2026-12-09T21:44:37+00:00",
+      "category": "Interview",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/agent-side-grinder-interview/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_publisher_feed",
+      "approved_at": "2026-12-09T21:44:37+00:00"
     }
   ],
   "auto_approval_policy": "Automatische Freigabe ausschließlich für datierte, thematisch passende Artikel aus Side-Line Magazine und Post-Punk.com innerhalb der letzten 45 Tage; Suchtreffer, Verzeichnisse und unsichere Meldungen bleiben ungeprüft.",
