@@ -7466,7 +7466,7 @@
     "quality_status": "red",
     "quality_label": "🔴 Termin nicht aktuell",
     "quality_note": "Kein aktueller bzw. wiederkehrender Terminindikator vorhanden.",
-    "quality_checked_at": "2026-12-06T13:32:58.557953+00:00"
+    "quality_checked_at": "2026-12-13T19:07:55.418353+00:00"
   },
   {
     "id": "directory-831e2591d0b26f",
@@ -9925,7 +9925,7 @@
     "quality_status": "green",
     "quality_label": "🟢 geprüft / relevante Veranstaltung",
     "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
-    "quality_checked_at": "2026-12-06T13:32:58.557953+00:00"
+    "quality_checked_at": "2026-12-13T19:07:55.418353+00:00"
   },
   {
     "id": "directory-b9bed8776281ca",
@@ -10912,6 +10912,247 @@
     "online_only": false,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Inverted+Audio+%7C+Underground+Electronic+Music+Magazine%2C+Bristol%2C+Schweiz",
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Inverted+Audio+%7C+Underground+Electronic+Music+Magazine%2C+Bristol%2C+Schweiz",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-35385924d42489",
+    "record_type": "shop",
+    "name": "Gothic Punk Rockabilly Shop Gothicshop Startseite1",
+    "city": "London",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://the-clash.de",
+    "source_url": "https://the-clash.de",
+    "description": "Bei uns findest Du eine große Auswahl an Kleidung, Schuhen und Accessoires für deine Subkultur. Egal ob Du nach Gothic, Steampunk, Retro, Army, New Wave, Punk ...",
+    "verified": true,
+    "verified_date": "2026-12-13",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://the-clash.de"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "last_source_check": "2026-12-13T19:07:55.418353+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Punk+Rockabilly+Shop+Gothicshop+Startseite1%2C+London%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Punk+Rockabilly+Shop+Gothicshop+Startseite1%2C+London%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-dc9e5c6cd14ea8",
+    "record_type": "shop",
+    "name": "Nyctophilia Gothic Shop Hamburg - Willkommen in ...",
+    "city": "Hamburg",
+    "country_name": null,
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core"
+    ],
+    "url": "https://nyctophilia-shop.de",
+    "source_url": "https://nyctophilia-shop.de",
+    "description": "Nyctophilia ist Dein Gothic Shop in Hamburg! Schwarze Klamotten, Schuhe, Accessoires, Beauty, Lifestyle-Artikel - Alles, was Dein Grufti-Herz erfreut!",
+    "verified": true,
+    "verified_date": "2026-12-13",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 9,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://nyctophilia-shop.de"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "last_source_check": "2026-12-13T19:07:55.418353+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nyctophilia+Gothic+Shop+Hamburg+-+Willkommen+in+...%2C+Hamburg",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Nyctophilia+Gothic+Shop+Hamburg+-+Willkommen+in+...%2C+Hamburg",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-4d95560e889fab",
+    "record_type": "shop",
+    "name": "Blue Banana | Online Alternative Fashion Store",
+    "city": "London",
+    "country_name": null,
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://bluebanana.com",
+    "source_url": "https://bluebanana.com",
+    "description": "Blue Banana website, a place for alternative and Gothic fashion where you can shop an entire outfit in one place, including alternative clothing, footwear, ...",
+    "verified": true,
+    "verified_date": "2026-12-13",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 9,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://bluebanana.com"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "last_source_check": "2026-12-13T19:07:55.418353+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Blue+Banana+%7C+Online+Alternative+Fashion+Store%2C+London",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Blue+Banana+%7C+Online+Alternative+Fashion+Store%2C+London",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-e4bb23a11d179e",
+    "record_type": "club",
+    "name": "Gothic Club Hits: Goth, Darkwave, Deathrock, EBM & ...",
+    "city": "London",
+    "country_name": null,
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "postpunk_deathrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock"
+    ],
+    "url": "https://open.spotify.com/playlist/0Yi77BRFdpYMTg3IrtmKvV",
+    "source_url": "https://open.spotify.com/playlist/0Yi77BRFdpYMTg3IrtmKvV",
+    "description": "Dancefloor classics of the german goth scene. Gothic Club Hits: Goth, Darkwave, Deathrock, EBM & Industrial. London After Midnight, Sean Brennan Nosferatu Paul ...",
+    "verified": true,
+    "verified_date": "2026-12-13",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://open.spotify.com/playlist/0Yi77BRFdpYMTg3IrtmKvV"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "last_source_check": "2026-12-13T19:07:55.418353+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Club+Hits%3A+Goth%2C+Darkwave%2C+Deathrock%2C+EBM+%26+...%2C+London",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Club+Hits%3A+Goth%2C+Darkwave%2C+Deathrock%2C+EBM+%26+...%2C+London",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-65fe2a18064ac7",
+    "record_type": "club",
+    "name": "Goth club nights across Europe, part ...",
+    "city": "Manchester",
+    "country_name": "Polen",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave"
+    ],
+    "url": "https://instagram.com/p/Df9pcoMAgkq",
+    "source_url": "https://instagram.com/p/Df9pcoMAgkq",
+    "description": "Goth club nights across Europe, part 3: seven nights still open, for every goth girl who goes out dancing. The Batcave opened in July 1982 ...",
+    "verified": true,
+    "verified_date": "2026-12-13",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://instagram.com/p/Df9pcoMAgkq"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "last_source_check": "2026-12-13T19:07:55.418353+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Goth+club+nights+across+Europe%2C+part+...%2C+Manchester%2C+Polen",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Goth+club+nights+across+Europe%2C+part+...%2C+Manchester%2C+Polen",
     "google_maps_status": "search_link",
     "geocoded": false
   }

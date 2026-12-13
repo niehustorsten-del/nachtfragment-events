@@ -1,5 +1,112 @@
 [
   {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Goth club nights across Europe, part ...",
+    "city": "Manchester",
+    "source": "https://instagram.com/p/Df9pcoMAgkq",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Gothic Club Hits: Goth, Darkwave, Deathrock, EBM & ...",
+    "city": "London",
+    "source": "https://open.spotify.com/playlist/0Yi77BRFdpYMTg3IrtmKvV",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Blue Banana | Online Alternative Fashion Store",
+    "city": "London",
+    "source": "https://bluebanana.com",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Nyctophilia Gothic Shop Hamburg - Willkommen in ...",
+    "city": "Hamburg",
+    "source": "https://nyctophilia-shop.de",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Gothic Punk Rockabilly Shop Gothicshop Startseite1",
+    "city": "London",
+    "source": "https://the-clash.de",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate_web_search",
+    "name": "Events",
+    "city": "Auckland",
+    "source": "https://www.neckofthewoods.co.nz/events",
+    "score": 12
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate_web_search",
+    "name": "DarkWave, Gothic, EBM, Industrial, Neofolk in Dresden",
+    "city": "Dresden",
+    "source": "https://bunker-dresden.de/events.php",
+    "score": 11
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate_web_search",
+    "name": "EBM Festivals 2027 | Termine & Tickets",
+    "city": "Leipzig",
+    "source": "https://www.festivalhopper.de/festivals/genre/ebm",
+    "score": 13
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "source_error",
+    "source": "https://www.plage-noire.de/",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate",
+    "name": "Ragnarök Festival 2027 01.-03.04.2027 Lichtenfels",
+    "city": "",
+    "source": "https://www.festivalhopper.de/festivals/genre/gothic",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate",
+    "name": "The 69 Eyes live - München",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate",
+    "name": "VNV Nation @ Dark Storm Festival",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-13T19:07:55.418353+00:00",
+    "type": "candidate",
+    "name": "She Past Away @ Dark Storm Festival",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 8
+  },
+  {
     "timestamp": "2026-12-06T13:32:58.557953+00:00",
     "type": "directory_imported",
     "record_type": "magazine",

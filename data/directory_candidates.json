@@ -1636,5 +1636,344 @@
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dans+le+Noir+-+3+Jahre+Jubil%C3%A4umsfeier%3A+Party+%28Beginn+ca.+22%3A15+Uhr%29%2C+Deutschland",
     "geocoded": false,
     "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-2055a7ba071c66",
+    "record_type": "event",
+    "name": "She Past Away @ Dark Storm Festival",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/she-past-away-2026-12-25-chemnitz-dark-storm-festival-stadthalle-chemnitz/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2026-12-25",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt",
+      "Festival erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=She+Past+Away+%40+Dark+Storm+Festival%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=She+Past+Away+%40+Dark+Storm+Festival%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-afe93e92a7d7ba",
+    "record_type": "event",
+    "name": "VNV Nation @ Dark Storm Festival",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/vnv-nation-2026-12-25-chemnitz-dark-storm-festival-stadthalle-chemnitz/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2026-12-25",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt",
+      "Festival erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=VNV+Nation+%40+Dark+Storm+Festival%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=VNV+Nation+%40+Dark+Storm+Festival%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-e0c9a1172a99cf",
+    "record_type": "event",
+    "name": "The 69 Eyes live - München",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/the-69-eyes-live-muenchen-2026-12-31/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2026-12-31",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+69+Eyes+live+-+M%C3%BCnchen%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=The+69+Eyes+live+-+M%C3%BCnchen%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-e87a6dccd3c0ae",
+    "record_type": "event",
+    "name": "Ragnarök Festival 2027 01.-03.04.2027 Lichtenfels",
+    "city": null,
+    "country": "EU",
+    "country_name": "Europa",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [],
+    "szenerelevanz": [],
+    "szenerelevanz_labels": [],
+    "url": "https://www.festivalhopper.de/festival/ragnaroek-festival-2027",
+    "source_url": "https://www.festivalhopper.de/festivals/genre/gothic",
+    "date_text": "03.04.2027",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "Datum erkannt",
+      "Festival erkannt"
+    ],
+    "auto_sources": [
+      "https://www.festivalhopper.de/festivals/genre/gothic"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ragnar%C3%B6k+Festival+2027+01.-03.04.2027+Lichtenfels%2C+Europa",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Ragnar%C3%B6k+Festival+2027+01.-03.04.2027+Lichtenfels%2C+Europa",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "search-77a41300a9ff29",
+    "record_type": "event",
+    "name": "EBM Festivals 2027 | Termine & Tickets",
+    "city": "Leipzig",
+    "country_name": "Deutschland",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://www.festivalhopper.de/festivals/genre/ebm",
+    "source_url": "https://www.festivalhopper.de/festivals/genre/ebm",
+    "date_text": "20.03.2027",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 13,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Ort erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://www.festivalhopper.de/festivals/genre/ebm"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "search_query": "Gothic events festival 2026 Germany Darkwave EBM Industrial",
+    "search_snippet": "Wave Gotik Treffen. 14.-17.05.2027 in Leipzig. Musikrichtung: Gothic Rock, Electro, Metal, Dark Wave, Industrial, Folk, EBM, Dark Ambient, Postrock, ...",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=EBM+Festivals+2027+%7C+Termine+%26+Tickets%2C+Leipzig%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=EBM+Festivals+2027+%7C+Termine+%26+Tickets%2C+Leipzig%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "search-2b668433136c44",
+    "record_type": "event",
+    "name": "DarkWave, Gothic, EBM, Industrial, Neofolk in Dresden",
+    "city": "Dresden",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://bunker-dresden.de/events.php",
+    "source_url": "https://bunker-dresden.de/events.php",
+    "date_text": "26.12.2026",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 11,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Ort erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://bunker-dresden.de/events.php"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "search_query": "Gothic events festival 2027 Germany Darkwave EBM Industrial",
+    "search_snippet": "Am Samstag, 10. April 2027 kommt ein besonderer Abend für Freunde von The Cure, Siouxsie and the Banshees, Post-Punk, Darkwave und Gothic in die Reithalle ...",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DarkWave%2C+Gothic%2C+EBM%2C+Industrial%2C+Neofolk+in+Dresden%2C+Dresden%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=DarkWave%2C+Gothic%2C+EBM%2C+Industrial%2C+Neofolk+in+Dresden%2C+Dresden%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "search-834365b24fc25a",
+    "record_type": "event",
+    "name": "Events",
+    "city": "Auckland",
+    "country_name": "Malta",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial"
+    ],
+    "url": "https://www.neckofthewoods.co.nz/events",
+    "source_url": "https://www.neckofthewoods.co.nz/events",
+    "date_text": "18 Dec 2026",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 12,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Ort erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://www.neckofthewoods.co.nz/events"
+    ],
+    "discovered_at": "2026-12-13T19:07:55.418353+00:00",
+    "search_query": "gothic darkwave events New Zealand 2026 festival",
+    "search_snippet": "Sat, 19 Dec 2026 9:00 pm 21:00 Sun, 20. This event will include everything from themed set designs, DJs will be spinning all sorts of gothy tunes including ...",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Events%2C+Auckland%2C+Malta",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Events%2C+Auckland%2C+Malta",
+    "google_maps_status": "search_link",
+    "geocoded": false
   }
 ]
