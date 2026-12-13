@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T16:25:22.753669+00:00",
+  "updated_at": "2026-12-13T22:53:22.092003+00:00",
   "source": "Live crawl of Nachtfragment public sitemap and artist pages",
-  "count": 139,
+  "count": 144,
   "artists": [
     {
       "name": "2DCAT",
@@ -240,6 +240,10 @@
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/in-mitra-medusa-inri"
     },
     {
+      "name": "Incirrina",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/incirrina"
+    },
+    {
       "name": "IST IST",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ist-ist"
     },
@@ -304,6 +308,10 @@
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/last-grasp"
     },
     {
+      "name": "Lilinanna",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/lilinanna"
+    },
+    {
       "name": "LOWSUNDAY",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/lowsunday"
     },
@@ -360,6 +368,10 @@
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/mouth-ulcers"
     },
     {
+      "name": "MUSIC FROM THE DARK",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/music-from-the-dark"
+    },
+    {
       "name": "Musikprojekt 1G4SH0",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/musikprojekt-1g4sh0"
     },
@@ -390,6 +402,10 @@
     {
       "name": "Potochkine",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/potochkine"
+    },
+    {
+      "name": "PSYCHO÷LIES",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/psycho-lies"
     },
     {
       "name": "R. Missing",
@@ -526,6 +542,10 @@
     {
       "name": "VeRa",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/vera"
+    },
+    {
+      "name": "VICTORIA NORDMANN",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/victoria-nordmann"
     },
     {
       "name": "Videotraum",
