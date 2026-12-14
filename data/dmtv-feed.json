@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-09T23:44:10+00:00",
+  "updated_at": "2026-12-14T00:11:30+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -8,59 +8,59 @@
     "charts": "data/music-charts.json"
   },
   "counts": {
-    "artists_in_directory": 139,
+    "artists_in_directory": 144,
     "approved_news": 30,
     "video_news": 6,
     "chart_highlights": 5
   },
   "underground_artists": [
     {
-      "name": "T!ANA",
-      "url": "https://nachtfragment.de/index.php/artists/t-ana"
+      "name": "Sotiria",
+      "url": "https://nachtfragment.de/index.php/artists/sotiria"
     },
     {
-      "name": "ghostbells",
-      "url": "https://nachtfragment.de/index.php/artists/ghostbells"
+      "name": "Musikprojekt 1G4SH0",
+      "url": "https://nachtfragment.de/index.php/artists/musikprojekt-1g4sh0"
     },
     {
-      "name": "Thalie Némésis",
-      "url": "https://nachtfragment.de/index.php/artists/thalie-nemesis"
+      "name": "Videotraum",
+      "url": "https://nachtfragment.de/index.php/artists/videotraum"
     },
     {
-      "name": "Mila nervt Berlin",
-      "url": "https://nachtfragment.de/index.php/artists/mila-nervt-berlin"
+      "name": "Total Resistance",
+      "url": "https://nachtfragment.de/index.php/artists/total-resistance"
     },
     {
-      "name": "Kontravoid",
-      "url": "https://nachtfragment.de/index.php/artists/kontravoid"
+      "name": "Dance My Darling",
+      "url": "https://nachtfragment.de/index.php/artists/dance-my-darling"
     },
     {
-      "name": "Skulptura",
-      "url": "https://nachtfragment.de/index.php/artists/skulptura"
+      "name": "Selofan",
+      "url": "https://nachtfragment.de/index.php/artists/selofan"
     },
     {
-      "name": "Pixel Grip",
-      "url": "https://nachtfragment.de/index.php/artists/pixel-grip"
+      "name": "Julia Holter",
+      "url": "https://nachtfragment.de/index.php/artists/julia-holter"
     },
     {
-      "name": "Soft Vein",
-      "url": "https://nachtfragment.de/index.php/artists/soft-vein"
+      "name": "Sacred Skin",
+      "url": "https://nachtfragment.de/index.php/artists/sacred-skin"
     },
     {
-      "name": "Iamnoone",
-      "url": "https://nachtfragment.de/index.php/artists/iamnoone"
+      "name": "Then Comes Silence",
+      "url": "https://nachtfragment.de/index.php/artists/then-comes-silence"
     },
     {
-      "name": "Destroy Me Again",
-      "url": "https://nachtfragment.de/index.php/artists/destroy-me-again"
+      "name": "Schwarzes Fragment",
+      "url": "https://nachtfragment.de/index.php/artists/schwarzes-fragment"
     },
     {
-      "name": "Anja Huwe",
-      "url": "https://nachtfragment.de/index.php/artists/anja-huwe"
+      "name": "Hinfort",
+      "url": "https://nachtfragment.de/index.php/artists/hinfort"
     },
     {
-      "name": "MARTINÉ",
-      "url": "https://nachtfragment.de/index.php/artists/martine"
+      "name": "Seraphya",
+      "url": "https://nachtfragment.de/index.php/artists/seraphya"
     }
   ],
   "videos": [
@@ -210,43 +210,43 @@
   "chart_highlights": [
     {
       "position": 1,
-      "artist": "Torture of Hypocrisy",
-      "title": "Reset the Universe",
-      "genre": "Industrial",
-      "release": "2026-12-07",
-      "url": "https://tortureofhypocrisy.bandcamp.com/album/reset-the-universe-single"
+      "artist": "Windy",
+      "title": "Lost",
+      "genre": "Post-Punk",
+      "release": "2026-12-11",
+      "url": "https://windymusic.bandcamp.com/track/lost"
     },
     {
       "position": 2,
-      "artist": "And One",
-      "title": "Nordhausen",
-      "genre": "Synthpop",
-      "release": "2026-12-07",
-      "url": "https://andoneband.bandcamp.com/album/nordhausen"
+      "artist": "Rotersand",
+      "title": "Private Firmament",
+      "genre": "Dark Electro",
+      "release": "2026-12-11",
+      "url": "https://rotersand.bandcamp.com/album/private-firmament-lifelight"
     },
     {
       "position": 3,
-      "artist": "Paul Quin sets 'Hivemind' album",
-      "title": "Hivemind",
-      "genre": "Synthpop",
-      "release": "2026-12-03",
-      "url": "https://www.side-line.com/paul-quin-hivemind/"
+      "artist": "Damage Control and Unit 187",
+      "title": "Rapture",
+      "genre": "Industrial",
+      "release": "2026-12-11",
+      "url": "https://damagecontrol5.bandcamp.com/album/rapture"
     },
     {
       "position": 4,
-      "artist": "Eletrya",
-      "title": "Let Life Begin",
-      "genre": "Darkwave",
-      "release": "2026-11-04",
-      "url": "https://eletrya.bandcamp.com/album/let-life-begin-ep"
+      "artist": "Gothminister launch Bandcamp,",
+      "title": "Evil X-Mas",
+      "genre": "EBM / Dark Electro / Synthpop",
+      "release": "2026-12-10",
+      "url": "https://officialgothminister.bandcamp.com/album/evil-x-mas-ep"
     },
     {
       "position": 5,
-      "artist": "Lilinanna",
-      "title": "Vampire Desire",
-      "genre": "Darkwave",
-      "release": "2026-10-29",
-      "url": "https://lilinanna.bandcamp.com/track/vampire-desire"
+      "artist": "Rodrigo dl Moral",
+      "title": "Eveline",
+      "genre": "Darkwave / Synthpop",
+      "release": "2026-12-09",
+      "url": "https://www.side-line.com/rodrigo-dl-moral-eveline/"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
