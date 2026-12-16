@@ -85,6 +85,8 @@ DATE_PATTERNS = [
     re.compile(r"\b(20\d{2})-(\d{2})-(\d{2})\b"),
     re.compile(r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(20\d{2})\b", re.I),
     re.compile(r"\b(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})\b", re.I),
+    re.compile(r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\b", re.I),
+    re.compile(r"\b(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)\b", re.I),
 ]
 MONTHS = {m.lower(): i for i, m in enumerate(
     ["", "January", "February", "March", "April", "May", "June",
@@ -321,8 +323,14 @@ def extract_date(text: str) -> str:
                 d = date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
             elif pattern is DATE_PATTERNS[1]:
                 d = date(int(match.group(3)), MONTHS[match.group(1).lower()], int(match.group(2)))
-            else:
+            elif pattern is DATE_PATTERNS[2]:
                 d = date(int(match.group(3)), MONTHS[match.group(2).lower()], int(match.group(1)))
+            elif pattern is DATE_PATTERNS[3]:
+                d = date(TODAY.year, MONTHS[match.group(1).lower()], int(match.group(2)))
+            else:
+                d = date(TODAY.year, MONTHS[match.group(2).lower()], int(match.group(1)))
+            if d > TODAY + timedelta(days=3):
+                d = date(d.year - 1, d.month, d.day)
             return d.isoformat()
         except ValueError:
             continue
@@ -399,7 +407,7 @@ def parse_article(url: str, publisher: str, source_kind: str, expected_artist: s
 
     release_date = ""
     release_match = re.search(
-        r"\b(?:released|release|out|available)\b.{0,260}?\b(?:on\s+)?((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d{2}|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}|20\d{2}-\d{2}-\d{2})",
+        r"\b(?:released|release|out|available)\b.{0,260}?\b(?:on\s+)?((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,?\s+20\d{2})?|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)(?:\s+20\d{2})?|20\d{2}-\d{2}-\d{2})",
         content[:9000], re.I | re.S)
     if release_match:
         release_date = extract_date(release_match.group(1))
@@ -674,6 +682,7 @@ AUTO_APPROVAL_SOURCE_HOSTS = {
     "side-line.com", "post-punk.com", "regenmag.com", "idieyoudie.com",
     "brutalresonance.com", "obscuresound.com", "coldtransmission.com",
     "medienkonverter.de", "thesanctuarygate.com", "thequietus.com",
+    "recordoftheday.com", "thelineofbestfit.com",
 }
 AUTO_REJECT_WORDS = re.compile(
     r"\b(remix(?:es|ed|ing)?|rework|reworked|reissue|re-issue|re-release|"
