@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Nachtfragment Music Charts discovery.
 
-Collects public editorial pages, Bandcamp pages, public search results and Google News RSS.
-No API key, account or paid search service is required. Findings are review candidates only:
-this script never changes the Top 50.
+Collects public editorial pages, linked artist Bandcamp releases, public search results and Google News RSS.
+No API key, account or paid search service is required. Clearly verified, dated releases may be
+automatically approved and published to the Top 50 under the strict source/genre/date checks below.
 """
 from __future__ import annotations
 
@@ -348,6 +348,11 @@ def guess_artist(headline: str) -> str:
                 return guess
     return ""
 
+def normalized_artist_text(value: str) -> str:
+    """Normalize artist names for robust matching across punctuation and spacing."""
+    return re.sub(r"[^a-z0-9]+", "", html.unescape(str(value or "")).casefold())
+
+
 def guess_release(headline: str) -> str:
     match = re.search(r"[“\"'](.+)[”\"']", html.unescape(headline))
     return match.group(1).strip() if match else ""
@@ -399,7 +404,7 @@ def parse_article(url: str, publisher: str, source_kind: str, expected_artist: s
     if release_match:
         release_date = extract_date(release_match.group(1))
     if expected_artist:
-        if expected_artist.casefold() not in combined.casefold():
+        if normalized_artist_text(expected_artist) not in normalized_artist_text(combined):
             return None
         artist = expected_artist
     else:
@@ -803,6 +808,35 @@ def auto_publish_candidates(candidates: list[dict]) -> tuple[list[dict], list[di
     return published, candidates
 
 
+def merge_candidate_evidence(found: dict) -> int:
+    """Attach independent corroborating sources to matching artist/release candidates."""
+    groups = {}
+    for item in found.values():
+        artist = normalized_artist_text(item.get("artist_guess", ""))
+        title = normalized_artist_text(item.get("release_title_guess", ""))
+        if artist and title:
+            groups.setdefault((artist, title), []).append(item)
+    merged = 0
+    for items in groups.values():
+        sources = []
+        seen_urls = set()
+        for item in items:
+            url = clean_url(item.get("source_url", ""))
+            if url and url not in seen_urls:
+                seen_urls.add(url)
+                sources.append({
+                    "publisher": item.get("publisher", ""),
+                    "url": url,
+                    "kind": "linked_artist_bandcamp" if item.get("artist_identity_verified_by") else "independent_editorial_or_search",
+                })
+        if len(sources) > 1:
+            for item in items:
+                item["corroborating_sources"] = [source for source in sources if source["url"] != clean_url(item.get("source_url", ""))]
+                item["corroboration_count"] = len(sources)
+            merged += 1
+    return merged
+
+
 def main():
     found = {}
     source_status = []
@@ -856,6 +890,8 @@ def main():
 
     existing = load_existing_chart_ids()
     artist_status = discover_nachtfragment_artist_releases(found, existing)
+    corroborated_releases = merge_candidate_evidence(found)
+    print("CROSS_SOURCE_CORROBORATED_RELEASES", corroborated_releases)
     candidates = list(found.values())
     for item in candidates:
         pair = (item.get("artist_guess", "").strip().casefold() + "|" +
