@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T22:19:46+00:00",
+  "updated_at": "2026-12-16T16:26:48+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
-  "artist_count": 139,
+  "artist_count": 144,
   "event_count": 0,
   "news_count": 30,
   "artists": {
@@ -495,6 +495,12 @@
       "events": [],
       "news": []
     },
+    "incirrina": {
+      "name": "Incirrina",
+      "url": "https://nachtfragment.de/index.php/artists/incirrina",
+      "events": [],
+      "news": []
+    },
     "ist-ist": {
       "name": "IST IST",
       "url": "https://nachtfragment.de/index.php/artists/ist-ist",
@@ -610,6 +616,12 @@
       "events": [],
       "news": []
     },
+    "lilinanna": {
+      "name": "Lilinanna",
+      "url": "https://nachtfragment.de/index.php/artists/lilinanna",
+      "events": [],
+      "news": []
+    },
     "lowsunday": {
       "name": "LOWSUNDAY",
       "url": "https://nachtfragment.de/index.php/artists/lowsunday",
@@ -713,6 +725,12 @@
         }
       ]
     },
+    "music-from-the-dark": {
+      "name": "MUSIC FROM THE DARK",
+      "url": "https://nachtfragment.de/index.php/artists/music-from-the-dark",
+      "events": [],
+      "news": []
+    },
     "musikprojekt-1g4sh0": {
       "name": "Musikprojekt 1G4SH0",
       "url": "https://nachtfragment.de/index.php/artists/musikprojekt-1g4sh0",
@@ -758,6 +776,12 @@
     "potochkine": {
       "name": "Potochkine",
       "url": "https://nachtfragment.de/index.php/artists/potochkine",
+      "events": [],
+      "news": []
+    },
+    "psycho-lies": {
+      "name": "PSYCHO÷LIES",
+      "url": "https://nachtfragment.de/index.php/artists/psycho-lies",
       "events": [],
       "news": []
     },
@@ -1066,6 +1090,12 @@
     "vera": {
       "name": "VeRa",
       "url": "https://nachtfragment.de/index.php/artists/vera",
+      "events": [],
+      "news": []
+    },
+    "victoria-nordmann": {
+      "name": "VICTORIA NORDMANN",
+      "url": "https://nachtfragment.de/index.php/artists/victoria-nordmann",
       "events": [],
       "news": []
     },
