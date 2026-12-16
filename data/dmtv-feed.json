@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-14T00:11:30+00:00",
+  "updated_at": "2026-12-16T19:09:59+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "artists_in_directory": 144,
-    "approved_news": 30,
+    "approved_news": 33,
     "video_news": 6,
     "chart_highlights": 5
   },
@@ -65,6 +65,16 @@
   ],
   "videos": [
     {
+      "id": "86d35abe3a6db4dc2ccf",
+      "artist": "Black Doldrums",
+      "title": "London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me”",
+      "summary": "Sometimes, a second chance can look a great deal like the first one. You hear a familiar promise, make a familiar excuse, and find yourself having the same argument in… The post London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me” appeared first on Post-Punk.com .",
+      "date": "2026-12-15T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/londons-black-doldrums-break-the-cycle-and-become-someone-new-in-video-for-die-with-me/"
+    },
+    {
       "id": "6562222d1e0051fe2c27",
       "artist": "Mouth Ulcers",
       "title": "Mouth Ulcers Share Video For ‘The Figure’",
@@ -113,19 +123,39 @@
       "category": "Video",
       "publisher": "Season of Mist",
       "url": "https://www.season-of-mist.com/news/unverkalt-2026-11-16/"
-    },
-    {
-      "id": "ductape-dert-video-2026-11-10",
-      "artist": "Ductape",
-      "title": "Ductape veröffentlichen neues Video zu „D.E.R.T“",
-      "summary": "Das Darkwave-/Post-Punk-Duo veröffentlicht ein weiteres Video aus dem Album „Faded Flowers“. „D.E.R.T“ ist der sechste Clip aus dem Album; Regie führte Begüm Koçum.",
-      "date": "2026-11-10T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/ductape-dert-video/"
     }
   ],
   "news": [
+    {
+      "id": "86d35abe3a6db4dc2ccf",
+      "artist": "Black Doldrums",
+      "title": "London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me”",
+      "summary": "Sometimes, a second chance can look a great deal like the first one. You hear a familiar promise, make a familiar excuse, and find yourself having the same argument in… The post London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me” appeared first on Post-Punk.com .",
+      "date": "2026-12-15T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/londons-black-doldrums-break-the-cycle-and-become-someone-new-in-video-for-die-with-me/"
+    },
+    {
+      "id": "4b80e4835d536cbf0627",
+      "artist": "Ayria",
+      "title": "Ayria – 13 Stitches (Digital/CD/Vinyl Album – Artoffact Records)",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Ayria.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Ayria – \"13 Stitches\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Ayria.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/ayria-13-stitches-review/"
+    },
+    {
+      "id": "772d042d7fa7b199f779",
+      "artist": "Kontravoid",
+      "title": "Kontravoid & Spike Hellis Live in Kraków: An Explosive End to the Concert Year",
+      "summary": "<img width=\"1200\" height=\"900\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/kontravoid-spike-hellis-live-krakow-2026-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Spike Hellis and Kontravoid performing live at Klub Gwarek in Kraków, Poland (Photo: Karo Kratochwil)\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://ww",
+      "date": "2026-12-12T00:00:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/kontravoid-spike-hellis-krakow-live/"
+    },
     {
       "id": "bf3338e597306e9823c3",
       "artist": "Agent Side Grinder",
@@ -175,36 +205,6 @@
       "category": "Video",
       "publisher": "post-punk.com",
       "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
-    },
-    {
-      "id": "cfc090c84a8eb3afbae8",
-      "artist": "Mouth Ulcers",
-      "title": "London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure”",
-      "summary": "You said we could see the angels together But what does that mean, if we cannot die together Death presents certain logistical problems for the average romantic, particularly the sort… The post London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure” appeared first on Post-Punk.com .",
-      "date": "2026-12-03T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "post-punk.com",
-      "url": "https://post-punk.com/londons-mouth-ulcers-share-a-gothic-romance-from-beyond-the-grave-in-video-for-the-figure/"
-    },
-    {
-      "id": "c06f93117e3889ffb1d4",
-      "artist": "Agent Side Grinder",
-      "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",
-      "summary": "Agent Side Grinder veröffentlichen die Single „The Choir“ und kündigen für 2027 eine Europatour gemeinsam mit Then Comes Silence an. Die Single erschien am 13. November 2026 über Metropolis Records; die Tour begleitet neues Material und eine kommende EP.",
-      "date": "2026-11-24T00:00:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
-    },
-    {
-      "id": "d53aa82eac4481668848",
-      "artist": "Then Comes Silence",
-      "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",
-      "summary": "Then Comes Silence gehen 2027 gemeinsam mit Agent Side Grinder auf Europatour. SIDE-LINE berichtet über die gemeinsame Tour und die neue Single „The Choir“ von Agent Side Grinder.",
-      "date": "2026-11-24T00:00:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/agent-side-grinder-the-choir-2027-tour/"
     }
   ],
   "chart_highlights": [
