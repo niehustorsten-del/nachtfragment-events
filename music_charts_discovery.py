@@ -43,6 +43,9 @@ SOURCES = [
     {"name": "Dark Entries Records", "url": "https://darkentriesrecords.com/collections/all", "kind": "editorial"},
     {"name": "Manic Depression Records", "url": "https://manicdepressionrecords.com/", "kind": "editorial"},
     {"name": "Mannequin Records", "url": "https://mannequinrecords.com/", "kind": "editorial"},
+    {"name": "Cold Transmission – News", "url": "https://www.coldtransmission.com/NEWS/", "kind": "editorial"},
+    {"name": "Bandcamp – Icy Cold Records", "url": "https://icycoldrecords.bandcamp.com/", "kind": "bandcamp"},
+    {"name": "Bandcamp – Young & Cold Records", "url": "https://youngandcoldrecords.bandcamp.com/", "kind": "bandcamp"},
     {"name": "Bandcamp – Darkwave", "url": "https://bandcamp.com/tag/darkwave?tab=all_releases&s=newest", "kind": "bandcamp"},
     {"name": "Bandcamp – Post-Punk", "url": "https://bandcamp.com/tag/post-punk?tab=all_releases&s=newest", "kind": "bandcamp"},
     {"name": "Bandcamp – Coldwave", "url": "https://bandcamp.com/tag/coldwave?tab=all_releases&s=newest", "kind": "bandcamp"},
@@ -921,7 +924,7 @@ def main():
         "nachtfragment_artist_candidates": sum(x.get("candidates", 0) for x in artist_status),
         "candidate_count": len(candidates),
         "candidates": candidates,
-        "note": "Recherche aus redaktionellen Websites, Bandcamp-Genre-/Label-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Automatische Freigabe und Veröffentlichung nur bei eindeutig erkanntem Artist und Titel, explizitem Veröffentlichungsdatum im 45-Tage-Fenster, passendem Genre und freigegebener Quelle. Reissues, Remixe, Remaster, Compilations, Dubletten und undatierte Kandidaten werden ausgeschlossen."
+        "note": "Recherche aus redaktionellen Websites (einschließlich Cold Transmission), zusätzlichen offiziellen Label-Bandcamp-Katalogen (Icy Cold Records und Young & Cold Records), Bandcamp-Genre-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (DuckDuckGo, Google News und Bing). Automatische Freigabe und Veröffentlichung nur bei eindeutig erkanntem Artist und Titel, explizitem Veröffentlichungsdatum im 45-Tage-Fenster, passendem Genre und freigegebener Quelle. Reissues, Remixe, Remaster, Compilations, Dubletten und undatierte Kandidaten werden ausgeschlossen."
     }
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUTPUT_FILE.with_suffix(".json.tmp")
