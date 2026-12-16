@@ -451,7 +451,8 @@ def parse_article(url: str, publisher: str, source_kind: str, expected_artist: s
         candidate["nachtfragment_artist_url"] = artist_page_url
     return candidate
 
-def bandcamp_candidates(page_url: str, publisher: str) -> list[dict]:
+def bandcamp_candidates(page_url: str, publisher: str, expected_artist: str = "", artist_page_url: str = "", profile_genres: list[str] | None = None) -> list[dict]:
+    """Collect direct Bandcamp release links and enrich them from each release page."""
     try:
         final_url, body = fetch(page_url)
     except Exception as exc:
@@ -465,32 +466,63 @@ def bandcamp_candidates(page_url: str, publisher: str) -> list[dict]:
     seen = set()
     for link in parser.links:
         target = clean_url(urljoin(final_url, link["href"]))
-        if "bandcamp.com" not in urlsplit(target).netloc:
-            continue
-        path = urlsplit(target).path.strip("/")
-        if not (path.endswith("/album") or path.endswith("/track") or "/album/" in path or "/track/" in path):
+        parsed = urlsplit(target)
+        host = parsed.netloc.lower()
+        path = parsed.path.strip("/")
+        if not host.endswith(".bandcamp.com") or not (path.endswith("/album") or path.endswith("/track") or "/album/" in path or "/track/" in path):
             continue
         if target in seen:
             continue
         seen.add(target)
-        title = link["text"]
-        if not title or len(title) < 2:
+        try:
+            release_url, release_body = fetch(target, timeout=15)
+        except Exception as exc:
+            print("BANDCAMP_RELEASE_ERROR", target, type(exc).__name__)
             continue
-        out.append({
-            "id": hashlib.sha256(target.encode()).hexdigest()[:16],
-            "artist_guess": "",
+        if not release_body:
+            continue
+        detail = PageParser()
+        detail.feed(release_body)
+        title_meta = html.unescape((detail.meta.get("og:title") or " ".join(detail.title)).strip())
+        # Bandcamp usually formats metadata as "Release, by Artist".
+        title = title_meta.split(", by ", 1)[0].strip() if ", by " in title_meta else (link["text"] or title_meta).strip()
+        content = " ".join(detail.text)
+        release_date = extract_date(content[:12000])
+        if not release_date:
+            date_meta = detail.meta.get("date") or detail.meta.get("release_date") or detail.meta.get("music:release_date") or ""
+            release_date = extract_date(date_meta)
+        tags = list(dict.fromkeys((profile_genres or []) + genre_tags(title_meta + " " + content[:5000] + " " + publisher)))
+        artist_name = expected_artist
+        if not artist_name:
+            by_match = re.search(r",\\s*by\\s+(.+)$", title_meta, re.I)
+            artist_name = by_match.group(1).strip() if by_match else ""
+        if not artist_name or not title:
+            continue
+        if REISSUE_WORDS.search(title_meta + " " + content[:2500]):
+            continue
+        key = hashlib.sha256((clean_url(release_url) or target).encode()).hexdigest()[:16]
+        item = {
+            "id": key,
+            "artist_guess": artist_name,
             "release_title_guess": title,
-            "headline": title,
-            "genre_tags": genre_tags(title + " " + publisher),
-            "release_date": "",
+            "headline": title_meta or title,
+            "genre_tags": tags,
+            "release_date": release_date,
             "article_date": "",
-            "format_guess": "Bandcamp Release – bitte prüfen",
+            "format_guess": "Album" if "/album/" in parsed.path.lower() else "Single / Track",
             "publisher": publisher,
-            "source_url": target,
-            "artwork": "",
+            "source_url": clean_url(release_url) or target,
+            "primary_release_url": clean_url(release_url) or target,
+            "artist_bandcamp_url": clean_url(page_url),
+            "artwork": clean_url(detail.meta.get("og:image", "")),
             "status": "needs_editorial_review",
-            "verification_note": "Direkter Bandcamp-Release-Link gefunden; Artist, Genre und Veröffentlichungsdatum prüfen."
-        })
+            "verification_note": "Bandcamp-Release-Seite direkt vom verknüpften Künstlerprofil ausgelesen; Veröffentlichungsdatum und Genre anhand der Release-Seite ermittelt."
+        }
+        if expected_artist and artist_page_url:
+            item["nachtfragment_artist"] = True
+            item["nachtfragment_artist_url"] = artist_page_url
+            item["artist_identity_verified_by"] = "Bandcamp-Profil ist auf der Nachtfragment-Künstlerseite verlinkt."
+        out.append(item)
     return out
 
 def load_existing_chart_ids() -> set[str]:
@@ -550,14 +582,13 @@ def discover_artist_bandcamp(artist: dict) -> tuple[list[dict], list[str], str]:
         checked = []
         for bandcamp_url in bandcamp_profiles[:2]:
             checked.append(bandcamp_url)
-            for item in bandcamp_candidates(bandcamp_url, f"Bandcamp Artist-Profil – {artist['name']}"):
-                item["artist_guess"] = artist["name"]
-                item["genre_tags"] = profile_genres or item.get("genre_tags", [])
-                item["nachtfragment_artist"] = True
-                item["nachtfragment_artist_url"] = artist["url"]
-                item["primary_release_url"] = item.get("source_url", "")
-                item["artist_bandcamp_url"] = bandcamp_url
-                item["verification_note"] = "Direkter Release-Link vom verknüpften Bandcamp-Profil des Nachtfragment-Artists; Datum, Genre und Reissue-Status redaktionell prüfen."
+            for item in bandcamp_candidates(
+                bandcamp_url,
+                f"Bandcamp Artist-Profil – {artist['name']}",
+                expected_artist=artist["name"],
+                artist_page_url=artist["url"],
+                profile_genres=profile_genres,
+            ):
                 results.append(item)
         return results, checked, "ok"
     except Exception as exc:
@@ -622,6 +653,7 @@ def discover_nachtfragment_artist_releases(found: dict, existing: set[str]) -> l
             })
         time.sleep(0.25)
     print("ARTIST_SOURCES_CHECKED", len(status))
+    print("ARTIST_BANDCAMP_PROFILES", sum(len(x.get("bandcamp_profiles", [])) for x in status))
     print("ARTIST_CANDIDATES", sum(x.get("candidates", 0) for x in status))
     return status
 
@@ -668,6 +700,14 @@ def auto_publish_candidates(candidates: list[dict]) -> tuple[list[dict], list[di
         host = urlsplit(source_url).netloc.lower()
         trusted_source = any(host == domain or host.endswith("." + domain)
                              for domain in AUTO_APPROVAL_SOURCE_HOSTS)
+        # Bandcamp is trusted for automatic approval only when the release was
+        # reached through a Bandcamp profile explicitly linked from that artist's
+        # Nachtfragment page, and the release page itself is the primary source.
+        if (item.get("nachtfragment_artist") is True
+                and item.get("artist_identity_verified_by")
+                and "bandcamp.com" in host
+                and clean_url(item.get("primary_release_url", "")) == source_url):
+            trusted_source = True
         reason = ""
         if not artist or not title:
             reason = "Artist oder Titel nicht eindeutig erkannt."
