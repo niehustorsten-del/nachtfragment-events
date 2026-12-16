@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T16:26:48+00:00",
+  "updated_at": "2026-12-16T17:38:56+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 144,
   "event_count": 0,
-  "news_count": 30,
+  "news_count": 33,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -98,13 +98,32 @@
       "name": "Ayria",
       "url": "https://nachtfragment.de/index.php/artists/ayria",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "4b80e4835d536cbf0627",
+          "title": "Ayria – 13 Stitches (Digital/CD/Vinyl Album – Artoffact Records)",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Ayria.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Ayria – \"13 Stitches\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Ayria.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/Ayria-300x300.jpg 300w, https://www.side-line.com/wp-content/uploads/2026/12/",
+          "date": "2026-12-15T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/ayria-13-stitches-review/"
+        }
+      ]
     },
     "black-doldrums": {
       "name": "Black Doldrums",
       "url": "https://nachtfragment.de/index.php/artists/black-doldrums",
       "events": [],
       "news": [
+        {
+          "id": "86d35abe3a6db4dc2ccf",
+          "title": "London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me”",
+          "summary": "Sometimes, a second chance can look a great deal like the first one. You hear a familiar promise, make a familiar excuse, and find yourself having the same argument in… The post London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me” appeared first on Post-Punk.com .",
+          "date": "2026-12-15T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "post-punk.com",
+          "url": "https://post-punk.com/londons-black-doldrums-break-the-cycle-and-become-someone-new-in-video-for-die-with-me/"
+        },
         {
           "id": "850bf7b5f1d6a12af58b",
           "title": "Black Doldrums confirm mainland European tour for ‘Repetition Compulsion’",
@@ -554,6 +573,15 @@
       "url": "https://nachtfragment.de/index.php/artists/kontravoid",
       "events": [],
       "news": [
+        {
+          "id": "772d042d7fa7b199f779",
+          "title": "Kontravoid & Spike Hellis Live in Kraków: An Explosive End to the Concert Year",
+          "summary": "<img width=\"1200\" height=\"900\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/kontravoid-spike-hellis-live-krakow-2026-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Spike Hellis and Kontravoid performing live at Klub Gwarek in Kraków, Poland (Photo: Karo Kratochwil)\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/kontravoid-spike-hellis-live-krakow-2",
+          "date": "2026-12-12T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/kontravoid-spike-hellis-krakow-live/"
+        },
         {
           "id": "kontravoid-sound-of-the-void-2026-10-06",
           "title": "Kontravoid veröffentlichen neues Album „Sound Of The Void“",
