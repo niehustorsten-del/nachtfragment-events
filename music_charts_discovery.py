@@ -464,7 +464,13 @@ def bandcamp_candidates(page_url: str, publisher: str, expected_artist: str = ""
     parser.feed(body)
     out = []
     seen = set()
-    for link in parser.links:
+    release_links = list(parser.links)
+    # A Nachtfragment artist page may link straight to an album/track rather
+    # than to the artist's Bandcamp landing page; inspect that URL itself too.
+    page_path = urlsplit(final_url).path.lower()
+    if re.search(r"/(album|track)/", page_path):
+        release_links.insert(0, {"href": final_url, "text": ""})
+    for link in release_links:
         target = clean_url(urljoin(final_url, link["href"]))
         parsed = urlsplit(target)
         host = parsed.netloc.lower()
