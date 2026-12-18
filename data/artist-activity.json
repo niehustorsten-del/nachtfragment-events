@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T19:06:43+00:00",
+  "updated_at": "2026-12-18T19:14:41+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 144,
   "event_count": 0,
-  "news_count": 36,
+  "news_count": 40,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -408,7 +408,17 @@
       "name": "Feyleux",
       "url": "https://nachtfragment.de/index.php/artists/feyleux",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "feyleux-shadeweaver-2026-11-07",
+          "title": "‘Release Me From This Web’ — Feyleux examine the dark half of self on ‘Shadeweaver’",
+          "summary": "Das Darkwave-Duo Feyleux stellt sein zweites Album „Shadeweaver“ über Swiss Dark Nights vor. Der Beitrag begleitet die Veröffentlichung mit dem Video zu „Release Me From This Web“ und beschreibt die Verbindung aus Dream Pop, Darkwave und New-Wave-Melodien.",
+          "date": "2026-11-07T00:00:00+00:00",
+          "category": "Release / Video",
+          "publisher": "Post-Punk.com",
+          "url": "https://post-punk.com/release-me-from-this-web-ethereal-darkwave-duo-feyleux-examines-the-dark-half-of-self-on-shadeweaver/"
+        }
+      ]
     },
     "fixed-lens": {
       "name": "Fixed Lens",
@@ -420,7 +430,17 @@
       "name": "Frontal Boundary",
       "url": "https://nachtfragment.de/index.php/artists/frontal-boundary",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "frontal-boundary-synthetic-ep-2026-11-27",
+          "title": "Frontal Boundary release ‘Synthetic’ EP with exclusive Bandcamp bonus track",
+          "summary": "Das US-amerikanische Industrial-/EBM-Projekt Frontal Boundary veröffentlichte am 27. November 2026 die EP „Synthetic“ über Alfa Matrix. Die Veröffentlichung enthält neben dem Titelstück mehrere Remixe und zwei Coverversionen und führt zum kommenden Album „Shattered Mind“ hin.",
+          "date": "2026-11-27T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/frontal-boundary-synthetic-ep/"
+        }
+      ]
     },
     "geometric-vision": {
       "name": "Geometric Vision",
@@ -666,7 +686,17 @@
       "name": "Lilinanna",
       "url": "https://nachtfragment.de/index.php/artists/lilinanna",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "lilinanna-vampire-desire-2026-12-08",
+          "title": "Lilinanna releases ‘Vampire Desire’ single via Polypiel Records",
+          "summary": "Die italienische Darkwave-Künstlerin Lilinanna veröffentlichte am 29. Oktober 2026 die Single „Vampire Desire“ über das Madrider Label Polypiel Records. Es ist ihre dritte Veröffentlichung für das Label; das Video greift eine düstere Vampir- und Nosferatu-Bildsprache auf.",
+          "date": "2026-12-08T00:00:00+00:00",
+          "category": "Release / Video",
+          "publisher": "SIDE-LINE",
+          "url": "https://www.side-line.com/lilinanna-vampire-desire/"
+        }
+      ]
     },
     "lowsunday": {
       "name": "LOWSUNDAY",
@@ -1198,7 +1228,17 @@
       "name": "Years of Denial",
       "url": "https://nachtfragment.de/index.php/artists/years-of-denial",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "years-of-denial-zfg-video-2026-11-18",
+          "title": "‘Always a Weirdo’ — Years of Denial share video for ‘Z.F.G.’",
+          "summary": "Years of Denial stellen das Video zu „Zero Fucks Given“ vor. Der Beitrag ordnet den Track in den Sound des Duos zwischen Darkwave, EBM, Electroclash und Deathrock ein und nennt weitere Tourtermine.",
+          "date": "2026-11-18T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "Post-Punk.com",
+          "url": "https://post-punk.com/always-a-weirdo-darkwave-duo-years-of-denial-take-a-crowbar-to-respectability-in-video-for-z-f-g/"
+        }
+      ]
     },
     "zabriskie": {
       "name": "Zabriskie",
