@@ -268,7 +268,6 @@ def search(query):
             "query": query, "mode": "ArtList", "format": "json", "maxrecords": "15",
             "sort": "datedesc", "timespan": "45d"
         }), "json"),
-        ("DuckDuckGo Lite", "https://lite.duckduckgo.com/lite/?q=" + encoded, "html"),
         ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
     ]
     combined = []
