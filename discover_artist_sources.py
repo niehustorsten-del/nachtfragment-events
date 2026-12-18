@@ -260,7 +260,7 @@ def collect_direct_sources(source_config, artists, now):
     return found
 
 
-def search(query, shameless_only=False):
+def search(query):
     encoded = quote_plus(query)
     providers = [
         ("Google News RSS", "https://news.google.com/rss/search?q=" + encoded + "&hl=en-US&gl=US&ceid=US:en", "xml"),
@@ -271,10 +271,6 @@ def search(query, shameless_only=False):
         ("DuckDuckGo Lite", "https://lite.duckduckgo.com/lite/?q=" + encoded, "html"),
         ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
     ]
-    if shameless_only:
-        # Shameless checks use Google News RSS only: it is the one provider
-        # that consistently returns dated, parseable results in this workflow.
-        providers = providers[:1]
     combined = []
     for provider, url, kind in providers:
         try:
@@ -374,15 +370,20 @@ def build_queries(name, source_config):
     if site_filter:
         query += f' OR ("{name}" ({site_filter}))'
     query += f' OR (site:facebook.com/events "{name}")'
-    queries = []
-    if source_config.get("shameless_pr", {}).get("enabled", False):
-        # Search every Nachtfragment artist directly; the client roster is not a gate.
-        queries.append(
-            f'"{name}" ("Shameless Promotion PR" OR "ShamelessPR_" OR "Shameless Buzz") '
-            '(music OR album OR single OR video OR tour OR interview OR review OR release)'
-        )
-    queries.append(query)
-    return queries
+    label_domains = source_config.get("label_domains", [])
+    label_domains = list(dict.fromkeys(
+        str(domain).strip().lower() for domain in label_domains if str(domain).strip()
+    ))
+    label_filter = " OR ".join("site:" + domain for domain in label_domains[:30])
+    label_query = (
+        f'"{name}" (album OR EP OR LP OR single OR release OR released OR '
+        'pre-order OR preorder OR vinyl OR cassette OR Bandcamp OR label OR signed)'
+    )
+    if label_filter:
+        label_query += f' ({label_filter})'
+    # Keep one request per artist: label domains are explicitly targeted,
+    # while the broader query continues to cover magazines, events and news.
+    return [label_query + " OR (" + query + ")"]
 
 
 def discover_artist(row, source_config, cutoff, now):
@@ -397,10 +398,7 @@ def discover_artist(row, source_config, cutoff, now):
     found = []
     checked = 0
     for query in build_queries(name, source_config):
-        shameless_query = "Shameless Promotion PR" in query
-        query_results = search(query, shameless_only=shameless_query)
-        if shameless_query:
-            print(f"SHAMELESS_DIRECT_QUERY artist={name} results={len(query_results)}", flush=True)
+        query_results = search(query)
         for result in query_results:
             checked += 1
             title = html.unescape(result.get("title", "")).strip()
@@ -408,8 +406,6 @@ def discover_artist(row, source_config, cutoff, now):
             url = canonical_url(result.get("url"))
             combined = title + " " + summary
             if not title or not url or not contains_artist(name, combined):
-                continue
-            if shameless_query and not re.search(r"Shameless\s*(?:Promotion\s*PR|PR_|Buzz)", combined, re.I):
                 continue
             if not MUSIC_WORDS.search(combined) or NOISE.search(title):
                 continue
@@ -434,17 +430,11 @@ def discover_artist(row, source_config, cutoff, now):
                 "status": "needs_review",
                 "date_note": "Publication date not visible in search result" if not published else "",
             }
-            if shameless_query:
-                item["discovery_source"] = "shameless_promotion_pr_direct_mention"
-                item["source"] = "Shameless Promotion PR mention / " + item["source"]
             found.append(item)
     unique = {}
     for item in found:
         unique.setdefault(item["url"], item)
     unique_items = list(unique.values())[:MAX_RESULTS_PER_ARTIST]
-    shameless_hits = sum(1 for item in unique_items if item.get("discovery_source") == "shameless_promotion_pr_direct_mention")
-    if shameless_hits:
-        print(f"SHAMELESS_DIRECT_HITS artist={name} hits={shameless_hits}", flush=True)
     return {"slug": slug, "name": name, "items": unique_items, "checked": checked}
 
 
