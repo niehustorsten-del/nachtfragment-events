@@ -359,7 +359,7 @@ def build_queries(name, source_config):
         for domain in group.get("domains", []):
             if domain not in domains:
                 domains.append(domain)
-    site_filter = " OR ".join("site:" + domain for domain in domains[:18])
+    site_filter = " OR ".join("site:" + domain for domain in domains[:40])
     query = f'"{name}" (music OR band OR album OR single OR video OR tour OR festival OR concert OR interview OR review OR release)'
     if site_filter:
         query += f' OR ("{name}" ({site_filter}))'
@@ -416,10 +416,11 @@ def discover_artist(row, source_config, cutoff, now):
     return {"slug": slug, "name": name, "items": list(unique.values())[:MAX_RESULTS_PER_ARTIST], "checked": checked}
 
 
-def is_auto_approvable(item, cutoff, now):
-    """Only dated, relevant articles from explicitly trusted editorial feeds qualify."""
-    trusted_hosts = {"side-line.com", "post-punk.com"}
-    if item.get("source_type") != "publisher_feed":
+def is_auto_approvable(item, cutoff, now, source_config):
+    """Approve only dated, artist-specific items from explicitly trusted first-party or editorial domains."""
+    policy = source_config.get("search_policy", {})
+    trusted_hosts = set(policy.get("auto_approval_hosts", ["side-line.com", "post-punk.com"]))
+    if item.get("source_type") not in {"publisher_feed", "multi_source_web_search"}:
         return False
     host = urlsplit(str(item.get("url") or "")).netloc.lower().removeprefix("www.")
     if host not in trusted_hosts:
@@ -472,12 +473,12 @@ def main():
     direct_added = 0
     for item in direct_hits:
         key = (item["artist_slug"], item["url"])
-        if is_auto_approvable(item, cutoff, now):
+        if is_auto_approvable(item, cutoff, now, source_config):
             if key not in approved_by_key:
                 clean_item = dict(item)
                 clean_item["summary"] = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
                 clean_item["status"] = "approved"
-                clean_item["approval_method"] = "automatic_trusted_publisher_feed"
+                clean_item["approval_method"] = "automatic_trusted_source"
                 clean_item["approved_at"] = now.isoformat(timespec="seconds")
                 approved_items.append(clean_item)
                 approved_by_key[key] = clean_item
@@ -490,8 +491,8 @@ def main():
     if auto_approved:
         approved_data = dict(approved_data) if isinstance(approved_data, dict) else {}
         approved_data["updated_at"] = now.isoformat(timespec="seconds")
-        approved_data["instructions"] = "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte Beiträge aus vertrauenswürdigen Publisher-Feeds. Nur status=approved wird veröffentlicht."
-        approved_data["auto_approval_policy"] = "Automatische Freigabe ausschließlich für datierte, thematisch passende Artikel aus Side-Line Magazine und Post-Punk.com innerhalb der letzten 45 Tage; Suchtreffer, Verzeichnisse und unsichere Meldungen bleiben ungeprüft."
+        approved_data["instructions"] = "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte, datierte, artistenspezifische Beiträge von ausdrücklich vertrauenswürdigen Label-, Booking-, Promoter- und redaktionellen Domains. Nur status=approved wird veröffentlicht."
+        approved_data["auto_approval_policy"] = "Automatische Freigabe nur bei expliziter Künstlernennung, Musikbezug, sichtbarem Veröffentlichungsdatum innerhalb der letzten 45 Tage und Quelle aus der Allowlist; unklare Suchtreffer bleiben needs_review."
         approved_data["items"] = approved_items
         temp_approved = (ROOT / "data" / "artist-news.json").with_suffix(".json.tmp")
         temp_approved.write_text(json.dumps(approved_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -501,6 +502,7 @@ def main():
     artist_count = 0
     added = 0
     checked = 0
+    search_auto_approved = 0
 
     valid_artists = [row for row in artists if isinstance(row, dict)]
     artist_count = 0
@@ -523,10 +525,33 @@ def main():
             slug = result["slug"]
             for item in result["items"]:
                 key = (slug, item["url"])
-                if key not in by_key and key not in approved_by_key:
+                if key in approved_by_key:
+                    by_key.pop(key, None)
+                    continue
+                if is_auto_approvable(item, cutoff, now, source_config):
+                    clean_item = dict(item)
+                    clean_item["summary"] = re.sub(r"\\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
+                    clean_item["status"] = "approved"
+                    clean_item["approval_method"] = "automatic_trusted_source"
+                    clean_item["approved_at"] = now.isoformat(timespec="seconds")
+                    approved_items.append(clean_item)
+                    approved_by_key[key] = clean_item
+                    by_key.pop(key, None)
+                    search_auto_approved += 1
+                elif key not in by_key:
                     by_key[key] = item
                     added += 1
             print(f"[{artist_count}/{len(valid_artists)}] {result['name']}: {len(result['items'])} HTML-Treffer", flush=True)
+
+    if search_auto_approved:
+        approved_data = dict(approved_data) if isinstance(approved_data, dict) else {}
+        approved_data["updated_at"] = now.isoformat(timespec="seconds")
+        approved_data["instructions"] = "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte, datierte, artistenspezifische Beiträge von ausdrücklich vertrauenswürdigen Label-, Booking-, Promoter- und redaktionellen Domains. Nur status=approved wird veröffentlicht."
+        approved_data["auto_approval_policy"] = "Automatische Freigabe nur bei expliziter Künstlernennung, Musikbezug, sichtbarem Veröffentlichungsdatum innerhalb der letzten 45 Tage und Quelle aus der Allowlist; unklare Suchtreffer bleiben needs_review."
+        approved_data["items"] = approved_items
+        temp_approved = (ROOT / "data" / "artist-news.json").with_suffix(".json.tmp")
+        temp_approved.write_text(json.dumps(approved_data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        temp_approved.replace(ROOT / "data" / "artist-news.json")
 
     merged = list(by_key.values())
     merged.sort(key=lambda x: (x.get("date") or x.get("discovered_at") or ""), reverse=True)
@@ -537,7 +562,7 @@ def main():
         "candidate_count": len(merged),
         "approval_required": True,
         "approval_mode": "mixed",
-        "auto_approval_policy": "Nur datierte, thematisch passende Beiträge aus Side-Line Magazine und Post-Punk.com werden automatisch freigegeben; alle Suchtreffer und unklaren Quellen bleiben needs_review.",
+        "auto_approval_policy": "Datiert, artistenspezifisch und musikbezogen: vertrauenswürdige Label-, Booking-, Promoter- und redaktionelle Domains werden automatisch freigegeben; unklare Quellen bleiben needs_review.",
         "html_search_added": added,
         "html_search_checked_results": checked,
         "items": merged,
@@ -546,7 +571,7 @@ def main():
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(CANDIDATES_FILE)
     print(f"HTML_SOURCE_DISCOVERY_DONE artists={artist_count} checked={checked} added={added} total={len(merged)} workers={MAX_WORKERS}")
-    print("Mehrquellen-Suche: Suchtreffer und unklare Quellen bleiben needs_review; qualifizierte datierte Beiträge aus Side-Line und Post-Punk.com werden automatisch freigegeben.")
+    print(f"Mehrquellen-Suche: auto_approved={auto_approved + search_auto_approved}; nur datierte, artistenspezifische Beiträge von Allowlist-Quellen werden freigegeben; übrige Treffer bleiben needs_review.")
 
 
 if __name__ == "__main__":
