@@ -1,6 +1,6 @@
 {
-  "version": "1.5",
-  "description": "Expanded artist activity discovery across dark music labels, booking agencies, promoters and editorial publishers. Mixed approval: dated artist-specific items from explicitly trusted first-party sources and trusted editorial feeds can be auto-approved; uncertain search results remain in review.",
+  "version": "1.6",
+  "description": "Expanded artist activity discovery across dark music labels, booking agencies, promoters, Shameless Promotion PR and editorial publishers. Mixed approval: dated artist-specific items from explicitly trusted first-party PR/promoter sources and trusted editorial feeds can be auto-approved; uncertain search results remain in review.",
   "direct_feeds": [
     {
       "name": "Post-Punk.com",
@@ -93,6 +93,13 @@
         "darkenia-booking.jimdosite.com",
         "lunatic-eclipse.at"
       ]
+    },
+    {
+      "name": "Shameless Promotion PR – press and client announcements",
+      "domains": [
+        "shamelesspromotionpr.com",
+        "www.shamelesspromotionpr.com"
+      ]
     }
   ],
   "search_policy": {
@@ -101,7 +108,7 @@
     "login_or_api_key_required": false,
     "approval_required": true,
     "publication_date_required": true,
-    "auto_approval": "dated_artist_specific_items_from_trusted_editorial_and_first_party_sources",
+    "auto_approval": "dated_artist_specific_items_from_trusted_editorial_first_party_and_promoter_pr_sources",
     "auto_approval_hosts": [
       "side-line.com",
       "post-punk.com",
@@ -118,7 +125,8 @@
       "anemos-promotions.com",
       "melankoliaagency.com",
       "darkenia-booking.jimdosite.com",
-      "lunatic-eclipse.at"
+      "lunatic-eclipse.at",
+      "shamelesspromotionpr.com"
     ]
   },
   "html_search": {
