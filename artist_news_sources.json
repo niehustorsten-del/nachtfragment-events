@@ -163,8 +163,7 @@
     "providers": [
       "Google News RSS",
       "GDELT global news index",
-      "DuckDuckGo Lite",
-      "Google HTML"
+            "Google HTML"
     ],
     "approval_required": true
   },
