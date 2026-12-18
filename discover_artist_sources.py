@@ -530,7 +530,7 @@ def main():
                     continue
                 if is_auto_approvable(item, cutoff, now, source_config):
                     clean_item = dict(item)
-                    clean_item["summary"] = re.sub(r"\\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
+                    clean_item["summary"] = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("summary") or "")))).strip()[:500]
                     clean_item["status"] = "approved"
                     clean_item["approval_method"] = "automatic_trusted_source"
                     clean_item["approved_at"] = now.isoformat(timespec="seconds")
@@ -550,7 +550,7 @@ def main():
         approved_data["auto_approval_policy"] = "Automatische Freigabe nur bei expliziter Künstlernennung, Musikbezug, sichtbarem Veröffentlichungsdatum innerhalb der letzten 45 Tage und Quelle aus der Allowlist; unklare Suchtreffer bleiben needs_review."
         approved_data["items"] = approved_items
         temp_approved = (ROOT / "data" / "artist-news.json").with_suffix(".json.tmp")
-        temp_approved.write_text(json.dumps(approved_data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        temp_approved.write_text(json.dumps(approved_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         temp_approved.replace(ROOT / "data" / "artist-news.json")
 
     merged = list(by_key.values())
