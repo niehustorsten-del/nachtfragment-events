@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "description": "Dedicated Shameless Promotion PR client-roster matching and targeted public campaign discovery, alongside existing publisher feeds and underground sources.",
+  "version": "1.8",
+  "description": "Direct per-artist Shameless Promotion PR mention searches, alongside existing publisher feeds and underground sources.",
   "direct_feeds": [
     {
       "name": "Post-Punk.com",
@@ -140,20 +140,17 @@
       "Google News RSS",
       "GDELT global news index",
       "DuckDuckGo Lite",
-      "Google HTML",
-      "Ecosia HTML"
+      "Google HTML"
     ],
     "approval_required": true
   },
   "shameless_pr": {
     "enabled": true,
-    "clients_url": "https://www.shamelesspromotionpr.com/",
-    "max_matched_artists": 30,
     "query_template": "\"{artist}\" (\"Shameless Promotion PR\" OR \"ShamelessPR_\" OR \"Shameless Buzz\") (music OR album OR single OR video OR tour OR interview OR review OR release)",
     "public_sources_only": true,
     "login_or_api_key_required": false,
     "publication_date_required": true,
     "auto_approval": "Only results from the existing trusted publisher allowlist can be auto-approved; social/search snippets and untrusted domains remain needs_review.",
-    "notes": "The public client roster establishes artist/PR relationship only. It is never ingested as a news item. Each matched Nachtfragment artist receives a targeted search for campaign coverage; results must contain the artist name, music relevance and a verifiable date within the configured 45-day window."
+    "notes": "Every Nachtfragment artist is searched directly for explicit Shameless Promotion PR, ShamelessPR_ or Shameless Buzz mentions. The artist must also be explicitly named in the result, the item must be music-related and have a verifiable publication date within the configured 45-day window. No client-roster match is required."
   }
 }
