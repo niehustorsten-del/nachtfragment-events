@@ -489,7 +489,7 @@ def collect_shameless_pr_hits(artists, cutoff, now, source_config):
             continue
         name = str(row.get("name") or row.get("artist") or "").strip()
         page = str(row.get("nachtfragment_url") or row.get("url") or "").strip()
-        match = re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
+        match = re.search(r"/index\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
         # Very short names create too many accidental matches in a long roster page.
         if len(norm(name)) < 5 or not match or not contains_artist(name, roster_text):
             continue
