@@ -72,14 +72,11 @@ def canonical_url(raw):
     if raw.startswith("//"):
         raw = "https:" + raw
     elif raw.startswith("/"):
-        raw = "https://duckduckgo.com" + raw
+        return ""
     parts = urlsplit(raw)
     if parts.scheme not in ("http", "https") or not parts.netloc:
         return ""
     query = parse_qs(parts.query)
-    if "duckduckgo.com" in parts.netloc and query.get("uddg"):
-        raw = unquote(query["uddg"][0])
-        parts = urlsplit(raw)
     if "bing.com" in parts.netloc and query.get("u"):
         wrapped = query["u"][0]
         if wrapped.startswith("a1"):
@@ -97,7 +94,7 @@ def canonical_url(raw):
     # links intact; they resolve to the publisher when opened by a reader.
     if host == "news.google.com" and parts.path.startswith("/rss/articles/"):
         return parts._replace(fragment="", query="").geturl()
-    if host.endswith("duckduckgo.com") or host.endswith("google.com") or host.endswith("bing.com"):
+    if host.endswith("google.com") or host.endswith("bing.com"):
         return ""
     return parts._replace(fragment="", query="").geturl()
 
