@@ -38,7 +38,7 @@ jobs:
 
       - name: Python-Syntax prüfen
         run: python -m py_compile discover_artist_sources.py build_artist_activity.py
-      - name: "Mehrquellen-Recherche: Publisher-Feeds, Underground-Verzeichnisse und Shameless-PR-Kundenabgleich"
+      - name: "Mehrquellen-Recherche: Publisher-Feeds, Underground-Verzeichnisse und direkte Shameless-PR-Erwähnungssuche"
         run: python discover_artist_sources.py
       - name: Aktivitätsfeed erzeugen
         run: python build_artist_activity.py
