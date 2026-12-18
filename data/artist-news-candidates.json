@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:38:17+00:00",
+  "updated_at": "2026-12-18T18:55:27+00:00",
   "lookback_days": 45,
   "artist_count": 144,
   "candidate_count": 18,
@@ -296,8 +296,8 @@
       "date_note": ""
     }
   ],
-  "html_search_added": 17,
-  "html_search_checked_results": 3087,
+  "html_search_added": 0,
+  "html_search_checked_results": 93,
   "quality_policy": "Only dated publisher/search results from the last 45 days; artist directories and undated search snippets are excluded. All new items require editorial approval.",
   "filtered_out_directory_records": 12,
   "approval_mode": "mixed",
