@@ -266,7 +266,6 @@ def search(query):
         }), "json"),
         ("DuckDuckGo Lite", "https://lite.duckduckgo.com/lite/?q=" + encoded, "html"),
         ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
-        ("Ecosia HTML", "https://www.ecosia.org/search?q=" + encoded, "html"),
     ]
     combined = []
     for provider, url, kind in providers:
@@ -364,7 +363,15 @@ def build_queries(name, source_config):
     if site_filter:
         query += f' OR ("{name}" ({site_filter}))'
     query += f' OR (site:facebook.com/events "{name}")'
-    return [query]
+    queries = []
+    if source_config.get("shameless_pr", {}).get("enabled", False):
+        # Search every Nachtfragment artist directly; the client roster is not a gate.
+        queries.append(
+            f'"{name}" ("Shameless Promotion PR" OR "ShamelessPR_" OR "Shameless Buzz") '
+            '(music OR album OR single OR video OR tour OR interview OR review OR release)'
+        )
+    queries.append(query)
+    return queries
 
 
 def discover_artist(row, source_config, cutoff, now):
@@ -379,6 +386,7 @@ def discover_artist(row, source_config, cutoff, now):
     found = []
     checked = 0
     for query in build_queries(name, source_config):
+        shameless_query = "Shameless Promotion PR" in query
         for result in search(query):
             checked += 1
             title = html.unescape(result.get("title", "")).strip()
@@ -386,6 +394,8 @@ def discover_artist(row, source_config, cutoff, now):
             url = canonical_url(result.get("url"))
             combined = title + " " + summary
             if not title or not url or not contains_artist(name, combined):
+                continue
+            if shameless_query and not re.search(r"Shameless\s*(?:Promotion\s*PR|PR_|Buzz)", combined, re.I):
                 continue
             if not MUSIC_WORDS.search(combined) or NOISE.search(title):
                 continue
@@ -401,7 +411,7 @@ def discover_artist(row, source_config, cutoff, now):
                 continue
             host = urlsplit(url).netloc.lower().removeprefix("www.")
             digest = hashlib.sha256((slug + "|" + url).encode()).hexdigest()[:20]
-            found.append({
+            item = {
                 "id": digest, "artist": name, "artist_slug": slug,
                 "title": title[:300], "summary": summary[:700],
                 "date": published, "discovered_at": now.isoformat(timespec="seconds"),
@@ -409,7 +419,11 @@ def discover_artist(row, source_config, cutoff, now):
                 "source": result.get("search_provider", "multi-source public web search"), "source_type": "multi_source_web_search",
                 "status": "needs_review",
                 "date_note": "Publication date not visible in search result" if not published else "",
-            })
+            }
+            if shameless_query:
+                item["discovery_source"] = "shameless_promotion_pr_direct_mention"
+                item["source"] = "Shameless Promotion PR mention / " + item["source"]
+            found.append(item)
     unique = {}
     for item in found:
         unique.setdefault(item["url"], item)
@@ -441,115 +455,6 @@ def is_auto_approvable(item, cutoff, now, source_config):
 
 
 
-class VisibleText(HTMLParser):
-    """Extract visible page text for matching a public PR client roster."""
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.parts = []
-        self.hidden = 0
-
-    def handle_starttag(self, tag, attrs):
-        if tag in ("script", "style", "noscript", "svg"):
-            self.hidden += 1
-
-    def handle_endtag(self, tag):
-        if tag in ("script", "style", "noscript", "svg") and self.hidden:
-            self.hidden -= 1
-
-    def handle_data(self, data):
-        if not self.hidden and data.strip():
-            self.parts.append(data.strip())
-
-
-def collect_shameless_pr_hits(artists, cutoff, now, source_config):
-    """Match Nachtfragment artists against Shameless PR's public client roster,
-    then search public coverage tied to those PR campaigns. Search results remain
-    subject to the same date, artist and trusted-publisher checks as other sources.
-    """
-    settings = source_config.get("shameless_pr", {})
-    if not settings.get("enabled", False):
-        print("SHAMELESS_PR_DISABLED", flush=True)
-        return []
-
-    roster_url = settings.get("clients_url", "https://www.shamelesspromotionpr.com/")
-    try:
-        request = Request(roster_url, headers={"User-Agent": UA, "Accept": "text/html"})
-        with urlopen(request, timeout=TIMEOUT) as response:
-            raw = response.read(2_000_000).decode("utf-8", "replace")
-        parser = VisibleText()
-        parser.feed(raw)
-        roster_text = " ".join(parser.parts)
-    except Exception as exc:
-        print(f"SHAMELESS_PR_ROSTER_ERROR {type(exc).__name__} {str(exc)[:120]}", flush=True)
-        return []
-
-    matched = []
-    for row in artists:
-        if not isinstance(row, dict):
-            continue
-        name = str(row.get("name") or row.get("artist") or "").strip()
-        page = str(row.get("nachtfragment_url") or row.get("url") or "").strip()
-        match = re.search(r"/index\.php/artists/([a-z0-9-]+)/?$", urlsplit(page).path, re.I)
-        # Very short names create too many accidental matches in a long roster page.
-        if len(norm(name)) < 5 or not match or not contains_artist(name, roster_text):
-            continue
-        matched.append({"name": name, "slug": match.group(1).lower()})
-
-    limit = max(1, min(int(settings.get("max_matched_artists", 30)), 50))
-    matched = matched[:limit]
-    print(f"SHAMELESS_PR_ROSTER_OK matched_artists={len(matched)} roster_url={roster_url}", flush=True)
-
-    found = []
-    template = settings.get(
-        "query_template",
-        '"{artist}" ("Shameless Promotion PR" OR "ShamelessPR_" OR "Shameless Buzz") '
-        '(music OR album OR single OR video OR tour OR interview OR review OR release)'
-    )
-    for artist in matched:
-        query = template.format(artist=artist["name"])
-        for result in search(query):
-            title = html.unescape(str(result.get("title") or "")).strip()
-            summary = html.unescape(str(result.get("summary") or "")).strip()
-            url = canonical_url(result.get("url"))
-            combined = title + " " + summary
-            if not title or not url or not contains_artist(artist["name"], combined):
-                continue
-            if not MUSIC_WORDS.search(combined) or NOISE.search(title):
-                continue
-            host = urlsplit(url).netloc.lower().removeprefix("www.")
-            # The roster itself is a relationship source, not a dated news item.
-            if host == "shamelesspromotionpr.com":
-                continue
-            published = parse_date(str(result.get("date_text", "")) + " " + combined)
-            if not published:
-                continue
-            try:
-                published_dt = datetime.fromisoformat(published).timestamp()
-                if published_dt < cutoff or published_dt > now.timestamp() + 2 * 86400:
-                    continue
-            except ValueError:
-                continue
-            digest = hashlib.sha256((artist["slug"] + "|" + url).encode()).hexdigest()[:20]
-            found.append({
-                "id": digest, "artist": artist["name"], "artist_slug": artist["slug"],
-                "title": title[:300], "summary": summary[:700], "date": published,
-                "discovered_at": now.isoformat(timespec="seconds"),
-                "category": category(combined), "publisher": host, "url": url,
-                "source": "Shameless Promotion PR campaign search / " + result.get("search_provider", "public web search"),
-                "source_type": "multi_source_web_search",
-                "discovery_source": "shameless_promotion_pr_client_roster",
-                "status": "needs_review",
-                "date_note": "",
-            })
-
-    unique = {}
-    for item in found:
-        unique.setdefault((item["artist_slug"], item["url"]), item)
-    print(f"SHAMELESS_PR_CAMPAIGNS_DONE matched_artists={len(matched)} dated_hits={len(unique)}", flush=True)
-    return list(unique.values())
-
-
-
 def main():
     artist_data = load_json(ARTISTS_FILE, {})
     artists = artist_data.get("artists", []) if isinstance(artist_data, dict) else []
@@ -567,8 +472,6 @@ def main():
     now = datetime.now(timezone.utc)
     cutoff = now.timestamp() - LOOKBACK_DAYS * 86400
     direct_hits = collect_direct_sources(source_config, artists, now)
-    shameless_hits = collect_shameless_pr_hits(artists, cutoff, now, source_config)
-    direct_hits.extend(shameless_hits)
     approved_data = load_json(ROOT / "data" / "artist-news.json", {"items": []})
     approved_items = approved_data.get("items", []) if isinstance(approved_data, dict) else []
     approved_by_key = {}
