@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-16T19:09:59+00:00",
+  "updated_at": "2026-12-18T19:10:57+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "artists_in_directory": 144,
-    "approved_news": 33,
+    "approved_news": 40,
     "video_news": 6,
     "chart_highlights": 5
   },
@@ -65,6 +65,26 @@
   ],
   "videos": [
     {
+      "id": "f2e21c070ae2d05189ba",
+      "artist": "Dancing Plague",
+      "title": "“Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy”",
+      "summary": "I found heaven in your smile I saw endless love in your eyes And it made me cry “Excess of sorrow laughs. Excess of joy weeps,” wrote William Blake in… The post “Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy” appeared first on Post-Punk.com .",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/excess-of-joy-weeps-dancing-plague-drifts-through-silver-lake-in-lovestruck-video-for-tears-of-joy/"
+    },
+    {
+      "id": "590d7ce8fd1107adb322",
+      "artist": "Black Doldrums",
+      "title": "Black Doldrums release video for ‘Die With Me’",
+      "summary": "<img width=\"1200\" height=\"828\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums band photo\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp 1200w, https://www.side-",
+      "date": "2026-12-17T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/black-doldrums-die-with-me/"
+    },
+    {
       "id": "86d35abe3a6db4dc2ccf",
       "artist": "Black Doldrums",
       "title": "London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me”",
@@ -73,6 +93,16 @@
       "category": "Video",
       "publisher": "post-punk.com",
       "url": "https://post-punk.com/londons-black-doldrums-break-the-cycle-and-become-someone-new-in-video-for-die-with-me/"
+    },
+    {
+      "id": "lilinanna-vampire-desire-2026-12-08",
+      "artist": "Lilinanna",
+      "title": "Lilinanna releases ‘Vampire Desire’ single via Polypiel Records",
+      "summary": "Die italienische Darkwave-Künstlerin Lilinanna veröffentlichte am 29. Oktober 2026 die Single „Vampire Desire“ über das Madrider Label Polypiel Records. Es ist ihre dritte Veröffentlichung für das Label; das Video greift eine düstere Vampir- und Nosferatu-Bildsprache auf.",
+      "date": "2026-12-08T00:00:00+00:00",
+      "category": "Release / Video",
+      "publisher": "SIDE-LINE",
+      "url": "https://www.side-line.com/lilinanna-vampire-desire/"
     },
     {
       "id": "6562222d1e0051fe2c27",
@@ -93,39 +123,39 @@
       "category": "Video",
       "publisher": "post-punk.com",
       "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
-    },
-    {
-      "id": "cfc090c84a8eb3afbae8",
-      "artist": "Mouth Ulcers",
-      "title": "London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure”",
-      "summary": "You said we could see the angels together But what does that mean, if we cannot die together Death presents certain logistical problems for the average romantic, particularly the sort… The post London’s Mouth Ulcers Share a Gothic Romance From Beyond the Grave in Video for “The Figure” appeared first on Post-Punk.com .",
-      "date": "2026-12-03T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "post-punk.com",
-      "url": "https://post-punk.com/londons-mouth-ulcers-share-a-gothic-romance-from-beyond-the-grave-in-video-for-the-figure/"
-    },
-    {
-      "id": "dancing-plague-endlessness-2026-11-19",
-      "artist": "Dancing Plague",
-      "title": "Dancing Plague kündigen neues Album „Endlessness“ an und veröffentlichen Video",
-      "summary": "Das Dark-Electro-Projekt von Conor Knowles veröffentlicht am 5. Februar 2027 über Artoffact Records das neue Album „Endlessness“. Zur Ankündigung erschien das Video zum Albumtrack „Heart So Close“.",
-      "date": "2026-11-19T00:00:00+00:00",
-      "category": "Release / Video",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/dancing-plague-endlessness-album/"
-    },
-    {
-      "id": "unverkalt-penumbrian-lament-live-session-2026-11-16",
-      "artist": "Unverkalt",
-      "title": "Unverkalt veröffentlichen Live-Session-Video zu „Penumbrian Lament“",
-      "summary": "Die Band veröffentlicht eine im RAWBITE Studio aufgenommene Live-Session zu „Penumbrian Lament“ aus dem Album „Héréditaire“. Gleichzeitig gibt Unverkalt die Zusammenarbeit mit The Flaming Arts Agency bekannt.",
-      "date": "2026-11-16T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "Season of Mist",
-      "url": "https://www.season-of-mist.com/news/unverkalt-2026-11-16/"
     }
   ],
   "news": [
+    {
+      "id": "f2e21c070ae2d05189ba",
+      "artist": "Dancing Plague",
+      "title": "“Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy”",
+      "summary": "I found heaven in your smile I saw endless love in your eyes And it made me cry “Excess of sorrow laughs. Excess of joy weeps,” wrote William Blake in… The post “Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy” appeared first on Post-Punk.com .",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/excess-of-joy-weeps-dancing-plague-drifts-through-silver-lake-in-lovestruck-video-for-tears-of-joy/"
+    },
+    {
+      "id": "dc9e192eb1edff5df5d0",
+      "artist": "Then Comes Silence",
+      "title": "Then Comes Silence top the Deutsche Alternative Charts with ‘Requiem Ballroom’, confirm European tour",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-requiem-ballroom.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence \"Requiem Ballroom\" album cover, Metropolis Records\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Tour / Live",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-dac-tour/"
+    },
+    {
+      "id": "590d7ce8fd1107adb322",
+      "artist": "Black Doldrums",
+      "title": "Black Doldrums release video for ‘Die With Me’",
+      "summary": "<img width=\"1200\" height=\"828\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums band photo\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp 1200w, https://www.side-",
+      "date": "2026-12-17T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/black-doldrums-die-with-me/"
+    },
     {
       "id": "86d35abe3a6db4dc2ccf",
       "artist": "Black Doldrums",
@@ -167,49 +197,43 @@
       "url": "https://www.side-line.com/agent-side-grinder-interview/"
     },
     {
-      "id": "cc8918662863fb7d91b8",
-      "artist": "Svaj.",
-      "title": "Svaj. returns with ‘Radiola’ single on limited lathe-cut 10-inch vinyl",
-      "summary": "<img width=\"640\" height=\"640\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-1024x1024.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Svaj. 'Radiola' single cover artwork\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/svaj-radiola-cover-1024x1024.webp 1024w, https://www.sid",
-      "date": "2026-12-05T00:00:00+00:00",
-      "category": "Release",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/svaj-radiola-single/"
-    },
-    {
-      "id": "6562222d1e0051fe2c27",
-      "artist": "Mouth Ulcers",
-      "title": "Mouth Ulcers Share Video For ‘The Figure’",
-      "summary": "<img width=\"640\" height=\"512\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-1024x819.webp\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Mouth Ulcers press photo for the single \"The Figure\"\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/mouth-ulcers-the-figure-band-10",
-      "date": "2026-12-05T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/mouth-ulcers-the-figure/"
-    },
-    {
-      "id": "3ab045ad3dc2e9718d30",
-      "artist": "The Memory Of Snow",
-      "title": "The Memory Of Snow – Obsidian Dust (Digital Album – Transmission Nova)",
-      "summary": "<img width=\"640\" height=\"640\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-1024x1024.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"The Memory Of Snow – \"Obsidian Dust\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/The-Memory-Of-Snow-1024x1024.jpg 1024w, https",
-      "date": "2026-12-04T00:00:00+00:00",
-      "category": "Release",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/the-memory-of-snow-obsidian-dust-review/"
-    },
-    {
-      "id": "4909d92cfea7f5f8ee74",
-      "artist": "Dancing Plague",
-      "title": "Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced!",
-      "summary": "Falling in love can make a perfectly rational individual behave like somebody under electronic surveillance. Every telephone call acquires enormous significance, every silence becomes suspicious, and an innocent walk around… The post Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced! appeared first on Post-Punk.com .",
-      "date": "2026-12-03T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "post-punk.com",
-      "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
+      "id": "lilinanna-vampire-desire-2026-12-08",
+      "artist": "Lilinanna",
+      "title": "Lilinanna releases ‘Vampire Desire’ single via Polypiel Records",
+      "summary": "Die italienische Darkwave-Künstlerin Lilinanna veröffentlichte am 29. Oktober 2026 die Single „Vampire Desire“ über das Madrider Label Polypiel Records. Es ist ihre dritte Veröffentlichung für das Label; das Video greift eine düstere Vampir- und Nosferatu-Bildsprache auf.",
+      "date": "2026-12-08T00:00:00+00:00",
+      "category": "Release / Video",
+      "publisher": "SIDE-LINE",
+      "url": "https://www.side-line.com/lilinanna-vampire-desire/"
     }
   ],
   "chart_highlights": [
     {
       "position": 1,
+      "artist": "The City Gates",
+      "title": "JŌHATSU",
+      "genre": "Post-Punk",
+      "release": "2026-12-16",
+      "url": "https://thecitygates.bandcamp.com/track/j-hatsu"
+    },
+    {
+      "position": 2,
+      "artist": "Saigon Blue Rain",
+      "title": "Pills",
+      "genre": "Darkwave / EBM / Industrial",
+      "release": "2026-12-16",
+      "url": "https://saigonbluerain.bandcamp.com/album/pills"
+    },
+    {
+      "position": 3,
+      "artist": "Amin & Tara",
+      "title": "Dear Chaos",
+      "genre": "Post-Punk / Industrial",
+      "release": "2026-12-15",
+      "url": "https://aminxtara.bandcamp.com/album/dear-chaos"
+    },
+    {
+      "position": 4,
       "artist": "Windy",
       "title": "Lost",
       "genre": "Post-Punk",
@@ -217,36 +241,12 @@
       "url": "https://windymusic.bandcamp.com/track/lost"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Rotersand",
       "title": "Private Firmament",
       "genre": "Dark Electro",
       "release": "2026-12-11",
       "url": "https://rotersand.bandcamp.com/album/private-firmament-lifelight"
-    },
-    {
-      "position": 3,
-      "artist": "Damage Control and Unit 187",
-      "title": "Rapture",
-      "genre": "Industrial",
-      "release": "2026-12-11",
-      "url": "https://damagecontrol5.bandcamp.com/album/rapture"
-    },
-    {
-      "position": 4,
-      "artist": "Gothminister launch Bandcamp,",
-      "title": "Evil X-Mas",
-      "genre": "EBM / Dark Electro / Synthpop",
-      "release": "2026-12-10",
-      "url": "https://officialgothminister.bandcamp.com/album/evil-x-mas-ep"
-    },
-    {
-      "position": 5,
-      "artist": "Rodrigo dl Moral",
-      "title": "Eveline",
-      "genre": "Darkwave / Synthpop",
-      "release": "2026-12-09",
-      "url": "https://www.side-line.com/rodrigo-dl-moral-eveline/"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
