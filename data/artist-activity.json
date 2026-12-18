@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T17:38:56+00:00",
+  "updated_at": "2026-12-18T18:06:55+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 144,
   "event_count": 0,
-  "news_count": 33,
+  "news_count": 36,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -115,6 +115,15 @@
       "url": "https://nachtfragment.de/index.php/artists/black-doldrums",
       "events": [],
       "news": [
+        {
+          "id": "590d7ce8fd1107adb322",
+          "title": "Black Doldrums release video for ‘Die With Me’",
+          "summary": "<img width=\"1200\" height=\"828\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums band photo\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp 1200w, https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo-300x207.webp 300w,",
+          "date": "2026-12-17T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/black-doldrums-die-with-me/"
+        },
         {
           "id": "86d35abe3a6db4dc2ccf",
           "title": "London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me”",
@@ -234,6 +243,15 @@
       "url": "https://nachtfragment.de/index.php/artists/dancing-plague",
       "events": [],
       "news": [
+        {
+          "id": "f2e21c070ae2d05189ba",
+          "title": "“Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy”",
+          "summary": "I found heaven in your smile I saw endless love in your eyes And it made me cry “Excess of sorrow laughs. Excess of joy weeps,” wrote William Blake in… The post “Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy” appeared first on Post-Punk.com .",
+          "date": "2026-12-18T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "post-punk.com",
+          "url": "https://post-punk.com/excess-of-joy-weeps-dancing-plague-drifts-through-silver-lake-in-lovestruck-video-for-tears-of-joy/"
+        },
         {
           "id": "4909d92cfea7f5f8ee74",
           "title": "Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced!",
@@ -1009,6 +1027,15 @@
       "url": "https://nachtfragment.de/index.php/artists/then-comes-silence",
       "events": [],
       "news": [
+        {
+          "id": "dc9e192eb1edff5df5d0",
+          "title": "Then Comes Silence top the Deutsche Alternative Charts with ‘Requiem Ballroom’, confirm European tour",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-requiem-ballroom.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence \"Requiem Ballroom\" album cover, Metropolis Records\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-requiem-ballroom.webp 1200w, https://www.side-line.com/wp-con",
+          "date": "2026-12-18T00:00:00+00:00",
+          "category": "Tour / Live",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-dac-tour/"
+        },
         {
           "id": "d53aa82eac4481668848",
           "title": "Agent Side Grinder Return with ‘The Choir’ and Announce 2027 European Tour with Then Comes Silence",

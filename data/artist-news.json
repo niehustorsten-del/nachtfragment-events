@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T17:37:02+00:00",
-  "instructions": "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte Beiträge aus vertrauenswürdigen Publisher-Feeds. Nur status=approved wird veröffentlicht.",
+  "updated_at": "2026-12-18T18:05:06+00:00",
+  "instructions": "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte, datierte, artistenspezifische Beiträge von ausdrücklich vertrauenswürdigen Label-, Booking-, Promoter- und redaktionellen Domains. Nur status=approved wird veröffentlicht.",
   "items": [
     {
       "id": "horror-vacui-shadows-sanctuary-review-2026-11-15",
@@ -483,8 +483,62 @@
       "date_note": "",
       "approval_method": "automatic_trusted_publisher_feed",
       "approved_at": "2026-12-16T17:37:02+00:00"
+    },
+    {
+      "id": "f2e21c070ae2d05189ba",
+      "artist": "Dancing Plague",
+      "artist_slug": "dancing-plague",
+      "title": "“Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy”",
+      "summary": "I found heaven in your smile I saw endless love in your eyes And it made me cry “Excess of sorrow laughs. Excess of joy weeps,” wrote William Blake in… The post “Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy” appeared first on Post-Punk.com .",
+      "date": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-18T18:05:06+00:00",
+      "category": "Video",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/excess-of-joy-weeps-dancing-plague-drifts-through-silver-lake-in-lovestruck-video-for-tears-of-joy/",
+      "source": "Post-Punk.com",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_source",
+      "approved_at": "2026-12-18T18:05:06+00:00"
+    },
+    {
+      "id": "dc9e192eb1edff5df5d0",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "Then Comes Silence top the Deutsche Alternative Charts with ‘Requiem Ballroom’, confirm European tour",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-requiem-ballroom.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence \"Requiem Ballroom\" album cover, Metropolis Records\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-requiem-ballroom.webp 1200w, https://www.side-line.com/wp-con",
+      "date": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-18T18:05:06+00:00",
+      "category": "Tour / Live",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-dac-tour/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_source",
+      "approved_at": "2026-12-18T18:05:06+00:00"
+    },
+    {
+      "id": "590d7ce8fd1107adb322",
+      "artist": "Black Doldrums",
+      "artist_slug": "black-doldrums",
+      "title": "Black Doldrums release video for ‘Die With Me’",
+      "summary": "<img width=\"1200\" height=\"828\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums band photo\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp 1200w, https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo-300x207.webp 300w,",
+      "date": "2026-12-17T00:00:00+00:00",
+      "discovered_at": "2026-12-18T18:05:06+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/black-doldrums-die-with-me/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_source",
+      "approved_at": "2026-12-18T18:05:06+00:00"
     }
   ],
-  "auto_approval_policy": "Automatische Freigabe ausschließlich für datierte, thematisch passende Artikel aus Side-Line Magazine und Post-Punk.com innerhalb der letzten 45 Tage; Suchtreffer, Verzeichnisse und unsichere Meldungen bleiben ungeprüft.",
+  "auto_approval_policy": "Automatische Freigabe nur bei expliziter Künstlernennung, Musikbezug, sichtbarem Veröffentlichungsdatum innerhalb der letzten 45 Tage und Quelle aus der Allowlist; unklare Suchtreffer bleiben needs_review.",
   "batch_approval_note": "Acht zuvor offene, datierte SIDE-LINE-Meldungen wurden nach Einzelprüfung ausdrücklich im Auftrag des Betreibers freigegeben. Bereits vorhandene Freigaben wurden nicht dupliziert."
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:37:02+00:00",
+  "updated_at": "2026-12-18T18:05:06+00:00",
   "lookback_days": 45,
   "artist_count": 144,
   "candidate_count": 1,
@@ -29,7 +29,7 @@
   "quality_policy": "Only dated publisher/search results from the last 45 days; artist directories and undated search snippets are excluded. All new items require editorial approval.",
   "filtered_out_directory_records": 12,
   "approval_mode": "mixed",
-  "auto_approval_policy": "Nur datierte, thematisch passende Beiträge aus Side-Line Magazine und Post-Punk.com werden automatisch freigegeben; alle Suchtreffer und unklaren Quellen bleiben needs_review.",
+  "auto_approval_policy": "Datiert, artistenspezifisch und musikbezogen: vertrauenswürdige Label-, Booking-, Promoter- und redaktionelle Domains werden automatisch freigegeben; unklare Quellen bleiben needs_review.",
   "last_batch_review": {
     "reviewed_at": "2026-12-07T23:10:00+00:00",
     "reviewed_candidates": 16,
