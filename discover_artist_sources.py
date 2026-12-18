@@ -27,8 +27,8 @@ CANDIDATES_FILE = ROOT / "data" / "artist-news-candidates.json"
 SOURCE_CONFIG = ROOT / "artist_news_sources.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentActivity/1.0"
 LOOKBACK_DAYS = 45
-TIMEOUT = 5
-MAX_WORKERS = 8
+TIMEOUT = 6
+MAX_WORKERS = 4
 MAX_RESULTS_PER_ARTIST = 10
 MAX_FEED_ITEMS = 500
 
@@ -93,6 +93,10 @@ def canonical_url(raw):
     if parts.scheme not in ("http", "https") or not parts.netloc:
         return ""
     host = parts.netloc.lower()
+    # Google News RSS uses redirect URLs under news.google.com. Keep article
+    # links intact; they resolve to the publisher when opened by a reader.
+    if host == "news.google.com" and parts.path.startswith("/rss/articles/"):
+        return parts._replace(fragment="", query="").geturl()
     if host.endswith("duckduckgo.com") or host.endswith("google.com") or host.endswith("bing.com"):
         return ""
     return parts._replace(fragment="", query="").geturl()
@@ -256,7 +260,7 @@ def collect_direct_sources(source_config, artists, now):
     return found
 
 
-def search(query):
+def search(query, shameless_only=False):
     encoded = quote_plus(query)
     providers = [
         ("Google News RSS", "https://news.google.com/rss/search?q=" + encoded + "&hl=en-US&gl=US&ceid=US:en", "xml"),
@@ -267,6 +271,10 @@ def search(query):
         ("DuckDuckGo Lite", "https://lite.duckduckgo.com/lite/?q=" + encoded, "html"),
         ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
     ]
+    if shameless_only:
+        # Shameless checks use Google News RSS only: it is the one provider
+        # that consistently returns dated, parseable results in this workflow.
+        providers = providers[:1]
     combined = []
     for provider, url, kind in providers:
         try:
@@ -288,6 +296,9 @@ def search(query):
                     item["search_provider"] = provider
                 combined.extend(results)
                 print(f"SEARCH_PROVIDER_OK provider={provider} results={len(results)}", flush=True)
+                # Use fallbacks only when the primary source has no results.
+                # This avoids hammering providers that are currently rate-limiting us.
+                break
             else:
                 print(f"SEARCH_PROVIDER_EMPTY provider={provider}", flush=True)
         except Exception as exc:
@@ -387,7 +398,10 @@ def discover_artist(row, source_config, cutoff, now):
     checked = 0
     for query in build_queries(name, source_config):
         shameless_query = "Shameless Promotion PR" in query
-        for result in search(query):
+        query_results = search(query, shameless_only=shameless_query)
+        if shameless_query:
+            print(f"SHAMELESS_DIRECT_QUERY artist={name} results={len(query_results)}", flush=True)
+        for result in query_results:
             checked += 1
             title = html.unescape(result.get("title", "")).strip()
             summary = html.unescape(result.get("summary", "")).strip()
@@ -427,7 +441,11 @@ def discover_artist(row, source_config, cutoff, now):
     unique = {}
     for item in found:
         unique.setdefault(item["url"], item)
-    return {"slug": slug, "name": name, "items": list(unique.values())[:MAX_RESULTS_PER_ARTIST], "checked": checked}
+    unique_items = list(unique.values())[:MAX_RESULTS_PER_ARTIST]
+    shameless_hits = sum(1 for item in unique_items if item.get("discovery_source") == "shameless_promotion_pr_direct_mention")
+    if shameless_hits:
+        print(f"SHAMELESS_DIRECT_HITS artist={name} hits={shameless_hits}", flush=True)
+    return {"slug": slug, "name": name, "items": unique_items, "checked": checked}
 
 
 def is_auto_approvable(item, cutoff, now, source_config):
