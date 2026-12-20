@@ -22,12 +22,12 @@ permissions:
 
 concurrency:
   group: nachtfragment-artist-activity
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build-feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v5
