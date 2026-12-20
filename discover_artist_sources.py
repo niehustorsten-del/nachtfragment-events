@@ -293,18 +293,16 @@ def collect_direct_sources(source_config, artists, now):
 def search(query):
     encoded = quote_plus(query)
     providers = [
+        ("Bing News RSS", "https://www.bing.com/news/search?format=rss&q=" + encoded, "xml"),
         ("Google News RSS", "https://news.google.com/rss/search?q=" + encoded + "&hl=en-US&gl=US&ceid=US:en", "xml"),
-        ("GDELT global news index", "https://api.gdeltproject.org/api/v2/doc/doc?" + urlencode({
-            "query": query, "mode": "ArtList", "format": "json", "maxrecords": "15",
-            "sort": "datedesc", "timespan": "45d"
-        }), "json"),
-        ("Google HTML", "https://www.google.com/search?q=" + encoded + "&num=10", "html"),
+        ("Mojeek HTML", "https://www.mojeek.com/search?q=" + encoded, "generic_html"),
+        ("DuckDuckGo HTML", "https://html.duckduckgo.com/html/?q=" + encoded, "generic_html"),
     ]
     combined = []
     for provider, url, kind in providers:
         try:
-            if kind in ("xml", "json"):
-                results = xml_search(url, "GDELT" if kind == "json" else provider)
+            if kind == "xml":
+                results = xml_search(url, provider)
             else:
                 request = Request(url, headers={
                     "User-Agent": UA,
@@ -313,16 +311,21 @@ def search(query):
                 })
                 with urlopen(request, timeout=TIMEOUT) as response:
                     raw = response.read(2_000_000).decode("utf-8", "replace")
-                parser = SearchResults()
-                parser.feed(raw)
-                results = [x for x in parser.items if x.get("url") and x.get("title")]
+                if kind == "generic_html":
+                    parser = DirectoryLinks()
+                    parser.feed(raw)
+                    results = [{"url": x["url"], "title": x["title"], "summary": ""} for x in parser.links if x.get("url") and x.get("title")]
+                else:
+                    parser = SearchResults()
+                    parser.feed(raw)
+                    results = [x for x in parser.items if x.get("url") and x.get("title")]
             if results:
                 for item in results:
                     item["search_provider"] = provider
                 combined.extend(results)
                 print(f"SEARCH_PROVIDER_OK provider={provider} results={len(results)}", flush=True)
-                # Use fallbacks only when the primary source has no results.
-                # This avoids hammering providers that are currently rate-limiting us.
+                # A successful provider is sufficient; only try fallbacks when it
+                # returns no usable results or is unavailable. This keeps requests bounded.
                 break
             else:
                 print(f"SEARCH_PROVIDER_EMPTY provider={provider}", flush=True)
