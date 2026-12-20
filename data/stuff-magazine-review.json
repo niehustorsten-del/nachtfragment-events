@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-20",
   "description": "Unsichere Treffer, die nicht automatisch veröffentlicht wurden.",
   "candidates": [
     {
@@ -266,6 +266,13 @@
       "name": "Post-punk and darkwave for a new age: A Projection ...",
       "url": "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed",
       "query": "Denmark independent darkwave synth post-punk record label official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Tattoo & Piercing in Borås and Jönköping",
+      "url": "https://darktattoo.se/en",
+      "query": "dark art blackwork tattoo studio Sweden official",
       "reason": "Official page reachable, but category match is not strong enough for automatic publication."
     }
   ]

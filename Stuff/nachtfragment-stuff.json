@@ -1,13 +1,13 @@
 {
   "title": "Nachtfragment Stuff – Worldwide Dark Culture Directory",
-  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29-auto-2026-12-06-germany-expanded-2026-12-08",
-  "updated": "2026-12-08",
+  "version": "2026-10-15-round4-dark-art-tattoo-labels-auto-2026-10-16-auto-2026-10-18-auto-2026-11-21-auto-2026-11-22-auto-2026-11-29-auto-2026-12-06-germany-expanded-2026-12-08-auto-2026-12-20",
+  "updated": "2026-12-20",
   "scope": "Worldwide dark culture directory: Alternative Fashion, Gothic Shops, Schmuck & Accessoires, Tattoo & Body Art, Ambiente / Home & Living, Clubs & Nightlife, Szene-Verzeichnisse, Labels / Music, Artists / Merch.",
   "excluded": [
     "📰 Magazine & Online-Medien",
     "🎪 Festivals & Events"
   ],
-  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately. Weekly automatic discovery added 8 reachable, category-matched entries on 2026-12-06; uncertain hits are logged separately. German entries were expanded on 2026-12-08 using reachable official business websites; country labels 'Deutschland' were standardized to 'Germany'.",
+  "verification_note": "Round 4: additions selected from official websites; duplicate names and URLs checked against the current dataset. Website activity and styling should be periodically rechecked. Weekly automatic discovery added 28 reachable, category-matched entries on 2026-10-16; uncertain hits are logged separately. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-10-18; uncertain hits are logged separately. Weekly automatic discovery added 7 reachable, category-matched entries on 2026-11-21; uncertain hits are logged separately. Weekly automatic discovery added 1 reachable, category-matched entries on 2026-11-22; uncertain hits are logged separately. Weekly automatic discovery added 24 reachable, category-matched entries on 2026-11-29; uncertain hits are logged separately. Weekly automatic discovery added 8 reachable, category-matched entries on 2026-12-06; uncertain hits are logged separately. German entries were expanded on 2026-12-08 using reachable official business websites; country labels 'Deutschland' were standardized to 'Germany'. Weekly automatic discovery added 20 reachable, category-matched entries on 2026-12-20; uncertain hits are logged separately.",
   "entries": [
     {
       "name": "Beserk",
@@ -4160,6 +4160,293 @@
         "Alternative"
       ],
       "url": "https://www.obscene-store.de/"
+    },
+    {
+      "name": "Shop Goth Clothing & Alt Aesthetic Outfits at Midnight Hour ...",
+      "category": [
+        "Alternative Fashion"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative Fashion",
+        "Punk"
+      ],
+      "url": "https://midnighthour.com"
+    },
+    {
+      "name": "Tattoo artist Meen Berlin – Blackwork & White-on-Black ...",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://omentattoo.de/en/tattoo-artists/meen"
+    },
+    {
+      "name": "Post-punk and darkwave for a new age: A Projection ...",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "EBM",
+        "Industrial"
+      ],
+      "url": "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed"
+    },
+    {
+      "name": "Schmuck mit Seele statt Massenware. Echte ...",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Schmuck",
+        "Handmade"
+      ],
+      "url": "https://drachensilber.de/en"
+    },
+    {
+      "name": "Skadi Jewellery Design - ornate silver jewellery handmade in ...",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Schmuck",
+        "Handmade"
+      ],
+      "url": "https://skadijewellery.com"
+    },
+    {
+      "name": "Best Tattoo Artists & Shops in Austria (2026)",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "Austria",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://tattoo.guide/austria"
+    },
+    {
+      "name": "Gothic Shop • Alternative Fashion",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "Switzerland",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Alternative",
+        "Mode"
+      ],
+      "url": "https://emp-online.ch/themen/gothic"
+    },
+    {
+      "name": "LA After Dark — An Interview with the Darkwave Records ...",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave"
+      ],
+      "url": "https://post-punk.com/la-after-dark-an-interview-with-the-darkwave-records-collective"
+    },
+    {
+      "name": "European indie record labels",
+      "category": [
+        "Labels / Music"
+      ],
+      "country": "Belgium",
+      "status": "verified",
+      "tags": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "url": "https://upsound.org/en/directories/indie-record-labels/eu-labels"
+    },
+    {
+      "name": "Des cavaliers cracheurs de feu et une créatrice de bijoux ...",
+      "category": [
+        "Schmuck & Accessoires"
+      ],
+      "country": "France",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Bijoux",
+        "Alternative"
+      ],
+      "url": "https://ici.fr/emissions/circuit-bleu-cote-experts-100-icaunais/auxerre/tina-et-joe-cavaliers-et-cracheurs-de-feu"
+    },
+    {
+      "name": "Tattoo Artist Uppsala & Stockholm - Tim Blackhands",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "Sweden",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://timblackhands.com/en"
+    },
+    {
+      "name": "Blackwork Tattoo",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://darkcrowtattoo.com/blackwork"
+    },
+    {
+      "name": "Wonderland 13 Store ★ Gothic Fashion Shop",
+      "category": [
+        "Gothic Shops"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Gothic",
+        "Dark Fashion",
+        "Alternative"
+      ],
+      "url": "https://wonderland13-store.com"
+    },
+    {
+      "name": "Homeware | Disturbia - Shop Women's Gothic, Alternative ...",
+      "category": [
+        "Ambiente / Home & Living"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "url": "https://disturbia.us/collections/homeware"
+    },
+    {
+      "name": "Gothic Room Decor ☣ | Discover Your Style in Our Shop!",
+      "category": [
+        "Ambiente / Home & Living"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "url": "https://figuren-shop.de/en/gothic-home-furnishings"
+    },
+    {
+      "name": "Gothic Home Decor",
+      "category": [
+        "Ambiente / Home & Living"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "url": "https://sininlinen.com/collections/gothic-home-decor"
+    },
+    {
+      "name": "Gothic Living Room Decor",
+      "category": [
+        "Ambiente / Home & Living"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "url": "https://fantasmagoria.shop/living-room"
+    },
+    {
+      "name": "Gothic Home Decor | Dark & Alternative Home Accessories",
+      "category": [
+        "Ambiente / Home & Living"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "url": "https://gothmall.com/collections/home-decor"
+    },
+    {
+      "name": "Gothic Deco and Home Lifestyle",
+      "category": [
+        "Ambiente / Home & Living"
+      ],
+      "country": "Germany",
+      "status": "verified",
+      "tags": [
+        "Gothic Home",
+        "Dark Living",
+        "Dekoration",
+        "Handmade"
+      ],
+      "url": "https://abaddon-mysticstore.de/en/gothic-home-lifestyle"
+    },
+    {
+      "name": "Min (@minblackwork) | Dark Art Tattoo Artist at The Fox Den ...",
+      "category": [
+        "Tattoo & Body Art"
+      ],
+      "country": "International",
+      "status": "verified",
+      "tags": [
+        "Blackwork",
+        "Dark Art",
+        "Tattoo"
+      ],
+      "url": "https://thefoxdenamsterdam.nl/artists/minblackwork"
     }
   ]
 }
