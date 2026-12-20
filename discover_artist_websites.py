@@ -158,7 +158,7 @@ def main():
  for row in artists:
   if not isinstance(row,dict):continue
   page=str(row.get("nachtfragment_url") or row.get("url") or "")
-  if re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I):valid.append(row)
+  if re.search(r"/index\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I):valid.append(row)
  cursor=int(old.get("next_index",0) or 0) % max(1,len(valid))
  batch=valid[cursor:cursor+BATCH_SIZE]
  if len(batch)<BATCH_SIZE and valid:batch+=valid[:BATCH_SIZE-len(batch)]
