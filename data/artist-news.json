@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:15:00+00:00",
+  "updated_at": "2026-12-20T12:52:58+00:00",
   "instructions": "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte, datierte, artistenspezifische Beiträge von ausdrücklich vertrauenswürdigen Label-, Booking-, Promoter- und redaktionellen Domains. Nur status=approved wird veröffentlicht.",
   "items": [
     {
@@ -589,6 +589,24 @@
       "publisher": "SIDE-LINE",
       "url": "https://www.side-line.com/kontravoid-europe-fall-tour-2026/",
       "status": "approved"
+    },
+    {
+      "id": "a7708ac234b91609a0ba",
+      "artist": "Kontravoid",
+      "artist_slug": "kontravoid",
+      "title": "Kontravoid – Sound Of The Void (Digital/CD/Vinyl Album – Artoffact Records)",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Kontravoid – \"Sound Of The Void\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid-300x300.jpg 300w, https://www.side-line.com/w",
+      "date": "2026-12-19T00:00:00+00:00",
+      "discovered_at": "2026-12-20T12:52:58+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/kontravoid-sound-of-the-void-review/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_source",
+      "approved_at": "2026-12-20T12:52:58+00:00"
     }
   ],
   "auto_approval_policy": "Automatische Freigabe nur bei expliziter Künstlernennung, Musikbezug, sichtbarem Veröffentlichungsdatum innerhalb der letzten 45 Tage und Quelle aus der Allowlist; unklare Suchtreffer bleiben needs_review.",

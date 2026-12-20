@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T11:14:51+00:00",
+  "updated_at": "2026-12-20T12:56:32+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 144,
   "event_count": 0,
-  "news_count": 40,
+  "news_count": 41,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -611,6 +611,15 @@
       "url": "https://nachtfragment.de/index.php/artists/kontravoid",
       "events": [],
       "news": [
+        {
+          "id": "a7708ac234b91609a0ba",
+          "title": "Kontravoid – Sound Of The Void (Digital/CD/Vinyl Album – Artoffact Records)",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Kontravoid – \"Sound Of The Void\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid-300x300.jpg 300w, https://www.side-line.com/w",
+          "date": "2026-12-19T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/kontravoid-sound-of-the-void-review/"
+        },
         {
           "id": "772d042d7fa7b199f779",
           "title": "Kontravoid & Spike Hellis Live in Kraków: An Explosive End to the Concert Year",
