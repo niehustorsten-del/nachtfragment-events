@@ -1,44 +1,8 @@
 {
-  "updated_at": "2026-12-16T16:26:48+00:00",
+  "updated_at": "2026-12-20T11:14:51+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 27,
+  "count": 24,
   "events": [
-    {
-      "id": "fliehende-stuerme-2026-12-18",
-      "artist": "Fliehende Stürme",
-      "date": "2026-12-18",
-      "title": "Live",
-      "url": "https://brokensilence.de/live/?s=Darkwave",
-      "venue": "Alte Hackerei",
-      "city": "Karlsruhe",
-      "source": "Broken Silence – Live on Tour",
-      "status": "needs_verification",
-      "category": "concert"
-    },
-    {
-      "id": "fliehende-stuerme-2026-12-19",
-      "artist": "Fliehende Stürme",
-      "date": "2026-12-19",
-      "title": "Live",
-      "url": "https://brokensilence.de/live/?s=Darkwave",
-      "venue": "Museumskeller",
-      "city": "Erfurt",
-      "source": "Broken Silence – Live on Tour",
-      "status": "needs_verification",
-      "category": "concert"
-    },
-    {
-      "id": "up-before-christmas-2026-12-19",
-      "artist": "Up before Christmas",
-      "date": "2026-12-19",
-      "title": "Up before Christmas",
-      "url": "https://slowpulseboy.dance/termine/",
-      "venue": "Zollkantine",
-      "city": "Bremen",
-      "source": "Slow Pulse Boy",
-      "status": "listed_check_venue",
-      "category": "clubnight"
-    },
     {
       "id": "0aa7e7b2f507e9aa",
       "artist": "Hinfort",
