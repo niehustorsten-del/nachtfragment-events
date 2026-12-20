@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-12-20T20:10:45+00:00",
+  "artist_count": 2,
+  "verified_count": 2,
+  "retained_count": 0,
+  "checked_candidates": 223,
+  "next_index": 30,
+  "batch_size": 30,
+  "artist_total": 146,
+  "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
+  "artists": {
+    "ayria": {
+      "url": "https://ayria.com/",
+      "domain": "ayria.com",
+      "title": "Ayria",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://ayria.com/feed/",
+        "https://ayria.com/feed",
+        "https://ayria.com/rss.xml",
+        "https://ayria.com/feed.xml",
+        "https://ayria.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://ayria.com/live",
+        "https://ayria.com/go/events/6682615",
+        "https://ayria.com/go/events/6682614",
+        "https://ayria.com/go/events/6682612",
+        "https://ayria.com/go/events/6682610",
+        "https://ayria.com/go/events/6682607",
+        "https://ayria.com/go/events/6682606",
+        "https://ayria.com/go/events/6682603"
+      ],
+      "artist": "Ayria",
+      "artist_slug": "ayria",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-20T20:10:45+00:00"
+    },
+    "customs": {
+      "url": "https://www.cbp.gov/",
+      "domain": "cbp.gov",
+      "title": "U.S. Customs and Border Protection | U.S. Customs and Border Protection",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.cbp.gov/feed/",
+        "https://www.cbp.gov/feed",
+        "https://www.cbp.gov/rss.xml",
+        "https://www.cbp.gov/feed.xml",
+        "https://www.cbp.gov/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.cbp.gov/travel/biometrics/media-releases",
+        "https://www.cbp.gov/newsroom/publications/general-aviation-airport-fact-sheets",
+        "https://www.cbp.gov/newsroom",
+        "https://www.cbp.gov/newsroom/media-releases/all",
+        "https://www.cbp.gov/newsroom/announcements",
+        "https://www.cbp.gov/newsroom/news/news-from-cbp",
+        "https://www.cbp.gov/newsroom/press",
+        "https://www.cbp.gov/newsroom/social-media-directory"
+      ],
+      "artist": "Customs",
+      "artist_slug": "customs",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-20T20:10:45+00:00"
+    }
+  }
+}
