@@ -13,7 +13,8 @@ ROOT=Path(__file__).resolve().parent
 ARTISTS=ROOT/"data"/"artists.json"
 OUTPUT=ROOT/"data"/"artist-websites.json"
 UA="Mozilla/5.0 (compatible; NachtfragmentBot/2.0; +https://nachtfragment.de)"
-TIMEOUT=12
+TIMEOUT=10
+BATCH_SIZE=30
 BLOCKED={"facebook.com","instagram.com","threads.net","x.com","twitter.com","tiktok.com","youtube.com","youtu.be","bandcamp.com","soundcloud.com","spotify.com","music.apple.com","discogs.com","last.fm","linktr.ee","beacons.ai","wikipedia.org","nachtfragment.de","google.com","bing.com","duckduckgo.com","mojeek.com"}
 MUSIC=re.compile(r"\b(music|band|artist|discography|tour|concert|release|album|single|darkwave|gothic|post.?punk|industrial|ebm|synth|coldwave|new wave|official)\b",re.I)
 NEWS_LINK=re.compile(r"(news|blog|journal|updates?|releases?|discography|tour|dates|live|concert|events?|media|press)",re.I)
@@ -94,9 +95,6 @@ def search(name):
  endpoints=[
   ("Bing RSS","https://www.bing.com/search?format=rss&q="+q,"xml"),
   ("Bing HTML","https://www.bing.com/search?q="+q+"&count=10","html"),
-  ("Mojeek","https://www.mojeek.com/search?q="+q,"html"),
-  ("DuckDuckGo HTML","https://html.duckduckgo.com/html/?q="+q,"html"),
-  ("Google","https://www.google.com/search?q="+q+"&num=10","html"),
  ]
  results=[];seen=set()
  for provider,url,kind in endpoints:
@@ -156,14 +154,25 @@ def main():
  artists=data.get("artists",[]) if isinstance(data,dict) else []
  old=load(OUTPUT,{"artists":{}});oldmap=old.get("artists",{})
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
- result={};verified=retained=checked=0
- for i,row in enumerate(artists,1):
+ valid=[]
+ for row in artists:
+  if not isinstance(row,dict):continue
+  page=str(row.get("nachtfragment_url") or row.get("url") or "")
+  if re.search(r"/index\\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I):valid.append(row)
+ cursor=int(old.get("next_index",0) or 0) % max(1,len(valid))
+ batch=valid[cursor:cursor+BATCH_SIZE]
+ if len(batch)<BATCH_SIZE and valid:batch+=valid[:BATCH_SIZE-len(batch)]
+ next_cursor=(cursor+len(batch)) % max(1,len(valid))
+ print(f"WEBSITE_BATCH start={cursor} size={len(batch)} total={len(valid)} next={next_cursor}",flush=True)
+ result=dict(oldmap);verified=retained=checked=0
+ for offset,row in enumerate(batch):
   if not isinstance(row,dict):continue
   name=str(row.get("name") or row.get("artist") or "").strip()
   page=str(row.get("nachtfragment_url") or row.get("url") or "")
   m=re.search(r"/index\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I)
   if not name or not m:continue
   slug=m.group(1).lower();previous=oldmap.get(slug,{})
+  i=cursor+offset+1
   candidates=[]
   for key in ("official_website","website","website_url"):
    if row.get(key):candidates.append((canonical(row[key]),"artist-data"))
@@ -186,8 +195,9 @@ def main():
   else:print(f"WEBSITE_NOT_FOUND [{i}/{len(artists)}] {name}",flush=True)
   time.sleep(0.35)
  payload={"updated_at":now,"artist_count":len(result),"verified_count":verified,"retained_count":retained,"checked_candidates":checked,
+  "next_index":next_cursor,"batch_size":BATCH_SIZE,"artist_total":len(valid),
   "description":"Verified official artist websites, public feeds and same-domain news/live pages.","artists":result}
  tmp=OUTPUT.with_suffix(".json.tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUTPUT)
- print(f"WEBSITE_DISCOVERY_DONE total={len(artists)} verified={verified} retained={retained} checked={checked}",flush=True)
+ print(f"WEBSITE_DISCOVERY_DONE batch={len(batch)} total_artists={len(valid)} stored_sites={len(result)} verified={verified} retained={retained} checked={checked} next_index={next_cursor}",flush=True)
 
 if __name__=="__main__":main()
