@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T22:53:22.092003+00:00",
+  "updated_at": "2026-12-20T13:22:54.939336+00:00",
   "source": "Live crawl of Nachtfragment public sitemap and artist pages",
-  "count": 144,
+  "count": 146,
   "artists": [
     {
       "name": "2DCAT",
@@ -86,6 +86,10 @@
     {
       "name": "Customs",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/customs"
+    },
+    {
+      "name": "CØLDSTAR",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/coldstar"
     },
     {
       "name": "D'Arcy",
@@ -418,6 +422,10 @@
     {
       "name": "REIN",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rein"
+    },
+    {
+      "name": "Rosa Damask",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rosa-damask"
     },
     {
       "name": "Sacred Skin",

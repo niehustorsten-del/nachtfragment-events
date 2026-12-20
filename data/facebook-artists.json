@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T22:57:44.654863+00:00",
+  "updated_at": "2026-12-20T13:27:27.099392+00:00",
   "source": "Live Nachtfragment artist crawl, official page links and publicly indexed search results",
-  "count": 144,
+  "count": 146,
   "notice": "Facebook matches are suggestions requiring manual verification. Following is always manual; no Facebook login or automated follow actions.",
   "artists": [
     {
@@ -343,6 +343,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/Customs",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "CØLDSTAR",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/coldstar",
+      "facebook_url": "https://www.facebook.com/coldstarmusic",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/coldstarmusic",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
@@ -1545,6 +1562,23 @@
       "candidates": [
         {
           "url": "https://www.facebook.com/reinofficialmusic",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "Rosa Damask",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rosa-damask",
+      "facebook_url": "https://www.facebook.com/nastiareigel",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/nastiareigel",
           "title": "Auf der Nachtfragment-Artistseite verlinkt",
           "snippet": "",
           "score": 5,
