@@ -209,6 +209,19 @@ def collect_direct_sources(source_config, artists, now):
     for item in source_config.get("direct_feeds", []):
         if isinstance(item, dict) and item.get("url"):
             sources.append((item.get("name", "Publisher feed"), item["url"], "feed"))
+
+    # Official artist websites are discovered and verified in a separate step.
+    # Only same-domain public RSS/Atom feeds from verified artist sites are polled.
+    website_data = load_json(ROOT / "data" / "artist-websites.json", {"artists": {}})
+    website_map = website_data.get("artists", {}) if isinstance(website_data, dict) else {}
+    for slug, site in website_map.items():
+        if not isinstance(site, dict) or site.get("verified") is not True:
+            continue
+        artist_label = str(site.get("artist") or slug).strip()
+        for feed_url in site.get("feeds", []):
+            if isinstance(feed_url, str) and feed_url.startswith(("https://", "http://")):
+                sources.append((f"Official website: {artist_label}", feed_url, "feed"))
+
     for source_name, source_url, kind in sources:
         try:
             request = Request(source_url, headers={"User-Agent": UA, "Accept": "text/html,application/rss+xml,application/atom+xml,*/*"})
