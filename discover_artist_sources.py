@@ -220,7 +220,10 @@ def collect_direct_sources(source_config, artists, now):
         artist_label = str(site.get("artist") or slug).strip()
         for feed_url in site.get("feeds", []):
             if isinstance(feed_url, str) and feed_url.startswith(("https://", "http://")):
-                sources.append((f"Official website: {artist_label}", feed_url, "feed"))
+                sources.append((f"Official website feed: {artist_label}", feed_url, "feed"))
+        for page_url in site.get("web_pages", []):
+            if isinstance(page_url, str) and page_url.startswith(("https://", "http://")):
+                sources.append((f"Official website page: {artist_label}", page_url, "webpage"))
 
     for source_name, source_url, kind in sources:
         try:
@@ -229,6 +232,23 @@ def collect_direct_sources(source_config, artists, now):
                 raw = response.read(2_000_000).decode("utf-8", "replace")
             if kind == "feed":
                 rows = xml_search(source_url, source_name)
+            elif kind == "webpage":
+                title_match = re.search(r"<title[^>]*>(.*?)</title>", raw, re.I | re.S)
+                title = html.unescape(re.sub(r"<[^>]+>", " ", title_match.group(1))).strip() if title_match else ""
+                description_match = re.search(
+                    r'<meta[^>]+(?:name|property)=["\'](?:description|og:description|article:published_time|datePublished|date)["\'][^>]+content=["\']([^"\']+)',
+                    raw, re.I
+                )
+                description = html.unescape(description_match.group(1)).strip() if description_match else ""
+                date_values = re.findall(
+                    r'<meta[^>]+(?:property|name)=["\'](?:article:published_time|article:modified_time|datePublished|date|pubdate)["\'][^>]+content=["\']([^"\']+)',
+                    raw, re.I
+                )
+                date_values += re.findall(r'<time[^>]+datetime=["\']([^"\']+)', raw, re.I)
+                visible = html.unescape(re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", raw, flags=re.I | re.S))
+                visible = " ".join(re.sub(r"<[^>]+>", " ", visible).split())[:1800]
+                rows = [{"url": source_url, "title": title, "summary": (description + " " + visible).strip(),
+                         "date_text": " ".join(date_values)}] if title else []
             else:
                 parser = DirectoryLinks()
                 parser.feed(raw)
@@ -260,7 +280,7 @@ def collect_direct_sources(source_config, artists, now):
                         "discovered_at": now.isoformat(timespec="seconds"),
                         "category": category(combined), "publisher": urlsplit(url).netloc.lower().removeprefix("www."),
                         "url": url, "source": source_name,
-                        "source_type": "publisher_feed" if kind == "feed" else "scene_directory",
+                        "source_type": "publisher_feed" if kind == "feed" else ("official_artist_website" if kind == "webpage" else "scene_directory"),
                         "status": "needs_review",
                         "date_note": "Publication date not visible at source" if not published else "",
                     })
