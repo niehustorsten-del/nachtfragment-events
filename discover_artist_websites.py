@@ -34,7 +34,6 @@ def canonical(raw,base=""):
  p=urlsplit(raw)
  if p.scheme not in ("http","https") or not p.hostname:return ""
  h=host(raw)
- if any(h==d or h.endswith("."+d) for d in BLOCKED):return ""
  q=parse_qs(p.query)
  if h.endswith("bing.com") and q.get("u"):
   v=q["u"][0]
@@ -50,6 +49,7 @@ def canonical(raw,base=""):
  if h.endswith("duckduckgo.com") and p.path.startswith("/l/"):
   target=q.get("uddg")
   if target:return canonical(unquote(target[0]))
+ if any(h==d or h.endswith("."+d) for d in BLOCKED):return ""
  return urlunsplit((p.scheme,p.netloc,p.path or "/", "", ""))
 
 def fetch(url,accept="text/html,application/xhtml+xml,*/*",limit=1800000):
