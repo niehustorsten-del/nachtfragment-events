@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-18T19:10:57+00:00",
+  "updated_at": "2026-12-20T14:52:59+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -8,8 +8,8 @@
     "charts": "data/music-charts.json"
   },
   "counts": {
-    "artists_in_directory": 144,
-    "approved_news": 40,
+    "artists_in_directory": 146,
+    "approved_news": 41,
     "video_news": 6,
     "chart_highlights": 5
   },
@@ -127,6 +127,16 @@
   ],
   "news": [
     {
+      "id": "a7708ac234b91609a0ba",
+      "artist": "Kontravoid",
+      "title": "Kontravoid – Sound Of The Void (Digital/CD/Vinyl Album – Artoffact Records)",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Kontravoid – \"Sound Of The Void\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Kontravoid.jpg 1200w, https://www.side-line.com/wp-",
+      "date": "2026-12-19T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/kontravoid-sound-of-the-void-review/"
+    },
+    {
       "id": "f2e21c070ae2d05189ba",
       "artist": "Dancing Plague",
       "title": "“Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy”",
@@ -195,21 +205,35 @@
       "category": "Interview",
       "publisher": "side-line.com",
       "url": "https://www.side-line.com/agent-side-grinder-interview/"
-    },
-    {
-      "id": "lilinanna-vampire-desire-2026-12-08",
-      "artist": "Lilinanna",
-      "title": "Lilinanna releases ‘Vampire Desire’ single via Polypiel Records",
-      "summary": "Die italienische Darkwave-Künstlerin Lilinanna veröffentlichte am 29. Oktober 2026 die Single „Vampire Desire“ über das Madrider Label Polypiel Records. Es ist ihre dritte Veröffentlichung für das Label; das Video greift eine düstere Vampir- und Nosferatu-Bildsprache auf.",
-      "date": "2026-12-08T00:00:00+00:00",
-      "category": "Release / Video",
-      "publisher": "SIDE-LINE",
-      "url": "https://www.side-line.com/lilinanna-vampire-desire/"
     }
   ],
   "chart_highlights": [
     {
       "position": 1,
+      "artist": "KY",
+      "title": "Not in Love",
+      "genre": "EBM / Dark Electro / Synthpop",
+      "release": "2026-12-18",
+      "url": "https://www.side-line.com/ky-not-in-love-acoustic-version/"
+    },
+    {
+      "position": 2,
+      "artist": "Mutual Shock and Hot Hail",
+      "title": "Minderaser",
+      "genre": "Synthpop",
+      "release": "2026-12-17",
+      "url": "https://mutualshock.bandcamp.com/track/minderaser-feat-hot-hail"
+    },
+    {
+      "position": 3,
+      "artist": "Betume",
+      "title": "Cães de Guerra",
+      "genre": "Post-Punk",
+      "release": "2026-12-17",
+      "url": "https://betume.bandcamp.com/track/c-es-de-guerra"
+    },
+    {
+      "position": 4,
       "artist": "The City Gates",
       "title": "JŌHATSU",
       "genre": "Post-Punk",
@@ -217,36 +241,12 @@
       "url": "https://thecitygates.bandcamp.com/track/j-hatsu"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Saigon Blue Rain",
       "title": "Pills",
       "genre": "Darkwave / EBM / Industrial",
       "release": "2026-12-16",
       "url": "https://saigonbluerain.bandcamp.com/album/pills"
-    },
-    {
-      "position": 3,
-      "artist": "Amin & Tara",
-      "title": "Dear Chaos",
-      "genre": "Post-Punk / Industrial",
-      "release": "2026-12-15",
-      "url": "https://aminxtara.bandcamp.com/album/dear-chaos"
-    },
-    {
-      "position": 4,
-      "artist": "Windy",
-      "title": "Lost",
-      "genre": "Post-Punk",
-      "release": "2026-12-11",
-      "url": "https://windymusic.bandcamp.com/track/lost"
-    },
-    {
-      "position": 5,
-      "artist": "Rotersand",
-      "title": "Private Firmament",
-      "genre": "Dark Electro",
-      "release": "2026-12-11",
-      "url": "https://rotersand.bandcamp.com/album/private-firmament-lifelight"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
