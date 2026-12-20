@@ -1,5 +1,182 @@
 [
   {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Darkwave Music Magazine | About Other Voices",
+    "city": "Barcelona",
+    "source": "https://other-voices.com/about",
+    "score": 12
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Post-punk and darkwave for a new age: A Projection ...",
+    "city": "Cologne",
+    "source": "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "LAVA XV Industrial Mayhem Club Night London FREE ...",
+    "city": "London",
+    "source": "https://instagram.com/p/DgnB0vQooII",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Just another Monday night at Berlin's oldest and longest ...",
+    "city": "Berlin",
+    "source": "https://facebook.com/nightnailmusic/posts/just-another-monday-night-at-berlins-oldest-and-longest-running-goth-club-thank/1896418365473988",
+    "score": 7
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Dark Party | Das Gothic Party Verzeichnis",
+    "city": "Essen",
+    "source": "https://dark-party.de",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Dark Venue Guide – Savetier",
+    "city": "Vienna",
+    "source": "https://savetier.eu/venues",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Gothic Shop - Mens and Womens Gothic Brands",
+    "city": "London",
+    "source": "https://emp.co.uk/topics/gothic",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Gothic Shop: Kleidung, Deko & Geschenke | Horror-Shop",
+    "city": "Malta",
+    "source": "https://horror-shop.com/collections/gothic-shop",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Gothic Shop • Alternative Fashion",
+    "city": null,
+    "source": "https://emp.de/themen/gothic",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "BOUDOIR NOIR Gothic Shop",
+    "city": null,
+    "source": "https://boudoir-noir.de",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "VampireFreaks Goth Clothes- Emo, Punk, Alternative ...",
+    "city": "Malta",
+    "source": "https://vampirefreaks.com/en-de",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate_web_search",
+    "name": "DARK EAST - FESTIVAL 2027 - TixforGigs Shop",
+    "city": "",
+    "source": "https://tixforgigs.shop/events/75462",
+    "score": 11
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "published_web_search",
+    "name": "Berlin Darknights Festival - presented by Synthpop ...",
+    "city": "Berlin",
+    "source": "https://www.berlin.de/en/tickets/concerts/berlin-darknights-festival-presented-by-synthpop-eventmanagement-7ef52e39-835c-47b9-8ebc-fca113bd09f7/",
+    "score": 12
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate_web_search",
+    "name": "Dark Party | Das Gothic Party Verzeichnis",
+    "city": "Essen",
+    "source": "https://dark-party.de/",
+    "score": 13
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "source_error",
+    "source": "https://www.plage-noire.de/",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate",
+    "name": "Darkness Party",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Weimar",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate",
+    "name": "A Life Divided – The Closing Tour",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Magdeburg",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate",
+    "name": "Then Comes Silence live - Hannover",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-20T10:10:30.417084+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Chemnitz",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
     "timestamp": "2026-12-13T19:07:55.418353+00:00",
     "type": "directory_imported",
     "record_type": "club",

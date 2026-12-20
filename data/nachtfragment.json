@@ -7466,7 +7466,7 @@
     "quality_status": "red",
     "quality_label": "🔴 Termin nicht aktuell",
     "quality_note": "Kein aktueller bzw. wiederkehrender Terminindikator vorhanden.",
-    "quality_checked_at": "2026-12-13T19:07:55.418353+00:00"
+    "quality_checked_at": "2026-12-20T10:10:30.417084+00:00"
   },
   {
     "id": "directory-831e2591d0b26f",
@@ -9925,7 +9925,7 @@
     "quality_status": "green",
     "quality_label": "🟢 geprüft / relevante Veranstaltung",
     "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
-    "quality_checked_at": "2026-12-13T19:07:55.418353+00:00"
+    "quality_checked_at": "2026-12-20T10:10:30.417084+00:00"
   },
   {
     "id": "directory-b9bed8776281ca",
@@ -11153,6 +11153,581 @@
     "online_only": false,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Goth+club+nights+across+Europe%2C+part+...%2C+Manchester%2C+Polen",
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Goth+club+nights+across+Europe%2C+part+...%2C+Manchester%2C+Polen",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "search-082f3549e880cc",
+    "record_type": "event",
+    "name": "Berlin Darknights Festival - presented by Synthpop ...",
+    "city": "Berlin",
+    "country_name": "Europa",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop"
+    ],
+    "szenerelevanz": [
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop"
+    ],
+    "szenerelevanz_labels": [
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop"
+    ],
+    "url": "https://www.berlin.de/en/tickets/concerts/berlin-darknights-festival-presented-by-synthpop-eventmanagement-7ef52e39-835c-47b9-8ebc-fca113bd09f7/",
+    "source_url": "https://www.berlin.de/en/tickets/concerts/berlin-darknights-festival-presented-by-synthpop-eventmanagement-7ef52e39-835c-47b9-8ebc-fca113bd09f7/",
+    "date_text": "29/01/2027",
+    "verified": true,
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 12,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Ort erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://www.berlin.de/en/tickets/concerts/berlin-darknights-festival-presented-by-synthpop-eventmanagement-7ef52e39-835c-47b9-8ebc-fca113bd09f7/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "search_query": "Gothic Darkwave EBM events Europe 2027 festival",
+    "search_snippet": "Am 29. und 30. Januar 2027 wird der Festsaal Kreuzberg zum Treffpunkt für Fans von Synthpop, EBM, Darkwave und Industrial.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Berlin+Darknights+Festival+-+presented+by+Synthpop+...%2C+Berlin%2C+Europa",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Berlin+Darknights+Festival+-+presented+by+Synthpop+...%2C+Berlin%2C+Europa",
+    "google_maps_status": "search_link",
+    "geocoded": false,
+    "verified_date": "2026-12-20",
+    "quality_status": "green",
+    "quality_label": "🟢 geprüft / relevante Veranstaltung",
+    "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
+    "quality_checked_at": "2026-12-20T10:10:30.417084+00:00"
+  },
+  {
+    "id": "directory-ddbbcc69ac7313",
+    "record_type": "shop",
+    "name": "BOUDOIR NOIR Gothic Shop",
+    "city": null,
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://boudoir-noir.de",
+    "source_url": "https://boudoir-noir.de",
+    "description": "Die neuesten Gothic Styles angesagter Marken wie PUNK RAVE, Devil Fashion, Killstar und vielen · Gothic Kleider von zart bis hart mit Victorian Goth Opulenz oder ...",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://boudoir-noir.de"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BOUDOIR+NOIR+Gothic+Shop%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=BOUDOIR+NOIR+Gothic+Shop%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-bd573bb86896e2",
+    "record_type": "shop",
+    "name": "Gothic Shop • Alternative Fashion",
+    "city": null,
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://emp.de/themen/gothic",
+    "source_url": "https://emp.de/themen/gothic",
+    "description": "✓ Trendige Outfits. Auswahl an Gothic Kleidung für Männer, Schuhe, Mäntel, T-Shirts, Tops, Pullover, Jacken, Corsagen, Hemden, Hosen,",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://emp.de/themen/gothic"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Shop+%E2%80%A2+Alternative+Fashion%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Shop+%E2%80%A2+Alternative+Fashion%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-e15918ea10f11b",
+    "record_type": "shop",
+    "name": "Gothic Shop: Kleidung, Deko & Geschenke | Horror-Shop",
+    "city": "Malta",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave"
+    ],
+    "url": "https://horror-shop.com/collections/gothic-shop",
+    "source_url": "https://horror-shop.com/collections/gothic-shop",
+    "description": "Gothic Shop für Kleidung, Deko und Wohnaccessoires: Korsetts, Killstar, Kerzenleuchter und Gothic Geschenke. Jetzt online bestellen!",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://horror-shop.com/collections/gothic-shop"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Shop%3A+Kleidung%2C+Deko+%26+Geschenke+%7C+Horror-Shop%2C+Malta%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Shop%3A+Kleidung%2C+Deko+%26+Geschenke+%7C+Horror-Shop%2C+Malta%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-4af0e07997012d",
+    "record_type": "shop",
+    "name": "Gothic Shop - Mens and Womens Gothic Brands",
+    "city": "London",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://emp.co.uk/topics/gothic",
+    "source_url": "https://emp.co.uk/topics/gothic",
+    "description": "EMP offers a wide range of unusual Gothic clothing, Gothic jewellery and many more accessories to suit your lifestyle. New to Gothic? We've gathered ...",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://emp.co.uk/topics/gothic"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Shop+-+Mens+and+Womens+Gothic+Brands%2C+London%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Shop+-+Mens+and+Womens+Gothic+Brands%2C+London%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-bc51b62644c085",
+    "record_type": "club",
+    "name": "Dark Venue Guide – Savetier",
+    "city": "Vienna",
+    "country_name": "Deutschland",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://savetier.eu/venues",
+    "source_url": "https://savetier.eu/venues",
+    "description": "Wave night every Monday (Blue Monday). Gothic and dark 80s events every month, sometimes concerts. features gothic and industrial nights.",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://savetier.eu/venues"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Venue+Guide+%E2%80%93+Savetier%2C+Vienna%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dark+Venue+Guide+%E2%80%93+Savetier%2C+Vienna%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-a9b5a744ee6e3c",
+    "record_type": "club",
+    "name": "Dark Party | Das Gothic Party Verzeichnis",
+    "city": "Essen",
+    "country_name": "Deutschland",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://dark-party.de",
+    "source_url": "https://dark-party.de",
+    "description": "Dein Party Kalender für die schwarze Szene. Gothic, Industrial, Electro, EBM, Darkwave und Mittelalter Veranstaltungen.",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://dark-party.de"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Essen%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Essen%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-00af9f5d56e068",
+    "record_type": "club",
+    "name": "Just another Monday night at Berlin's oldest and longest ...",
+    "city": "Berlin",
+    "country_name": null,
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "postpunk_deathrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "🕷️ Post-Punk / Deathrock"
+    ],
+    "url": "https://facebook.com/nightnailmusic/posts/just-another-monday-night-at-berlins-oldest-and-longest-running-goth-club-thank/1896418365473988",
+    "source_url": "https://facebook.com/nightnailmusic/posts/just-another-monday-night-at-berlins-oldest-and-longest-running-goth-club-thank/1896418365473988",
+    "description": "Just another Monday night at Berlin's oldest and longest running goth club. #darkwave #postpunk #berlin ・ gothic, dark wave, and post-punk ...",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 7,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://facebook.com/nightnailmusic/posts/just-another-monday-night-at-berlins-oldest-and-longest-running-goth-club-thank/1896418365473988"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Just+another+Monday+night+at+Berlin%27s+oldest+and+longest+...%2C+Berlin",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Just+another+Monday+night+at+Berlin%27s+oldest+and+longest+...%2C+Berlin",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-0f8fd48a668824",
+    "record_type": "club",
+    "name": "LAVA XV Industrial Mayhem Club Night London FREE ...",
+    "city": "London",
+    "country_name": "Frankreich",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "ebm_industrial",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://instagram.com/p/DgnB0vQooII",
+    "source_url": "https://instagram.com/p/DgnB0vQooII",
+    "description": "LAVA XV Industrial Mayhem Club Night London FREE ENTRY Industrial Rock, Industrial Goth, Industrial Metal, Aggrotech, EBM Live Music",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://instagram.com/p/DgnB0vQooII"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LAVA+XV+Industrial+Mayhem+Club+Night+London+FREE+...%2C+London%2C+Frankreich",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=LAVA+XV+Industrial+Mayhem+Club+Night+London+FREE+...%2C+London%2C+Frankreich",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-64a70fd95f7059",
+    "record_type": "magazine",
+    "name": "Post-punk and darkwave for a new age: A Projection ...",
+    "city": "Cologne",
+    "country_name": "Deutschland",
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed",
+    "source_url": "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed",
+    "description": "We caught up with the band in Cologne, to discuss how they have evolved since their debut album, the difference between synth and post-punk and ...",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://messedmag.com/2018/08/23/post-punk-and-darkwave-for-a-new-age-a-projection-interviewed"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Post-punk+and+darkwave+for+a+new+age%3A+A+Projection+...%2C+Cologne%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Post-punk+and+darkwave+for+a+new+age%3A+A+Projection+...%2C+Cologne%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-7fe9d765aa6a5d",
+    "record_type": "magazine",
+    "name": "Darkwave Music Magazine | About Other Voices",
+    "city": "Barcelona",
+    "country_name": "Spanien",
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "darkwave_wave",
+      "ebm_industrial",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://other-voices.com/about",
+    "source_url": "https://other-voices.com/about",
+    "description": "An Independent Darkwave Music Magazine. Other Voices is an independent darkwave music magazine focused on post-punk, EBM and underground electronic culture.",
+    "verified": true,
+    "verified_date": "2026-12-20",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 12,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://other-voices.com/about"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "last_source_check": "2026-12-20T10:10:30.417084+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Darkwave+Music+Magazine+%7C+About+Other+Voices%2C+Barcelona%2C+Spanien",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Darkwave+Music+Magazine+%7C+About+Other+Voices%2C+Barcelona%2C+Spanien",
     "google_maps_status": "search_link",
     "geocoded": false
   }

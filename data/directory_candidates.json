@@ -1975,5 +1975,374 @@
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Events%2C+Auckland%2C+Malta",
     "google_maps_status": "search_link",
     "geocoded": false
+  },
+  {
+    "id": "auto-bd91ec831b4170",
+    "record_type": "event",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Chemnitz",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/anne-clark-band-edge-of-silence-tour-chemnitz-2027-01-14/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2027-01-14",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Anne+Clark+%26+Band+-+Edge+Of+Silence+Tour+-+Chemnitz%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Anne+Clark+%26+Band+-+Edge+Of+Silence+Tour+-+Chemnitz%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-cb645a8248d552",
+    "record_type": "event",
+    "name": "Then Comes Silence live - Hannover",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/then-comes-silence-live-hannover-2027-01-14/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2027-01-14",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Then+Comes+Silence+live+-+Hannover%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Then+Comes+Silence+live+-+Hannover%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-ae09abf465ec0d",
+    "record_type": "event",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Magdeburg",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/anne-clark-band-edge-of-silence-tour-magdeburg-2027-01-15/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2027-01-15",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Anne+Clark+%26+Band+-+Edge+Of+Silence+Tour+-+Magdeburg%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Anne+Clark+%26+Band+-+Edge+Of+Silence+Tour+-+Magdeburg%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-7344757be35194",
+    "record_type": "event",
+    "name": "A Life Divided – The Closing Tour",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/a-life-divided-the-closing-tour-oberhausen-2027-01-15/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2027-01-15",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=A+Life+Divided+%E2%80%93+The+Closing+Tour%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=A+Life+Divided+%E2%80%93+The+Closing+Tour%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-cc8bc1789035ec",
+    "record_type": "event",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Weimar",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/anne-clark-band-edge-of-silence-tour-weimar-2027-01-16/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2027-01-16",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Anne+Clark+%26+Band+-+Edge+Of+Silence+Tour+-+Weimar%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Anne+Clark+%26+Band+-+Edge+Of+Silence+Tour+-+Weimar%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "auto-abf4dfec1aac4b",
+    "record_type": "event",
+    "name": "Darkness Party",
+    "city": null,
+    "country": "DE",
+    "country_name": "Deutschland",
+    "type": [
+      "event"
+    ],
+    "categories": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkandalternativeworld.de/veranstaltungen/darkness-party-luebeck-2027-01-16/",
+    "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
+    "date_text": "2027-01-16",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "confidence_score": 6,
+    "confidence_reasons": [
+      "hoch priorisierte Quelle",
+      "Datum erkannt",
+      "Szene-Keywords erkannt"
+    ],
+    "auto_sources": [
+      "https://darkandalternativeworld.de/veranstaltungen/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Darkness+Party%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Darkness+Party%2C+Deutschland",
+    "geocoded": false,
+    "google_maps_status": "search_link"
+  },
+  {
+    "id": "search-a9b5a744ee6e3c",
+    "record_type": "event",
+    "name": "Dark Party | Das Gothic Party Verzeichnis",
+    "city": "Essen",
+    "country_name": "Deutschland",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://dark-party.de/",
+    "source_url": "https://dark-party.de/",
+    "date_text": "20.12.2026",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 13,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Ort erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://dark-party.de/"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "search_query": "Gothic events festival 2027 Germany Darkwave EBM Industrial",
+    "search_snippet": "Dein Party Kalender für die schwarze Szene. Gothic, Industrial, Electro, EBM, Darkwave und Mittelalter Veranstaltungen ... LA NUIT des VAMPIRES Samstag 02.01.2027 ...",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Essen%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Dark+Party+%7C+Das+Gothic+Party+Verzeichnis%2C+Essen%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "search-d46ad3fd264684",
+    "record_type": "event",
+    "name": "DARK EAST - FESTIVAL 2027 - TixforGigs Shop",
+    "city": null,
+    "country_name": "Europa",
+    "type": [
+      "event",
+      "festival"
+    ],
+    "categories": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "postpunk_deathrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🕷️ Post-Punk / Deathrock"
+    ],
+    "url": "https://tixforgigs.shop/events/75462",
+    "source_url": "https://tixforgigs.shop/events/75462",
+    "date_text": "27.03.2027",
+    "verified": false,
+    "aktivitaet": "unchecked",
+    "aktivitaet_label": "⚪ nicht ausreichend geprüft",
+    "discovery_status": "candidate",
+    "auto_discovered": true,
+    "search_discovered": true,
+    "confidence_score": 11,
+    "confidence_reasons": [
+      "Websuche gefunden",
+      "Originalseite abgerufen",
+      "Datum erkannt",
+      "Szenebegriffe auf Originalseite gefunden"
+    ],
+    "auto_sources": [
+      "https://tixforgigs.shop/events/75462"
+    ],
+    "discovered_at": "2026-12-20T10:10:30.417084+00:00",
+    "search_query": "Gothic Darkwave EBM events Europe 2027 festival",
+    "search_snippet": "DARK EAST - FESTIVAL 2027 am 27.03.2027 | East-Club Bischofswerda, Bischofswerda | Tickets ab 42,90 €",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DARK+EAST+-+FESTIVAL+2027+-+TixforGigs+Shop%2C+Europa",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=DARK+EAST+-+FESTIVAL+2027+-+TixforGigs+Shop%2C+Europa",
+    "google_maps_status": "search_link",
+    "geocoded": false
   }
 ]
