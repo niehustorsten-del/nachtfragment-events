@@ -28,7 +28,8 @@ SOURCE_CONFIG = ROOT / "artist_news_sources.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentActivity/1.0"
 LOOKBACK_DAYS = 45
 TIMEOUT = 6
-MAX_WORKERS = 4
+MAX_WORKERS = 2
+BATCH_SIZE = 30
 MAX_RESULTS_PER_ARTIST = 10
 MAX_FEED_ITEMS = 500
 
@@ -294,9 +295,7 @@ def search(query):
     encoded = quote_plus(query)
     providers = [
         ("Bing News RSS", "https://www.bing.com/news/search?format=rss&q=" + encoded, "xml"),
-        ("Google News RSS", "https://news.google.com/rss/search?q=" + encoded + "&hl=en-US&gl=US&ceid=US:en", "xml"),
-        ("Mojeek HTML", "https://www.mojeek.com/search?q=" + encoded, "generic_html"),
-        ("DuckDuckGo HTML", "https://html.duckduckgo.com/html/?q=" + encoded, "generic_html"),
+        ("Google News RSS fallback", "https://news.google.com/rss/search?q=" + encoded + "&hl=en-US&gl=US&ceid=US:en", "xml"),
     ]
     combined = []
     for provider, url, kind in providers:
@@ -559,12 +558,18 @@ def main():
     checked = 0
     search_auto_approved = 0
 
-    valid_artists = [row for row in artists if isinstance(row, dict)]
+    all_valid_artists = [row for row in artists if isinstance(row, dict)]
+    cursor = int(candidate_data.get("search_next_index", 0) or 0) % max(1, len(all_valid_artists))
+    valid_artists = all_valid_artists[cursor:cursor + BATCH_SIZE]
+    if len(valid_artists) < BATCH_SIZE and all_valid_artists:
+        valid_artists += all_valid_artists[:BATCH_SIZE - len(valid_artists)]
+    next_cursor = (cursor + len(valid_artists)) % max(1, len(all_valid_artists))
+    print(f"NEWS_SEARCH_BATCH start={cursor} size={len(valid_artists)} total={len(all_valid_artists)} next={next_cursor}", flush=True)
     artist_count = 0
     added = 0
     checked = 0
 
-    # Bounded parallelism: one combined query per artist, with provider fallback and isolated timeouts.
+    # Two workers and one combined query per artist; only permitted RSS search sources are used.
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         futures = [pool.submit(discover_artist, row, source_config, cutoff, now) for row in valid_artists]
         for future in as_completed(futures):
@@ -620,6 +625,9 @@ def main():
         "auto_approval_policy": "Datiert, artistenspezifisch und musikbezogen: vertrauenswürdige Label-, Booking-, Promoter- und redaktionelle Domains werden automatisch freigegeben; unklare Quellen bleiben needs_review.",
         "html_search_added": added,
         "html_search_checked_results": checked,
+        "search_next_index": next_cursor,
+        "search_batch_size": BATCH_SIZE,
+        "search_artist_total": len(all_valid_artists),
         "items": merged,
     })
     temp = CANDIDATES_FILE.with_suffix(".json.tmp")
