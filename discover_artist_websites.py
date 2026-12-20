@@ -89,12 +89,14 @@ class SearchParser(HTMLParser):
 
 def search(name):
  q=quote_plus('"'+name+'" official band website')
+ # Bing is the primary discovery source: try both its RSS and HTML results
+ # before using other engines as fallbacks/supplementary coverage.
  endpoints=[
   ("Bing RSS","https://www.bing.com/search?format=rss&q="+q,"xml"),
+  ("Bing HTML","https://www.bing.com/search?q="+q+"&count=10","html"),
   ("Mojeek","https://www.mojeek.com/search?q="+q,"html"),
   ("DuckDuckGo HTML","https://html.duckduckgo.com/html/?q="+q,"html"),
   ("Google","https://www.google.com/search?q="+q+"&num=10","html"),
-  ("Bing HTML","https://www.bing.com/search?q="+q+"&count=10","html"),
  ]
  results=[];seen=set()
  for provider,url,kind in endpoints:
