@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T12:56:32+00:00",
+  "updated_at": "2026-12-20T17:59:45+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
-  "artist_count": 144,
+  "artist_count": 146,
   "event_count": 0,
   "news_count": 41,
   "artists": {
@@ -213,6 +213,12 @@
     "customs": {
       "name": "Customs",
       "url": "https://nachtfragment.de/index.php/artists/customs",
+      "events": [],
+      "news": []
+    },
+    "coldstar": {
+      "name": "CØLDSTAR",
+      "url": "https://nachtfragment.de/index.php/artists/coldstar",
       "events": [],
       "news": []
     },
@@ -885,6 +891,12 @@
     "rein": {
       "name": "REIN",
       "url": "https://nachtfragment.de/index.php/artists/rein",
+      "events": [],
+      "news": []
+    },
+    "rosa-damask": {
+      "name": "Rosa Damask",
+      "url": "https://nachtfragment.de/index.php/artists/rosa-damask",
       "events": [],
       "news": []
     },
