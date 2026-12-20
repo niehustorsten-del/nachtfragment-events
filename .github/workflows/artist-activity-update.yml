@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "discover_artist_sources.py"
+      - "discover_artist_websites.py"
+      - "data/artist-websites.json"
       - "artist_news_sources.json"
       - "build_artist_activity.py"
       - ".github/workflows/artist-activity-update.yml"
@@ -37,8 +39,10 @@ jobs:
           python-version: "3.12"
 
       - name: Python-Syntax prüfen
-        run: python -m py_compile discover_artist_sources.py build_artist_activity.py
-      - name: "Mehrquellen-Recherche: Publisher-Feeds, Underground-Verzeichnisse und unabhängige Plattenlabels"
+        run: python -m py_compile discover_artist_websites.py discover_artist_sources.py build_artist_activity.py
+      - name: "Offizielle Artist-Websites finden und verifizieren"
+        run: python discover_artist_websites.py
+      - name: "Mehrquellen-Recherche: offizielle Artist-Websites, Publisher-Feeds, Underground-Verzeichnisse und Labels"
         run: python discover_artist_sources.py
       - name: Aktivitätsfeed erzeugen
         run: python build_artist_activity.py
