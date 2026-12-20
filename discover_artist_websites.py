@@ -1,106 +1,124 @@
 #!/usr/bin/env python3
-"""Discover and verify official artist websites; record public RSS/Atom feeds.
-
-No login, API key, or external search-service account is required. Search results
-are only leads: a domain is stored as official only after its public homepage
-mentions the artist and has music-related context. Existing verified entries
-are retained and rechecked.
-"""
+"""Discover official artist sites and crawl their public news/release/live pages."""
 from __future__ import annotations
 import html, json, re, time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote_plus, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qs, quote_plus, unquote, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parent
 ARTISTS=ROOT/"data"/"artists.json"
 OUTPUT=ROOT/"data"/"artist-websites.json"
-UA="Mozilla/5.0 (compatible; NachtfragmentWebsiteDiscovery/1.0; +https://nachtfragment.de)"
-TIMEOUT=10
-MAX_ARTISTS=0
-BLOCKED={
- "facebook.com","instagram.com","threads.net","x.com","twitter.com","tiktok.com",
- "youtube.com","youtu.be","bandcamp.com","soundcloud.com","spotify.com",
- "music.apple.com","discogs.com","last.fm","linktr.ee","beacons.ai",
- "wikipedia.org","nachtfragment.de"
-}
-MUSIC=re.compile(r"\b(music|band|artist|official|discography|tour|concert|release|album|single|darkwave|gothic|post.?punk|industrial|ebm|synth|coldwave|new wave)\b",re.I)
+UA="Mozilla/5.0 (compatible; NachtfragmentBot/2.0; +https://nachtfragment.de)"
+TIMEOUT=12
+BLOCKED={"facebook.com","instagram.com","threads.net","x.com","twitter.com","tiktok.com","youtube.com","youtu.be","bandcamp.com","soundcloud.com","spotify.com","music.apple.com","discogs.com","last.fm","linktr.ee","beacons.ai","wikipedia.org","nachtfragment.de","google.com","bing.com","duckduckgo.com","mojeek.com"}
+MUSIC=re.compile(r"\b(music|band|artist|discography|tour|concert|release|album|single|darkwave|gothic|post.?punk|industrial|ebm|synth|coldwave|new wave|official)\b",re.I)
+NEWS_LINK=re.compile(r"(news|blog|journal|updates?|releases?|discography|tour|dates|live|concert|events?|media|press)",re.I)
 
 def load(path,default):
- try: return json.loads(path.read_text(encoding="utf-8"))
- except (OSError,json.JSONDecodeError): return default
+ try:return json.loads(path.read_text(encoding="utf-8"))
+ except (OSError,json.JSONDecodeError):return default
 
 def host(url):
- try: return (urlsplit(url).hostname or "").lower().removeprefix("www.")
- except ValueError: return ""
+ try:return (urlsplit(url).hostname or "").lower().removeprefix("www.")
+ except ValueError:return ""
 
-def canonical(url):
- url=html.unescape(str(url or "")).strip()
- if url.startswith("//"): url="https:"+url
- p=urlsplit(url)
- if p.scheme not in ("http","https") or not p.hostname: return ""
- h=host(url)
- if any(h==d or h.endswith("."+d) for d in BLOCKED): return ""
+def canonical(raw,base=""):
+ raw=html.unescape(str(raw or "")).strip()
+ if not raw:return ""
+ if raw.startswith("//"):raw="https:"+raw
+ if base:raw=urljoin(base,raw)
+ p=urlsplit(raw)
+ if p.scheme not in ("http","https") or not p.hostname:return ""
+ h=host(raw)
+ if any(h==d or h.endswith("."+d) for d in BLOCKED):return ""
+ q=parse_qs(p.query)
+ if h.endswith("bing.com") and q.get("u"):
+  v=q["u"][0]
+  if v.startswith("a1"):
+   import base64
+   try:
+    decoded=base64.urlsafe_b64decode(v[2:]+"="*(-len(v[2:])%4)).decode("utf-8","ignore")
+    if decoded.startswith(("http://","https://")):return canonical(decoded)
+   except Exception:pass
+ if h.endswith("google.com") and p.path=="/url":
+  target=q.get("q") or q.get("url")
+  if target:return canonical(target[0])
+ if h.endswith("duckduckgo.com") and p.path.startswith("/l/"):
+  target=q.get("uddg")
+  if target:return canonical(unquote(target[0]))
  return urlunsplit((p.scheme,p.netloc,p.path or "/", "", ""))
+
+def fetch(url,accept="text/html,application/xhtml+xml,*/*",limit=1800000):
+ req=Request(url,headers={"User-Agent":UA,"Accept":accept,"Accept-Language":"en-US,en;q=0.8,de;q=0.6"})
+ with urlopen(req,timeout=TIMEOUT) as r:
+  return r.geturl(),r.read(limit).decode("utf-8","replace")
+
+class LinkParser(HTMLParser):
+ def __init__(self):
+  super().__init__(convert_charrefs=True);self.links=[];self.href="";self.text=[];self.skip=0
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag in ("script","style","noscript"):self.skip+=1
+  if tag=="a":self.href=a.get("href","");self.text=[]
+ def handle_data(self,data):
+  if self.href and not self.skip:self.text.append(data)
+ def handle_endtag(self,tag):
+  if tag=="a" and self.href:
+   self.links.append((self.href," ".join(" ".join(self.text).split())))
+   self.href="";self.text=[]
+  if tag in ("script","style","noscript") and self.skip:self.skip-=1
 
 class SearchParser(HTMLParser):
  def __init__(self):
-  super().__init__(convert_charrefs=True); self.items=[]; self.href=""; self.text=[]; self.in_h3=False
+  super().__init__(convert_charrefs=True);self.links=[];self.href="";self.text=[]
  def handle_starttag(self,tag,attrs):
-  a=dict(attrs)
-  if tag=="h3": self.in_h3=True
-  if tag=="a" and a.get("href","").startswith(("http://","https://")):
-   self.href=a["href"]; self.text=[]
+  if tag=="a":
+   self.href=dict(attrs).get("href","");self.text=[]
  def handle_data(self,data):
-  if self.href: self.text.append(data)
+  if self.href:self.text.append(data)
  def handle_endtag(self,tag):
   if tag=="a" and self.href:
    title=" ".join(" ".join(self.text).split())
-   if title: self.items.append((self.href,title))
-   self.href=""; self.text=[]
-  if tag=="h3": self.in_h3=False
-
-class FeedParser(HTMLParser):
- def __init__(self):
-  super().__init__(); self.feeds=[]
- def handle_starttag(self,tag,attrs):
-  if tag=="link":
-   a=dict(attrs); typ=(a.get("type") or "").lower()
-   if "rss" in typ or "atom" in typ:
-    self.feeds.append(a.get("href",""))
-
-def fetch(url,accept="text/html,application/xhtml+xml,*/*",limit=1500000):
- req=Request(url,headers={"User-Agent":UA,"Accept":accept})
- with urlopen(req,timeout=TIMEOUT) as r:
-  final=r.geturl(); data=r.read(limit)
- return final,data.decode("utf-8","replace")
+   url=canonical(self.href)
+   if url and title and len(title)>2:self.links.append((url,title))
+   self.href="";self.text=[]
 
 def search(name):
- q=quote_plus('"'+name+'" official website band')
+ q=quote_plus('"'+name+'" official band website')
  endpoints=[
-  ("Google",f"https://www.google.com/search?q={q}&num=10"),
-  ("Bing",f"https://www.bing.com/search?q={q}&count=10"),
+  ("Bing RSS","https://www.bing.com/search?format=rss&q="+q,"xml"),
+  ("Mojeek","https://www.mojeek.com/search?q="+q,"html"),
+  ("DuckDuckGo HTML","https://html.duckduckgo.com/html/?q="+q,"html"),
+  ("Google","https://www.google.com/search?q="+q+"&num=10","html"),
+  ("Bing HTML","https://www.bing.com/search?q="+q+"&count=10","html"),
  ]
- for engine,url in endpoints:
+ results=[];seen=set()
+ for provider,url,kind in endpoints:
   try:
-   _,raw=fetch(url)
-   p=SearchParser(); p.feed(raw)
-   results=[]
-   for href,title in p.items:
+   _,raw=fetch(url,"application/rss+xml,application/atom+xml,text/html,*/*")
+   if kind=="xml":
+    root=ET.fromstring(raw)
+    rows=[]
+    for node in root.iter():
+     if node.tag.rsplit("}",1)[-1].lower()=="item":
+      vals={c.tag.rsplit("}",1)[-1].lower():(c.text or "") for c in list(node)}
+      rows.append((vals.get("link",""),vals.get("title","")))
+   else:
+    p=SearchParser();p.feed(raw);rows=p.links
+   added=0
+   for href,title in rows:
     u=canonical(href)
-    if not u: continue
-    h=host(u)
-    if h and not any(x[0]==h for x in results): results.append((h,u,title,engine))
-   if results:
-    print(f"WEBSITE_SEARCH_OK artist={name} engine={engine} results={len(results)}",flush=True)
-    return results[:10]
-   print(f"WEBSITE_SEARCH_EMPTY artist={name} engine={engine}",flush=True)
-  except Exception as e:
-   print(f"WEBSITE_SEARCH_ERROR artist={name} engine={engine} error={type(e).__name__}",flush=True)
- return []
+    if not u or host(u) in seen:continue
+    seen.add(host(u));results.append((u,title,provider));added+=1
+   print(f"WEBSITE_SEARCH provider={provider} results={len(rows)} new_domains={added}",flush=True)
+   if len(results)>=12:break
+  except Exception as e:print(f"WEBSITE_SEARCH_ERROR provider={provider} error={type(e).__name__}:{str(e)[:90]}",flush=True)
+  time.sleep(0.25)
+ return results[:16]
 
 def verify(name,url):
  try:
@@ -108,72 +126,66 @@ def verify(name,url):
   title=re.search(r"<title[^>]*>(.*?)</title>",raw,re.I|re.S)
   title=html.unescape(re.sub(r"<[^>]+>"," ",title.group(1))).strip() if title else ""
   text=html.unescape(re.sub(r"<script\b.*?</script>|<style\b.*?</style>"," ",raw,flags=re.I|re.S))
-  text=re.sub(r"<[^>]+>"," ",text)
-  text=" ".join(text.split())[:30000]
-  if not re.search(r"(?<!\w)"+re.escape(name)+r"(?!\w)",text,re.I): return None
-  context=bool(MUSIC.search(title+" "+text[:12000]))
-  if not context: return None
-  parser=FeedParser(); parser.feed(raw)
-  feeds=[]
-  for f in parser.feeds:
-   u=canonical(urljoin(final,f))
-   if u and host(u)==host(final): feeds.append(u)
+  text=" ".join(re.sub(r"<[^>]+>"," ",text).split())[:50000]
+  # Search terms may appear in page metadata, body or title.
+  if not re.search(r"(?<!\w)"+re.escape(name)+r"(?!\w)",title+" "+text,re.I):return None
+  if not MUSIC.search(title+" "+text[:20000]):return None
+  lp=LinkParser();lp.feed(raw)
+  links=[];feeds=[]
+  for href,label in lp.links:
+   u=canonical(href,final)
+   if not u or host(u)!=host(final):continue
+   if NEWS_LINK.search(label+" "+urlsplit(u).path) and u not in links:links.append(u)
+  for m in re.finditer(r'<link\b[^>]*(?:type=["\'][^"\']*(?:rss|atom)[^"\']*["\'])[^>]*>',raw,re.I):
+   href=re.search(r'href=["\']([^"\']+)',m.group(0),re.I)
+   if href:
+    u=canonical(href.group(1),final)
+    if u and host(u)==host(final):feeds.append(u)
   for suffix in ("/feed/","/feed","/rss.xml","/feed.xml","/atom.xml"):
-   u=canonical(urljoin(final,suffix))
-   if u and host(u)==host(final) and u not in feeds: feeds.append(u)
+   u=canonical(suffix,final)
+   if u not in feeds:feeds.append(u)
   return {"url":final,"domain":host(final),"title":title[:250],"verified":True,
-          "verification":"artist-name-and-music-context","feeds":feeds[:8]}
+   "verification":"artist-name-and-music-context","feeds":feeds[:8],"web_pages":links[:8]}
  except Exception as e:
-  print(f"WEBSITE_VERIFY_ERROR url={url[:100]} error={type(e).__name__}",flush=True)
-  return None
+  print(f"WEBSITE_VERIFY_ERROR url={url[:100]} error={type(e).__name__}",flush=True);return None
 
 def main():
- data=load(ARTISTS,{}); artists=data.get("artists",[]) if isinstance(data,dict) else []
- old=load(OUTPUT,{"artists":{}})
- oldmap=old.get("artists",{}) if isinstance(old,dict) else {}
+ data=load(ARTISTS,{})
+ artists=data.get("artists",[]) if isinstance(data,dict) else []
+ old=load(OUTPUT,{"artists":{}});oldmap=old.get("artists",{})
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
- rows=[x for x in artists if isinstance(x,dict)]
- if MAX_ARTISTS: rows=rows[:MAX_ARTISTS]
- found=0; checked=0; result={}
- for i,row in enumerate(rows,1):
+ result={};verified=retained=checked=0
+ for i,row in enumerate(artists,1):
+  if not isinstance(row,dict):continue
   name=str(row.get("name") or row.get("artist") or "").strip()
   page=str(row.get("nachtfragment_url") or row.get("url") or "")
   m=re.search(r"/index\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I)
-  if not name or not m: continue
-  slug=m.group(1).lower()
-  previous=oldmap.get(slug,{}) if isinstance(oldmap,dict) else {}
+  if not name or not m:continue
+  slug=m.group(1).lower();previous=oldmap.get(slug,{})
   candidates=[]
-  # Explicitly supplied website fields take precedence, but are still verified.
   for key in ("official_website","website","website_url"):
-   if row.get(key): candidates.append((host(str(row[key])),canonical(str(row[key])),name,"artist-data"))
-  # Recheck prior official site, then discover new domains.
-  if previous.get("url"): candidates.append((host(previous["url"]),canonical(previous["url"]),name,"previously-verified"))
-  if not candidates: candidates=search(name)
+   if row.get(key):candidates.append((canonical(row[key]),"artist-data"))
+  if previous.get("url"):candidates.append((canonical(previous["url"]),"previously-verified"))
+  if not candidates:
+   candidates=[(u,provider) for u,_,provider in search(name)]
   selected=None
-  for _,url,_,engine in candidates[:8]:
-   if not url: continue
-   checked+=1
-   verified=verify(name,url)
-   if verified:
-    verified.update({"artist":name,"artist_slug":slug,"discovered_by":engine,"checked_at":now})
-    selected=verified; found+=1; break
+  for url,provider in candidates:
+   if not url:continue
+   checked+=1;selected=verify(name,url)
+   if selected:
+    selected.update({"artist":name,"artist_slug":slug,"discovered_by":provider,"checked_at":now})
+    break
   if selected:
-   result[slug]=selected
-   print(f"WEBSITE_VERIFIED [{i}/{len(rows)}] {name}: {selected['domain']} feeds={len(selected['feeds'])}",flush=True)
+   result[slug]=selected;verified+=1
+   print(f"WEBSITE_VERIFIED [{i}/{len(artists)}] {name} {selected['domain']} pages={len(selected['web_pages'])} feeds={len(selected['feeds'])}",flush=True)
   elif previous.get("url") and previous.get("verified"):
-   # Keep a prior verified domain through temporary outages; it will be retried next run.
-   previous["last_check_at"]=now
-   result[slug]=previous
-   print(f"WEBSITE_RETAINED [{i}/{len(rows)}] {name}: {previous.get('domain','')}",flush=True)
-  else:
-   print(f"WEBSITE_NOT_FOUND [{i}/{len(rows)}] {name}",flush=True)
-  time.sleep(0.15)
- payload={"updated_at":now,"artist_count":len(result),"checked_candidates":checked,
-          "description":"Verified official artist websites and same-domain public RSS/Atom feeds.",
-          "artists":result}
- tmp=OUTPUT.with_suffix(".json.tmp")
- tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- tmp.replace(OUTPUT)
- print(f"WEBSITE_DISCOVERY_DONE artists={len(rows)} verified={found} retained={len(result)-found} checked={checked}",flush=True)
+   previous["last_check_at"]=now;result[slug]=previous;retained+=1
+   print(f"WEBSITE_RETAINED [{i}/{len(artists)}] {name}",flush=True)
+  else:print(f"WEBSITE_NOT_FOUND [{i}/{len(artists)}] {name}",flush=True)
+  time.sleep(0.35)
+ payload={"updated_at":now,"artist_count":len(result),"verified_count":verified,"retained_count":retained,"checked_candidates":checked,
+  "description":"Verified official artist websites, public feeds and same-domain news/live pages.","artists":result}
+ tmp=OUTPUT.with_suffix(".json.tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUTPUT)
+ print(f"WEBSITE_DISCOVERY_DONE total={len(artists)} verified={verified} retained={retained} checked={checked}",flush=True)
 
-if __name__=="__main__": main()
+if __name__=="__main__":main()
