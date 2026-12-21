@@ -1,18 +1,66 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T00:00:00Z",
-  "source": "Initial import from the live Nachtfragment Newcomer 2016–2026 page; profile links are synchronized from data/artists.json.",
+  "updated_at": "2026-12-21T21:12:42+00:00",
+  "source": "Editorial seed plus automatic synchronization of Nachtfragment artist portraits with explicit formation-year evidence.",
   "items": [
     {
-      "name": "Rue Oberkampf",
+      "name": "Blind Delon",
       "year": 2016,
-      "country": "Deutschland",
+      "country": "",
       "genres": [
         "Darkwave",
+        "Coldwave",
+        "Post-Punk",
         "EBM",
-        "Post-Punk"
+        "Dark Electro",
+        "New Wave"
       ],
-      "description": "Das deutsche Projekt entstand 2016 in Passau und entwickelte sich später in München weiter. Elektronische Kälte, dunkle Clubästhetik und Post-Punk treffen hier aufeinander."
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/blind-delon",
+      "source_url": "https://nachtfragment.de/index.php/artists/blind-delon",
+      "evidence": "2016 von Mathis Kolkoz gegründet",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Brigade Enzephalon",
+      "year": 2016,
+      "country": "",
+      "genres": [
+        "Gothic Rock",
+        "EBM",
+        "Dark Electro",
+        "Industrial",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/brigade-enzephalon",
+      "source_url": "https://nachtfragment.de/index.php/artists/brigade-enzephalon",
+      "evidence": "founded in 2016",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Ground Nero",
+      "year": 2016,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "Gothic Rock",
+        "EBM",
+        "Dark Electro"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ground-nero",
+      "source_url": "https://nachtfragment.de/index.php/artists/ground-nero",
+      "evidence": "founded in 2016",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Kadeadkas",
@@ -22,7 +70,60 @@
         "Post-Punk",
         "Darkwave"
       ],
-      "description": "Ein Kölner Projekt aus der jüngeren Post-Punk- und Darkwave-Szene. Kadeadkas verbindet dunkle Gitarrenstrukturen mit einer kühlen, reduzierten Atmosphäre."
+      "description": "Ein Kölner Projekt aus der jüngeren Post-Punk- und Darkwave-Szene. Kadeadkas verbindet dunkle Gitarrenstrukturen mit einer kühlen, reduzierten Atmosphäre.",
+      "external_urls": [],
+      "status": "approved"
+    },
+    {
+      "name": "La Rissa uk",
+      "year": 2016,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/la-rissa-uk",
+      "source_url": "https://nachtfragment.de/index.php/artists/la-rissa-uk",
+      "evidence": "began in 2016",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Rue Oberkampf",
+      "year": 2016,
+      "country": "Deutschland",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Post-Punk"
+      ],
+      "description": "Das deutsche Projekt entstand 2016 in Passau und entwickelte sich später in München weiter. Elektronische Kälte, dunkle Clubästhetik und Post-Punk treffen hier aufeinander.",
+      "external_urls": [],
+      "status": "approved"
+    },
+    {
+      "name": "SINE",
+      "year": 2016,
+      "country": "",
+      "genres": [
+        "EBM",
+        "Dark Electro",
+        "Industrial",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sine",
+      "source_url": "https://nachtfragment.de/index.php/artists/sine",
+      "evidence": "founded in 2016",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "TENSION CONTROL",
@@ -37,7 +138,81 @@
       "external_urls": [
         "https://www.tensioncontrol.de/",
         "https://tensioncontrol.bandcamp.com/"
-      ]
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "Incirrina",
+      "year": 2017,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "Minimal Synth"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/incirrina",
+      "source_url": "https://nachtfragment.de/index.php/artists/incirrina",
+      "evidence": "2017 gegründet",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Jeff Clark's",
+      "year": 2017,
+      "country": "Frankreich",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Coldwave"
+      ],
+      "description": "Das französische Duo aus Le Mans verbindet kalte, hypnotische Klangflächen mit Post-Punk und Darkwave. Die Musik bleibt reduziert und melancholisch.",
+      "external_urls": [
+        "https://jeffclarks.bandcamp.com/"
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "Kiss of the Whip",
+      "year": 2017,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/kiss-of-the-whip",
+      "source_url": "https://nachtfragment.de/index.php/artists/kiss-of-the-whip",
+      "evidence": "founded in 2017",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Kurs Valüt",
+      "year": 2017,
+      "country": "",
+      "genres": [
+        "EBM",
+        "Dark Electro",
+        "Industrial",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/kurs-valuet",
+      "source_url": "https://nachtfragment.de/index.php/artists/kurs-valuet",
+      "evidence": "founded in 2017",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Molchat Doma",
@@ -52,32 +227,8 @@
       "description": "Aus Minsk kommt eine Band, die mit ihrem düsteren Mix aus Post-Punk, Coldwave und Synthpop bekannt wurde. Der charakteristische Sound bleibt kühl, minimalistisch und melancholisch.",
       "external_urls": [
         "https://molchatdoma.com/"
-      ]
-    },
-    {
-      "name": "The Coventry",
-      "year": 2017,
-      "country": "Italien",
-      "genres": [
-        "Post-Punk",
-        "Coldwave",
-        "Darkwave"
       ],
-      "description": "The Coventry bewegen sich zwischen dunklem Post-Punk, melancholischer Coldwave und klassischer Darkwave-Atmosphäre."
-    },
-    {
-      "name": "Jeff Clark's",
-      "year": 2017,
-      "country": "Frankreich",
-      "genres": [
-        "Darkwave",
-        "Post-Punk",
-        "Coldwave"
-      ],
-      "description": "Das französische Duo aus Le Mans verbindet kalte, hypnotische Klangflächen mit Post-Punk und Darkwave. Die Musik bleibt reduziert und melancholisch.",
-      "external_urls": [
-        "https://jeffclarks.bandcamp.com/"
-      ]
+      "status": "approved"
     },
     {
       "name": "Most Modern",
@@ -91,7 +242,8 @@
       "description": "Die Band aus Austin verbindet dunkle New-Wave-Strukturen mit Synthpop und einer deutlichen Achtziger-Jahre-Prägung.",
       "external_urls": [
         "https://mostmodern.bandcamp.com/"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "name": "Sister May",
@@ -105,21 +257,96 @@
       "description": "Sister May verbinden dunkle elektronische Elemente mit roheren Rockstrukturen. Das Ergebnis bewegt sich zwischen Industrial, Darkwave und Alternative.",
       "external_urls": [
         "https://sistermay.bandcamp.com/"
-      ]
+      ],
+      "status": "approved"
     },
     {
-      "name": "S Y Z Y G Y X",
-      "year": 2018,
-      "country": "USA",
+      "name": "Skulptura",
+      "year": 2017,
+      "country": "",
       "genres": [
+        "Darkwave",
+        "EBM",
         "Dark Electro",
-        "Synthpop",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/skulptura",
+      "source_url": "https://nachtfragment.de/index.php/artists/skulptura",
+      "evidence": "founded in 2017",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Sleeping Witch & Saturn",
+      "year": 2017,
+      "country": "",
+      "genres": [
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "New Wave"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sleeping-witch-saturn",
+      "source_url": "https://nachtfragment.de/index.php/artists/sleeping-witch-saturn",
+      "evidence": "Gegründet wurde Sleeping Witch & Saturn Anfang 2017",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "The Coventry",
+      "year": 2017,
+      "country": "Italien",
+      "genres": [
+        "Post-Punk",
+        "Coldwave",
         "Darkwave"
       ],
-      "description": "Das Projekt von Luna Blanc verbindet dunkle elektronische Klänge mit Synthpop und Darkwave. Treibende Beats und melancholische Melodien prägen den Sound.",
-      "external_urls": [
-        "https://syzygyx.bandcamp.com/"
-      ]
+      "description": "The Coventry bewegen sich zwischen dunklem Post-Punk, melancholischer Coldwave und klassischer Darkwave-Atmosphäre.",
+      "external_urls": [],
+      "status": "approved"
+    },
+    {
+      "name": "Twin Tribes",
+      "year": 2017,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "Gothic Rock",
+        "EBM",
+        "Dark Electro"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/twin-tribes",
+      "source_url": "https://nachtfragment.de/index.php/artists/twin-tribes",
+      "evidence": "formed in 2017",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Vioflesh",
+      "year": 2017,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "EBM",
+        "Dark Electro",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/vioflesh",
+      "source_url": "https://nachtfragment.de/index.php/artists/vioflesh",
+      "evidence": "Gegründet: 2017",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Datura",
@@ -129,7 +356,9 @@
         "Darkwave",
         "Post-Punk"
       ],
-      "description": "Datura bewegen sich zwischen dunklen Gitarren, atmosphärischen Synthesizern und klassischer Post-Punk-Energie."
+      "description": "Datura bewegen sich zwischen dunklen Gitarren, atmosphärischen Synthesizern und klassischer Post-Punk-Energie.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
       "name": "Default Zero",
@@ -143,29 +372,63 @@
       "description": "Das Projekt aus Nordrhein-Westfalen bewegt sich im Bereich Electro und Industrial. Harte elektronische Strukturen und dunkle Klangfarben bilden das Fundament.",
       "external_urls": [
         "https://defaultzero.bandcamp.com/"
-      ]
+      ],
+      "status": "approved"
     },
     {
-      "name": "Urban Heat",
-      "year": 2019,
+      "name": "Rosa Damask",
+      "year": 2018,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "Industrial"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rosa-damask",
+      "source_url": "https://nachtfragment.de/index.php/artists/rosa-damask",
+      "evidence": "gründete 2018",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "S Y Z Y G Y X",
+      "year": 2018,
       "country": "USA",
       "genres": [
-        "Post-Punk",
-        "Darkwave",
-        "Electro"
+        "Dark Electro",
+        "Synthpop",
+        "Darkwave"
       ],
-      "description": "Das Trio aus Austin verbindet treibenden Post-Punk mit elektronischen Elementen und einer direkten, dunklen Clubenergie."
+      "description": "Das Projekt von Luna Blanc verbindet dunkle elektronische Klänge mit Synthpop und Darkwave. Treibende Beats und melancholische Melodien prägen den Sound.",
+      "external_urls": [
+        "https://syzygyx.bandcamp.com/"
+      ],
+      "status": "approved"
     },
     {
-      "name": "Skemer",
+      "name": "Ductape",
       "year": 2019,
-      "country": "Belgien",
+      "country": "",
       "genres": [
         "Darkwave",
-        "Industrial",
-        "Post-Punk"
+        "Coldwave",
+        "Post-Punk",
+        "Gothic Rock",
+        "EBM",
+        "Dark Electro"
       ],
-      "description": "Skemer verbinden dunkle elektronische Flächen mit Post-Punk und industriellen Einflüssen. Eine kühle Atmosphäre und eine eigenständige Ästhetik prägen das Projekt."
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ductape",
+      "source_url": "https://nachtfragment.de/index.php/artists/ductape",
+      "evidence": "founded in 2019",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Hallows",
@@ -179,28 +442,51 @@
       "description": "Das Duo verbindet Synthesizer, elektronische Rhythmen und eine melancholische Grundstimmung.",
       "external_urls": [
         "https://www.hallowsband.com/"
-      ]
+      ],
+      "status": "approved"
     },
     {
-      "name": "Darker",
-      "year": 2020,
-      "country": "Niederlande",
+      "name": "REIN",
+      "year": 2019,
+      "country": "",
+      "genres": [
+        "EBM",
+        "Dark Electro",
+        "Industrial"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rein",
+      "source_url": "https://nachtfragment.de/index.php/artists/rein",
+      "evidence": "gegründet 2019",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Skemer",
+      "year": 2019,
+      "country": "Belgien",
       "genres": [
         "Darkwave",
+        "Industrial",
         "Post-Punk"
       ],
-      "description": "Darker stehen für eine dunkle Mischung aus Post-Punk und Darkwave. Reduzierte Arrangements und melancholische Stimmung prägen das Projekt."
+      "description": "Skemer verbinden dunkle elektronische Flächen mit Post-Punk und industriellen Einflüssen. Eine kühle Atmosphäre und eine eigenständige Ästhetik prägen das Projekt.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
-      "name": "CALAVERX",
-      "year": 2020,
-      "country": "Mexiko",
+      "name": "Urban Heat",
+      "year": 2019,
+      "country": "USA",
       "genres": [
-        "Darkwave",
         "Post-Punk",
-        "Dark Electronic"
+        "Darkwave",
+        "Electro"
       ],
-      "description": "CALAVERX bewegen sich zwischen dunkler elektronischer Musik und Post-Punk. Das Projekt steht für eine zeitgenössische, atmosphärische Interpretation der mexikanischen Underground-Szene."
+      "description": "Das Trio aus Austin verbindet treibenden Post-Punk mit elektronischen Elementen und einer direkten, dunklen Clubenergie.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
       "name": "badtime",
@@ -214,7 +500,35 @@
       "description": "Das Duo von Kevin Schuit und Ioana Ciora begann 2020 als visuelle Kunst-Kollaboration und entwickelte sich anschließend zu einem musikalischen Projekt.",
       "external_urls": [
         "https://www.secretagentmanmusic.com/"
-      ]
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "CALAVERX",
+      "year": 2020,
+      "country": "Mexiko",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Dark Electronic"
+      ],
+      "description": "CALAVERX bewegen sich zwischen dunkler elektronischer Musik und Post-Punk. Das Projekt steht für eine zeitgenössische, atmosphärische Interpretation der mexikanischen Underground-Szene.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/calaverx",
+      "evidence_checked": "started in 2020",
+      "external_urls": [],
+      "status": "approved"
+    },
+    {
+      "name": "Darker",
+      "year": 2020,
+      "country": "Niederlande",
+      "genres": [
+        "Darkwave",
+        "Post-Punk"
+      ],
+      "description": "Darker stehen für eine dunkle Mischung aus Post-Punk und Darkwave. Reduzierte Arrangements und melancholische Stimmung prägen das Projekt.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
       "name": "La Sécurité",
@@ -225,20 +539,83 @@
         "New Wave",
         "Art-Punk"
       ],
-      "description": "Das Kollektiv aus Montréal entstand 2020. Nervöser Post-Punk, schräge Rhythmen und Einflüsse aus No Wave, Industrial und Art-Pop prägen den Sound."
+      "description": "Das Kollektiv aus Montréal entstand 2020. Nervöser Post-Punk, schräge Rhythmen und Einflüsse aus No Wave, Industrial und Art-Pop prägen den Sound.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
-      "name": "Martyrmachine",
-      "year": 2021,
-      "country": "Polen",
+      "name": "MUSIC FROM THE DARK",
+      "year": 2020,
+      "country": "",
       "genres": [
+        "Post-Punk",
+        "Gothic Rock",
         "EBM",
-        "Electro-Industrial"
+        "Dark Electro"
       ],
-      "description": "Das Duo aus Łódź wurde 2021 von Jakub M. Kasiński gegründet. Martyrmachine verbinden EBM mit Electro-Industrial.",
-      "external_urls": [
-        "https://martyrmachinery.bandcamp.com/"
-      ]
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/music-from-the-dark",
+      "source_url": "https://nachtfragment.de/index.php/artists/music-from-the-dark",
+      "evidence": "founded in 2020",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Sexual Purity",
+      "year": 2020,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "EBM",
+        "Dark Electro"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
+      "source_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
+      "evidence": "Entstanden ist Sexual Purity 2020",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "They Die",
+      "year": 2020,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "Gothic Rock",
+        "Deathrock",
+        "EBM"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/they-die",
+      "source_url": "https://nachtfragment.de/index.php/artists/they-die",
+      "evidence": "Formed in 2020",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Dark Minimal Project",
+      "year": 2021,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Dark Electro",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/dark-minimal-project",
+      "source_url": "https://nachtfragment.de/index.php/artists/dark-minimal-project",
+      "evidence": "founded in 2021",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Fixed Lens",
@@ -252,7 +629,43 @@
       "description": "Fixed Lens entstanden 2021 in der Berliner DIY-Szene. Maschinelle Rhythmen, ätherische Synthesizer und melancholische Gitarren treffen auf einen dystopischen Post-Punk-Sound.",
       "external_urls": [
         "https://fixedlens.de/"
-      ]
+      ],
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/fixed-lens",
+      "evidence_checked": "entstanden 2021",
+      "status": "approved"
+    },
+    {
+      "name": "Martyrmachine",
+      "year": 2021,
+      "country": "Polen",
+      "genres": [
+        "EBM",
+        "Electro-Industrial"
+      ],
+      "description": "Das Duo aus Łódź wurde 2021 von Jakub M. Kasiński gegründet. Martyrmachine verbinden EBM mit Electro-Industrial.",
+      "external_urls": [
+        "https://martyrmachinery.bandcamp.com/"
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "NCTRL Music",
+      "year": 2021,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Dark Electro",
+        "Synthpop",
+        "New Wave"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/nctrl-music",
+      "source_url": "https://nachtfragment.de/index.php/artists/nctrl-music",
+      "evidence": "gegründet im Jahr 2021",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Sexsomnia",
@@ -263,32 +676,51 @@
         "Dark Electro",
         "EBM"
       ],
-      "description": "Das in Montréal gegründete Projekt verbindet dunkle elektronische Atmosphäre mit harten Beats, analogen Synthesizern und einer ungewöhnlichen Besetzung."
+      "description": "Das in Montréal gegründete Projekt verbindet dunkle elektronische Atmosphäre mit harten Beats, analogen Synthesizern und einer ungewöhnlichen Besetzung.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
-      "name": "Touched Fables",
-      "year": 2022,
-      "country": "Kanada",
+      "name": "SIIE",
+      "year": 2021,
+      "country": "",
       "genres": [
         "Darkwave",
-        "Post-Punk",
-        "Industrial"
+        "EBM",
+        "Dark Electro"
       ],
-      "description": "Das Duo aus Ottawa verbindet dunkle Klangflächen mit Post-Punk und industriellen Elementen."
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/siie",
+      "source_url": "https://nachtfragment.de/index.php/artists/siie",
+      "evidence": "2021 gegründet",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
-      "name": "KAARST",
+      "name": "Blood Club",
       "year": 2022,
-      "country": "Australien",
+      "country": "USA",
       "genres": [
-        "Industrial",
+        "Post-Punk",
+        "Darkwave",
+        "Gothic"
+      ],
+      "description": "Das 2022 gegründete Projekt verbindet Post-Punk mit Darkwave und einer melodischen, düsteren Atmosphäre.",
+      "external_urls": [],
+      "status": "approved"
+    },
+    {
+      "name": "Computer Kill",
+      "year": 2022,
+      "country": "USA",
+      "genres": [
         "Post-Punk",
         "Darkwave"
       ],
-      "description": "Das Duo aus Melbourne verbindet industrielle Klangstrukturen mit Post-Punk und düsteren Synthesizern.",
-      "external_urls": [
-        "https://kaarst.bandcamp.com/"
-      ]
+      "description": "Das Projekt von Noah Schippers aus Baltimore verbindet Post-Punk und Darkwave. Elektronische Elemente und dunkle Gitarrenstrukturen bilden die Grundlage.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
       "name": "Ghost Enclave",
@@ -302,17 +734,10 @@
       "description": "Das italienische Trio verbindet dunkle, minimalistische Klanglandschaften mit Post-Punk und melancholischer Atmosphäre.",
       "external_urls": [
         "https://ghostenclave.bandcamp.com/"
-      ]
-    },
-    {
-      "name": "Computer Kill",
-      "year": 2022,
-      "country": "USA",
-      "genres": [
-        "Post-Punk",
-        "Darkwave"
       ],
-      "description": "Das Projekt von Noah Schippers aus Baltimore verbindet Post-Punk und Darkwave. Elektronische Elemente und dunkle Gitarrenstrukturen bilden die Grundlage."
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ghost-enclave",
+      "evidence_checked": "Founded in 2022",
+      "status": "approved"
     },
     {
       "name": "Glass Chapel",
@@ -323,18 +748,37 @@
         "Coldwave",
         "Darkwave"
       ],
-      "description": "Das Projekt aus Florida begann mit elektronischen Strukturen und entwickelte sich anschließend zu einer Band mit Gitarren, reduzierten Rhythmen und kühler Post-Punk-Atmosphäre."
+      "description": "Das Projekt aus Florida begann mit elektronischen Strukturen und entwickelte sich anschließend zu einer Band mit Gitarren, reduzierten Rhythmen und kühler Post-Punk-Atmosphäre.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
-      "name": "Blood Club",
+      "name": "KAARST",
       "year": 2022,
-      "country": "USA",
+      "country": "Australien",
       "genres": [
+        "Industrial",
         "Post-Punk",
-        "Darkwave",
-        "Gothic"
+        "Darkwave"
       ],
-      "description": "Das 2022 gegründete Projekt verbindet Post-Punk mit Darkwave und einer melodischen, düsteren Atmosphäre."
+      "description": "Das Duo aus Melbourne verbindet industrielle Klangstrukturen mit Post-Punk und düsteren Synthesizern.",
+      "external_urls": [
+        "https://kaarst.bandcamp.com/"
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "Touched Fables",
+      "year": 2022,
+      "country": "Kanada",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "description": "Das Duo aus Ottawa verbindet dunkle Klangflächen mit Post-Punk und industriellen Elementen.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
       "name": "ДК Енергетик (DK Energetyk)",
@@ -344,7 +788,65 @@
         "Post-Punk",
         "Coldwave"
       ],
-      "description": "Das ukrainische Projekt verbindet Post-Punk mit Coldwave und einer eigenen, von der gegenwärtigen Lebensrealität geprägten Atmosphäre."
+      "description": "Das ukrainische Projekt verbindet Post-Punk mit Coldwave und einer eigenen, von der gegenwärtigen Lebensrealität geprägten Atmosphäre.",
+      "external_urls": [],
+      "status": "approved"
+    },
+    {
+      "name": "Feyleux",
+      "year": 2023,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "Gothic Rock",
+        "Deathrock",
+        "EBM"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/feyleux",
+      "source_url": "https://nachtfragment.de/index.php/artists/feyleux",
+      "evidence": "2023 gegründet",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Minakim",
+      "year": 2023,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "Industrial"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/minakim",
+      "source_url": "https://nachtfragment.de/index.php/artists/minakim",
+      "evidence": "formed in 2023",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "The Electrozixx",
+      "year": 2023,
+      "country": "",
+      "genres": [
+        "EBM",
+        "Dark Electro",
+        "Synthpop"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/the-electrozigxx",
+      "source_url": "https://nachtfragment.de/index.php/artists/the-electrozigxx",
+      "evidence": "Gegründet wurde die Formation Ende des Jahres 2023",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     },
     {
       "name": "Virgin Vampires",
@@ -354,7 +856,9 @@
         "Dark Electro",
         "Industrial"
       ],
-      "description": "Das italienische Projekt entstand aus dem Umfeld von Pink Panther Project. Dunkle elektronische Strukturen und Industrial-Einflüsse prägen den Sound."
+      "description": "Das italienische Projekt entstand aus dem Umfeld von Pink Panther Project. Dunkle elektronische Strukturen und Industrial-Einflüsse prägen den Sound.",
+      "external_urls": [],
+      "status": "approved"
     },
     {
       "name": "Digiheks",
@@ -368,10 +872,68 @@
       "description": "Das Projekt von Lilani Eyck entstand 2024 in Eindhoven. Atmosphärische elektronische Klanglandschaften, dunkle Vocals und persönliche Themen bilden den Kern.",
       "external_urls": [
         "https://digiheks.bandcamp.com/"
-      ]
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "Athamay",
+      "year": 2025,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Dark Electro",
+        "Industrial"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/athamay",
+      "source_url": "https://nachtfragment.de/index.php/artists/athamay",
+      "evidence": "began in 2025",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Mouth Ulcers",
+      "year": 2025,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Gothic Rock",
+        "EBM",
+        "Dark Electro"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/mouth-ulcers",
+      "source_url": "https://nachtfragment.de/index.php/artists/mouth-ulcers",
+      "evidence": "Formed in 2025",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
+    },
+    {
+      "name": "Moons In Retrograde",
+      "year": 2026,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Gothic Rock",
+        "EBM",
+        "Dark Electro",
+        "Synthpop",
+        "Experimental Electronic"
+      ],
+      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/moons-in-retrograde",
+      "source_url": "https://nachtfragment.de/index.php/artists/moons-in-retrograde",
+      "evidence": "2026 in Zusammenarbeit mit **Daniel Thielman** entstand",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "status": "approved",
+      "external_urls": []
     }
   ],
-  "count": 30,
+  "count": 57,
   "range": {
     "from": 2016,
     "to": 2026
