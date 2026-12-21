@@ -1,0 +1,62 @@
+name: Nachtfragment Newcomer Directory
+
+on:
+  schedule:
+    - cron: "20 7 * * 3,0"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/artists.json"
+      - "data/newcomers.json"
+      - "sync_newcomers.py"
+      - ".github/workflows/newcomer-directory.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nachtfragment-repository-writes
+  cancel-in-progress: false
+
+jobs:
+  sync-newcomers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Python einrichten
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Newcomer-Verzeichnis synchronisieren
+        run: python sync_newcomers.py
+      - name: JSON validieren
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("data/newcomers.json").read_text(encoding="utf-8"))
+          assert isinstance(data.get("items"), list)
+          assert data.get("count") == len(data["items"])
+          assert all(2016 <= int(x["year"]) <= 2026 for x in data["items"])
+          assert len({x["name"].casefold() for x in data["items"]}) == len(data["items"])
+          assert all(x.get("nachtfragment_url", "").startswith("https://nachtfragment.de/index.php/artists/") for x in data["items"] if x.get("nachtfragment_url"))
+          print("Newcomer-Einträge:", len(data["items"]))
+          print("Mit Nachtfragment-Porträt:", sum(bool(x.get("nachtfragment_url")) for x in data["items"]))
+          PY
+      - name: Daten veröffentlichen
+        run: |
+          git config user.name "Nachtfragment Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/newcomers.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "Update Newcomer 2016-2026 directory"
+          git pull --rebase origin main
+          git push origin HEAD:main
