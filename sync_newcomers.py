@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Synchronize the Nachtfragment Newcomer directory with published artist portraits.
+"""Synchronize the Newcomer directory with Nachtfragment artist portraits.
 
-Only adds a portrait automatically when its page contains an explicit,
-unambiguous formation/project-start statement and a year from 2016 through 2026.
-Existing editorial entries are preserved. No guessed dates are accepted.
+An existing portrait is added automatically only when its visible page text
+contains an explicit, unambiguous formation/project-start statement and a
+year from 2016 through 2026. Editorial entries are preserved.
 """
 from __future__ import annotations
 
@@ -11,7 +11,6 @@ import concurrent.futures
 import html
 import json
 import re
-import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -41,7 +40,7 @@ class TextExtractor(HTMLParser):
             self.parts.append(data.strip())
 
 def norm(value):
-    return " ".join(re.findall(r"[^\\W_]+", str(value or "").casefold(), re.UNICODE))
+    return " ".join(re.findall(r"[^\W_]+", str(value or "").casefold(), re.UNICODE))
 
 def load_json(path, default):
     try:
@@ -59,21 +58,20 @@ def fetch_text(url):
 
 def extract_formation_year(text):
     text = html.unescape(text or "")
-    years = range(START_YEAR, END_YEAR + 1)
-    year_group = "(?:" + "|".join(map(str, years)) + ")"
+    year_group = "(?:" + "|".join(map(str, range(START_YEAR, END_YEAR + 1))) + ")"
     patterns = [
-        r"\\b(?:formed|founded|established|created)\\s+(?:in\\s+)?" + year_group + r"\\b",
-        r"\\b(?:started|began)\\s+(?:the\\s+)?(?:project|band|duo|group)?\\s*(?:in\\s+)?" + year_group + r"\\b",
-        r"\\b" + year_group + r"\\s+(?:saw the formation of|marked the formation of)\\b",
-        r"\\b(?:gegründet|gründete|entstand|entstanden|gründung|startete)\\D{0,45}" + year_group + r"\\b",
-        r"\\b" + year_group + r"\\D{0,45}\\b(?:gegründet|gegründete|gegründeten|entstand|entstanden)\\b",
+        r"\b(?:formed|founded|established|created)\s+(?:in\s+)?" + year_group + r"\b",
+        r"\b(?:started|began)\s+(?:the\s+)?(?:project|band|duo|group)?\s*(?:in\s+)?" + year_group + r"\b",
+        r"\b" + year_group + r"\s+(?:saw the formation of|marked the formation of)\b",
+        r"\b(?:gegründet|gründete|entstand|entstanden|gründung|startete)\D{0,45}" + year_group + r"\b",
+        r"\b" + year_group + r"\D{0,45}\b(?:gegründet|gegründete|gegründeten|entstand|entstanden)\b",
     ]
     for pattern in patterns:
         match = re.search(pattern, text, re.I)
         if match:
-            years_found = re.findall(year_group, match.group(0))
-            if years_found:
-                return int(years_found[0]), match.group(0)[:220]
+            found = re.search(year_group, match.group(0))
+            if found:
+                return int(found.group(0)), match.group(0)[:220]
     return None, ""
 
 def guess_genres(text):
@@ -100,7 +98,6 @@ def main():
         raise SystemExit("ERROR: artists.json artists is not a list")
 
     by_name = {norm(x.get("name")): x for x in items if isinstance(x, dict) and x.get("name")}
-    # Internal links are always synchronized from the authoritative live artist index.
     artists = []
     for artist in artist_data["artists"]:
         if not isinstance(artist, dict):
@@ -110,14 +107,13 @@ def main():
         if name and url.startswith("https://nachtfragment.de/index.php/artists/"):
             artists.append((name, url, norm(name)))
 
-    # Add or update internal links for every existing newcomer with a matching portrait.
+    # Match the entire published artist index to existing directory entries.
     for item in items:
         key = norm(item.get("name"))
         match = next((a for a in artists if a[2] == key), None)
         if match:
             item["nachtfragment_url"] = match[1]
 
-    # Inspect portrait pages for explicit project-start statements.
     def inspect(row):
         name, url, key = row
         try:
@@ -127,10 +123,8 @@ def main():
                 return None
             return {
                 "name": name, "year": year, "country": "",
-                "genres": guess_genres(text),
-                "description": "",
-                "nachtfragment_url": url,
-                "source_url": url,
+                "genres": guess_genres(text), "description": "",
+                "nachtfragment_url": url, "source_url": url,
                 "evidence": evidence,
                 "approval": "auto-approved-explicit-portrait-evidence"
             }
@@ -150,7 +144,6 @@ def main():
             key = norm(candidate["name"])
             existing = by_name.get(key)
             if existing:
-                # Do not silently overwrite an editorial year; add evidence for review/audit.
                 existing.setdefault("evidence_checked", candidate["evidence"])
                 existing.setdefault("nachtfragment_url", candidate["nachtfragment_url"])
                 continue
@@ -163,7 +156,6 @@ def main():
             by_name[key] = candidate
             added += 1
 
-    # Normalize and sort. Preserve all editorial fields and links.
     for item in items:
         item["year"] = int(item["year"])
         item.setdefault("genres", [])
@@ -177,9 +169,9 @@ def main():
     directory["source"] = "Editorial seed plus automatic synchronization of Nachtfragment artist portraits with explicit formation-year evidence."
     directory["count"] = len(items)
     directory["range"] = {"from": START_YEAR, "to": END_YEAR}
-    directory["approval_mode"] = "automatic only with explicit year evidence"
+    directory["approval_mode"] = "Automatic only with explicit year evidence on a published Nachtfragment artist portrait."
     directory["items"] = items
-    NEWCOMERS_FILE.write_text(json.dumps(directory, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    NEWCOMERS_FILE.write_text(json.dumps(directory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"ARTIST_PORTRAITS_CHECKED={checked}")
     print(f"NEW_PORTRAITS_AUTO_APPROVED={added}")
     print(f"NEWCOMER_DIRECTORY_TOTAL={len(items)}")
