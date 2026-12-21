@@ -370,5 +370,11 @@
         "https://digiheks.bandcamp.com/"
       ]
     }
-  ]
+  ],
+  "count": 30,
+  "range": {
+    "from": 2016,
+    "to": 2026
+  },
+  "approval_mode": "Automatic only with explicit year evidence on a published Nachtfragment artist portrait."
 }
