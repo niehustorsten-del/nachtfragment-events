@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-21T00:00:00Z",
+  "source": "Initial import from the live Nachtfragment Newcomer 2016–2026 page; profile links are synchronized from data/artists.json.",
+  "items": [
+    {
+      "name": "Rue Oberkampf",
+      "year": 2016,
+      "country": "Deutschland",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Post-Punk"
+      ],
+      "description": "Das deutsche Projekt entstand 2016 in Passau und entwickelte sich später in München weiter. Elektronische Kälte, dunkle Clubästhetik und Post-Punk treffen hier aufeinander."
+    },
+    {
+      "name": "Kadeadkas",
+      "year": 2016,
+      "country": "Deutschland",
+      "genres": [
+        "Post-Punk",
+        "Darkwave"
+      ],
+      "description": "Ein Kölner Projekt aus der jüngeren Post-Punk- und Darkwave-Szene. Kadeadkas verbindet dunkle Gitarrenstrukturen mit einer kühlen, reduzierten Atmosphäre."
+    },
+    {
+      "name": "TENSION CONTROL",
+      "year": 2016,
+      "country": "Deutschland",
+      "genres": [
+        "EBM",
+        "Oldschool EBM",
+        "Electro"
+      ],
+      "description": "Michael Schrader gründete TENSION CONTROL 2016. Analoge Synthesizer, harte Sequenzen und eine klare Oldschool-EBM-Ausrichtung stehen im Mittelpunkt.",
+      "external_urls": [
+        "https://www.tensioncontrol.de/",
+        "https://tensioncontrol.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Molchat Doma",
+      "year": 2017,
+      "country": "Belarus",
+      "genres": [
+        "Post-Punk",
+        "Coldwave",
+        "New Wave",
+        "Synthpop"
+      ],
+      "description": "Aus Minsk kommt eine Band, die mit ihrem düsteren Mix aus Post-Punk, Coldwave und Synthpop bekannt wurde. Der charakteristische Sound bleibt kühl, minimalistisch und melancholisch.",
+      "external_urls": [
+        "https://molchatdoma.com/"
+      ]
+    },
+    {
+      "name": "The Coventry",
+      "year": 2017,
+      "country": "Italien",
+      "genres": [
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave"
+      ],
+      "description": "The Coventry bewegen sich zwischen dunklem Post-Punk, melancholischer Coldwave und klassischer Darkwave-Atmosphäre."
+    },
+    {
+      "name": "Jeff Clark's",
+      "year": 2017,
+      "country": "Frankreich",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Coldwave"
+      ],
+      "description": "Das französische Duo aus Le Mans verbindet kalte, hypnotische Klangflächen mit Post-Punk und Darkwave. Die Musik bleibt reduziert und melancholisch.",
+      "external_urls": [
+        "https://jeffclarks.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Most Modern",
+      "year": 2017,
+      "country": "USA",
+      "genres": [
+        "Darkwave",
+        "Synthpop",
+        "New Wave"
+      ],
+      "description": "Die Band aus Austin verbindet dunkle New-Wave-Strukturen mit Synthpop und einer deutlichen Achtziger-Jahre-Prägung.",
+      "external_urls": [
+        "https://mostmodern.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Sister May",
+      "year": 2017,
+      "country": "Belgien",
+      "genres": [
+        "Darkwave",
+        "Industrial Rock",
+        "Alternative"
+      ],
+      "description": "Sister May verbinden dunkle elektronische Elemente mit roheren Rockstrukturen. Das Ergebnis bewegt sich zwischen Industrial, Darkwave und Alternative.",
+      "external_urls": [
+        "https://sistermay.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "S Y Z Y G Y X",
+      "year": 2018,
+      "country": "USA",
+      "genres": [
+        "Dark Electro",
+        "Synthpop",
+        "Darkwave"
+      ],
+      "description": "Das Projekt von Luna Blanc verbindet dunkle elektronische Klänge mit Synthpop und Darkwave. Treibende Beats und melancholische Melodien prägen den Sound.",
+      "external_urls": [
+        "https://syzygyx.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Datura",
+      "year": 2018,
+      "country": "USA",
+      "genres": [
+        "Darkwave",
+        "Post-Punk"
+      ],
+      "description": "Datura bewegen sich zwischen dunklen Gitarren, atmosphärischen Synthesizern und klassischer Post-Punk-Energie."
+    },
+    {
+      "name": "Default Zero",
+      "year": 2018,
+      "country": "Deutschland",
+      "genres": [
+        "Electro",
+        "Industrial",
+        "Dark Electro"
+      ],
+      "description": "Das Projekt aus Nordrhein-Westfalen bewegt sich im Bereich Electro und Industrial. Harte elektronische Strukturen und dunkle Klangfarben bilden das Fundament.",
+      "external_urls": [
+        "https://defaultzero.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Urban Heat",
+      "year": 2019,
+      "country": "USA",
+      "genres": [
+        "Post-Punk",
+        "Darkwave",
+        "Electro"
+      ],
+      "description": "Das Trio aus Austin verbindet treibenden Post-Punk mit elektronischen Elementen und einer direkten, dunklen Clubenergie."
+    },
+    {
+      "name": "Skemer",
+      "year": 2019,
+      "country": "Belgien",
+      "genres": [
+        "Darkwave",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "description": "Skemer verbinden dunkle elektronische Flächen mit Post-Punk und industriellen Einflüssen. Eine kühle Atmosphäre und eine eigenständige Ästhetik prägen das Projekt."
+    },
+    {
+      "name": "Hallows",
+      "year": 2019,
+      "country": "USA",
+      "genres": [
+        "Dark Electropop",
+        "Darkwave",
+        "Electronic"
+      ],
+      "description": "Das Duo verbindet Synthesizer, elektronische Rhythmen und eine melancholische Grundstimmung.",
+      "external_urls": [
+        "https://www.hallowsband.com/"
+      ]
+    },
+    {
+      "name": "Darker",
+      "year": 2020,
+      "country": "Niederlande",
+      "genres": [
+        "Darkwave",
+        "Post-Punk"
+      ],
+      "description": "Darker stehen für eine dunkle Mischung aus Post-Punk und Darkwave. Reduzierte Arrangements und melancholische Stimmung prägen das Projekt."
+    },
+    {
+      "name": "CALAVERX",
+      "year": 2020,
+      "country": "Mexiko",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Dark Electronic"
+      ],
+      "description": "CALAVERX bewegen sich zwischen dunkler elektronischer Musik und Post-Punk. Das Projekt steht für eine zeitgenössische, atmosphärische Interpretation der mexikanischen Underground-Szene."
+    },
+    {
+      "name": "badtime",
+      "year": 2020,
+      "country": "Belgien",
+      "genres": [
+        "Darkwave",
+        "Synth-Punk",
+        "Electronic"
+      ],
+      "description": "Das Duo von Kevin Schuit und Ioana Ciora begann 2020 als visuelle Kunst-Kollaboration und entwickelte sich anschließend zu einem musikalischen Projekt.",
+      "external_urls": [
+        "https://www.secretagentmanmusic.com/"
+      ]
+    },
+    {
+      "name": "La Sécurité",
+      "year": 2020,
+      "country": "Kanada",
+      "genres": [
+        "Post-Punk",
+        "New Wave",
+        "Art-Punk"
+      ],
+      "description": "Das Kollektiv aus Montréal entstand 2020. Nervöser Post-Punk, schräge Rhythmen und Einflüsse aus No Wave, Industrial und Art-Pop prägen den Sound."
+    },
+    {
+      "name": "Martyrmachine",
+      "year": 2021,
+      "country": "Polen",
+      "genres": [
+        "EBM",
+        "Electro-Industrial"
+      ],
+      "description": "Das Duo aus Łódź wurde 2021 von Jakub M. Kasiński gegründet. Martyrmachine verbinden EBM mit Electro-Industrial.",
+      "external_urls": [
+        "https://martyrmachinery.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Fixed Lens",
+      "year": 2021,
+      "country": "Deutschland",
+      "genres": [
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave"
+      ],
+      "description": "Fixed Lens entstanden 2021 in der Berliner DIY-Szene. Maschinelle Rhythmen, ätherische Synthesizer und melancholische Gitarren treffen auf einen dystopischen Post-Punk-Sound.",
+      "external_urls": [
+        "https://fixedlens.de/"
+      ]
+    },
+    {
+      "name": "Sexsomnia",
+      "year": 2021,
+      "country": "Kanada",
+      "genres": [
+        "Darkwave",
+        "Dark Electro",
+        "EBM"
+      ],
+      "description": "Das in Montréal gegründete Projekt verbindet dunkle elektronische Atmosphäre mit harten Beats, analogen Synthesizern und einer ungewöhnlichen Besetzung."
+    },
+    {
+      "name": "Touched Fables",
+      "year": 2022,
+      "country": "Kanada",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Industrial"
+      ],
+      "description": "Das Duo aus Ottawa verbindet dunkle Klangflächen mit Post-Punk und industriellen Elementen."
+    },
+    {
+      "name": "KAARST",
+      "year": 2022,
+      "country": "Australien",
+      "genres": [
+        "Industrial",
+        "Post-Punk",
+        "Darkwave"
+      ],
+      "description": "Das Duo aus Melbourne verbindet industrielle Klangstrukturen mit Post-Punk und düsteren Synthesizern.",
+      "external_urls": [
+        "https://kaarst.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Ghost Enclave",
+      "year": 2022,
+      "country": "Italien",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Gothic"
+      ],
+      "description": "Das italienische Trio verbindet dunkle, minimalistische Klanglandschaften mit Post-Punk und melancholischer Atmosphäre.",
+      "external_urls": [
+        "https://ghostenclave.bandcamp.com/"
+      ]
+    },
+    {
+      "name": "Computer Kill",
+      "year": 2022,
+      "country": "USA",
+      "genres": [
+        "Post-Punk",
+        "Darkwave"
+      ],
+      "description": "Das Projekt von Noah Schippers aus Baltimore verbindet Post-Punk und Darkwave. Elektronische Elemente und dunkle Gitarrenstrukturen bilden die Grundlage."
+    },
+    {
+      "name": "Glass Chapel",
+      "year": 2022,
+      "country": "USA",
+      "genres": [
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave"
+      ],
+      "description": "Das Projekt aus Florida begann mit elektronischen Strukturen und entwickelte sich anschließend zu einer Band mit Gitarren, reduzierten Rhythmen und kühler Post-Punk-Atmosphäre."
+    },
+    {
+      "name": "Blood Club",
+      "year": 2022,
+      "country": "USA",
+      "genres": [
+        "Post-Punk",
+        "Darkwave",
+        "Gothic"
+      ],
+      "description": "Das 2022 gegründete Projekt verbindet Post-Punk mit Darkwave und einer melodischen, düsteren Atmosphäre."
+    },
+    {
+      "name": "ДК Енергетик (DK Energetyk)",
+      "year": 2022,
+      "country": "Ukraine",
+      "genres": [
+        "Post-Punk",
+        "Coldwave"
+      ],
+      "description": "Das ukrainische Projekt verbindet Post-Punk mit Coldwave und einer eigenen, von der gegenwärtigen Lebensrealität geprägten Atmosphäre."
+    },
+    {
+      "name": "Virgin Vampires",
+      "year": 2023,
+      "country": "Italien",
+      "genres": [
+        "Dark Electro",
+        "Industrial"
+      ],
+      "description": "Das italienische Projekt entstand aus dem Umfeld von Pink Panther Project. Dunkle elektronische Strukturen und Industrial-Einflüsse prägen den Sound."
+    },
+    {
+      "name": "Digiheks",
+      "year": 2024,
+      "country": "Niederlande",
+      "genres": [
+        "Darkwave",
+        "Electronic",
+        "Gothic"
+      ],
+      "description": "Das Projekt von Lilani Eyck entstand 2024 in Eindhoven. Atmosphärische elektronische Klanglandschaften, dunkle Vocals und persönliche Themen bilden den Kern.",
+      "external_urls": [
+        "https://digiheks.bandcamp.com/"
+      ]
+    }
+  ]
+}
