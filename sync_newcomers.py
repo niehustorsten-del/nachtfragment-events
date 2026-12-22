@@ -95,7 +95,7 @@ def extract_description(paragraphs, name):
     """Use the opening editorial paragraph(s) from the published portrait."""
     cleaned = []
     for paragraph in paragraphs:
-        value = re.sub(r"\\s+", " ", html.unescape(paragraph)).strip()
+        value = re.sub(r"\s+", " ", html.unescape(paragraph)).strip()
         if len(value) < 55:
             continue
         low = value.casefold()
