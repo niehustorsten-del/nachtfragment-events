@@ -28,16 +28,31 @@ class TextExtractor(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.parts = []
+        self.paragraphs = []
+        self.current_paragraph = []
+        self.in_paragraph = False
         self.skip = 0
     def handle_starttag(self, tag, attrs):
         if tag in ("script", "style", "noscript", "svg"):
             self.skip += 1
+        elif tag == "p" and not self.skip:
+            self.in_paragraph = True
+            self.current_paragraph = []
     def handle_endtag(self, tag):
         if tag in ("script", "style", "noscript", "svg") and self.skip:
             self.skip -= 1
+        elif tag == "p" and self.in_paragraph:
+            paragraph = " ".join(self.current_paragraph).strip()
+            if paragraph:
+                self.paragraphs.append(paragraph)
+            self.in_paragraph = False
+            self.current_paragraph = []
     def handle_data(self, data):
         if not self.skip and data.strip():
-            self.parts.append(data.strip())
+            value = data.strip()
+            self.parts.append(value)
+            if self.in_paragraph:
+                self.current_paragraph.append(value)
 
 def norm(value):
     return " ".join(re.findall(r"[^\W_]+", str(value or "").casefold(), re.UNICODE))
@@ -54,7 +69,9 @@ def fetch_text(url):
         raw = response.read(2_000_000).decode("utf-8", "replace")
     parser = TextExtractor()
     parser.feed(raw)
-    return " ".join(parser.parts)
+    if parser.in_paragraph and parser.current_paragraph:
+        parser.paragraphs.append(" ".join(parser.current_paragraph).strip())
+    return " ".join(parser.parts), parser.paragraphs
 
 def extract_formation_year(text):
     text = html.unescape(text or "")
@@ -73,6 +90,27 @@ def extract_formation_year(text):
             if found:
                 return int(found.group(0)), match.group(0)[:220]
     return None, ""
+
+def extract_description(paragraphs, name):
+    """Use the opening editorial paragraph(s) from the published portrait."""
+    cleaned = []
+    for paragraph in paragraphs:
+        value = re.sub(r"\\s+", " ", html.unescape(paragraph)).strip()
+        if len(value) < 55:
+            continue
+        low = value.casefold()
+        if any(term in low for term in ("willkommen in der dunkelheit", "homemenü", "sprache", "text-zu-sprache", "nachtfragment ·")):
+            continue
+        # Avoid accidentally using navigation, link lists, or the English duplicate.
+        if len(value) > 700:
+            value = value[:697].rsplit(" ", 1)[0] + "…"
+        cleaned.append(value)
+        if len(cleaned) == 2 or sum(len(x) for x in cleaned) >= 300:
+            break
+    description = " ".join(cleaned)
+    if len(description) > 360:
+        description = description[:357].rsplit(" ", 1)[0] + "…"
+    return description
 
 def guess_genres(text):
     terms = [
@@ -117,13 +155,13 @@ def main():
     def inspect(row):
         name, url, key = row
         try:
-            text = fetch_text(url)
+            text, paragraphs = fetch_text(url)
             year, evidence = extract_formation_year(text)
             if year is None:
                 return None
             return {
                 "name": name, "year": year, "country": "",
-                "genres": guess_genres(text), "description": "",
+                "genres": guess_genres(text), "description": extract_description(paragraphs, name),
                 "nachtfragment_url": url, "source_url": url,
                 "evidence": evidence,
                 "approval": "auto-approved-explicit-portrait-evidence"
@@ -146,12 +184,16 @@ def main():
             if existing:
                 existing.setdefault("evidence_checked", candidate["evidence"])
                 existing.setdefault("nachtfragment_url", candidate["nachtfragment_url"])
+                current_description = str(existing.get("description") or "").strip()
+                if candidate.get("description") and (
+                    not current_description
+                    or current_description.startswith("Auf Nachtfragment veröffentlichtes Künstlerporträt.")
+                ):
+                    existing["description"] = candidate["description"]
+                if not existing.get("genres") and candidate.get("genres"):
+                    existing["genres"] = candidate["genres"]
                 continue
             candidate["status"] = "approved"
-            candidate["description"] = (
-                "Auf Nachtfragment veröffentlichtes Künstlerporträt. "
-                "Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt."
-            )
             items.append(candidate)
             by_name[key] = candidate
             added += 1
