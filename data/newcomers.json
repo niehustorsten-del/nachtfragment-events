@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:12:42+00:00",
+  "updated_at": "2026-12-22T16:43:48+00:00",
   "source": "Editorial seed plus automatic synchronization of Nachtfragment artist portraits with explicit formation-year evidence.",
   "items": [
     {
@@ -15,13 +15,14 @@
         "Dark Electro",
         "New Wave"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Es gibt Bands, bei denen man sofort merkt, dass sie ihre musikalischen Wurzeln kennen – aber trotzdem nicht versuchen, einfach nur die Vergangenheit nachzuspielen. Das Projekt wurde 2016 von Mathis Kolkoz gegründet und begann zunächst als elektronisches Soloprojekt. Später entwickelte sich daraus eine Band, die immer stärker zwischen Post-Punk, Cold…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/blind-delon",
       "source_url": "https://nachtfragment.de/index.php/artists/blind-delon",
       "evidence": "2016 von Mathis Kolkoz gegründet",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "2016 von Mathis Kolkoz gegründet"
     },
     {
       "name": "Brigade Enzephalon",
@@ -34,13 +35,14 @@
         "Industrial",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Es gibt Bands, die versuchen, möglichst modern zu klingen. Und dann gibt es Bands, die einfach ihren eigenen elektronischen Kosmos bauen und dabei ziemlich genau wissen, wo ihre Wurzeln liegen. Brigade Enzephalon gehört für mich eher zur zweiten Sorte. Die deutsche Electro-Formation wurde 2016 gegründet und besteht aus Kim Hoffmann am Gesang sowie Denny…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/brigade-enzephalon",
       "source_url": "https://nachtfragment.de/index.php/artists/brigade-enzephalon",
       "evidence": "founded in 2016",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2016"
     },
     {
       "name": "Ground Nero",
@@ -54,13 +56,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Ground Nero ist eine belgische Darkwave- und Gothic-Rock-Band, die 2016 gegründet wurde und den Geist des klassischen Post-Punk und Darkwave der 1980er-Jahre mit einer modernen, druckvollen Produktion verbindet. Die Band versteht ihre Musik nicht als nostalgische Kopie vergangener Zeiten, sondern als zeitgemäße Weiterentwicklung der düsteren…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ground-nero",
       "source_url": "https://nachtfragment.de/index.php/artists/ground-nero",
       "evidence": "founded in 2016",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2016"
     },
     {
       "name": "Kadeadkas",
@@ -86,13 +89,14 @@
         "Dark Electro",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "La Rissa ist ein britisches Darkwave-Duo aus Bradford und Leeds in West Yorkshire, das moderne elektronische Musik mit den düsteren Klangwelten von Post-Punk, Coldwave und Synthpop verbindet. Seit der Weiterentwicklung vom Soloprojekt zum Duo im Jahr 2019 hat sich die Band mit ihrem atmosphärischen Sound, eindringlichen Melodien und energiegeladenen…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/la-rissa-uk",
       "source_url": "https://nachtfragment.de/index.php/artists/la-rissa-uk",
       "evidence": "began in 2016",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "began in 2016"
     },
     {
       "name": "Rue Oberkampf",
@@ -117,13 +121,14 @@
         "Industrial",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "SINE ist das elektronische Projekt von Rona Rougeheart aus Austin, Texas. Musikalisch bewegt sich SINE zwischen Dark Electro, Industrial, EBM, Synthpop und elektronischer Musik . Für mich ist dabei besonders interessant, wie Rona Rougeheart harte elektronische Sounds mit einer sehr körperlichen, rhythmischen und gleichzeitig atmosphärischen Seite verbindet.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sine",
       "source_url": "https://nachtfragment.de/index.php/artists/sine",
       "evidence": "founded in 2016",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2016"
     },
     {
       "name": "TENSION CONTROL",
@@ -153,13 +158,14 @@
         "Dark Electro",
         "Minimal Synth"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Zwischen Darkwave, Minimal Synth und Cold Wave – ein griechisches Duo mit poetischer Tiefe und hypnotischen elektronischen Klängen Incirrina kommen aus Athen und gehören zu den interessanten Vertretern der griechischen Dark-Electronic- und Minimal-Synth-Szene. Das Duo besteht aus George Katsanos und Irini Tiniakou und wurde Ende 2017 gegründet. Beide…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/incirrina",
       "source_url": "https://nachtfragment.de/index.php/artists/incirrina",
       "evidence": "2017 gegründet",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "2017 gegründet"
     },
     {
       "name": "Jeff Clark's",
@@ -188,13 +194,14 @@
         "Dark Electro",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "KISS OF THE WHIP ist das Projekt des in Montreal geborenen und heute in Baltimore lebenden Musikers und Produzenten Tristan Victor. Gegründet wurde das Projekt 2017 – und schon der Name passt ziemlich gut zu dem, was musikalisch passiert: dunkel, elektronisch, ein bisschen gefährlich und trotzdem erstaunlich melodisch.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/kiss-of-the-whip",
       "source_url": "https://nachtfragment.de/index.php/artists/kiss-of-the-whip",
       "evidence": "founded in 2017",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2017"
     },
     {
       "name": "Kurs Valüt",
@@ -206,13 +213,14 @@
         "Industrial",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Kurs Valüt kommen aus Dnipro in der Ukraine und gehören für mich zu den interessanteren Projekten, wenn es um moderne elektronische Musik aus Osteuropa geht. Gegründet wurde das Projekt 2017 von Eugene Gordeev. Von Anfang an ging es darum, Minimal Wave in der Ukraine neu zu denken und daraus etwas Eigenes entstehen zu lassen. Das Ergebnis nennen Kurs…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/kurs-valuet",
       "source_url": "https://nachtfragment.de/index.php/artists/kurs-valuet",
       "evidence": "founded in 2017",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2017"
     },
     {
       "name": "Molchat Doma",
@@ -270,13 +278,14 @@
         "Dark Electro",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Skulptura ist eine deutsche Darkwave-Synth-Pop-Band aus Chemnitz , die elektronische Klangwelten mit emotionalen, persönlichen und gesellschaftskritischen Texten verbindet. Gegründet wurde das Projekt 2017 von Frank Dehnert , zunächst als experimentelles Studio-Projekt. Seit Ende 2024 besteht Skulptura als Duo mit Sabrina Uhlmann am Gesang und…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/skulptura",
       "source_url": "https://nachtfragment.de/index.php/artists/skulptura",
       "evidence": "founded in 2017",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2017"
     },
     {
       "name": "Sleeping Witch & Saturn",
@@ -288,13 +297,14 @@
         "Dark Electro",
         "New Wave"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Manchmal hört man eine Band und hat ziemlich schnell das Gefühl, ungefähr zu wissen, wo sie hingehört. Bei Sleeping Witch & Saturn funktioniert das nicht ganz so einfach. Die Band aus Pittsburgh bewegt sich zwischen Post-Punk, New Wave und Indie Rock, kann hypnotisch und dunkel wirken, gleichzeitig aber auch wild, verspielt und überraschend eingängig…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sleeping-witch-saturn",
       "source_url": "https://nachtfragment.de/index.php/artists/sleeping-witch-saturn",
       "evidence": "Gegründet wurde Sleeping Witch & Saturn Anfang 2017",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "Gegründet wurde Sleeping Witch & Saturn Anfang 2017"
     },
     {
       "name": "The Coventry",
@@ -321,13 +331,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Die Band Twin Tribes zählt zu den prägnantesten Vertretern des modernen Darkwave-Revivals. Gegründet wurde das Duo 2017 in Brownsville von Luis Navarro und Joel Niño Jr.. Beide Musiker verbindet eine Leidenschaft für die düsteren Klanglandschaften der 1980er-Jahre, die sie in einem zeitgemäßen Kontext neu interpretieren.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/twin-tribes",
       "source_url": "https://nachtfragment.de/index.php/artists/twin-tribes",
       "evidence": "formed in 2017",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "formed in 2017"
     },
     {
       "name": "Vioflesh",
@@ -340,13 +351,14 @@
         "Dark Electro",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Vioflesh – Zwischen Melancholie, Dunkelheit und moderner Klangkunst Im Mittelpunkt von Vioflesh steht die außergewöhnliche Stimme von Vio Valenzuela. Ihr Gesang bewegt sich mühelos zwischen Zerbrechlichkeit und Stärke, zwischen Sehnsucht und Entschlossenheit. Mit einer natürlichen Intensität verleiht sie den Liedern eine emotionale Authentizität, die…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/vioflesh",
       "source_url": "https://nachtfragment.de/index.php/artists/vioflesh",
       "evidence": "Gegründet: 2017",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "Gegründet: 2017"
     },
     {
       "name": "Datura",
@@ -387,13 +399,14 @@
         "Dark Electro",
         "Industrial"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Berlin, dunkle Basslinien und eine eigenständige Verbindung aus Industrial, Post-Punk und Darkwave – das Soloprojekt von Nastia Reigel Rosa Damask ist das musikalische Projekt der in Berlin lebenden Musikerin und Produzentin Nastia Reigel. Ihre musikalischen Wurzeln liegen in der elektronischen Underground-Szene von Sankt Petersburg. Dort bewegte sie…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rosa-damask",
       "source_url": "https://nachtfragment.de/index.php/artists/rosa-damask",
       "evidence": "gründete 2018",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "gründete 2018"
     },
     {
       "name": "S Y Z Y G Y X",
@@ -422,13 +435,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Ductape ist ein türkisches Post-Punk- und Darkwave-Duo aus Istanbul, das 2019 von Çağla Güleray und Furkan Güleray gegründet wurde. Mit ihrer Mischung aus Post-Punk, Darkwave, Coldwave und Gothic Rock haben sie sich innerhalb weniger Jahre einen festen Platz in der internationalen Darkwave-Szene erspielt.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/ductape",
       "source_url": "https://nachtfragment.de/index.php/artists/ductape",
       "evidence": "founded in 2019",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2019"
     },
     {
       "name": "Hallows",
@@ -454,13 +468,14 @@
         "Dark Electro",
         "Industrial"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "REIN gehört für mich zu den Künstlerinnen, die man nicht einfach nebenbei hört. Ihre Musik hat eine besondere Intensität und zieht mich immer wieder in ihren Bann. Was mich von Anfang an begeistert hat, ist die Art, wie sie unterschiedliche Einflüsse miteinander verbindet. Ihr Sound bewegt sich zwischen Electro, EBM, Industrial und Pop, wirkt dabei aber…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/rein",
       "source_url": "https://nachtfragment.de/index.php/artists/rein",
       "evidence": "gegründet 2019",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "gegründet 2019"
     },
     {
       "name": "Skemer",
@@ -553,13 +568,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Italienischer Dark Alternative zwischen Gothic Rock, Doom und melancholischer Schwere Manchmal entstehen die intensivsten musikalischen Projekte aus persönlichen Krisen. Bei MUSIC FROM THE DARK war es eine Zeit der Isolation, des Verlusts und der inneren Dunkelheit, aus der schließlich neue Kreativität entstand.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/music-from-the-dark",
       "source_url": "https://nachtfragment.de/index.php/artists/music-from-the-dark",
       "evidence": "founded in 2020",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2020"
     },
     {
       "name": "Sexual Purity",
@@ -571,13 +587,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Sexual Purity gehören für mich zu den Projekten, bei denen schon nach wenigen Sekunden klar wird, dass hier nicht einfach nur ein bestimmter Retro-Sound nachgebaut wird. Das Duo von Anastasiia Zeitmann und Oleksii Donets verbindet kalte elektronische Flächen, treibende EBM-Rhythmen und reduzierte Coldwave-Strukturen mit einer sehr eigenen, manchmal fast…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
       "source_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
       "evidence": "Entstanden ist Sexual Purity 2020",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "Entstanden ist Sexual Purity 2020"
     },
     {
       "name": "They Die",
@@ -591,13 +608,14 @@
         "Deathrock",
         "EBM"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Coldwave, Darkwave und Post-Punk zwischen Gothic-Romantik, Deathrock und dunkler Clubästhetik Manchmal braucht es nicht viel, um eine bestimmte Stimmung zu erzeugen: eine markante Basslinie, eine Gitarre, die sich wie ein Schatten durch den Song zieht, eine tiefe Stimme und dieser ganz eigene melancholische Sog, der einen sofort in eine andere Zeit…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/they-die",
       "source_url": "https://nachtfragment.de/index.php/artists/they-die",
       "evidence": "Formed in 2020",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "Formed in 2020"
     },
     {
       "name": "Dark Minimal Project",
@@ -615,7 +633,8 @@
       "evidence": "founded in 2021",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "founded in 2021"
     },
     {
       "name": "Fixed Lens",
@@ -659,13 +678,14 @@
         "Synthpop",
         "New Wave"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Das neue N/CTRL Album „Exit Angst“ ist ab jetzt überall verfügbar – zum Streamen, als CD und auch auf Vinyl. https://www.facebook.com/n.ctrl.music https://open.spotify.com/intl-de/album/4EcHFfq38riA0ZRVCiMERh",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/nctrl-music",
       "source_url": "https://nachtfragment.de/index.php/artists/nctrl-music",
       "evidence": "gegründet im Jahr 2021",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "gegründet im Jahr 2021"
     },
     {
       "name": "Sexsomnia",
@@ -689,13 +709,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "SIIE aus Hamburg sind für mich ein sehr interessantes neues Projekt, weil sie genau diese Grenze zwischen Darkwave, EBM, Techno und elektronischer Clubmusik ausloten. Die Musik ist dunkel und atmosphärisch, gleichzeitig aber sehr tanzbar. Genau diese Mischung funktioniert für mich bei SIIE besonders gut.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/siie",
       "source_url": "https://nachtfragment.de/index.php/artists/siie",
       "evidence": "2021 gegründet",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "2021 gegründet"
     },
     {
       "name": "Blood Club",
@@ -804,13 +825,14 @@
         "Deathrock",
         "EBM"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Feyleux kommen aus North Carolina, USA. Das Duo wurde Mitte 2023 gegründet und bewegt sich zwischen Darkwave, Dream Pop, Coldwave und Post-Punk. Ihre Musik verbindet ätherische Vocals mit verhallten Gitarren, kühlen Synthesizern und einer melancholischen Grundstimmung. Dabei entsteht ein Sound, der gleichermaßen verträumt wie dunkel wirkt.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/feyleux",
       "source_url": "https://nachtfragment.de/index.php/artists/feyleux",
       "evidence": "2023 gegründet",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "2023 gegründet"
     },
     {
       "name": "Minakim",
@@ -823,13 +845,14 @@
         "Dark Electro",
         "Industrial"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Minakim kommen aus Mexiko-Stadt und wurden 2023 von Carmina Rivera und Kim Garnachas gegründet. Was zunächst als gemeinsames musikalisches Experiment begann, entwickelte sich schnell zu einem eigenständigen Projekt. Innerhalb kurzer Zeit entstanden zahlreiche Demos, aus denen schließlich eine Band mit eigener Klangidentität hervorging.",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/minakim",
       "source_url": "https://nachtfragment.de/index.php/artists/minakim",
       "evidence": "formed in 2023",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "formed in 2023"
     },
     {
       "name": "The Electrozixx",
@@ -840,13 +863,14 @@
         "Dark Electro",
         "Synthpop"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "The Electrozixx – Belgischer Synthpop mit Leidenschaft und Zukunftsvision The Electrozixx sind ein aufstrebendes belgisches Synthpop-Duo aus Floreffe in der Provinz Namur. Gegründet wurde die Formation Ende des Jahres 2023 von der Sängerin und Texterin Cat sowie dem Keyboarder, Komponisten und Produzenten Fred. Was zunächst als kreatives…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/the-electrozigxx",
       "source_url": "https://nachtfragment.de/index.php/artists/the-electrozigxx",
       "evidence": "Gegründet wurde die Formation Ende des Jahres 2023",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "Gegründet wurde die Formation Ende des Jahres 2023"
     },
     {
       "name": "Virgin Vampires",
@@ -885,13 +909,14 @@
         "Dark Electro",
         "Industrial"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Athamay ist eine britische Dark-Electro-, Darkwave- und EBM-Band, die 1995 gegründet wurde und zu den Projekten gehört, die die Entwicklung der elektronischen Underground-Szene in den späten 1990er-Jahren mitprägten. Mit ihrer Verbindung aus düsteren Synthesizerlandschaften, treibenden EBM-Rhythmen und atmosphärischen Darkwave-Elementen entwickelte die…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/athamay",
       "source_url": "https://nachtfragment.de/index.php/artists/athamay",
       "evidence": "began in 2025",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "began in 2025"
     },
     {
       "name": "Mouth Ulcers",
@@ -904,13 +929,14 @@
         "EBM",
         "Dark Electro"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Mouth Ulcers ist eine vierköpfige Post-Punk- und Goth-Rock-Band aus London, die sich seit ihrer Gründung im Jahr 2025 zu einem der spannendsten Newcomer der britischen Darkwave- und Post-Punk-Szene entwickelt hat. Mit ihrer Mischung aus melancholischen Melodien, treibenden Rhythmen und einer düsteren, zugleich modernen Klangästhetik knüpft die Band an…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/mouth-ulcers",
       "source_url": "https://nachtfragment.de/index.php/artists/mouth-ulcers",
       "evidence": "Formed in 2025",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "Formed in 2025"
     },
     {
       "name": "Moons In Retrograde",
@@ -924,13 +950,14 @@
         "Synthpop",
         "Experimental Electronic"
       ],
-      "description": "Auf Nachtfragment veröffentlichtes Künstlerporträt. Der Projektbeginn ist im Porträt ausdrücklich mit einem Jahr belegt.",
+      "description": "Moons In Retrograde ist ein in Flensburg beheimatetes Dark-Alternative-Projekt der US-amerikanischen Künstlerin **Kara Kuckoo**, das Musik, Performance und visuelle Kunst zu einem atmosphärischen Gesamtkonzept verbindet. An der Schnittstelle von Dark Pop, Darkwave, Trip-Hop, Synthpop und avantgardistischen Klangexperimenten erschafft das Projekt eine…",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/moons-in-retrograde",
       "source_url": "https://nachtfragment.de/index.php/artists/moons-in-retrograde",
       "evidence": "2026 in Zusammenarbeit mit **Daniel Thielman** entstand",
       "approval": "auto-approved-explicit-portrait-evidence",
       "status": "approved",
-      "external_urls": []
+      "external_urls": [],
+      "evidence_checked": "2026 in Zusammenarbeit mit **Daniel Thielman** entstand"
     }
   ],
   "count": 57,
