@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T18:21:00+00:00",
-  "artist_count": 10,
+  "updated_at": "2026-12-23T18:25:10+00:00",
+  "artist_count": 13,
   "verified_count": 3,
   "retained_count": 0,
-  "checked_candidates": 241,
-  "next_index": 120,
+  "checked_candidates": 248,
+  "next_index": 2,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -240,6 +240,66 @@
       "artist_slug": "sine",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-23T18:21:00+00:00"
+    },
+    "they-die": {
+      "url": "https://en.wiktionary.org/wiki/they",
+      "domain": "en.wiktionary.org",
+      "title": "they - Wiktionary, the free dictionary",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://en.wiktionary.org/w/index.php",
+        "https://en.wiktionary.org/feed/",
+        "https://en.wiktionary.org/feed",
+        "https://en.wiktionary.org/rss.xml",
+        "https://en.wiktionary.org/feed.xml",
+        "https://en.wiktionary.org/atom.xml"
+      ],
+      "web_pages": [],
+      "artist": "They Die",
+      "artist_slug": "they-die",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T18:25:10+00:00"
+    },
+    "vera": {
+      "url": "https://my.verawholehealth.com/",
+      "domain": "my.verawholehealth.com",
+      "title": "Vera Whole Health | Primary Care for Your Whole Health",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://my.verawholehealth.com/feed/",
+        "https://my.verawholehealth.com/feed",
+        "https://my.verawholehealth.com/rss.xml",
+        "https://my.verawholehealth.com/feed.xml",
+        "https://my.verawholehealth.com/atom.xml"
+      ],
+      "web_pages": [],
+      "artist": "VeRa",
+      "artist_slug": "vera",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T18:25:10+00:00"
+    },
+    "zanias": {
+      "url": "https://www.zanias-music.com/",
+      "domain": "zanias-music.com",
+      "title": "Zanias",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.zanias-music.com/feed/",
+        "https://www.zanias-music.com/feed",
+        "https://www.zanias-music.com/rss.xml",
+        "https://www.zanias-music.com/feed.xml",
+        "https://www.zanias-music.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.zanias-music.com/live-shows"
+      ],
+      "artist": "Zanias",
+      "artist_slug": "zanias",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T18:25:10+00:00"
     }
   }
 }
