@@ -90,8 +90,12 @@ def main():
         seen_news.add(key)
         artists[slug]["news"].append({"id":str(item.get("id") or ""),"title":str(item.get("title") or ""),"summary":str(item.get("summary") or "")[:500],"date":str(item.get("date") or "")[:25],"category":str(item.get("category") or "News"),"publisher":str(item.get("publisher") or item.get("source") or ""),"url":url})
     for slug,artist in artists.items():
-        if isinstance(youtube_data.get(slug),dict) and isinstance(verified_channels.get(slug),dict) and verified_channels[slug].get("verified") is True:
-            artist["video"]={**youtube_data[slug],"status":"approved","verified_official":True,"platform":"youtube"}
+        youtube_video=youtube_data.get(slug)
+        if (isinstance(youtube_video,dict)
+            and re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}",str(youtube_video.get("published_at") or ""))
+            and isinstance(verified_channels.get(slug),dict)
+            and verified_channels[slug].get("verified") is True):
+            artist["video"]={**youtube_video,"status":"approved","verified_official":True,"platform":"youtube"}
         curated=curated_videos.get(slug)
         if isinstance(curated,dict) and curated.get("status")=="approved" and curated.get("verified_official") is True:
             video_url=str(curated.get("url") or "").strip()
