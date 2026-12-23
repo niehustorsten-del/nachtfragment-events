@@ -65,7 +65,10 @@ def main():
             if len(video_id) != 11 or any(c not in VIDEO_ID_CHARS for c in video_id):
                 raise RuntimeError(f"invalid video ID: {video_id!r}")
             upload = str(entry.get("upload_date") or "")
-            published = f"{upload[:4]}-{upload[4:6]}-{upload[6:8]}" if len(upload) == 8 else ""
+            if not re.fullmatch(r"\\d{8}", upload):
+                latest.pop(slug, None)
+                raise RuntimeError("latest video has no verified upload date; stale entry removed")
+            published = f"{upload[:4]}-{upload[4:6]}-{upload[6:8]}"
             latest[slug] = {
                 "video_id": video_id,
                 "title": str(entry.get("title") or "")[:300],
