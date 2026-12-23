@@ -1,9 +1,9 @@
 {
-  "description": "Only explicitly verified official artist YouTube channels belong here. New artists can be added by slug after channel verification.",
+  "description": "Only explicitly verified official artist YouTube channels belong here. New artists can be added by slug after checking the channel link on the artist's official site or Nachtfragment artist page.",
   "artists": {
-    "selofan": {
-      "channel_url": "https://www.youtube.com/@selofan_official",
-      "verified_from": "Selofan official link-in-bio profile",
+    "agent-side-grinder": {
+      "channel_url": "https://www.youtube.com/@agentsidegrinder",
+      "verified_from": "Official YouTube channel linked on the Nachtfragment Agent Side Grinder artist page",
       "verified": true
     }
   }
