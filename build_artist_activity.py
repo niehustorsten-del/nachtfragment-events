@@ -12,6 +12,7 @@ CONCERTS_FILE=ROOT/"concerts.json"
 APPROVED_NEWS_FILE=ROOT/"data"/"artist-news.json"
 YOUTUBE_FILE=ROOT/"data"/"artist-youtube-latest.json"
 VIDEOS_FILE=ROOT/"data"/"artist-videos.json"
+VIDEO_CANDIDATES_FILE=ROOT/"data"/"artist-video-candidates.json"
 OUTPUT_FILE=ROOT/"data"/"artist-activity.json"
 ALLOWED_STATUSES={"confirmed","date_confirmed","lineup_announced","date_confirmed_lineup_pending"}
 SKIP_NAME=re.compile(r"newcomer|linkliste|weblinks|rezension|review|top\s*50|zwischen darkwave|bands|magazine|verzeichnis",re.I)
@@ -62,6 +63,12 @@ def main():
     approved_data=load_json(APPROVED_NEWS_FILE,{"items":[]})
     youtube_data=load_json(YOUTUBE_FILE,{"artists":{}}).get("artists",{})
     curated_videos=load_json(VIDEOS_FILE,{"artists":{}}).get("artists",{})
+    video_candidates=load_json(VIDEO_CANDIDATES_FILE,{"items":[]}).get("items",[])
+    candidates_by_artist={}
+    for item in video_candidates:
+        if not isinstance(item,dict) or item.get("status")!="auto_discovered": continue
+        slug=str(item.get("artist_slug") or "").casefold()
+        if slug in artists: candidates_by_artist.setdefault(slug,[]).append(item)
     verified_channels=load_json(ROOT/"data"/"artist-youtube.json",{"artists":{}}).get("artists",{})
     today=date.today().isoformat()
     seen_events=set()
@@ -97,6 +104,18 @@ def main():
             and isinstance(verified_channels.get(slug),dict)
             and verified_channels[slug].get("verified") is True):
             approved_videos.append({**youtube_video,"status":"approved","verified_official":True,"platform":"youtube"})
+        # Public videos from all supported platforms are displayed automatically only
+        # when the exact artist name is present in the result title or description.
+        # This avoids unrelated homonyms while requiring no editorial approval.
+        for item in candidates_by_artist.get(slug,[]):
+            title=str(item.get("title") or "")
+            summary=str(item.get("summary") or "")
+            if not (matches_artist(artist["name"],{"artist":title,"title":summary})): continue
+            video_url=str(item.get("url") or "").strip()
+            platform=str(item.get("platform") or "").casefold()
+            if not video_url.startswith("https://") or platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook"}: continue
+            if any(v.get("url")==video_url for v in approved_videos): continue
+            approved_videos.append({**item,"url":video_url,"status":"approved","auto_discovered":True,"verified_official":False})
         curated=curated_videos.get(slug,[])
         if isinstance(curated,dict):
             curated=[curated]
@@ -111,8 +130,9 @@ def main():
                     continue
                 approved_videos.append({**item,"url":video_url})
         if approved_videos:
-            artist["videos"]=approved_videos
-            artist["video"]=approved_videos[0]
+            approved_videos.sort(key=lambda v:str(v.get("published_at") or v.get("discovered_at") or ""),reverse=True)
+            artist["videos"]=approved_videos[:8]
+            artist["video"]=artist["videos"][0]
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
     output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
