@@ -1,4 +1,4 @@
-/* Nachtfragment – Artist Activity: latest YouTube video + approved news + concerts */
+/* Nachtfragment – Artist Activity: approved cross-platform videos + news + concerts */
 (() => {
   "use strict";
   const FEED_URL="https://niehustorsten-del.github.io/nachtfragment-events/data/artist-activity.json";
