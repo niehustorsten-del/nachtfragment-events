@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T21:12:07+00:00",
-  "artist_count": 15,
-  "verified_count": 2,
+  "updated_at": "2026-12-23T21:17:27+00:00",
+  "artist_count": 16,
+  "verified_count": 3,
   "retained_count": 0,
-  "checked_candidates": 226,
-  "next_index": 34,
+  "checked_candidates": 251,
+  "next_index": 64,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -85,7 +85,7 @@
       "artist": "Haruka",
       "artist_slug": "haruka",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T18:35:47+00:00"
+      "checked_at": "2026-12-23T21:17:27+00:00"
     },
     "ist-ist": {
       "url": "https://www.timeanddate.com/time/zones/ist",
@@ -113,7 +113,7 @@
       "artist": "IST IST",
       "artist_slug": "ist-ist",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T18:35:47+00:00"
+      "checked_at": "2026-12-23T21:17:27+00:00"
     },
     "jahrund": {
       "url": "https://www.jahrund.com/",
@@ -340,6 +340,27 @@
       "artist_slug": "siie",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-23T20:53:54+00:00"
+    },
+    "ductape": {
+      "url": "https://www.ductape.info/",
+      "domain": "ductape.info",
+      "title": "Turkish Post-punk/Darkwave duo Ductape",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.ductape.info/feed/",
+        "https://www.ductape.info/feed",
+        "https://www.ductape.info/rss.xml",
+        "https://www.ductape.info/feed.xml",
+        "https://www.ductape.info/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.ductape.info/tickets"
+      ],
+      "artist": "Ductape",
+      "artist_slug": "ductape",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T21:17:27+00:00"
     }
   }
 }
