@@ -34,9 +34,14 @@ class TextExtractor(HTMLParser):
         self.in_paragraph = False
         self.skip = 0
         self.last_text = ""
+        self.links_open = True
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
-        if tag == "a":
+        # Artist profile links end at the first horizontal separator; anything
+        # after it belongs to embeds, translated copy, or site chrome.
+        if tag == "hr":
+            self.links_open = False
+        if tag == "a" and self.links_open:
             href = str(attributes.get("href") or "").strip()
             # Artist profile links are printed below explicit platform labels.
             # Ignore navigation, embedded-video links, footer links and generic page chrome.
