@@ -49,6 +49,9 @@ class TextExtractor(HTMLParser):
             }
             if href.startswith("https://") and label in allowed_labels:
                 self.links.append(href)
+            # A label may authorize exactly the next anchor, never later links
+            # in an embedded player, footer, translated section, or page chrome.
+            self.last_text = ""
         if tag in ("script", "style", "noscript", "svg"):
             self.skip += 1
         elif tag == "p" and not self.skip:
