@@ -1,10 +1,11 @@
 {
-  "description": "Only explicitly verified official artist YouTube channels belong here. New artists can be added by slug after checking the channel link on the artist's official site or Nachtfragment artist page.",
+  "description": "Verified official YouTube channels discovered from direct channel links on Nachtfragment artist pages, with channel-name matching. Existing portrait embeds are never modified.",
   "artists": {
     "agent-side-grinder": {
       "channel_url": "https://www.youtube.com/@agentsidegrinder",
       "verified_from": "Official YouTube channel linked on the Nachtfragment Agent Side Grinder artist page",
       "verified": true
     }
-  }
+  },
+  "discovery_enabled": true
 }
