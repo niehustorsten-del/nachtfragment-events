@@ -45,7 +45,7 @@
     if(!artist){mount.remove();return;}
     const events=Array.isArray(artist.events)?artist.events:[];
     const news=Array.isArray(artist.news)?artist.news:[];
-    const video=artist.video&&artist.video.verified_official===true&&artist.video.status==="approved"&&((artist.video.platform==="youtube"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(String(artist.video.published_at||"")))||artist.video.platform!=="youtube")?artist.video:null;
+    const videos=(Array.isArray(artist.videos)?artist.videos:(artist.video?[artist.video]:[])).filter(v=>v&&v.verified_official===true&&v.status==="approved"&&((v.platform==="youtube"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(String(v.published_at||"")))||v.platform!=="youtube"));
     const videoEmbed=(v)=>{
       if(!v||typeof v.url!=="string")return null;
       let u;try{u=new URL(v.url)}catch(_){return null}
@@ -72,15 +72,16 @@
       }else return null;
       return {src,platform};
     };
-    const embed=videoEmbed(video);
-    if(!embed&&!events.length&&!news.length){mount.remove();return;}
-    const videoBlock=embed?
-      '<section class="nf-artist-video" aria-label="Offizielles Künstlervideo">'+
+    const videoBlocks=videos.map(video=>{
+      const embed=videoEmbed(video);if(!embed)return "";
+      return '<section class="nf-artist-video" aria-label="Offizielles Künstlervideo">'+
       '<span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST VIDEO</span>'+
       '<div class="nf-artist-video-frame"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
       '<span class="nf-artist-video-title">'+esc(video.title||"Offizielle Veröffentlichung")+'</span>'+
       '<span class="nf-artist-video-date">'+esc(embed.platform)+(video.published_at?" · "+esc(dateLabel(video.published_at)):"")+'</span>'+
-      '</section>':'';
+      '</section>';
+    }).join("");
+    if(!videoBlocks&&!events.length&&!news.length){mount.remove();return;}
     const eventRows=events.map(e=>{
       const place=[e.venue,e.city].filter(Boolean).map(esc).join(" · ");
       const kind=e.category==="festival"?"Festival":e.category==="clubnight"?"Clubnacht":"Konzert";
@@ -91,7 +92,7 @@
       return '<li class="nf-activity-news"><time datetime="'+esc(n.date)+'">'+esc(dateLabel(n.date))+'</time><div class="nf-activity-main"><a href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.title)+'</a>'+(n.summary?'<span class="nf-activity-summary">'+esc(n.summary)+'</span>':'')+(meta?'<span class="nf-activity-meta">'+meta+'</span>':'')+'</div></li>';
     }).join("");
     mount.innerHTML='<section class="nf-artist-activity" aria-label="Aktuelle Künstleraktivität">'+
-      videoBlock+
+      videoBlocks+
       '<div class="nf-activity-heading"><span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST NEWS</span><h2>Aktuelles</h2></div>'+
       (newsRows?'<div class="nf-activity-section"><h3>News & Veröffentlichungen</h3><ul class="nf-activity-list">'+newsRows+'</ul></div>':'')+
       (eventRows?'<div class="nf-activity-section"><h3>Konzerte & Termine</h3><ul class="nf-activity-list">'+eventRows+'</ul></div>':'')+
