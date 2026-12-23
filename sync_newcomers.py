@@ -246,7 +246,7 @@ def main():
     print(f"ARTIST_PORTRAITS_CHECKED={checked}")
     print(f"NEW_PORTRAITS_AUTO_APPROVED={added}")
     print(f"NEWCOMER_DIRECTORY_TOTAL={len(items)}")
-    print(f"NEWCOMERS_WITH_EXTERNAL_LINKS={sum(bool(x.get(\"external_urls\")) for x in items)}")
+    print("NEWCOMERS_WITH_EXTERNAL_LINKS=" + str(sum(1 for x in items if x.get("external_urls"))))
 
 if __name__ == "__main__":
     main()
