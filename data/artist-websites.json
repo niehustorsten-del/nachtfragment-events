@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T21:22:20+00:00",
+  "updated_at": "2026-12-23T21:27:37+00:00",
   "artist_count": 16,
-  "verified_count": 5,
+  "verified_count": 3,
   "retained_count": 0,
-  "checked_candidates": 203,
-  "next_index": 94,
+  "checked_candidates": 199,
+  "next_index": 124,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -218,7 +218,7 @@
       "artist": "Sexsomnia",
       "artist_slug": "sexsomnia",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T20:53:54+00:00"
+      "checked_at": "2026-12-23T21:27:37+00:00"
     },
     "sine": {
       "url": "https://learnsine.com/",
@@ -239,7 +239,7 @@
       "artist": "SINE",
       "artist_slug": "sine",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T20:53:54+00:00"
+      "checked_at": "2026-12-23T21:27:37+00:00"
     },
     "they-die": {
       "url": "https://en.wiktionary.org/wiki/they",
@@ -338,8 +338,8 @@
       "web_pages": [],
       "artist": "SIIE",
       "artist_slug": "siie",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T20:53:54+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T21:27:37+00:00"
     },
     "ductape": {
       "url": "https://www.ductape.info/",
