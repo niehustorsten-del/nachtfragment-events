@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:56:43+00:00",
+  "updated_at": "2026-12-23T16:14:31+00:00",
   "source": "Editorial seed plus automatic synchronization of Nachtfragment artist portraits with explicit formation-year evidence.",
   "items": [
     {
@@ -698,7 +698,9 @@
       ],
       "description": "Das in Montréal gegründete Projekt verbindet dunkle elektronische Atmosphäre mit harten Beats, analogen Synthesizern und einer ungewöhnlichen Besetzung.",
       "external_urls": [],
-      "status": "approved"
+      "status": "approved",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexsomnia",
+      "evidence_checked": "Gegründet wurde das Trio im Oktober 2021"
     },
     {
       "name": "SIIE",
@@ -811,7 +813,9 @@
       ],
       "description": "Das ukrainische Projekt verbindet Post-Punk mit Coldwave und einer eigenen, von der gegenwärtigen Lebensrealität geprägten Atmosphäre.",
       "external_urls": [],
-      "status": "approved"
+      "status": "approved",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/dk-energetik",
+      "evidence_checked": "entstand Anfang 2022"
     },
     {
       "name": "Feyleux",
