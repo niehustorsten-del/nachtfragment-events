@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-23T16:29:00+00:00",
-  "source": "Editorial seed plus automatic synchronization of Nachtfragment artist portraits, including external links found on the artist pages.",
+  "source": "Editorial seed plus automatic synchronization of Nachtfragment artist portraits; external links are accepted only after explicit artist-platform labels on the portrait page.",
   "items": [
     {
       "name": "Blind Delon",
