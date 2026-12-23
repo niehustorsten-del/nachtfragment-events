@@ -90,17 +90,29 @@ def main():
         seen_news.add(key)
         artists[slug]["news"].append({"id":str(item.get("id") or ""),"title":str(item.get("title") or ""),"summary":str(item.get("summary") or "")[:500],"date":str(item.get("date") or "")[:25],"category":str(item.get("category") or "News"),"publisher":str(item.get("publisher") or item.get("source") or ""),"url":url})
     for slug,artist in artists.items():
+        approved_videos=[]
         youtube_video=youtube_data.get(slug)
         if (isinstance(youtube_video,dict)
             and re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(youtube_video.get("published_at") or ""))
             and isinstance(verified_channels.get(slug),dict)
             and verified_channels[slug].get("verified") is True):
-            artist["video"]={**youtube_video,"status":"approved","verified_official":True,"platform":"youtube"}
-        curated=curated_videos.get(slug)
-        if isinstance(curated,dict) and curated.get("status")=="approved" and curated.get("verified_official") is True:
-            video_url=str(curated.get("url") or "").strip()
-            if video_url.startswith("https://"):
-                artist["video"]={**curated,"url":video_url}
+            approved_videos.append({**youtube_video,"status":"approved","verified_official":True,"platform":"youtube"})
+        curated=curated_videos.get(slug,[])
+        if isinstance(curated,dict):
+            curated=[curated]
+        if isinstance(curated,list):
+            for item in curated:
+                if not isinstance(item,dict) or item.get("status")!="approved" or item.get("verified_official") is not True:
+                    continue
+                video_url=str(item.get("url") or "").strip()
+                if not video_url.startswith("https://"):
+                    continue
+                if any(v.get("url")==video_url for v in approved_videos):
+                    continue
+                approved_videos.append({**item,"url":video_url})
+        if approved_videos:
+            artist["videos"]=approved_videos
+            artist["video"]=approved_videos[0]
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
     output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
