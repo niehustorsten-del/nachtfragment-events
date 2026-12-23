@@ -10,6 +10,7 @@ on:
       - "data/artists.json"
       - "data/newcomers.json"
       - "sync_newcomers.py"
+      - "newcomer-feed.js"
       - ".github/workflows/newcomer-directory.yml"
 
 permissions:
