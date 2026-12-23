@@ -1,0 +1,4 @@
+{
+  "description": "Redaktionell freigegebene offizielle Künstler-Videos. Nur Einträge mit status=approved und verified_official=true werden angezeigt. URL muss auf ein öffentliches Video der unterstützten Plattformen zeigen.",
+  "artists": {}
+}
