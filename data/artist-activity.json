@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:51:51+00:00",
+  "updated_at": "2026-12-23T22:15:14+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
@@ -15,37 +15,7 @@
       "name": "Adam Tristar",
       "url": "https://nachtfragment.de/index.php/artists/adam-tristar",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "ee7c36cf2eb89b1f35de",
-          "artist_slug": "adam-tristar",
-          "artist_name": "Adam Tristar",
-          "title": "Adam - Bedounak (Official Music Video) | آدم - بدونك - YouTube",
-          "summary": "Adam - Bedounak (Official Music Video) | آدم - بدونك Subscribe to Adam's Channel: / @adamofficial Lyricist & Composer: Rami Chalhoub Music Production: Omar Sabagh Directed by: Ehab Ghaith ...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=6FoLlcB0L4g",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:11:54+00:00"
-        }
-      ],
-      "video": {
-        "id": "ee7c36cf2eb89b1f35de",
-        "artist_slug": "adam-tristar",
-        "artist_name": "Adam Tristar",
-        "title": "Adam - Bedounak (Official Music Video) | آدم - بدونك - YouTube",
-        "summary": "Adam - Bedounak (Official Music Video) | آدم - بدونك Subscribe to Adam's Channel: / @adamofficial Lyricist & Composer: Rami Chalhoub Music Production: Omar Sabagh Directed by: Ehab Ghaith ...",
-        "platform": "youtube",
-        "url": "https://m.youtube.com/watch?v=6FoLlcB0L4g",
-        "published_at": "2026-12-22",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:11:54+00:00"
-      }
+      "news": []
     },
     "agent-side-grinder": {
       "name": "Agent Side Grinder",
@@ -147,51 +117,7 @@
           "publisher": "side-line.com",
           "url": "https://www.side-line.com/ayria-13-stitches-review/"
         }
-      ],
-      "videos": [
-        {
-          "id": "f2dd62b12051e8c478d0",
-          "artist_slug": "ayria",
-          "artist_name": "Ayria",
-          "title": "DCUO | BERSERKER Rage Tank Build - Endgame Guide (2026)",
-          "summary": "#DCUO #RageTank #TankBuild So after all this time, I finally breakdown my RAGE TANK BUILD Using the new Power array augments and without them for the new pla...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=A4yIIjQhRvs",
-          "published_at": "2026-11-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:48:36+00:00"
-        },
-        {
-          "id": "7660c44816f795c1efa0",
-          "artist_slug": "ayria",
-          "artist_name": "Ayria",
-          "title": "The BEST Spartan Rage and Tank Armor Builds In God of War Ragnarok",
-          "summary": "In this video, I'll show you how to build the deadliest tank and spartan rage combinations possible. Whether you're looking for a 6 bars spartan rage build or the best tank survivability build, I ...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=CR34i_zb2ig",
-          "published_at": "2026-07-20",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:48:36+00:00"
-        }
-      ],
-      "video": {
-        "id": "f2dd62b12051e8c478d0",
-        "artist_slug": "ayria",
-        "artist_name": "Ayria",
-        "title": "DCUO | BERSERKER Rage Tank Build - Endgame Guide (2026)",
-        "summary": "#DCUO #RageTank #TankBuild So after all this time, I finally breakdown my RAGE TANK BUILD Using the new Power array augments and without them for the new pla...",
-        "platform": "youtube",
-        "url": "https://m.youtube.com/watch?v=A4yIIjQhRvs",
-        "published_at": "2026-11-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:48:36+00:00"
-      }
+      ]
     },
     "black-doldrums": {
       "name": "Black Doldrums",
@@ -225,115 +151,13 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/black-doldrums-european-tour-dates/"
         }
-      ],
-      "videos": [
-        {
-          "id": "58c5e3197dc03c8720b9",
-          "artist_slug": "black-doldrums",
-          "artist_name": "Black Doldrums",
-          "title": "24 hours + of pure black screen in HD! - YouTube",
-          "summary": "I'm back with a black screen, 14 hours and 1 minute and 25 seconds longer than my last one. This took me more than 2 days to render and upload so I hope you're happy.",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=AjWfY7SnMBI",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:09+00:00"
-        }
-      ],
-      "video": {
-        "id": "58c5e3197dc03c8720b9",
-        "artist_slug": "black-doldrums",
-        "artist_name": "Black Doldrums",
-        "title": "24 hours + of pure black screen in HD! - YouTube",
-        "summary": "I'm back with a black screen, 14 hours and 1 minute and 25 seconds longer than my last one. This took me more than 2 days to render and upload so I hope you're happy.",
-        "platform": "youtube",
-        "url": "https://youtube.com/watch?v=AjWfY7SnMBI",
-        "published_at": "2026-12-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:22:09+00:00"
-      }
+      ]
     },
     "bleib-modern": {
       "name": "Bleib Modern",
       "url": "https://nachtfragment.de/index.php/artists/bleib-modern",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "dc9bcda911c6e4a627c9",
-          "artist_slug": "bleib-modern",
-          "artist_name": "Bleib Modern",
-          "title": "AYLIVA x MILANO - Bleib (prod. by Sonnek, Tyme) - YouTube",
-          "summary": "„Bleib“ jetzt überall STREAMEN: https://AYLIVA.lnk.to/BleibAyliva's Debütalbum „Weisses Herz” jetzt vorbestellen:https://AYLIVA.lnk.to/WeissesHerzAYLIVA Ins...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=QoTipwnUQZg",
-          "published_at": "2026-12-17",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:17+00:00"
-        },
-        {
-          "id": "fea5f90ff642c38a0597",
-          "artist_slug": "bleib-modern",
-          "artist_name": "Bleib Modern",
-          "title": "BLEIB - YouTube",
-          "summary": "Provided to YouTube by Epic LocalBLEIB · Ivo MartinMIT JEDER FASER℗ 2025 Epic Records Germany - a division of Sony Music Entertainment Germany GmbHReleased o...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=R0GIcCSz4PI",
-          "published_at": "2026-11-07",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:10+00:00"
-        },
-        {
-          "id": "b609b5e991aefabb84c9",
-          "artist_slug": "bleib-modern",
-          "artist_name": "Bleib Modern",
-          "title": "Bleib - YouTube",
-          "summary": "Provided to YouTube by Epic/Eddin Bleib · Eddin Bleib ℗ 2026 24/7 Music / Epic Records Germany distributed by Sony Music Entertainment Released on: 2026-04-17 Lyricist, Associated Performer ...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=pNx9ypx8iuw",
-          "published_at": "2026-10-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:10+00:00"
-        },
-        {
-          "id": "48c43ddb51a6abd72a8a",
-          "artist_slug": "bleib-modern",
-          "artist_name": "Bleib Modern",
-          "title": "Bleib - YouTube",
-          "summary": "Provided to YouTube by Epic/Eddin Bleib · Eddin Bleib ℗ 2026 24/7 Music / Epic Records Germany distributed by Sony Music Entertainment Released on: 2026-04-17 Lyricist, Associated Performer ...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=pNx9ypx8iuw",
-          "published_at": "2026-10-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:17+00:00"
-        }
-      ],
-      "video": {
-        "id": "dc9bcda911c6e4a627c9",
-        "artist_slug": "bleib-modern",
-        "artist_name": "Bleib Modern",
-        "title": "AYLIVA x MILANO - Bleib (prod. by Sonnek, Tyme) - YouTube",
-        "summary": "„Bleib“ jetzt überall STREAMEN: https://AYLIVA.lnk.to/BleibAyliva's Debütalbum „Weisses Herz” jetzt vorbestellen:https://AYLIVA.lnk.to/WeissesHerzAYLIVA Ins...",
-        "platform": "youtube",
-        "url": "https://m.youtube.com/watch?v=QoTipwnUQZg",
-        "published_at": "2026-12-17",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:17:17+00:00"
-      }
+      "news": []
     },
     "blind-delon": {
       "name": "Blind Delon",
@@ -345,115 +169,13 @@
       "name": "Blue Forge",
       "url": "https://nachtfragment.de/index.php/artists/blue-forge",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "85ff5c797237387bca23",
-          "artist_slug": "blue-forge",
-          "artist_name": "Blue Forge",
-          "title": "yung kai - blue (Lyrics) - YouTube",
-          "summary": "Know you're all that I want this life [Chorus] I'll imagine we fell in love I'll nap under moonlight skies with you I think I'll picture us, you with the waves The ocean's colors on your face I'll...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=4adZ7AguVcw",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:11:58+00:00"
-        }
-      ],
-      "video": {
-        "id": "85ff5c797237387bca23",
-        "artist_slug": "blue-forge",
-        "artist_name": "Blue Forge",
-        "title": "yung kai - blue (Lyrics) - YouTube",
-        "summary": "Know you're all that I want this life [Chorus] I'll imagine we fell in love I'll nap under moonlight skies with you I think I'll picture us, you with the waves The ocean's colors on your face I'll...",
-        "platform": "youtube",
-        "url": "https://youtube.com/watch?v=4adZ7AguVcw",
-        "published_at": "2026-12-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:11:58+00:00"
-      }
+      "news": []
     },
     "boy-deluxe": {
       "name": "Boy Deluxe",
       "url": "https://nachtfragment.de/index.php/artists/boy-deluxe",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "96d984beba3e84b18d37",
-          "artist_slug": "boy-deluxe",
-          "artist_name": "Boy Deluxe",
-          "title": "BOY - YouTube",
-          "summary": "Provided to YouTube by JYP Entertainment Corporation BOY · NAYEON NA-sty ℗ JYP Entertainment Released on: 2026-11-20 Lyricist: danke Lyricist: Lil Cherry Composer: Cameron Warren Composer ...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=8Ub0Ab8mV24",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:19+00:00"
-        },
-        {
-          "id": "2a9ab0734efb95a8dcca",
-          "artist_slug": "boy-deluxe",
-          "artist_name": "Boy Deluxe",
-          "title": "BOY - YouTube",
-          "summary": "Provided to YouTube by JYP Entertainment Corporation BOY · NAYEON NA-sty ℗ JYP Entertainment Released on: 2026-11-20 Lyricist: danke Lyricist: Lil Cherry Composer: Cameron Warren Composer ...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=8Ub0Ab8mV24",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:11:59+00:00"
-        },
-        {
-          "id": "1f0df1c590b47e91683b",
-          "artist_slug": "boy-deluxe",
-          "artist_name": "Boy Deluxe",
-          "title": "Lee Brice - Boy (Official Music Video) - YouTube",
-          "summary": "Watch the official music video for \"Boy.\" Click here to stream/download my new album 'Hey World' https://leebrice.ffm.to/heyworldSUBSCRIBE now to this channe...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=oUqJftD86-o",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:19+00:00"
-        },
-        {
-          "id": "bef3e82abd6112b29956",
-          "artist_slug": "boy-deluxe",
-          "artist_name": "Boy Deluxe",
-          "title": "Lee Brice - Boy (Official Music Video) - YouTube",
-          "summary": "Watch the official music video for \"Boy.\" Click here to stream/download my new album 'Hey World' https://leebrice.ffm.to/heyworld SUBSCRIBE now to this channel and follow Lee Brice at ...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=oUqJftD86-o",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:11:59+00:00"
-        }
-      ],
-      "video": {
-        "id": "96d984beba3e84b18d37",
-        "artist_slug": "boy-deluxe",
-        "artist_name": "Boy Deluxe",
-        "title": "BOY - YouTube",
-        "summary": "Provided to YouTube by JYP Entertainment Corporation BOY · NAYEON NA-sty ℗ JYP Entertainment Released on: 2026-11-20 Lyricist: danke Lyricist: Lil Cherry Composer: Cameron Warren Composer ...",
-        "platform": "youtube",
-        "url": "https://m.youtube.com/watch?v=8Ub0Ab8mV24",
-        "published_at": "2026-12-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:17:19+00:00"
-      }
+      "news": []
     },
     "brigade-enzephalon": {
       "name": "Brigade Enzephalon",
@@ -489,93 +211,7 @@
       "name": "Crying Vessel",
       "url": "https://nachtfragment.de/index.php/artists/crying-vessel",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "e9bed5c31f721f4be7b2",
-          "artist_slug": "crying-vessel",
-          "artist_name": "Crying Vessel",
-          "title": "Roy Orbison - Crying - YouTube",
-          "summary": "Escrita por Roy Orbison & Joe Melson.Álbum: Crying (1962)No.1 on the United States Cashbox chart for a week on 7th October 1961",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=tNdBLBleO90",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:14+00:00"
-        },
-        {
-          "id": "bc560f75042acaf3f9d7",
-          "artist_slug": "crying-vessel",
-          "artist_name": "Crying Vessel",
-          "title": "Roy Orbison - Crying - YouTube",
-          "summary": "Roy Orbison - Crying Escrita por Roy Orbison & Joe Melson. Álbum: Crying (1962) No.1 on the United States Cashbox chart for a week on 7th October 1961 …...more ...more Show less",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=tNdBLBleO90",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:02+00:00"
-        },
-        {
-          "id": "479d3cc4b875a81fe810",
-          "artist_slug": "crying-vessel",
-          "artist_name": "Crying Vessel",
-          "title": "Roy Orbison - Crying (Black & White Night 30) - YouTube",
-          "summary": "Roy Orbison 1.04M subscribers 32K 3.9M views 7y ago #RoyOrbison #Crying #BlackandWhiteNight30",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=5jjhWpYs1Rs",
-          "published_at": "2026-12-19",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:14+00:00"
-        },
-        {
-          "id": "882b6a85d333fca31892",
-          "artist_slug": "crying-vessel",
-          "artist_name": "Crying Vessel",
-          "title": "Roy Orbison - Crying (Black & White Night 30) - YouTube",
-          "summary": "\"Crying\" by Roy Orbison from Black & White Night 30 Listen to Roy Orbison: https://RoyOrbison.lnk.to/listenYD Subscribe to the official Roy Orbison YouTube channel: https://RoyOrbison.lnk.to ...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=5jjhWpYs1Rs",
-          "published_at": "2026-12-19",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:02+00:00"
-        },
-        {
-          "id": "744bd9a358d4d46ea9b2",
-          "artist_slug": "crying-vessel",
-          "artist_name": "Crying Vessel",
-          "title": "Paulina and Zolani bid us farewell – The River | S5 | 1Magic | Episode ...",
-          "summary": "It all comes to a sad ending when the gun she showed up with ends up killing her and another one from Mabutho's side, ends up killing Zolani.",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=axPYTAgCb3o",
-          "published_at": "2026-12-18",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:48:41+00:00"
-        }
-      ],
-      "video": {
-        "id": "e9bed5c31f721f4be7b2",
-        "artist_slug": "crying-vessel",
-        "artist_name": "Crying Vessel",
-        "title": "Roy Orbison - Crying - YouTube",
-        "summary": "Escrita por Roy Orbison & Joe Melson.Álbum: Crying (1962)No.1 on the United States Cashbox chart for a week on 7th October 1961",
-        "platform": "youtube",
-        "url": "https://m.youtube.com/watch?v=tNdBLBleO90",
-        "published_at": "2026-12-22",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:22:14+00:00"
-      }
+      "news": []
     },
     "cult-noir": {
       "name": "Cult Noir",
@@ -609,129 +245,13 @@
           "publisher": "Flaunt Magazine",
           "url": "https://www.flaunt.com/post/darcys-single-xtc"
         }
-      ],
-      "videos": [
-        {
-          "id": "fe12533a1acd557e61f5",
-          "artist_slug": "darcy",
-          "artist_name": "D'Arcy",
-          "title": "Letter D Song | Letter Recognition and Phonics with Gracie’s Corner ...",
-          "summary": "Letter D Song is a fun way to introduce your little one to the letter D. In this doo wop, Gracie demonstrates the pure sound of letter D and also talks about words that begin with the letter...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=SWlRJW-_gw4",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:23+00:00"
-        },
-        {
-          "id": "499156937692b7022662",
-          "artist_slug": "darcy",
-          "artist_name": "D'Arcy",
-          "title": "Letter D Song | Letter Recognition and Phonics with Gracie’s Corner ...",
-          "summary": "Letter D Song is a fun way to introduce your little one to the letter D. In this doo wop, Gracie demonstrates the pure sound of letter D and also talks about words that begin with the letter...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=SWlRJW-_gw4",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:04+00:00"
-        },
-        {
-          "id": "7a1c7d9861bebb796db0",
-          "artist_slug": "darcy",
-          "artist_name": "D'Arcy",
-          "title": "Letter D | Sing and Learn the Letters of the Alphabet - YouTube",
-          "summary": "This super-catchy and clear alphabet song also lets children hear the letter D sound and see each letter at the beginning of five simple words paired with colorful kid-friend images.",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=T2EYvT6HWaY",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:23+00:00"
-        },
-        {
-          "id": "e2ecb6313c8c5f46bf5c",
-          "artist_slug": "darcy",
-          "artist_name": "D'Arcy",
-          "title": "Letter D | Sing and Learn the Letters of the Alphabet - YouTube",
-          "summary": "This super-catchy and clear alphabet song also lets children hear the letter D sound and see each letter at the beginning of five simple words paired with colorful kid-friend images.",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=T2EYvT6HWaY",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:04+00:00"
-        }
-      ],
-      "video": {
-        "id": "fe12533a1acd557e61f5",
-        "artist_slug": "darcy",
-        "artist_name": "D'Arcy",
-        "title": "Letter D Song | Letter Recognition and Phonics with Gracie’s Corner ...",
-        "summary": "Letter D Song is a fun way to introduce your little one to the letter D. In this doo wop, Gracie demonstrates the pure sound of letter D and also talks about words that begin with the letter...",
-        "platform": "youtube",
-        "url": "https://youtube.com/watch?v=SWlRJW-_gw4",
-        "published_at": "2026-12-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:17:23+00:00"
-      }
+      ]
     },
     "dance-my-darling": {
       "name": "Dance My Darling",
       "url": "https://nachtfragment.de/index.php/artists/dance-my-darling",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "e67b6afbf05c98f72d63",
-          "artist_slug": "dance-my-darling",
-          "artist_name": "Dance My Darling",
-          "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
-          "summary": "TIMESTAMPS: 00:04 Easy trending moves you want to learn 03:31 Simple Dance Moves for Beginners 05:52 Dancers at every party ...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=DFtDpFiUGJE",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:17+00:00"
-        },
-        {
-          "id": "45cb1379b23e248991cb",
-          "artist_slug": "dance-my-darling",
-          "artist_name": "Dance My Darling",
-          "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
-          "summary": "TIMESTAMPS: 00:04 Easy trending moves you want to learn 03:31 Simple Dance Moves for Beginners 05:52 Dancers at every party ...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=DFtDpFiUGJE",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:24+00:00"
-        }
-      ],
-      "video": {
-        "id": "e67b6afbf05c98f72d63",
-        "artist_slug": "dance-my-darling",
-        "artist_name": "Dance My Darling",
-        "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
-        "summary": "TIMESTAMPS: 00:04 Easy trending moves you want to learn 03:31 Simple Dance Moves for Beginners 05:52 Dancers at every party ...",
-        "platform": "youtube",
-        "url": "https://youtube.com/watch?v=DFtDpFiUGJE",
-        "published_at": "2026-12-21",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:22:17+00:00"
-      }
+      "news": []
     },
     "dancing-plague": {
       "name": "Dancing Plague",
@@ -765,93 +285,7 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/dancing-plague-endlessness-album/"
         }
-      ],
-      "videos": [
-        {
-          "id": "b928651eec8200c851d4",
-          "artist_slug": "dancing-plague",
-          "artist_name": "Dancing Plague",
-          "title": "Top 20 Greatest Dance Routines of All Time - video Dailymotion",
-          "summary": "Get ready to be dazzled by the most iconic dance routines ever captured on stage and screen! From jaw-dropping tap numbers to breathtaking ballet sequences, we're counting down the greatest dance performances that have left audiences spellbound. Prepare to be amazed by the talent, creativity, and sheer artistry on display!",
-          "platform": "dailymotion",
-          "url": "https://dailymotion.com/video/x9bk5no",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:04+00:00"
-        },
-        {
-          "id": "72c36d7a1c64fcd0764f",
-          "artist_slug": "dancing-plague",
-          "artist_name": "Dancing Plague",
-          "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics - YouTube",
-          "summary": "🎵 Follow the official 7clouds playlist on Spotify : https://lnkfi.re/7cloudsSpotify 🎧 Aaron Smith - Dancin (KRONO Remix) - Lyrics ⏬ Download / Stream: http://smarturl.it/AaronDancin 🔔 Turn on...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=Cjp6RVrOOW0",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:24+00:00"
-        },
-        {
-          "id": "3034d2f16ad4a93c1030",
-          "artist_slug": "dancing-plague",
-          "artist_name": "Dancing Plague",
-          "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics - YouTube",
-          "summary": "🎵 Follow the official 7clouds playlist on Spotify : https://lnkfi.re/7cloudsSpotify 🎧 Aaron Smith - Dancin (KRONO Remix) - Lyrics ⏬ Download / Stream: http://smarturl.it/AaronDancin 🔔 Turn...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=Cjp6RVrOOW0",
-          "published_at": "2026-12-22",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:04+00:00"
-        },
-        {
-          "id": "6ec9146b2ebcc9069121",
-          "artist_slug": "dancing-plague",
-          "artist_name": "Dancing Plague",
-          "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
-          "summary": "Any action you take upon the information on this video is strictly at your own risk, and we will not be liable for any damages or losses. It is the viewer's responsibility to use judgment, care and...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=DFtDpFiUGJE",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:43:37+00:00"
-        },
-        {
-          "id": "22011151b8c0a83f71b6",
-          "artist_slug": "dancing-plague",
-          "artist_name": "Dancing Plague",
-          "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
-          "summary": "Any action you take upon the information on this video is strictly at your own risk, and we will not be liable for any damages or losses. It is the viewer's responsibility to use judgment, care and...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=DFtDpFiUGJE",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:04+00:00"
-        }
-      ],
-      "video": {
-        "id": "b928651eec8200c851d4",
-        "artist_slug": "dancing-plague",
-        "artist_name": "Dancing Plague",
-        "title": "Top 20 Greatest Dance Routines of All Time - video Dailymotion",
-        "summary": "Get ready to be dazzled by the most iconic dance routines ever captured on stage and screen! From jaw-dropping tap numbers to breathtaking ballet sequences, we're counting down the greatest dance performances that have left audiences spellbound. Prepare to be amazed by the talent, creativity, and sheer artistry on display!",
-        "platform": "dailymotion",
-        "url": "https://dailymotion.com/video/x9bk5no",
-        "published_at": "2026-12-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:12:04+00:00"
-      }
+      ]
     },
     "dark-minimal-project": {
       "name": "Dark Minimal Project",
@@ -875,87 +309,13 @@
       "name": "DEATH BY LØVE",
       "url": "https://nachtfragment.de/index.php/artists/death-by-love",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "d6904a1949afab496177",
-          "artist_slug": "death-by-love",
-          "artist_name": "DEATH BY LØVE",
-          "title": "Death - Symbolic (Full Album) [Official Video] - YouTube",
-          "summary": "March is Metal, and this year marks the 30th anniversary of Symbolic, a defining album in Death’s legendary catalog. Crank it up and experience the full album in all its glory!",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=QH4jrLL-sS4",
-          "published_at": "2026-12-21",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:06+00:00"
-        },
-        {
-          "id": "2c16773f789284b6db3a",
-          "artist_slug": "death-by-love",
-          "artist_name": "DEATH BY LØVE",
-          "title": "Death - Live In Eindhoven 1998 - Full Quality Video (4K 60fps) Official ...",
-          "summary": "Super rare images and best performance of the iconic Chuck Schuldiner (DEATH). Official record live from Death in Eindhoven 1998. Credits Image treatment and original upload by NATO - Natan...",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=fN3fxTlTaS4",
-          "published_at": "2026-12-17",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:06+00:00"
-        }
-      ],
-      "video": {
-        "id": "d6904a1949afab496177",
-        "artist_slug": "death-by-love",
-        "artist_name": "DEATH BY LØVE",
-        "title": "Death - Symbolic (Full Album) [Official Video] - YouTube",
-        "summary": "March is Metal, and this year marks the 30th anniversary of Symbolic, a defining album in Death’s legendary catalog. Crank it up and experience the full album in all its glory!",
-        "platform": "youtube",
-        "url": "https://youtube.com/watch?v=QH4jrLL-sS4",
-        "published_at": "2026-12-21",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:12:06+00:00"
-      }
+      "news": []
     },
     "deep-imagination": {
       "name": "Deep Imagination",
       "url": "https://nachtfragment.de/index.php/artists/deep-imagination",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "f4f079d88f40187a69f1",
-          "artist_slug": "deep-imagination",
-          "artist_name": "Deep Imagination",
-          "title": "Deep Deep Deep - YouTube",
-          "summary": "Christian dance song for kids Explore simpler, safer experiences for kids and families",
-          "platform": "youtube",
-          "url": "https://youtube.com/watch?v=oZhwagxWzOc",
-          "published_at": "2026-12-23",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:12:07+00:00"
-        }
-      ],
-      "video": {
-        "id": "f4f079d88f40187a69f1",
-        "artist_slug": "deep-imagination",
-        "artist_name": "Deep Imagination",
-        "title": "Deep Deep Deep - YouTube",
-        "summary": "Christian dance song for kids Explore simpler, safer experiences for kids and families",
-        "platform": "youtube",
-        "url": "https://youtube.com/watch?v=oZhwagxWzOc",
-        "published_at": "2026-12-23",
-        "source": "Bing public video search",
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T21:12:07+00:00"
-      }
+      "news": []
     },
     "denuit": {
       "name": "Denuit",
