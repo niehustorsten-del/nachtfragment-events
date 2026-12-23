@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T21:27:37+00:00",
+  "updated_at": "2026-12-23T21:43:40+00:00",
   "artist_count": 16,
   "verified_count": 3,
   "retained_count": 0,
-  "checked_candidates": 199,
-  "next_index": 124,
+  "checked_candidates": 231,
+  "next_index": 6,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -259,7 +259,7 @@
       "artist": "They Die",
       "artist_slug": "they-die",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:02:37+00:00"
+      "checked_at": "2026-12-23T21:43:40+00:00"
     },
     "vera": {
       "url": "https://my.verawholehealth.com/",
@@ -278,7 +278,7 @@
       "artist": "VeRa",
       "artist_slug": "vera",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:02:37+00:00"
+      "checked_at": "2026-12-23T21:43:40+00:00"
     },
     "zanias": {
       "url": "https://www.zanias-music.com/",
@@ -299,7 +299,7 @@
       "artist": "Zanias",
       "artist_slug": "zanias",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:02:37+00:00"
+      "checked_at": "2026-12-23T21:43:40+00:00"
     },
     "modele": {
       "url": "https://www.modelemusic.com/",

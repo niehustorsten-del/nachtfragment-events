@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:41:04+00:00",
+  "updated_at": "2026-12-23T21:46:22+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
@@ -752,6 +752,20 @@
           "discovered_at": "2026-12-23T21:12:04+00:00"
         },
         {
+          "id": "6ec9146b2ebcc9069121",
+          "artist_slug": "dancing-plague",
+          "artist_name": "Dancing Plague",
+          "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
+          "summary": "Any action you take upon the information on this video is strictly at your own risk, and we will not be liable for any damages or losses. It is the viewer's responsibility to use judgment, care and...",
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=DFtDpFiUGJE",
+          "published_at": "2026-12-21",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:43:37+00:00"
+        },
+        {
           "id": "22011151b8c0a83f71b6",
           "artist_slug": "dancing-plague",
           "artist_name": "Dancing Plague",
@@ -764,20 +778,6 @@
           "status": "auto_discovered",
           "verified_official": false,
           "discovered_at": "2026-12-23T21:12:04+00:00"
-        },
-        {
-          "id": "6e782da8be62a4fdba3f",
-          "artist_slug": "dancing-plague",
-          "artist_name": "Dancing Plague",
-          "title": "9 Dances in 10 Minutes - Ballroom Dancing For Beginners",
-          "summary": "Whether you're a beginner or looking to perfect your moves, I've got you covered with the best techniques, secrets, and steps that will have you dancing like a pro. 🌟 📲 Download the \"Dance ...",
-          "platform": "youtube",
-          "url": "https://m.youtube.com/watch?v=h9bDfXOrM08",
-          "published_at": "2026-12-14",
-          "source": "Bing public video search",
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T21:22:18+00:00"
         }
       ],
       "video": {
