@@ -17,7 +17,7 @@ TIMEOUT=12
 UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentVideoDiscovery/1.0"
 PLATFORMS={
  "vimeo.com":"vimeo","dailymotion.com":"dailymotion","dai.ly":"dailymotion",
- "tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook"
+ "tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook",\n "youtube.com":"youtube","youtu.be":"youtube"
 }
 def load(path,default):
  try:return json.loads(path.read_text(encoding="utf-8"))
@@ -62,11 +62,11 @@ def platform_video(url):
  if not valid:return None
  # Drop tracking parameters but preserve Facebook's video id.
  query=""
- if platform=="facebook" and parse_qs(p.query).get("v"):query="v="+parse_qs(p.query)["v"][0]
+ if platform in {"facebook","youtube"} and parse_qs(p.query).get("v"):query="v="+parse_qs(p.query)["v"][0]
  clean=p._replace(scheme="https",netloc=host,path=path,query=query,fragment="").geturl()
  return platform,clean
 def search(name):
- query=f'"{name}" (site:vimeo.com OR site:dailymotion.com OR site:dai.ly OR site:tiktok.com OR site:instagram.com OR site:facebook.com OR site:fb.watch) (video OR official OR music)'
+ query=f'"{name}" (site:vimeo.com OR site:dailymotion.com OR site:dai.ly OR site:tiktok.com OR site:instagram.com OR site:facebook.com OR site:fb.watch OR site:youtube.com OR site:youtu.be) (video OR official OR music)'
  url="https://www.bing.com/search?format=rss&q="+quote_plus(query)
  req=Request(url,headers={"User-Agent":UA,"Accept":"application/rss+xml,application/xml,text/xml"})
  with urlopen(req,timeout=TIMEOUT) as response:raw=response.read(1500000)
@@ -134,7 +134,7 @@ def main():
   "search_batch_size":BATCH,"checked_results":checked,"added_candidates":added,
   "candidate_count":len(merged),"approval_required":False,
   "policy":"Public search results are automatically displayed on matching artist pages. Artist attribution and official status are not editorially verified.",
-  "platforms":["vimeo","dailymotion","tiktok","instagram","facebook"],
+  "platforms":["youtube","vimeo","dailymotion","tiktok","instagram","facebook"],
   "items":merged
  }
  tmp=OUTPUT.with_suffix(".json.tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUTPUT)
