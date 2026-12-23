@@ -29,10 +29,16 @@ class TextExtractor(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.parts = []
         self.paragraphs = []
+        self.links = []
         self.current_paragraph = []
         self.in_paragraph = False
         self.skip = 0
     def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "a":
+            href = str(attributes.get("href") or "").strip()
+            if href.startswith(("https://", "http://")):
+                self.links.append(href)
         if tag in ("script", "style", "noscript", "svg"):
             self.skip += 1
         elif tag == "p" and not self.skip:
@@ -71,7 +77,7 @@ def fetch_text(url):
     parser.feed(raw)
     if parser.in_paragraph and parser.current_paragraph:
         parser.paragraphs.append(" ".join(parser.current_paragraph).strip())
-    return " ".join(parser.parts), parser.paragraphs
+    return " ".join(parser.parts), parser.paragraphs, parser.links
 
 def extract_formation_year(text):
     text = html.unescape(text or "")
@@ -129,6 +135,13 @@ def guess_genres(text):
 def main():
     directory = load_json(NEWCOMERS_FILE, {"version": 1, "items": []})
     artist_data = load_json(ARTISTS_FILE, {"artists": []})
+    facebook_data = load_json(DATA / "facebook-artists.json", {"artists": {}})
+    facebook_rows = facebook_data.get("artists", {})
+    facebook_by_name = {}
+    if isinstance(facebook_rows, dict):
+        for row in facebook_rows.values():
+            if isinstance(row, dict) and row.get("name") and row.get("facebook_url") and row.get("match_status") == "found_on_artist_page":
+                facebook_by_name[norm(row["name"])] = row["facebook_url"]
     items = directory.get("items", [])
     if not isinstance(items, list):
         raise SystemExit("ERROR: newcomers.json items is not a list")
@@ -155,16 +168,23 @@ def main():
     def inspect(row):
         name, url, key = row
         try:
-            text, paragraphs = fetch_text(url)
+            text, paragraphs, page_links = fetch_text(url)
             year, evidence = extract_formation_year(text)
-            if year is None:
-                return None
+            external_urls = []
+            for link in page_links:
+                link = link.split("#", 1)[0].rstrip("/")
+                if link.startswith("https://") and "nachtfragment.de" not in link and link not in external_urls:
+                    external_urls.append(link)
+            facebook_url = facebook_by_name.get(key)
+            if facebook_url and facebook_url not in external_urls:
+                external_urls.append(facebook_url)
             return {
                 "name": name, "year": year, "country": "",
                 "genres": guess_genres(text), "description": extract_description(paragraphs, name),
                 "nachtfragment_url": url, "source_url": url,
                 "evidence": evidence,
-                "approval": "auto-approved-explicit-portrait-evidence"
+                "approval": "auto-approved-explicit-portrait-evidence",
+                "external_urls": external_urls
             }
         except Exception as exc:
             print(f"PORTRAIT_FETCH_ERROR name={name!r} error={type(exc).__name__}:{str(exc)[:120]}")
@@ -182,6 +202,13 @@ def main():
             key = norm(candidate["name"])
             existing = by_name.get(key)
             if existing:
+                merged_urls = list(existing.get("external_urls") or [])
+                for link in candidate.get("external_urls", []):
+                    if link not in merged_urls:
+                        merged_urls.append(link)
+                existing["external_urls"] = merged_urls
+                if candidate.get("year") is None:
+                    continue
                 existing.setdefault("evidence_checked", candidate["evidence"])
                 existing.setdefault("nachtfragment_url", candidate["nachtfragment_url"])
                 current_description = str(existing.get("description") or "").strip()
@@ -192,6 +219,8 @@ def main():
                     existing["description"] = candidate["description"]
                 if not existing.get("genres") and candidate.get("genres"):
                     existing["genres"] = candidate["genres"]
+                continue
+            if candidate.get("year") is None:
                 continue
             candidate["status"] = "approved"
             items.append(candidate)
@@ -208,7 +237,7 @@ def main():
     items.sort(key=lambda x: (x["year"], norm(x["name"])))
     directory["version"] = 1
     directory["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    directory["source"] = "Editorial seed plus automatic synchronization of Nachtfragment artist portraits with explicit formation-year evidence."
+    directory["source"] = "Editorial seed plus automatic synchronization of Nachtfragment artist portraits, including external links found on the artist pages."
     directory["count"] = len(items)
     directory["range"] = {"from": START_YEAR, "to": END_YEAR}
     directory["approval_mode"] = "Automatic only with explicit year evidence on a published Nachtfragment artist portrait."
@@ -217,6 +246,7 @@ def main():
     print(f"ARTIST_PORTRAITS_CHECKED={checked}")
     print(f"NEW_PORTRAITS_AUTO_APPROVED={added}")
     print(f"NEWCOMER_DIRECTORY_TOTAL={len(items)}")
+    print(f"NEWCOMERS_WITH_EXTERNAL_LINKS={sum(bool(x.get(\"external_urls\")) for x in items)}")
 
 if __name__ == "__main__":
     main()
