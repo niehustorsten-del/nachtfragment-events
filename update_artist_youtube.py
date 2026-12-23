@@ -2,6 +2,7 @@
 """Refresh the latest public upload for explicitly verified official YouTube channels."""
 from __future__ import annotations
 import json, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -29,7 +30,7 @@ def fetch_latest(target):
         cmd = ["yt-dlp", "--flat-playlist", "--playlist-end", "1",
                "--dump-single-json", "--no-warnings", "--ignore-errors",
                *extra, target]
-        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=35)
         if proc.returncode == 0 and proc.stdout.strip():
             try:
                 payload = json.loads(proc.stdout)
@@ -51,6 +52,7 @@ def main():
     latest = dict(previous)
     failures = []
     refreshed = 0
+    tasks = []
     for slug, cfg in mapping.items():
         if not isinstance(cfg, dict) or cfg.get("verified") is not True:
             continue
@@ -59,30 +61,42 @@ def main():
             failures.append(f"{slug}: invalid channel URL")
             continue
         target = channel_url if channel_url.endswith("/videos") else channel_url + "/videos"
-        try:
-            entry = fetch_latest(target)
-            video_id = str(entry.get("id") or "")
-            if len(video_id) != 11 or any(c not in VIDEO_ID_CHARS for c in video_id):
-                raise RuntimeError(f"invalid video ID: {video_id!r}")
-            upload = str(entry.get("upload_date") or "")
-            if not re.fullmatch(r"\d{8}", upload):
-                latest.pop(slug, None)
-                raise RuntimeError("latest video has no verified upload date; stale entry removed")
-            published = f"{upload[:4]}-{upload[4:6]}-{upload[6:8]}"
-            latest[slug] = {
-                "video_id": video_id,
-                "title": str(entry.get("title") or "")[:300],
-                "published_at": published,
-                "url": f"https://www.youtube.com/watch?v={video_id}",
-                "channel_url": channel_url,
-                "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds")
-            }
-            refreshed += 1
-            print(f"Updated {slug}: {latest[slug]['title']} ({video_id})")
-        except Exception as exc:
-            message = f"{slug}: {exc}"
-            failures.append(message)
-            print(f"ERROR {message}", file=sys.stderr)
+        tasks.append((slug, channel_url, target))
+
+    def refresh(task):
+        slug, channel_url, target = task
+        entry = fetch_latest(target)
+        video_id = str(entry.get("id") or "")
+        if len(video_id) != 11 or any(c not in VIDEO_ID_CHARS for c in video_id):
+            raise RuntimeError(f"invalid video ID: {video_id!r}")
+        upload = str(entry.get("upload_date") or "")
+        if not re.fullmatch(r"\d{8}", upload):
+            raise RuntimeError("latest video has no verified upload date")
+        published = upload[:4] + "-" + upload[4:6] + "-" + upload[6:8]
+        item = {
+            "video_id": video_id,
+            "title": str(entry.get("title") or "")[:300],
+            "published_at": published,
+            "url": "https://www.youtube.com/watch?v=" + video_id,
+            "channel_url": channel_url,
+            "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds")
+        }
+        return slug, item
+
+    # Refresh channels concurrently; one slow channel cannot block the full feed.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futures = {pool.submit(refresh, task): task[0] for task in tasks}
+        for future in as_completed(futures):
+            slug = futures[future]
+            try:
+                result_slug, item = future.result()
+                latest[result_slug] = item
+                refreshed += 1
+                print(f"Updated {result_slug}: {item['title']} ({item['video_id']})")
+            except Exception as exc:
+                message = f"{slug}: {exc}"
+                failures.append(message)
+                print(f"ERROR {message}", file=sys.stderr)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
