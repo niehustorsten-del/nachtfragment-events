@@ -1,4 +1,4 @@
-/* Nachtfragment – Artist Activity: approved cross-platform videos + news + concerts */
+/* Nachtfragment – Artist Activity: automatic cross-platform videos + news + concerts */
 (() => {
   "use strict";
   const FEED_URL="https://niehustorsten-del.github.io/nachtfragment-events/data/artist-activity.json";
@@ -45,7 +45,7 @@
     if(!artist){mount.remove();return;}
     const events=Array.isArray(artist.events)?artist.events:[];
     const news=Array.isArray(artist.news)?artist.news:[];
-    const videos=(Array.isArray(artist.videos)?artist.videos:(artist.video?[artist.video]:[])).filter(v=>v&&v.verified_official===true&&v.status==="approved"&&((v.platform==="youtube"&&/^\d{4}-\d{2}-\d{2}$/.test(String(v.published_at||"")))||v.platform!=="youtube"));
+    const videos=(Array.isArray(artist.videos)?artist.videos:(artist.video?[artist.video]:[])).filter(v=>v&&((v.verified_official===true&&v.status==="approved"&&((v.platform==="youtube"&&/^\d{4}-\d{2}-\d{2}$/.test(String(v.published_at||"")))||v.platform!=="youtube"))||(v.status==="auto_discovered"&&v.verified_official===false)));
     const videoEmbed=(v)=>{
       if(!v||typeof v.url!=="string")return null;
       let u;try{u=new URL(v.url)}catch(_){return null}
@@ -74,8 +74,9 @@
     };
     const videoBlocks=videos.map(video=>{
       const embed=videoEmbed(video);if(!embed)return "";
-      return '<section class="nf-artist-video" aria-label="Offizielles Künstlervideo">'+
-      '<span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST VIDEO</span>'+
+      const automatic=video.status==="auto_discovered"&&video.verified_official===false;
+      return '<section class="nf-artist-video" aria-label="Automatisch gefundenes Künstlervideo">'+
+      '<span class="nf-activity-kicker">'+(automatic?"NACHTFRAGMENT · AUTOMATISCH GEFUNDEN":"NACHTFRAGMENT · ARTIST VIDEO")+'</span>'+
       '<div class="nf-artist-video-frame"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
       '<span class="nf-artist-video-title">'+esc(video.title||"Offizielle Veröffentlichung")+'</span>'+
       '<span class="nf-artist-video-date">'+esc(embed.platform)+(video.published_at?" · "+esc(dateLabel(video.published_at)):"")+'</span>'+
@@ -96,7 +97,7 @@
       '<div class="nf-activity-heading"><span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST NEWS</span><h2>Aktuelles</h2></div>'+
       (newsRows?'<div class="nf-activity-section"><h3>News & Veröffentlichungen</h3><ul class="nf-activity-list">'+newsRows+'</ul></div>':'')+
       (eventRows?'<div class="nf-activity-section"><h3>Konzerte & Termine</h3><ul class="nf-activity-list">'+eventRows+'</ul></div>':'')+
-      '<p class="nf-activity-foot">Geprüfte Künstlernews und bestätigte Konzertdaten · <a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender</a></p></section>';
+      '<p class="nf-activity-foot">Videos werden automatisch aus öffentlichen Suchergebnissen eingeblendet und sind nicht redaktionell auf Echtheit geprüft. Künstlernews und Konzertdaten bleiben nach den bestehenden Freigaberegeln kuratiert. · <a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender</a></p></section>';
     const heading=document.querySelector("main h1, .item-page h1, article h1, h1");
     if(heading){
       const anchor=heading.closest(".page-header")||heading;
