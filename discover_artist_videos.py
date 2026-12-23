@@ -112,9 +112,10 @@ def main():
     platform,url=hit
     title=row.get("title","").strip()
     summary=row.get("summary","").strip()[:500]
-    # The search query already uses the exact quoted artist name and restricts results to video platforms.
-    # Do not require the artist name to be repeated in the video title/description: official uploads
-    # often contain only the song title, which previously caused every candidate to be discarded.
+    # Keep only results whose title or description explicitly identifies this artist.
+    # Search-engine query matching alone is not reliable enough for automatic display.
+    if not (has_artist(artist["name"],title) or has_artist(artist["name"],summary)):
+     continue
     key=(artist["slug"],url)
     if key in by_url:continue
     item={
@@ -139,7 +140,7 @@ def main():
   "search_next_index":(start+len(batch))%max(1,len(valid)),
   "search_batch_size":BATCH,"checked_results":checked,"added_candidates":added,
   "candidate_count":len(merged),"approval_required":False,
-  "policy":"Public search results are automatically displayed on matching artist pages. Artist attribution and official status are not editorially verified.",
+  "policy":"Public videos from supported platforms are automatically displayed when the exact artist name appears in the title or description. No editorial approval is required; official status is not asserted.",
   "platforms":["youtube","vimeo","dailymotion","tiktok","instagram","facebook"],
   "items":merged
  }
