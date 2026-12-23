@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T23:08:53+00:00",
+  "updated_at": "2026-12-23T23:18:53+00:00",
   "artist_count": 17,
-  "verified_count": 1,
+  "verified_count": 4,
   "retained_count": 0,
-  "checked_candidates": 244,
-  "next_index": 38,
+  "checked_candidates": 230,
+  "next_index": 68,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -85,7 +85,7 @@
       "artist": "Haruka",
       "artist_slug": "haruka",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T22:12:26+00:00"
+      "checked_at": "2026-12-23T23:18:53+00:00"
     },
     "ist-ist": {
       "url": "https://www.timeanddate.com/time/zones/ist",
@@ -113,7 +113,7 @@
       "artist": "IST IST",
       "artist_slug": "ist-ist",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T22:12:26+00:00"
+      "checked_at": "2026-12-23T23:18:53+00:00"
     },
     "jahrund": {
       "url": "https://www.jahrund.com/",
@@ -134,7 +134,7 @@
       "artist": "Jahrund",
       "artist_slug": "jahrund",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T22:12:26+00:00"
+      "checked_at": "2026-12-23T23:18:53+00:00"
     },
     "korine": {
       "url": "https://www.korineband.com/",
@@ -360,7 +360,7 @@
       "artist": "Ductape",
       "artist_slug": "ductape",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T22:12:26+00:00"
+      "checked_at": "2026-12-23T23:18:53+00:00"
     },
     "traitrs": {
       "url": "https://metropolis-records.com/artist/traitrs",
