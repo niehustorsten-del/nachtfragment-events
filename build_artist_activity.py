@@ -119,7 +119,7 @@ def main():
             video_url=str(item.get("url") or "").strip()
             if not video_url.startswith("https://") or any(v.get("url")==video_url for v in approved_videos):
                 continue
-            if item.get("platform") not in {"vimeo","dailymotion","tiktok","instagram","facebook"}:
+            if item.get("platform") not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook"}:
                 continue
             discovered.append({**item,"url":video_url,"status":"auto_discovered","verified_official":False})
         discovered.sort(key=lambda x:(str(x.get("published_at") or ""),str(x.get("discovered_at") or "")),reverse=True)
