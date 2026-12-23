@@ -40,6 +40,31 @@ Nach der Joomla-Einbindung diese Seiten aufrufen und gegebenenfalls mit Strg+F5 
 
 Auf anderen Seiten wird kein Artist-Block angezeigt.
 
+## Offizielle Artist-Videos (plattformübergreifend)
+
+Die Artist-Activity-Anzeige unterstützt öffentliche Video-Einbettungen von YouTube, Vimeo, Dailymotion, TikTok, Instagram Reels/Posts und Facebook. Die bestehenden Player innerhalb der Künstlerporträts werden davon nicht verändert.
+
+Neue externe Videos werden nur angezeigt, wenn sie in `data/artist-videos.json` für den passenden Artist-Slug eingetragen und redaktionell freigegeben sind. Erforderlich sind `status: "approved"` und `verified_official: true`. Damit werden nur Videos von eindeutig zugeordneten offiziellen Künstlerprofilen bzw. Künstler-Webseiten eingebunden. Nicht unterstützte oder ungültige URLs werden ignoriert.
+
+Beispiel für einen freigegebenen Eintrag:
+
+```json
+{
+  "artists": {
+    "artist-slug": {
+      "status": "approved",
+      "verified_official": true,
+      "platform": "vimeo",
+      "url": "https://vimeo.com/123456789",
+      "title": "Official video",
+      "published_at": "2026-12-20"
+    }
+  }
+}
+```
+
+Der bestehende YouTube-Feed bleibt kompatibel; seine Videos werden nur übernommen, wenn der zugehörige YouTube-Kanal in `data/artist-youtube.json` als verifiziert markiert ist. Die Feed-Erzeugung läuft weiterhin im bestehenden Artist-Activity-Workflow. Social-Plattformen stellen nicht für alle Profile eine offene, zuverlässige Schnittstelle für eine automatische Suche nach dem jeweils neuesten Video bereit. Deshalb werden externe Fundstücke zunächst geprüft und freigegeben, statt ungeprüft automatisch veröffentlicht zu werden.
+
 ## News-Freigabe
 
 Die automatische Recherche sammelt öffentliche News-Treffer für die Artists und speichert sie als Kandidaten in `data/artist-news-candidates.json`. Suchtreffer werden **nicht ungeprüft veröffentlicht**.
