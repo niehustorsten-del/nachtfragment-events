@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh the latest public upload for explicitly verified official YouTube channels."""
 from __future__ import annotations
-import json, subprocess, sys
+import json, re, subprocess, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
