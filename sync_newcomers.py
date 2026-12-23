@@ -33,11 +33,21 @@ class TextExtractor(HTMLParser):
         self.current_paragraph = []
         self.in_paragraph = False
         self.skip = 0
+        self.last_text = ""
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
         if tag == "a":
             href = str(attributes.get("href") or "").strip()
-            if href.startswith(("https://", "http://")):
+            # Artist profile links are printed below explicit platform labels.
+            # Ignore navigation, embedded-video links, footer links and generic page chrome.
+            label = re.sub(r"[^a-z]+", "", self.last_text.casefold())
+            allowed_labels = {
+                "facebook", "instagram", "threads", "youtube", "bandcamp",
+                "soundcloud", "spotify", "tiktok", "x", "twitter",
+                "website", "officialwebsite", "webseite", "offiziellewebsite",
+                "deutschealternativecharts", "gewc", "klangwaldcharts"
+            }
+            if href.startswith("https://") and label in allowed_labels:
                 self.links.append(href)
         if tag in ("script", "style", "noscript", "svg"):
             self.skip += 1
@@ -59,6 +69,7 @@ class TextExtractor(HTMLParser):
             self.parts.append(value)
             if self.in_paragraph:
                 self.current_paragraph.append(value)
+            self.last_text = value
 
 def norm(value):
     return " ".join(re.findall(r"[^\W_]+", str(value or "").casefold(), re.UNICODE))
@@ -202,11 +213,9 @@ def main():
             key = norm(candidate["name"])
             existing = by_name.get(key)
             if existing:
-                merged_urls = list(existing.get("external_urls") or [])
-                for link in candidate.get("external_urls", []):
-                    if link not in merged_urls:
-                        merged_urls.append(link)
-                existing["external_urls"] = merged_urls
+                # Replace the previous list instead of merging: old data may contain
+                # unrelated navigation, footer, or embedded-video links.
+                existing["external_urls"] = candidate.get("external_urls", [])
                 if candidate.get("year") is None:
                     continue
                 existing.setdefault("evidence_checked", candidate["evidence"])
@@ -237,7 +246,7 @@ def main():
     items.sort(key=lambda x: (x["year"], norm(x["name"])))
     directory["version"] = 1
     directory["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    directory["source"] = "Editorial seed plus automatic synchronization of Nachtfragment artist portraits, including external links found on the artist pages."
+    directory["source"] = "Editorial seed plus automatic synchronization of Nachtfragment artist portraits; external links are accepted only after explicit artist-platform labels on the portrait page."
     directory["count"] = len(items)
     directory["range"] = {"from": START_YEAR, "to": END_YEAR}
     directory["approval_mode"] = "Automatic only with explicit year evidence on a published Nachtfragment artist portrait."
