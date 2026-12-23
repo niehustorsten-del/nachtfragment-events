@@ -27,8 +27,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: nachtfragment-artist-activity
+  # Concert Discovery und Artist Activity schreiben beide data/artist-activity.json.
+  # Eine gemeinsame Queue verhindert parallele Commits und Rebase-Konflikte.
+  group: nachtfragment-repository-updates
   cancel-in-progress: false
+  queue: max
 
 jobs:
   build-feed:
