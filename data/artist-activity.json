@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:35:26+00:00",
+  "updated_at": "2026-12-23T18:40:12+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 148,
   "event_count": 0,
@@ -74,7 +74,7 @@
         "published_at": "",
         "url": "https://www.youtube.com/watch?v=aq4OS6MpFmw",
         "channel_url": "https://www.youtube.com/@agentsidegrinder",
-        "checked_at": "2026-12-23T18:32:25+00:00"
+        "checked_at": "2026-12-23T18:35:47+00:00"
       }
     },
     "aktion-fiasko": {

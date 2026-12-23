@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T18:32:25+00:00",
+  "updated_at": "2026-12-23T18:35:47+00:00",
   "artist_count": 13,
   "verified_count": 2,
   "retained_count": 0,
-  "checked_candidates": 222,
-  "next_index": 32,
+  "checked_candidates": 256,
+  "next_index": 62,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -84,8 +84,8 @@
       ],
       "artist": "Haruka",
       "artist_slug": "haruka",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T14:22:32+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T18:35:47+00:00"
     },
     "ist-ist": {
       "url": "https://www.timeanddate.com/time/zones/ist",
@@ -112,8 +112,8 @@
       ],
       "artist": "IST IST",
       "artist_slug": "ist-ist",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T16:14:17+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T18:35:47+00:00"
     },
     "jahrund": {
       "url": "https://www.jahrund.com/",
