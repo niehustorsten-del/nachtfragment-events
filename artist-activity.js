@@ -45,7 +45,7 @@
     if(!artist){mount.remove();return;}
     const events=Array.isArray(artist.events)?artist.events:[];
     const news=Array.isArray(artist.news)?artist.news:[];
-    const videos=(Array.isArray(artist.videos)?artist.videos:(artist.video?[artist.video]:[])).filter(v=>v&&((v.verified_official===true&&v.status==="approved"&&((v.platform==="youtube"&&/^\d{4}-\d{2}-\d{2}$/.test(String(v.published_at||"")))||v.platform!=="youtube"))||(v.status==="auto_discovered"&&v.verified_official===false)));
+    const videos=(Array.isArray(artist.videos)?artist.videos:(artist.video?[artist.video]:[])).filter(v=>v&&((v.verified_official===true&&v.status==="approved"&&((v.platform==="youtube"&&/^\d{4}-\d{2}-\d{2}$/.test(String(v.published_at||"")))||v.platform!=="youtube"))||(v.status==="auto_discovered"&&v.verified_official===false&&v.auto_discovered===true)));
     const videoEmbed=(v)=>{
       if(!v||typeof v.url!=="string")return null;
       let u;try{u=new URL(v.url)}catch(_){return null}
