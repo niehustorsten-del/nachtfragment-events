@@ -5,6 +5,11 @@
       "channel_url": "https://www.youtube.com/@agentsidegrinder",
       "verified_from": "Official YouTube channel linked on the Nachtfragment Agent Side Grinder artist page",
       "verified": true
+    },
+    "2dcat": {
+      "channel_url": "https://www.youtube.com/@2dcat",
+      "verified_from": "Direct YouTube channel link on https://nachtfragment.de/index.php/artists/2dcat",
+      "verified": true
     }
   },
   "discovery_enabled": true
