@@ -92,7 +92,7 @@ def main():
     for slug,artist in artists.items():
         youtube_video=youtube_data.get(slug)
         if (isinstance(youtube_video,dict)
-            and re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}",str(youtube_video.get("published_at") or ""))
+            and re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(youtube_video.get("published_at") or ""))
             and isinstance(verified_channels.get(slug),dict)
             and verified_channels[slug].get("verified") is True):
             artist["video"]={**youtube_video,"status":"approved","verified_official":True,"platform":"youtube"}
