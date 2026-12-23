@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T22:12:26+00:00",
+  "updated_at": "2026-12-23T22:28:21+00:00",
   "artist_count": 148,
   "checked_artists": 30,
   "search_next_index": 30,
   "search_batch_size": 30,
-  "checked_results": 300,
+  "checked_results": 288,
   "added_candidates": 0,
   "candidate_count": 34,
   "approval_required": false,
-  "policy": "Public search results are automatically displayed on matching artist pages. Artist attribution and official status are not editorially verified.",
+  "policy": "Public videos from supported platforms are automatically displayed when the exact artist name appears in the title or description. No editorial approval is required; official status is not asserted.",
   "platforms": [
     "youtube",
     "vimeo",
