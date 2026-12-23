@@ -1,0 +1,10 @@
+{
+  "description": "Only explicitly verified official artist YouTube channels belong here. New artists can be added by slug after channel verification.",
+  "artists": {
+    "selofan": {
+      "channel_url": "https://www.youtube.com/@selofan_official",
+      "verified_from": "Selofan official link-in-bio profile",
+      "verified": true
+    }
+  }
+}
