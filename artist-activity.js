@@ -45,7 +45,7 @@
     if(!artist){mount.remove();return;}
     const events=Array.isArray(artist.events)?artist.events:[];
     const news=Array.isArray(artist.news)?artist.news:[];
-    const video=artist.video&&artist.video.verified_official===true&&artist.video.status==="approved"?artist.video:null;
+    const video=artist.video&&artist.video.verified_official===true&&artist.video.status==="approved"&&((artist.video.platform==="youtube"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(String(artist.video.published_at||"")))||artist.video.platform!=="youtube")?artist.video:null;
     const videoEmbed=(v)=>{
       if(!v||typeof v.url!=="string")return null;
       let u;try{u=new URL(v.url)}catch(_){return null}
