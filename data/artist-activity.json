@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T14:25:20+00:00",
+  "updated_at": "2026-12-23T16:17:27+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
-  "artist_count": 146,
+  "artist_count": 148,
   "event_count": 0,
   "news_count": 43,
   "artists": {
@@ -1289,6 +1289,18 @@
     "zanias": {
       "name": "Zanias",
       "url": "https://nachtfragment.de/index.php/artists/zanias",
+      "events": [],
+      "news": []
+    },
+    "sexsomnia": {
+      "name": "Sexsomnia",
+      "url": "https://nachtfragment.de/index.php/artists/sexsomnia",
+      "events": [],
+      "news": []
+    },
+    "dk-energetik": {
+      "name": "ДК Енергетик (DK Energetyk)",
+      "url": "https://nachtfragment.de/index.php/artists/dk-energetik",
       "events": [],
       "news": []
     }

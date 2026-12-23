@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T14:24:57+00:00",
+  "updated_at": "2026-12-23T16:16:56+00:00",
   "lookback_days": 45,
   "artist_count": 30,
-  "candidate_count": 22,
+  "candidate_count": 24,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
@@ -22,6 +22,38 @@
       "source_type": "publisher_feed",
       "status": "needs_review",
       "date_note": ""
+    },
+    {
+      "id": "0e97bea5c0b727a0e342",
+      "artist": "Jahrund",
+      "artist_slug": "jahrund",
+      "title": "Impressum — jahrund",
+      "summary": "Impressum — jahrund 0 Skip to Content Music Video Vision Merch About Contact jahrund Open Menu Close Menu Music Video Vision Merch About Contact jahrund Open Menu Close Menu Music Video Vision Merch About Contact Angaben Gemäß § 5 DDG Vladimir Vanian & Ekaterina Elterman GbR c/o flexdienst – #10726 Kurt-Schumacher-Straße 74 67663 Kaiserslautern Deutschland Vertreten durch: Vladimir Vanian, Ekaterina Elterman Umsatzsteuer-ID: DE370295131 Contact Email: [email protected] IMPRESSUM Datenschutz Impressum",
+      "date": "",
+      "discovered_at": "2026-12-23T16:16:56+00:00",
+      "category": "Video",
+      "publisher": "jahrund.com",
+      "url": "https://www.jahrund.com/imprint",
+      "source": "Official website page: Jahrund",
+      "source_type": "official_artist_website",
+      "status": "needs_review",
+      "date_note": "Publication date not visible at source"
+    },
+    {
+      "id": "1bc5df0e54999a095332",
+      "artist": "Korine",
+      "artist_slug": "korine",
+      "title": "TOUR | Korine",
+      "summary": "Korine is an electronic pop band from Philadelphia TOUR | Korine top of page HOME CONTACT MERCH VIDEOS LISTEN TOUR More Use tab to navigate through the menu items. bottom of page",
+      "date": "",
+      "discovered_at": "2026-12-23T16:16:56+00:00",
+      "category": "Tour / Live",
+      "publisher": "korineband.com",
+      "url": "https://www.korineband.com/tour",
+      "source": "Official website page: Korine",
+      "source_type": "official_artist_website",
+      "status": "needs_review",
+      "date_note": "Publication date not visible at source"
     },
     {
       "id": "414c2b874e551f957f5a",
@@ -361,7 +393,7 @@
     }
   ],
   "html_search_added": 0,
-  "html_search_checked_results": 29,
+  "html_search_checked_results": 11,
   "quality_policy": "Only dated publisher/search results from the last 45 days; artist directories and undated search snippets are excluded. All new items require editorial approval.",
   "filtered_out_directory_records": 12,
   "approval_mode": "mixed",
@@ -376,7 +408,7 @@
     "correction": "Ein Agent-Side-Grinder-Interview war im Kandidatenbestand fälschlich Then Comes Silence zugeordnet; der passende Agent-Side-Grinder-Beitrag ist bereits freigegeben.",
     "decision": "Alle 18 Kandidaten geprüft. Vier neue, aktuelle Beiträge manuell freigegeben; 13 bereits freigegebene Meldungen als Duplikate behandelt; ein veralteter Ayria-Treffer verworfen. Kandidaten-Warteschlange geleert."
   },
-  "search_next_index": 120,
+  "search_next_index": 2,
   "search_batch_size": 30,
-  "search_artist_total": 146
+  "search_artist_total": 148
 }

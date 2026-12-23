@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T14:22:32+00:00",
-  "artist_count": 3,
-  "verified_count": 1,
+  "updated_at": "2026-12-23T16:14:17+00:00",
+  "artist_count": 7,
+  "verified_count": 4,
   "retained_count": 0,
-  "checked_candidates": 256,
-  "next_index": 60,
+  "checked_candidates": 232,
+  "next_index": 90,
   "batch_size": 30,
-  "artist_total": 146,
+  "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
   "artists": {
     "ayria": {
@@ -86,6 +86,97 @@
       "artist_slug": "haruka",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-23T14:22:32+00:00"
+    },
+    "ist-ist": {
+      "url": "https://www.timeanddate.com/time/zones/ist",
+      "domain": "timeanddate.com",
+      "title": "India Standard Time – IST Time Zone",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.timeanddate.com/feed/",
+        "https://www.timeanddate.com/feed",
+        "https://www.timeanddate.com/rss.xml",
+        "https://www.timeanddate.com/feed.xml",
+        "https://www.timeanddate.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.timeanddate.com/news/",
+        "https://www.timeanddate.com/news",
+        "https://www.timeanddate.com/news/astronomy/",
+        "https://www.timeanddate.com/news/time/",
+        "https://www.timeanddate.com/newsletter/",
+        "https://www.timeanddate.com/live/",
+        "https://www.timeanddate.com/worldclock/fixedform.html",
+        "https://www.timeanddate.com/calendar/events/"
+      ],
+      "artist": "IST IST",
+      "artist_slug": "ist-ist",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T16:14:17+00:00"
+    },
+    "jahrund": {
+      "url": "https://www.jahrund.com/",
+      "domain": "jahrund.com",
+      "title": "jahrund",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.jahrund.com/feed/",
+        "https://www.jahrund.com/feed",
+        "https://www.jahrund.com/rss.xml",
+        "https://www.jahrund.com/feed.xml",
+        "https://www.jahrund.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.jahrund.com/imprint"
+      ],
+      "artist": "Jahrund",
+      "artist_slug": "jahrund",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T16:14:17+00:00"
+    },
+    "korine": {
+      "url": "https://www.korineband.com/",
+      "domain": "korineband.com",
+      "title": "Band | Korine",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.korineband.com/feed/",
+        "https://www.korineband.com/feed",
+        "https://www.korineband.com/rss.xml",
+        "https://www.korineband.com/feed.xml",
+        "https://www.korineband.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.korineband.com/tour"
+      ],
+      "artist": "Korine",
+      "artist_slug": "korine",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T16:14:17+00:00"
+    },
+    "mitra-mitra": {
+      "url": "https://www.getmitra.com/",
+      "domain": "getmitra.com",
+      "title": "Mitra - AI Phone Agent & Personal Assistant",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.getmitra.com/feed/",
+        "https://www.getmitra.com/feed",
+        "https://www.getmitra.com/rss.xml",
+        "https://www.getmitra.com/feed.xml",
+        "https://www.getmitra.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.getmitra.com/blog"
+      ],
+      "artist": "Mitra Mitra",
+      "artist_slug": "mitra-mitra",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T16:14:17+00:00"
     }
   }
 }
