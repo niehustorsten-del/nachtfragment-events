@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T13:27:27.099392+00:00",
+  "updated_at": "2026-12-23T16:31:17.989792+00:00",
   "source": "Live Nachtfragment artist crawl, official page links and publicly indexed search results",
-  "count": 146,
+  "count": 148,
   "notice": "Facebook matches are suggestions requiring manual verification. Following is always manual; no Facebook login or automated follow actions.",
   "artists": [
     {
@@ -1683,6 +1683,23 @@
       "notes": ""
     },
     {
+      "name": "Sexsomnia",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexsomnia",
+      "facebook_url": "https://www.facebook.com/sxsomnia",
+      "match_status": "found_on_artist_page",
+      "candidates": [
+        {
+          "url": "https://www.facebook.com/sxsomnia",
+          "title": "Auf der Nachtfragment-Artistseite verlinkt",
+          "snippet": "",
+          "score": 5,
+          "source": "nachtfragment"
+        }
+      ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
       "name": "Sexual Purity",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
       "facebook_url": "https://www.facebook.com/sxlpurity",
@@ -2201,6 +2218,15 @@
           "source": "nachtfragment"
         }
       ],
+      "follow_status": "not_checked",
+      "notes": ""
+    },
+    {
+      "name": "ДК Енергетик",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/dk-energetik",
+      "facebook_url": "",
+      "match_status": "not_found",
+      "candidates": [],
       "follow_status": "not_checked",
       "notes": ""
     }

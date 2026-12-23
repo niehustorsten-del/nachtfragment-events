@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:13:43.789Z",
+  "updated_at": "2026-12-23T16:26:51.465502+00:00",
   "source": "Live crawl of Nachtfragment public sitemap and artist pages",
   "count": 148,
   "artists": [
@@ -452,6 +452,10 @@
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/seraphya"
     },
     {
+      "name": "Sexsomnia",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexsomnia"
+    },
+    {
       "name": "Sexual Purity",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexual-purity"
     },
@@ -588,11 +592,7 @@
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/zanias"
     },
     {
-      "name": "Sexsomnia",
-      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexsomnia"
-    },
-    {
-      "name": "ДК Енергетик (DK Energetyk)",
+      "name": "ДК Енергетик",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/dk-energetik"
     }
   ]
