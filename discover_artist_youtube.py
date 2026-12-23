@@ -45,7 +45,7 @@ def channel_matches(artist, channel):
 
 def page_channels(page_url):
     req = Request(page_url, headers={"User-Agent": "Mozilla/5.0 (compatible; NachtfragmentDirectoryBot/1.0)"})
-    with urlopen(req, timeout=25) as response:
+    with urlopen(req, timeout=10) as response:
         html = response.read().decode("utf-8", "replace")
     parser = Links()
     parser.feed(html)
@@ -70,7 +70,7 @@ def inspect_channel(url):
     cmd = ["yt-dlp", "--flat-playlist", "--playlist-end", "1",
            "--dump-single-json", "--no-warnings", "--ignore-errors",
            "--extractor-args", "youtube:player_client=web", target]
-    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=100)
+    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=35)
     if proc.returncode != 0 or not proc.stdout.strip():
         return None, (proc.stderr or proc.stdout or "yt-dlp returned no data").strip()[-500:]
     try:
@@ -97,6 +97,10 @@ def main():
         if not name or not match:
             continue
         slug = match.group(1).lower()
+        # Already verified channels are stable; avoid fetching the same artist page again.
+        existing = mapping.get(slug)
+        if isinstance(existing, dict) and existing.get("verified") is True:
+            continue
         try:
             candidates = page_channels(page)
         except Exception as exc:
@@ -104,9 +108,6 @@ def main():
             errors += 1
             continue
         for channel_url in candidates:
-            existing = mapping.get(slug)
-            if isinstance(existing, dict) and existing.get("verified") is True:
-                break
             try:
                 channel_title, error = inspect_channel(channel_url)
                 if error:
@@ -125,7 +126,7 @@ def main():
                 break
             except Exception as exc:
                 print(f"Channel check failed {slug} {channel_url}: {exc}")
-        time.sleep(0.25)
+        time.sleep(0.1)
     data["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     CHANNELS_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"YouTube channel discovery: {discovered} new verified channels; {len(mapping)} total; {errors} page errors.")
