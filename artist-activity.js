@@ -45,14 +45,41 @@
     if(!artist){mount.remove();return;}
     const events=Array.isArray(artist.events)?artist.events:[];
     const news=Array.isArray(artist.news)?artist.news:[];
-    const video=artist.video&&/^[A-Za-z0-9_-]{11}$/.test(String(artist.video.video_id||""))?artist.video:null;
-    if(!video&&!events.length&&!news.length){mount.remove();return;}
-    const videoBlock=video?
-      '<section class="nf-artist-video" aria-label="Neueste YouTube-Veröffentlichung">'+
-      '<span class="nf-activity-kicker">NACHTFRAGMENT · LATEST VIDEO</span>'+
-      '<div class="nf-artist-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/'+esc(video.video_id)+'" title="'+esc(video.title||("Neueste Veröffentlichung von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
-      '<span class="nf-artist-video-title">'+esc(video.title||"Neueste Veröffentlichung")+'</span>'+
-      (video.published_at?'<time class="nf-artist-video-date" datetime="'+esc(video.published_at)+'">'+esc(dateLabel(video.published_at))+'</time>':'')+
+    const video=artist.video&&artist.video.verified_official===true&&artist.video.status==="approved"?artist.video:null;
+    const videoEmbed=(v)=>{
+      if(!v||typeof v.url!=="string")return null;
+      let u;try{u=new URL(v.url)}catch(_){return null}
+      const host=u.hostname.toLowerCase().replace(/^www\\./,"");
+      let src="",platform="";
+      if(host==="youtube.com"||host==="m.youtube.com"||host==="youtu.be"){
+        const id=host==="youtu.be"?u.pathname.split("/").filter(Boolean)[0]:(u.searchParams.get("v")||u.pathname.match(/\\/(?:embed|shorts)\\/([A-Za-z0-9_-]{11})/)?.[1]);
+        if(!id||!/^[A-Za-z0-9_-]{11}$/.test(id))return null;
+        src="https://www.youtube-nocookie.com/embed/"+id;platform="YouTube";
+      }else if(host==="vimeo.com"||host==="player.vimeo.com"){
+        const id=u.pathname.match(/\\/(?:video\\/)?(\\d+)/)?.[1];if(!id)return null;
+        src="https://player.vimeo.com/video/"+id;platform="Vimeo";
+      }else if(host==="dailymotion.com"||host==="dai.ly"){
+        const id=host==="dai.ly"?u.pathname.split("/").filter(Boolean)[0]:u.pathname.match(/\\/video\\/([A-Za-z0-9]+)/)?.[1];if(!id)return null;
+        src="https://www.dailymotion.com/embed/video/"+id;platform="Dailymotion";
+      }else if(host==="tiktok.com"){
+        const id=u.pathname.match(/\\/video\\/(\\d+)/)?.[1];if(!id)return null;
+        src="https://www.tiktok.com/player/v1/"+id;platform="TikTok";
+      }else if(host==="instagram.com"){
+        const code=u.pathname.match(/\\/(?:reel|p|tv)\\/([A-Za-z0-9_-]+)/)?.[1];if(!code)return null;
+        src="https://www.instagram.com/reel/"+code+"/embed/";platform="Instagram";
+      }else if(host==="facebook.com"||host==="fb.watch"){
+        src="https://www.facebook.com/plugins/video.php?href="+encodeURIComponent(u.href)+"&show_text=false";platform="Facebook";
+      }else return null;
+      return {src,platform};
+    };
+    const embed=videoEmbed(video);
+    if(!embed&&!events.length&&!news.length){mount.remove();return;}
+    const videoBlock=embed?
+      '<section class="nf-artist-video" aria-label="Offizielles Künstlervideo">'+
+      '<span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST VIDEO</span>'+
+      '<div class="nf-artist-video-frame"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
+      '<span class="nf-artist-video-title">'+esc(video.title||"Offizielle Veröffentlichung")+'</span>'+
+      '<span class="nf-artist-video-date">'+esc(embed.platform)+(video.published_at?" · "+esc(dateLabel(video.published_at)):"")+'</span>'+
       '</section>':'';
     const eventRows=events.map(e=>{
       const place=[e.venue,e.city].filter(Boolean).map(esc).join(" · ");
