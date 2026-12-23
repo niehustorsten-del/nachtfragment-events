@@ -1,4 +1,4 @@
-/* Nachtfragment – Artist Activity: concerts + approved news */
+/* Nachtfragment – Artist Activity: latest YouTube video + approved news + concerts */
 (() => {
   "use strict";
   const FEED_URL="https://niehustorsten-del.github.io/nachtfragment-events/data/artist-activity.json";
@@ -29,7 +29,13 @@
     ".nf-activity-place,.nf-activity-summary{font-size:.9rem;color:#c6c0c9}"+
     ".nf-activity-meta{font-size:.76rem;color:#96909b}"+
     ".nf-activity-foot{margin:1rem 0 0;padding-top:.75rem;border-top:1px solid #302c35;font-size:.76rem;color:#96909b}"+
-    ".nf-activity-foot a{color:#b89ac0}@media(max-width:600px){.nf-activity-event,.nf-activity-news{grid-template-columns:1fr;gap:.25rem}}";
+    ".nf-activity-foot a{color:#b89ac0}"+
+    ".nf-artist-video{margin:0 0 1.4rem}"+
+    ".nf-artist-video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#080808;overflow:hidden}"+
+    ".nf-artist-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}"+
+    ".nf-artist-video-title{display:block;margin-top:.55rem;color:#e8e3e9;font-weight:600}"+
+    ".nf-artist-video-date{display:block;margin-top:.2rem;color:#96909b;font-size:.76rem}"+
+    "@media(max-width:600px){.nf-activity-event,.nf-activity-news{grid-template-columns:1fr;gap:.25rem}.nf-artist-activity{padding:1rem}}";
     document.head.appendChild(style);
   }
   fetch(FEED_URL+"?v="+Date.now(),{cache:"no-store"})
@@ -39,7 +45,15 @@
     if(!artist){mount.remove();return;}
     const events=Array.isArray(artist.events)?artist.events:[];
     const news=Array.isArray(artist.news)?artist.news:[];
-    if(!events.length&&!news.length){mount.remove();return;}
+    const video=artist.video&&/^[A-Za-z0-9_-]{11}$/.test(String(artist.video.video_id||""))?artist.video:null;
+    if(!video&&!events.length&&!news.length){mount.remove();return;}
+    const videoBlock=video?
+      '<section class="nf-artist-video" aria-label="Neueste YouTube-Veröffentlichung">'+
+      '<span class="nf-activity-kicker">NACHTFRAGMENT · LATEST VIDEO</span>'+
+      '<div class="nf-artist-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/'+esc(video.video_id)+'" title="'+esc(video.title||("Neueste Veröffentlichung von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
+      '<span class="nf-artist-video-title">'+esc(video.title||"Neueste Veröffentlichung")+'</span>'+
+      (video.published_at?'<time class="nf-artist-video-date" datetime="'+esc(video.published_at)+'">'+esc(dateLabel(video.published_at))+'</time>':'')+
+      '</section>':'';
     const eventRows=events.map(e=>{
       const place=[e.venue,e.city].filter(Boolean).map(esc).join(" · ");
       const kind=e.category==="festival"?"Festival":e.category==="clubnight"?"Clubnacht":"Konzert";
@@ -49,8 +63,16 @@
       const meta=[n.category,n.publisher].filter(Boolean).map(esc).join(" · ");
       return '<li class="nf-activity-news"><time datetime="'+esc(n.date)+'">'+esc(dateLabel(n.date))+'</time><div class="nf-activity-main"><a href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.title)+'</a>'+(n.summary?'<span class="nf-activity-summary">'+esc(n.summary)+'</span>':'')+(meta?'<span class="nf-activity-meta">'+meta+'</span>':'')+'</div></li>';
     }).join("");
-    mount.innerHTML='<section class="nf-artist-activity" aria-label="Aktuelle Künstleraktivität"><div class="nf-activity-heading"><span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST ACTIVITY</span><h2>Aktuelles</h2></div>'+(newsRows?'<div class="nf-activity-section"><h3>News & Veröffentlichungen</h3><ul class="nf-activity-list">'+newsRows+'</ul></div>':'')+(eventRows?'<div class="nf-activity-section"><h3>Konzerte & Termine</h3><ul class="nf-activity-list">'+eventRows+'</ul></div>':'')+'<p class="nf-activity-foot">Geprüfte Künstlernews und bestätigte Konzertdaten · <a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender</a></p></section>';
+    mount.innerHTML='<section class="nf-artist-activity" aria-label="Aktuelle Künstleraktivität">'+
+      videoBlock+
+      '<div class="nf-activity-heading"><span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST NEWS</span><h2>Aktuelles</h2></div>'+
+      (newsRows?'<div class="nf-activity-section"><h3>News & Veröffentlichungen</h3><ul class="nf-activity-list">'+newsRows+'</ul></div>':'')+
+      (eventRows?'<div class="nf-activity-section"><h3>Konzerte & Termine</h3><ul class="nf-activity-list">'+eventRows+'</ul></div>':'')+
+      '<p class="nf-activity-foot">Geprüfte Künstlernews und bestätigte Konzertdaten · <a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender</a></p></section>';
     const heading=document.querySelector("main h1, .item-page h1, article h1, h1");
-    if(heading)(heading.closest(".page-header")||heading).insertAdjacentElement("afterend",mount);
+    if(heading){
+      const anchor=heading.closest(".page-header")||heading;
+      anchor.insertAdjacentElement("beforebegin",mount);
+    }
   }).catch(err=>console.warn("[Nachtfragment Artist Activity]",err));
 })();
