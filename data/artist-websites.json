@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T22:49:57+00:00",
-  "artist_count": 16,
-  "verified_count": 3,
+  "updated_at": "2026-12-23T22:59:52+00:00",
+  "artist_count": 17,
+  "verified_count": 5,
   "retained_count": 0,
-  "checked_candidates": 231,
-  "next_index": 126,
+  "checked_candidates": 187,
+  "next_index": 8,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -35,7 +35,7 @@
       "artist": "Ayria",
       "artist_slug": "ayria",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:48:47+00:00"
+      "checked_at": "2026-12-23T22:59:52+00:00"
     },
     "customs": {
       "url": "https://www.cbp.gov/",
@@ -259,7 +259,7 @@
       "artist": "They Die",
       "artist_slug": "they-die",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:43:40+00:00"
+      "checked_at": "2026-12-23T22:59:52+00:00"
     },
     "vera": {
       "url": "https://my.verawholehealth.com/",
@@ -278,7 +278,7 @@
       "artist": "VeRa",
       "artist_slug": "vera",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:43:40+00:00"
+      "checked_at": "2026-12-23T22:59:52+00:00"
     },
     "zanias": {
       "url": "https://www.zanias-music.com/",
@@ -299,7 +299,7 @@
       "artist": "Zanias",
       "artist_slug": "zanias",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:43:40+00:00"
+      "checked_at": "2026-12-23T22:59:52+00:00"
     },
     "modele": {
       "url": "https://www.modelemusic.com/",
@@ -361,6 +361,29 @@
       "artist_slug": "ductape",
       "discovered_by": "previously-verified",
       "checked_at": "2026-12-23T22:12:26+00:00"
+    },
+    "traitrs": {
+      "url": "https://metropolis-records.com/artist/traitrs",
+      "domain": "metropolis-records.com",
+      "title": "TRAITRS – Metropolis Records",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://metropolis-records.com/feed/",
+        "https://metropolis-records.com/feed",
+        "https://metropolis-records.com/rss.xml",
+        "https://metropolis-records.com/feed.xml",
+        "https://metropolis-records.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://metropolis-records.com/product/new",
+        "https://metropolis-records.com/tour/",
+        "https://metropolis-records.com/news/"
+      ],
+      "artist": "TRAITRS",
+      "artist_slug": "traitrs",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T22:59:52+00:00"
     }
   }
 }
