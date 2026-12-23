@@ -1,0 +1,20 @@
+{
+  "updated_at": null,
+  "artist_count": 0,
+  "checked_artists": 0,
+  "search_next_index": 0,
+  "search_batch_size": 30,
+  "checked_results": 0,
+  "added_candidates": 0,
+  "candidate_count": 0,
+  "approval_required": true,
+  "policy": "Public search results only. All cross-platform discoveries remain needs_review until an editor confirms the official artist account and approves the video. No automatic social-video publication.",
+  "platforms": [
+    "vimeo",
+    "dailymotion",
+    "tiktok",
+    "instagram",
+    "facebook"
+  ],
+  "items": []
+}
