@@ -110,12 +110,12 @@ def main():
         for item in candidates_by_artist.get(slug,[]):
             title=str(item.get("title") or "")
             summary=str(item.get("summary") or "")
-            if not (matches_artist(artist["name"],{"artist":title,"title":summary})): continue
+            if not (item.get("artist_match") is True or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
             video_url=str(item.get("url") or "").strip()
             platform=str(item.get("platform") or "").casefold()
             if not video_url.startswith("https://") or platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook"}: continue
             if any(v.get("url")==video_url for v in approved_videos): continue
-            approved_videos.append({**item,"url":video_url,"status":"approved","auto_discovered":True,"verified_official":False})
+            approved_videos.append({**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False})
         curated=curated_videos.get(slug,[])
         if isinstance(curated,dict):
             curated=[curated]
