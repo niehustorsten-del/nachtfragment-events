@@ -12,7 +12,6 @@ CONCERTS_FILE=ROOT/"concerts.json"
 APPROVED_NEWS_FILE=ROOT/"data"/"artist-news.json"
 YOUTUBE_FILE=ROOT/"data"/"artist-youtube-latest.json"
 VIDEOS_FILE=ROOT/"data"/"artist-videos.json"
-VIDEO_CANDIDATES_FILE=ROOT/"data"/"artist-video-candidates.json"
 OUTPUT_FILE=ROOT/"data"/"artist-activity.json"
 ALLOWED_STATUSES={"confirmed","date_confirmed","lineup_announced","date_confirmed_lineup_pending"}
 SKIP_NAME=re.compile(r"newcomer|linkliste|weblinks|rezension|review|top\s*50|zwischen darkwave|bands|magazine|verzeichnis",re.I)
@@ -63,7 +62,6 @@ def main():
     approved_data=load_json(APPROVED_NEWS_FILE,{"items":[]})
     youtube_data=load_json(YOUTUBE_FILE,{"artists":{}}).get("artists",{})
     curated_videos=load_json(VIDEOS_FILE,{"artists":{}}).get("artists",{})
-    video_candidates=load_json(VIDEO_CANDIDATES_FILE,{"items":[]}).get("items",[])
     verified_channels=load_json(ROOT/"data"/"artist-youtube.json",{"artists":{}}).get("artists",{})
     today=date.today().isoformat()
     seen_events=set()
@@ -112,21 +110,6 @@ def main():
                 if any(v.get("url")==video_url for v in approved_videos):
                     continue
                 approved_videos.append({**item,"url":video_url})
-        discovered=[]
-        for item in video_candidates:
-            if not isinstance(item,dict) or str(item.get("artist_slug") or "").casefold()!=slug:
-                continue
-            video_url=str(item.get("url") or "").strip()
-            if not video_url.startswith("https://") or any(v.get("url")==video_url for v in approved_videos):
-                continue
-            if item.get("platform") not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook"}:
-                continue
-            discovered.append({**item,"url":video_url,"status":"auto_discovered","verified_official":False})
-        discovered.sort(key=lambda x:(str(x.get("published_at") or ""),str(x.get("discovered_at") or "")),reverse=True)
-        for item in discovered[:5]:
-            if any(v.get("url")==item.get("url") for v in approved_videos):
-                continue
-            approved_videos.append(item)
         if approved_videos:
             artist["videos"]=approved_videos
             artist["video"]=approved_videos[0]
