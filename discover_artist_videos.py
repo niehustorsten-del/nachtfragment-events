@@ -17,7 +17,8 @@ TIMEOUT=12
 UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentVideoDiscovery/1.0"
 PLATFORMS={
  "vimeo.com":"vimeo","dailymotion.com":"dailymotion","dai.ly":"dailymotion",
- "tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook",\n "youtube.com":"youtube","youtu.be":"youtube"
+ "tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook",
+ "youtube.com":"youtube","youtu.be":"youtube"
 }
 def load(path,default):
  try:return json.loads(path.read_text(encoding="utf-8"))
@@ -55,10 +56,11 @@ def platform_video(url):
   "tiktok":r"/@[^/]+/video/(\d+)/?$",
   "instagram":r"/(?:reel|reels|p|tv)/([A-Za-z0-9_-]+)/?$",
   "facebook":r"/(?:watch/?|reel/|videos/\d+|[^/]+/videos/\d+)"
+  "youtube":r"/(?:watch|shorts/[^/]+|embed/[^/]+|live/[^/]+)"
  }
  if platform=="facebook":
   valid=bool(re.search(patterns[platform],path,re.I) or host=="fb.watch" and len(path.strip("/"))>3 or p.path=="/watch" and parse_qs(p.query).get("v"))
- else: valid=bool(re.search(patterns[platform],path,re.I))
+ elif platform=="youtube":\n  valid=bool((host=="youtu.be" and len(path.strip("/"))>=6) or (re.search(patterns[platform],path,re.I) and (path!="/watch" or parse_qs(p.query).get("v"))))\n else: valid=bool(re.search(patterns[platform],path,re.I))
  if not valid:return None
  # Drop tracking parameters but preserve Facebook's video id.
  query=""
