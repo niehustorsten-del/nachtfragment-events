@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find public artist video links across major platforms; candidates require editorial approval."""
+"""Find public artist video links across major platforms for automatic display."""
 from __future__ import annotations
 import hashlib, html, json, re, time, unicodedata, email.utils
 from datetime import datetime, timezone
@@ -118,7 +118,7 @@ def main():
      "summary":summary,"platform":platform,"url":url,
      "published_at":parse_date(row.get("date_text","")),
      "source":"Bing public video search",
-     "status":"needs_review","verified_official":False,
+     "status":"auto_discovered","verified_official":False,
      "discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")
     }
     by_url[key]=item;added+=1
@@ -132,8 +132,8 @@ def main():
   "updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),
   "search_next_index":(start+len(batch))%max(1,len(valid)),
   "search_batch_size":BATCH,"checked_results":checked,"added_candidates":added,
-  "candidate_count":len(merged),"approval_required":True,
-  "policy":"Public search results only. All cross-platform discoveries remain needs_review until an editor confirms the official artist account and approves the video. No automatic social-video publication.",
+  "candidate_count":len(merged),"approval_required":False,
+  "policy":"Public search results are automatically displayed on matching artist pages. Artist attribution and official status are not editorially verified.",
   "platforms":["vimeo","dailymotion","tiktok","instagram","facebook"],
   "items":merged
  }
