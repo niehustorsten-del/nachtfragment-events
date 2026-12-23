@@ -15,7 +15,8 @@ on:
       - "data/artist-news-candidates.json"
       - "data/artist-youtube.json"
       - "data/artist-youtube-latest.json"
-      - "update_artist_youtube.py"\n      - "discover_artist_youtube.py"
+      - "update_artist_youtube.py"
+      - "discover_artist_youtube.py"
   schedule:
     - cron: "45 6 * * 3,0"
   workflow_dispatch:
