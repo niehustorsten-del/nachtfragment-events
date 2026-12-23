@@ -112,7 +112,9 @@ def main():
     platform,url=hit
     title=row.get("title","").strip()
     summary=row.get("summary","").strip()[:500]
-    if not has_artist(artist["name"],title+" "+summary):continue
+    # The search query already uses the exact quoted artist name and restricts results to video platforms.
+    # Do not require the artist name to be repeated in the video title/description: official uploads
+    # often contain only the song title, which previously caused every candidate to be discarded.
     key=(artist["slug"],url)
     if key in by_url:continue
     item={
