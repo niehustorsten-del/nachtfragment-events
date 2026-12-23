@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:20:08+00:00",
+  "updated_at": "2026-12-23T21:25:34+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
@@ -181,7 +181,37 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/black-doldrums-european-tour-dates/"
         }
-      ]
+      ],
+      "videos": [
+        {
+          "id": "58c5e3197dc03c8720b9",
+          "artist_slug": "black-doldrums",
+          "artist_name": "Black Doldrums",
+          "title": "24 hours + of pure black screen in HD! - YouTube",
+          "summary": "I'm back with a black screen, 14 hours and 1 minute and 25 seconds longer than my last one. This took me more than 2 days to render and upload so I hope you're happy.",
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=AjWfY7SnMBI",
+          "published_at": "2026-12-23",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:22:09+00:00"
+        }
+      ],
+      "video": {
+        "id": "58c5e3197dc03c8720b9",
+        "artist_slug": "black-doldrums",
+        "artist_name": "Black Doldrums",
+        "title": "24 hours + of pure black screen in HD! - YouTube",
+        "summary": "I'm back with a black screen, 14 hours and 1 minute and 25 seconds longer than my last one. This took me more than 2 days to render and upload so I hope you're happy.",
+        "platform": "youtube",
+        "url": "https://youtube.com/watch?v=AjWfY7SnMBI",
+        "published_at": "2026-12-23",
+        "source": "Bing public video search",
+        "status": "auto_discovered",
+        "verified_official": false,
+        "discovered_at": "2026-12-23T21:22:09+00:00"
+      }
     },
     "bleib-modern": {
       "name": "Bleib Modern",
@@ -202,6 +232,34 @@
           "status": "auto_discovered",
           "verified_official": false,
           "discovered_at": "2026-12-23T21:17:17+00:00"
+        },
+        {
+          "id": "fea5f90ff642c38a0597",
+          "artist_slug": "bleib-modern",
+          "artist_name": "Bleib Modern",
+          "title": "BLEIB - YouTube",
+          "summary": "Provided to YouTube by Epic LocalBLEIB · Ivo MartinMIT JEDER FASER℗ 2025 Epic Records Germany - a division of Sony Music Entertainment Germany GmbHReleased o...",
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=R0GIcCSz4PI",
+          "published_at": "2026-11-07",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:22:10+00:00"
+        },
+        {
+          "id": "b609b5e991aefabb84c9",
+          "artist_slug": "bleib-modern",
+          "artist_name": "Bleib Modern",
+          "title": "Bleib - YouTube",
+          "summary": "Provided to YouTube by Epic/Eddin Bleib · Eddin Bleib ℗ 2026 24/7 Music / Epic Records Germany distributed by Sony Music Entertainment Released on: 2026-04-17 Lyricist, Associated Performer ...",
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=pNx9ypx8iuw",
+          "published_at": "2026-10-22",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:22:10+00:00"
         },
         {
           "id": "48c43ddb51a6abd72a8a",
@@ -390,6 +448,20 @@
       "news": [],
       "videos": [
         {
+          "id": "e9bed5c31f721f4be7b2",
+          "artist_slug": "crying-vessel",
+          "artist_name": "Crying Vessel",
+          "title": "Roy Orbison - Crying - YouTube",
+          "summary": "Escrita por Roy Orbison & Joe Melson.Álbum: Crying (1962)No.1 on the United States Cashbox chart for a week on 7th October 1961",
+          "platform": "youtube",
+          "url": "https://m.youtube.com/watch?v=tNdBLBleO90",
+          "published_at": "2026-12-22",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:22:14+00:00"
+        },
+        {
           "id": "bc560f75042acaf3f9d7",
           "artist_slug": "crying-vessel",
           "artist_name": "Crying Vessel",
@@ -402,6 +474,20 @@
           "status": "auto_discovered",
           "verified_official": false,
           "discovered_at": "2026-12-23T21:12:02+00:00"
+        },
+        {
+          "id": "479d3cc4b875a81fe810",
+          "artist_slug": "crying-vessel",
+          "artist_name": "Crying Vessel",
+          "title": "Roy Orbison - Crying (Black & White Night 30) - YouTube",
+          "summary": "Roy Orbison 1.04M subscribers 32K 3.9M views 7y ago #RoyOrbison #Crying #BlackandWhiteNight30",
+          "platform": "youtube",
+          "url": "https://m.youtube.com/watch?v=5jjhWpYs1Rs",
+          "published_at": "2026-12-19",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:22:14+00:00"
         },
         {
           "id": "882b6a85d333fca31892",
@@ -419,18 +505,18 @@
         }
       ],
       "video": {
-        "id": "bc560f75042acaf3f9d7",
+        "id": "e9bed5c31f721f4be7b2",
         "artist_slug": "crying-vessel",
         "artist_name": "Crying Vessel",
         "title": "Roy Orbison - Crying - YouTube",
-        "summary": "Roy Orbison - Crying Escrita por Roy Orbison & Joe Melson. Álbum: Crying (1962) No.1 on the United States Cashbox chart for a week on 7th October 1961 …...more ...more Show less",
+        "summary": "Escrita por Roy Orbison & Joe Melson.Álbum: Crying (1962)No.1 on the United States Cashbox chart for a week on 7th October 1961",
         "platform": "youtube",
-        "url": "https://youtube.com/watch?v=tNdBLBleO90",
+        "url": "https://m.youtube.com/watch?v=tNdBLBleO90",
         "published_at": "2026-12-22",
         "source": "Bing public video search",
         "status": "auto_discovered",
         "verified_official": false,
-        "discovered_at": "2026-12-23T21:12:02+00:00"
+        "discovered_at": "2026-12-23T21:22:14+00:00"
       }
     },
     "cult-noir": {
@@ -546,6 +632,20 @@
       "news": [],
       "videos": [
         {
+          "id": "e67b6afbf05c98f72d63",
+          "artist_slug": "dance-my-darling",
+          "artist_name": "Dance My Darling",
+          "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
+          "summary": "TIMESTAMPS: 00:04 Easy trending moves you want to learn 03:31 Simple Dance Moves for Beginners 05:52 Dancers at every party ...",
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=DFtDpFiUGJE",
+          "published_at": "2026-12-21",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:22:17+00:00"
+        },
+        {
           "id": "45cb1379b23e248991cb",
           "artist_slug": "dance-my-darling",
           "artist_name": "Dance My Darling",
@@ -561,18 +661,18 @@
         }
       ],
       "video": {
-        "id": "45cb1379b23e248991cb",
+        "id": "e67b6afbf05c98f72d63",
         "artist_slug": "dance-my-darling",
         "artist_name": "Dance My Darling",
         "title": "TOP TRENDING DANCE MOVES YOU MUST KNOW || Party Life Hacks And ...",
         "summary": "TIMESTAMPS: 00:04 Easy trending moves you want to learn 03:31 Simple Dance Moves for Beginners 05:52 Dancers at every party ...",
         "platform": "youtube",
-        "url": "https://m.youtube.com/watch?v=DFtDpFiUGJE",
+        "url": "https://youtube.com/watch?v=DFtDpFiUGJE",
         "published_at": "2026-12-21",
         "source": "Bing public video search",
         "status": "auto_discovered",
         "verified_official": false,
-        "discovered_at": "2026-12-23T21:17:24+00:00"
+        "discovered_at": "2026-12-23T21:22:17+00:00"
       }
     },
     "dancing-plague": {
@@ -666,18 +766,18 @@
           "discovered_at": "2026-12-23T21:12:04+00:00"
         },
         {
-          "id": "9beb1e6d4983a6ac5dd5",
+          "id": "6e782da8be62a4fdba3f",
           "artist_slug": "dancing-plague",
           "artist_name": "Dancing Plague",
           "title": "9 Dances in 10 Minutes - Ballroom Dancing For Beginners",
           "summary": "Whether you're a beginner or looking to perfect your moves, I've got you covered with the best techniques, secrets, and steps that will have you dancing like a pro. 🌟 📲 Download the \"Dance ...",
           "platform": "youtube",
-          "url": "https://youtube.com/watch?v=h9bDfXOrM08",
+          "url": "https://m.youtube.com/watch?v=h9bDfXOrM08",
           "published_at": "2026-12-14",
           "source": "Bing public video search",
           "status": "auto_discovered",
           "verified_official": false,
-          "discovered_at": "2026-12-23T21:17:24+00:00"
+          "discovered_at": "2026-12-23T21:22:18+00:00"
         }
       ],
       "video": {
