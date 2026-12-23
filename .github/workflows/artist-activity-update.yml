@@ -72,9 +72,9 @@ jobs:
           candidates = json.loads(Path("data/artist-news-candidates.json").read_text(encoding="utf-8"))
           feed = json.loads(Path("data/artist-activity.json").read_text(encoding="utf-8"))
           video_candidates = json.loads(Path("data/artist-video-candidates.json").read_text(encoding="utf-8"))
-          assert video_candidates.get("approval_required") is True
+          assert video_candidates.get("approval_required") is False
           assert isinstance(video_candidates.get("items"), list)
-          assert all(item.get("status") == "needs_review" and item.get("verified_official") is False for item in video_candidates["items"])
+          assert all(item.get("status") == "auto_discovered" and item.get("verified_official") is False for item in video_candidates["items"])
           assert candidates.get("approval_required") is True
           assert candidates.get("approval_mode") == "mixed"
           assert isinstance(candidates.get("items"), list)
