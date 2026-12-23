@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T22:59:52+00:00",
+  "updated_at": "2026-12-23T23:08:53+00:00",
   "artist_count": 17,
-  "verified_count": 5,
+  "verified_count": 1,
   "retained_count": 0,
-  "checked_candidates": 187,
-  "next_index": 8,
+  "checked_candidates": 244,
+  "next_index": 38,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -63,7 +63,7 @@
       "artist": "Customs",
       "artist_slug": "customs",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T21:48:47+00:00"
+      "checked_at": "2026-12-23T23:08:53+00:00"
     },
     "haruka": {
       "url": "https://arknights.wiki.gg/wiki/Haruka",
