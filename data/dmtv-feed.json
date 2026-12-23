@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-20T14:52:59+00:00",
+  "updated_at": "2026-12-23T16:01:32+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,58 +9,58 @@
   },
   "counts": {
     "artists_in_directory": 146,
-    "approved_news": 41,
+    "approved_news": 43,
     "video_news": 6,
     "chart_highlights": 5
   },
   "underground_artists": [
     {
-      "name": "Sotiria",
-      "url": "https://nachtfragment.de/index.php/artists/sotiria"
+      "name": "Iamnoone",
+      "url": "https://nachtfragment.de/index.php/artists/iamnoone"
     },
     {
-      "name": "Musikprojekt 1G4SH0",
-      "url": "https://nachtfragment.de/index.php/artists/musikprojekt-1g4sh0"
+      "name": "Brittany Bindrim",
+      "url": "https://nachtfragment.de/index.php/artists/brittany-bindrim"
     },
     {
-      "name": "Videotraum",
-      "url": "https://nachtfragment.de/index.php/artists/videotraum"
+      "name": "Vitrais Mortos",
+      "url": "https://nachtfragment.de/index.php/artists/vitrais-mortos"
     },
     {
-      "name": "Total Resistance",
-      "url": "https://nachtfragment.de/index.php/artists/total-resistance"
+      "name": "Vioflesh",
+      "url": "https://nachtfragment.de/index.php/artists/vioflesh"
     },
     {
-      "name": "Dance My Darling",
-      "url": "https://nachtfragment.de/index.php/artists/dance-my-darling"
+      "name": "Kælan Mikla",
+      "url": "https://nachtfragment.de/index.php/artists/kaelan-mikla"
     },
     {
-      "name": "Selofan",
-      "url": "https://nachtfragment.de/index.php/artists/selofan"
+      "name": "Deux Ex Lumina",
+      "url": "https://nachtfragment.de/index.php/artists/deux-ex-lumina"
     },
     {
-      "name": "Julia Holter",
-      "url": "https://nachtfragment.de/index.php/artists/julia-holter"
+      "name": "VICTORIA NORDMANN",
+      "url": "https://nachtfragment.de/index.php/artists/victoria-nordmann"
     },
     {
-      "name": "Sacred Skin",
-      "url": "https://nachtfragment.de/index.php/artists/sacred-skin"
+      "name": "D'Arcy",
+      "url": "https://nachtfragment.de/index.php/artists/darcy"
     },
     {
-      "name": "Then Comes Silence",
-      "url": "https://nachtfragment.de/index.php/artists/then-comes-silence"
+      "name": "Horror Vacui",
+      "url": "https://nachtfragment.de/index.php/artists/horror-vacui"
     },
     {
-      "name": "Schwarzes Fragment",
-      "url": "https://nachtfragment.de/index.php/artists/schwarzes-fragment"
+      "name": "The Memory Of Snow",
+      "url": "https://nachtfragment.de/index.php/artists/the-memory-of-snow"
     },
     {
-      "name": "Hinfort",
-      "url": "https://nachtfragment.de/index.php/artists/hinfort"
+      "name": "House of Harm",
+      "url": "https://nachtfragment.de/index.php/artists/house-of-harm"
     },
     {
-      "name": "Seraphya",
-      "url": "https://nachtfragment.de/index.php/artists/seraphya"
+      "name": "The Drug Apostles",
+      "url": "https://nachtfragment.de/index.php/artists/the-drug-apostles"
     }
   ],
   "videos": [
@@ -127,6 +127,16 @@
   ],
   "news": [
     {
+      "id": "c0684a489abd19778c14",
+      "artist": "Iamnoone",
+      "title": "Iamnoone – Gloomy Days (Digital/CD Album – Cold Transmission Music)",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Iamnoone.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Iamnoone – \"Gloomy Days\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Iamnoone.jpg 1200w, https://www.side-line.com/wp-content/uplo",
+      "date": "2026-12-22T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/iamnoone-gloomy-days-review/"
+    },
+    {
       "id": "a7708ac234b91609a0ba",
       "artist": "Kontravoid",
       "title": "Kontravoid – Sound Of The Void (Digital/CD/Vinyl Album – Artoffact Records)",
@@ -157,6 +167,16 @@
       "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-dac-tour/"
     },
     {
+      "id": "0b7389e06ce13a11268c",
+      "artist": "Vioflesh",
+      "title": "Vioflesh releases coldwave EP ‘Abyss’",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-scaled.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Vioflesh \"Abyss\" EP cover artwork\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-scaled.jpg 1200w, https:",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/vioflesh-abyss-ep/"
+    },
+    {
       "id": "590d7ce8fd1107adb322",
       "artist": "Black Doldrums",
       "title": "Black Doldrums release video for ‘Die With Me’",
@@ -185,68 +205,48 @@
       "category": "Release",
       "publisher": "side-line.com",
       "url": "https://www.side-line.com/ayria-13-stitches-review/"
-    },
-    {
-      "id": "772d042d7fa7b199f779",
-      "artist": "Kontravoid",
-      "title": "Kontravoid & Spike Hellis Live in Kraków: An Explosive End to the Concert Year",
-      "summary": "<img width=\"1200\" height=\"900\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/kontravoid-spike-hellis-live-krakow-2026-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Spike Hellis and Kontravoid performing live at Klub Gwarek in Kraków, Poland (Photo: Karo Kratochwil)\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://ww",
-      "date": "2026-12-12T00:00:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/kontravoid-spike-hellis-krakow-live/"
-    },
-    {
-      "id": "bf3338e597306e9823c3",
-      "artist": "Agent Side Grinder",
-      "title": "Agent Side Grinder interview: ‘The Choir’, Metropolis Records and the road to 2027",
-      "summary": "<img width=\"1080\" height=\"834\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/agent-side-grinder-press-haris-mlivic.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Agent Side Grinder band photo by Haris Mlivic\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/agent-side-grinder-pres",
-      "date": "2026-12-08T00:00:00+00:00",
-      "category": "Interview",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/agent-side-grinder-interview/"
     }
   ],
   "chart_highlights": [
     {
       "position": 1,
-      "artist": "KY",
-      "title": "Not in Love",
-      "genre": "EBM / Dark Electro / Synthpop",
-      "release": "2026-12-18",
-      "url": "https://www.side-line.com/ky-not-in-love-acoustic-version/"
+      "artist": "Sorry We Weren't Here Before",
+      "title": "t Here Before release 'To The Ground",
+      "genre": "Gothic Rock",
+      "release": "2026-12-23",
+      "url": "https://agogerecords.bandcamp.com/track/to-the-ground"
     },
     {
       "position": 2,
-      "artist": "Mutual Shock and Hot Hail",
-      "title": "Minderaser",
-      "genre": "Synthpop",
-      "release": "2026-12-17",
-      "url": "https://mutualshock.bandcamp.com/track/minderaser-feat-hot-hail"
+      "artist": "Electrobirds",
+      "title": "Will It Rain?",
+      "genre": "Post-Punk",
+      "release": "2026-12-22",
+      "url": "https://electrobirds.bandcamp.com/track/--35"
     },
     {
       "position": 3,
-      "artist": "Betume",
-      "title": "Cães de Guerra",
-      "genre": "Post-Punk",
-      "release": "2026-12-17",
-      "url": "https://betume.bandcamp.com/track/c-es-de-guerra"
+      "artist": "Vioflesh",
+      "title": "Abyss",
+      "genre": "Coldwave",
+      "release": "2026-12-18",
+      "url": "https://vioflesh.bandcamp.com/"
     },
     {
       "position": 4,
-      "artist": "The City Gates",
-      "title": "JŌHATSU",
+      "artist": "ÆN",
+      "title": "Theatre of Lies",
       "genre": "Post-Punk",
-      "release": "2026-12-16",
-      "url": "https://thecitygates.bandcamp.com/track/j-hatsu"
+      "release": "2026-12-11",
+      "url": "https://aen-band.bandcamp.com/track/theatre-of-lies"
     },
     {
       "position": 5,
-      "artist": "Saigon Blue Rain",
-      "title": "Pills",
-      "genre": "Darkwave / EBM / Industrial",
-      "release": "2026-12-16",
-      "url": "https://saigonbluerain.bandcamp.com/album/pills"
+      "artist": "Zanpanzar",
+      "title": "Draculean Mysteries",
+      "genre": "Gothic Rock",
+      "release": "2026-12-08",
+      "url": "https://zanpanzar.bandcamp.com/album/draculean-mysteries"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
