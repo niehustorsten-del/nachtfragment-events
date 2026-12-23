@@ -23,9 +23,9 @@
     "#nf-newcomer-feed .nff-card h3{font-size:19px;line-height:1.3;margin:0 0 5px;color:var(--text)}",
     "#nf-newcomer-feed .nff-genre{color:var(--accent);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}",
     "#nf-newcomer-feed .nff-card p{color:#c4bcb5;font-size:13px;margin:0 0 13px}",
-    "#nf-newcomer-feed .nff-links{display:flex;flex-wrap:wrap;gap:13px}",
-    "#nf-newcomer-feed .nff-links a{color:#e4d3c4;text-decoration:none;font-size:12px;border-bottom:1px solid #766252;padding-bottom:2px}",
-    "#nf-newcomer-feed .nff-links a:hover{color:#fff;border-color:#fff}",
+    "#nf-newcomer-feed .nff-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}",
+    "#nf-newcomer-feed .nff-links a{display:inline-flex;align-items:center;color:#e4d3c4;text-decoration:none;font-size:11px;line-height:1.35;border:1px solid #514238;border-radius:2px;padding:5px 8px;background:#171311}",
+    "#nf-newcomer-feed .nff-links a:hover{color:#fff;border-color:#b69a83;background:#211b17}",
     "#nf-newcomer-feed .nff-footer{margin-top:42px;padding:21px 23px;border:1px solid var(--line);background:#101010;color:var(--muted);font-size:13px}",
     "#nf-newcomer-feed .nff-footer strong{color:var(--accent)}",
     "#nf-newcomer-feed .nff-error{padding:18px;border:1px solid #76534a;color:#e3c2b7;background:#1a100e}",
@@ -45,18 +45,32 @@
     catch (e) { return ""; }
   }
   function linkLabel(url) {
-    var host = "";
-    try { host = new URL(url).hostname.replace(/^www\\./, "").toLowerCase(); } catch (e) { return "Website"; }
-    if (host.indexOf("bandcamp.com") >= 0) return "Bandcamp";
-    if (host.indexOf("instagram.com") >= 0) return "Instagram";
-    if (host.indexOf("facebook.com") >= 0) return "Facebook";
-    if (host.indexOf("youtube.com") >= 0 || host.indexOf("youtu.be") >= 0) return "YouTube";
-    if (host.indexOf("soundcloud.com") >= 0) return "SoundCloud";
-    if (host.indexOf("spotify.com") >= 0) return "Spotify";
-    if (host.indexOf("tiktok.com") >= 0) return "TikTok";
-    if (host === "x.com" || host.indexOf("twitter.com") >= 0) return "X";
-    if (host.indexOf("threads.net") >= 0) return "Threads";
-    return "Website";
+    try {
+      var u = new URL(url);
+      var host = u.hostname.replace(/^www\./, "").toLowerCase();
+      var path = u.pathname.replace(/\/$/, "");
+      var last = path.split("/").filter(Boolean).pop() || "";
+      if (host.indexOf("youtube.com") >= 0 || host.indexOf("youtu.be") >= 0) {
+        if (u.searchParams.has("list") && path.indexOf("/watch") >= 0) return "YouTube · Video + Playlist";
+        if (path === "/playlist" || u.searchParams.has("list")) return "YouTube · Playlist";
+        if (path === "/watch" || host === "youtu.be") return "YouTube · Video";
+        if (path.indexOf("/@") === 0) return "YouTube · " + path.slice(1);
+        if (path.indexOf("/channel/") === 0 || path.indexOf("/c/") === 0 || path.indexOf("/user/") === 0) return "YouTube · " + last;
+        return "YouTube-Kanal";
+      }
+      if (host.indexOf("instagram.com") >= 0) return "Instagram · @" + last.replace(/^@/, "");
+      if (host.indexOf("threads.net") >= 0 || host.indexOf("threads.com") >= 0) return "Threads · @" + last.replace(/^@/, "");
+      if (host.indexOf("facebook.com") >= 0) return last === "profile.php" ? "Facebook · Profil" : "Facebook · " + last;
+      if (host.indexOf("bandcamp.com") >= 0) return "Bandcamp · " + host.split(".")[0];
+      if (host.indexOf("soundcloud.com") >= 0) return "SoundCloud · " + last;
+      if (host.indexOf("spotify.com") >= 0) return "Spotify";
+      if (host.indexOf("tiktok.com") >= 0) return "TikTok · @" + last.replace(/^@/, "");
+      if (host === "x.com" || host.indexOf("twitter.com") >= 0) return "X · @" + last.replace(/^@/, "");
+      if (host.indexOf("deutsche-alternative-charts.de") >= 0) return "Deutsche Alternative Charts";
+      if (host.indexOf("gewc.de") >= 0) return "GEWC Charts";
+      if (host.indexOf("klangwald-charts.de") >= 0) return "Klangwald Charts";
+      return host.replace(/^www\./, "");
+    } catch (e) { return "Externer Link"; }
   }
   function externalLink(label, url) {
     var href = safeUrl(url);
