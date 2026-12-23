@@ -50,6 +50,7 @@ jobs:
         run: python discover_artist_youtube.py
       - name: Neueste Videos verifizierter Artist-Kanäle abrufen
         run: python update_artist_youtube.py
+        continue-on-error: true
       - name: "Offizielle Artist-Websites finden und verifizieren"
         run: python discover_artist_websites.py
       - name: "Mehrquellen-Recherche: offizielle Artist-Websites, Publisher-Feeds, Underground-Verzeichnisse und Labels"
