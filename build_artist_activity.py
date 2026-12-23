@@ -11,6 +11,7 @@ ARTISTS_FILE=ROOT/"data"/"artists.json"
 CONCERTS_FILE=ROOT/"concerts.json"
 APPROVED_NEWS_FILE=ROOT/"data"/"artist-news.json"
 YOUTUBE_FILE=ROOT/"data"/"artist-youtube-latest.json"
+VIDEOS_FILE=ROOT/"data"/"artist-videos.json"
 OUTPUT_FILE=ROOT/"data"/"artist-activity.json"
 ALLOWED_STATUSES={"confirmed","date_confirmed","lineup_announced","date_confirmed_lineup_pending"}
 SKIP_NAME=re.compile(r"newcomer|linkliste|weblinks|rezension|review|top\s*50|zwischen darkwave|bands|magazine|verzeichnis",re.I)
@@ -60,6 +61,7 @@ def main():
     concert_data=load_json(CONCERTS_FILE,{})
     approved_data=load_json(APPROVED_NEWS_FILE,{"items":[]})
     youtube_data=load_json(YOUTUBE_FILE,{"artists":{}}).get("artists",{})
+    curated_videos=load_json(VIDEOS_FILE,{"artists":{}}).get("artists",{})
     today=date.today().isoformat()
     seen_events=set()
     for event in concert_data.get("events",[]):
@@ -88,6 +90,11 @@ def main():
         artists[slug]["news"].append({"id":str(item.get("id") or ""),"title":str(item.get("title") or ""),"summary":str(item.get("summary") or "")[:500],"date":str(item.get("date") or "")[:25],"category":str(item.get("category") or "News"),"publisher":str(item.get("publisher") or item.get("source") or ""),"url":url})
     for slug,artist in artists.items():
         if isinstance(youtube_data.get(slug),dict): artist["video"]=youtube_data[slug]
+        curated=curated_videos.get(slug)
+        if isinstance(curated,dict) and curated.get("status")=="approved" and curated.get("verified_official") is True:
+            video_url=str(curated.get("url") or "").strip()
+            if video_url.startswith("https://"):
+                artist["video"]={**curated,"url":video_url}
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
     output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
