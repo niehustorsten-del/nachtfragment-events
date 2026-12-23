@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:46:22+00:00",
+  "updated_at": "2026-12-23T21:51:51+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
@@ -147,7 +147,51 @@
           "publisher": "side-line.com",
           "url": "https://www.side-line.com/ayria-13-stitches-review/"
         }
-      ]
+      ],
+      "videos": [
+        {
+          "id": "f2dd62b12051e8c478d0",
+          "artist_slug": "ayria",
+          "artist_name": "Ayria",
+          "title": "DCUO | BERSERKER Rage Tank Build - Endgame Guide (2026)",
+          "summary": "#DCUO #RageTank #TankBuild So after all this time, I finally breakdown my RAGE TANK BUILD Using the new Power array augments and without them for the new pla...",
+          "platform": "youtube",
+          "url": "https://m.youtube.com/watch?v=A4yIIjQhRvs",
+          "published_at": "2026-11-23",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:48:36+00:00"
+        },
+        {
+          "id": "7660c44816f795c1efa0",
+          "artist_slug": "ayria",
+          "artist_name": "Ayria",
+          "title": "The BEST Spartan Rage and Tank Armor Builds In God of War Ragnarok",
+          "summary": "In this video, I'll show you how to build the deadliest tank and spartan rage combinations possible. Whether you're looking for a 6 bars spartan rage build or the best tank survivability build, I ...",
+          "platform": "youtube",
+          "url": "https://m.youtube.com/watch?v=CR34i_zb2ig",
+          "published_at": "2026-07-20",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:48:36+00:00"
+        }
+      ],
+      "video": {
+        "id": "f2dd62b12051e8c478d0",
+        "artist_slug": "ayria",
+        "artist_name": "Ayria",
+        "title": "DCUO | BERSERKER Rage Tank Build - Endgame Guide (2026)",
+        "summary": "#DCUO #RageTank #TankBuild So after all this time, I finally breakdown my RAGE TANK BUILD Using the new Power array augments and without them for the new pla...",
+        "platform": "youtube",
+        "url": "https://m.youtube.com/watch?v=A4yIIjQhRvs",
+        "published_at": "2026-11-23",
+        "source": "Bing public video search",
+        "status": "auto_discovered",
+        "verified_official": false,
+        "discovered_at": "2026-12-23T21:48:36+00:00"
+      }
     },
     "black-doldrums": {
       "name": "Black Doldrums",
@@ -502,6 +546,20 @@
           "status": "auto_discovered",
           "verified_official": false,
           "discovered_at": "2026-12-23T21:12:02+00:00"
+        },
+        {
+          "id": "744bd9a358d4d46ea9b2",
+          "artist_slug": "crying-vessel",
+          "artist_name": "Crying Vessel",
+          "title": "Paulina and Zolani bid us farewell – The River | S5 | 1Magic | Episode ...",
+          "summary": "It all comes to a sad ending when the gun she showed up with ends up killing her and another one from Mabutho's side, ends up killing Zolani.",
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=axPYTAgCb3o",
+          "published_at": "2026-12-18",
+          "source": "Bing public video search",
+          "status": "auto_discovered",
+          "verified_official": false,
+          "discovered_at": "2026-12-23T21:48:41+00:00"
         }
       ],
       "video": {
