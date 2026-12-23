@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T18:35:47+00:00",
-  "artist_count": 13,
-  "verified_count": 2,
+  "updated_at": "2026-12-23T20:17:53+00:00",
+  "artist_count": 14,
+  "verified_count": 5,
   "retained_count": 0,
-  "checked_candidates": 256,
-  "next_index": 62,
+  "checked_candidates": 217,
+  "next_index": 92,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -133,8 +133,8 @@
       ],
       "artist": "Jahrund",
       "artist_slug": "jahrund",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T16:14:17+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T20:17:53+00:00"
     },
     "korine": {
       "url": "https://www.korineband.com/",
@@ -154,8 +154,8 @@
       ],
       "artist": "Korine",
       "artist_slug": "korine",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T16:14:17+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T20:17:53+00:00"
     },
     "mitra-mitra": {
       "url": "https://www.getmitra.com/",
@@ -175,8 +175,8 @@
       ],
       "artist": "Mitra Mitra",
       "artist_slug": "mitra-mitra",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T16:14:17+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T20:17:53+00:00"
     },
     "mouth-ulcers": {
       "url": "https://www.therespiratorysystem.com/glossary/oral-cavity/",
@@ -194,8 +194,8 @@
       "web_pages": [],
       "artist": "Mouth Ulcers",
       "artist_slug": "mouth-ulcers",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-23T18:21:00+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T20:17:53+00:00"
     },
     "sexsomnia": {
       "url": "https://www.sleepfoundation.org/parasomnias/sexsomnia",
@@ -300,6 +300,27 @@
       "artist_slug": "zanias",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-23T18:25:10+00:00"
+    },
+    "modele": {
+      "url": "https://www.modelemusic.com/",
+      "domain": "modelemusic.com",
+      "title": "MODELE",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.modelemusic.com/feed/",
+        "https://www.modelemusic.com/feed",
+        "https://www.modelemusic.com/rss.xml",
+        "https://www.modelemusic.com/feed.xml",
+        "https://www.modelemusic.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.modelemusic.com/new-page-1"
+      ],
+      "artist": "Modele",
+      "artist_slug": "modele",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T20:17:53+00:00"
     }
   }
 }
