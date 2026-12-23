@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T16:31:35+00:00",
+  "updated_at": "2026-12-23T16:36:20+00:00",
   "source": "Editorial seed plus automatic synchronization of Nachtfragment artist portraits; external links are accepted only after explicit artist-platform labels on the portrait page.",
   "items": [
     {
@@ -1001,6 +1001,34 @@
       "status": "approved"
     },
     {
+      "name": "ДК Енергетик",
+      "year": 2022,
+      "country": "",
+      "genres": [
+        "Darkwave",
+        "Coldwave",
+        "Post-Punk",
+        "EBM",
+        "Dark Electro",
+        "Industrial"
+      ],
+      "description": "Ukrainischer Post-Punk aus Kyiv und Brovary – düstere Klangbilder, markante Basslinien und eine Musik, die weit über nostalgische Melancholie hinausgeht Zur Gründungsbesetzung gehören Sänger Jakiv Marnyi, Gitarrist Vsevolod Shutka und Bassist Oleksandr Folianskyi. Die Band stammt aus dem Raum Kyiv und Brovary. Ihr Name verweist auf den Kulturpalast…",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/dk-energetik",
+      "source_url": "https://nachtfragment.de/index.php/artists/dk-energetik",
+      "evidence": "entstand Anfang 2022",
+      "approval": "auto-approved-explicit-portrait-evidence",
+      "external_urls": [
+        "https://www.youtube.com/@dk.energetyk",
+        "https://www.instagram.com/dk_energetyk",
+        "https://www.facebook.com/profile.php?id=100092612622446",
+        "https://www.instagram.com/nightdragondance",
+        "https://www.facebook.com/profile.php?id=61566267993423",
+        "https://www.facebook.com/profile.php?id=61579905658621",
+        "https://www.gewc.de/top-15-charts"
+      ],
+      "status": "approved"
+    },
+    {
       "name": "ДК Енергетик (DK Energetyk)",
       "year": 2022,
       "country": "Ukraine",
@@ -1220,7 +1248,7 @@
       "evidence_checked": "2026 in Zusammenarbeit mit **Daniel Thielman** entstand"
     }
   ],
-  "count": 57,
+  "count": 58,
   "range": {
     "from": 2016,
     "to": 2026
