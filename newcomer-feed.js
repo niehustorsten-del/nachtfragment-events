@@ -93,10 +93,26 @@
   }
 
   mount.innerHTML = '<div class="nff-wrap">Newcomer-Verzeichnis wird geladen …</div>';
-  fetch(DATA_URL + "?v=" + Date.now(), {cache:"no-store"})
-    .then(function (response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
-    .then(render)
-    .catch(function () {
+  var DATA_URLS = [
+    "https://niehustorsten-del.github.io/nachtfragment-events/data/newcomers.json",
+    "https://cdn.jsdelivr.net/gh/niehustorsten-del/nachtfragment-events@main/data/newcomers.json",
+    DATA_URL
+  ];
+  function loadData(index) {
+    if (index >= DATA_URLS.length) {
       mount.innerHTML = '<div class="nff-wrap"><div class="nff-error">Das Newcomer-Verzeichnis konnte gerade nicht geladen werden. Bitte später erneut versuchen.</div></div>';
-    });
+      return;
+    }
+    fetch(DATA_URLS[index] + "?v=" + Date.now(), {cache:"no-store"})
+      .then(function (response) {
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        return response.json();
+      })
+      .then(function (data) {
+        if (!data || !Array.isArray(data.items)) throw new Error("Ungültiges Datenformat");
+        render(data);
+      })
+      .catch(function () { loadData(index + 1); });
+  }
+  loadData(0);
 })();
