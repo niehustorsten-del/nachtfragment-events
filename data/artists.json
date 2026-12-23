@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T13:22:54.939336+00:00",
+  "updated_at": "2026-12-23T16:13:43.789Z",
   "source": "Live crawl of Nachtfragment public sitemap and artist pages",
-  "count": 146,
+  "count": 148,
   "artists": [
     {
       "name": "2DCAT",
@@ -586,6 +586,14 @@
     {
       "name": "Zanias",
       "nachtfragment_url": "https://nachtfragment.de/index.php/artists/zanias"
+    },
+    {
+      "name": "Sexsomnia",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/sexsomnia"
+    },
+    {
+      "name": "ДК Енергетик (DK Energetyk)",
+      "nachtfragment_url": "https://nachtfragment.de/index.php/artists/dk-energetik"
     }
   ]
 }
