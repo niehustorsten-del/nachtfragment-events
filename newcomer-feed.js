@@ -44,6 +44,20 @@
     try { var u = new URL(value); return u.protocol === "https:" ? u.href : ""; }
     catch (e) { return ""; }
   }
+  function linkLabel(url) {
+    var host = "";
+    try { host = new URL(url).hostname.replace(/^www\\./, "").toLowerCase(); } catch (e) { return "Website"; }
+    if (host.indexOf("bandcamp.com") >= 0) return "Bandcamp";
+    if (host.indexOf("instagram.com") >= 0) return "Instagram";
+    if (host.indexOf("facebook.com") >= 0) return "Facebook";
+    if (host.indexOf("youtube.com") >= 0 || host.indexOf("youtu.be") >= 0) return "YouTube";
+    if (host.indexOf("soundcloud.com") >= 0) return "SoundCloud";
+    if (host.indexOf("spotify.com") >= 0) return "Spotify";
+    if (host.indexOf("tiktok.com") >= 0) return "TikTok";
+    if (host === "x.com" || host.indexOf("twitter.com") >= 0) return "X";
+    if (host.indexOf("threads.net") >= 0) return "Threads";
+    return "Website";
+  }
   function externalLink(label, url) {
     var href = safeUrl(url);
     return href ? '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + ' ↗</a>' : "";
