@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:24:57+00:00",
+  "updated_at": "2026-12-23T18:24:08+00:00",
   "instructions": "Redaktionell freigegebene Meldungen: manuell bestätigte Meldungen und automatisch geprüfte, datierte, artistenspezifische Beiträge von ausdrücklich vertrauenswürdigen Label-, Booking-, Promoter- und redaktionellen Domains. Nur status=approved wird veröffentlicht.",
   "items": [
     {
@@ -643,6 +643,42 @@
       "date_note": "",
       "approval_method": "automatic_trusted_source",
       "approved_at": "2026-12-23T14:24:57+00:00"
+    },
+    {
+      "id": "b7eb3cc91c82c4f02196",
+      "artist": "Agent Side Grinder",
+      "artist_slug": "agent-side-grinder",
+      "title": "Then Comes Silence and Agent Side Grinder interview: ‘Anything can happen within the frame’",
+      "summary": "<img width=\"1200\" height=\"638\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-agent-side-grinder-live-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence and Agent Side Grinder members performing live, photographed by Karo Kratochwil\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silenc",
+      "date": "2026-12-23T00:00:00+00:00",
+      "discovered_at": "2026-12-23T18:24:08+00:00",
+      "category": "Interview",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/then-comes-silence-agent-side-grinder-interview/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_source",
+      "approved_at": "2026-12-23T18:24:08+00:00"
+    },
+    {
+      "id": "062fe15ace1aae6ee2a4",
+      "artist": "Then Comes Silence",
+      "artist_slug": "then-comes-silence",
+      "title": "Then Comes Silence and Agent Side Grinder interview: ‘Anything can happen within the frame’",
+      "summary": "<img width=\"1200\" height=\"638\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-agent-side-grinder-live-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence and Agent Side Grinder members performing live, photographed by Karo Kratochwil\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silenc",
+      "date": "2026-12-23T00:00:00+00:00",
+      "discovered_at": "2026-12-23T18:24:08+00:00",
+      "category": "Interview",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/then-comes-silence-agent-side-grinder-interview/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "approved",
+      "date_note": "",
+      "approval_method": "automatic_trusted_source",
+      "approved_at": "2026-12-23T18:24:08+00:00"
     }
   ],
   "auto_approval_policy": "Automatische Freigabe nur bei expliziter Künstlernennung, Musikbezug, sichtbarem Veröffentlichungsdatum innerhalb der letzten 45 Tage und Quelle aus der Allowlist; unklare Suchtreffer bleiben needs_review.",

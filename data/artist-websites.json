@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T16:14:17+00:00",
-  "artist_count": 7,
-  "verified_count": 4,
+  "updated_at": "2026-12-23T18:21:00+00:00",
+  "artist_count": 10,
+  "verified_count": 3,
   "retained_count": 0,
-  "checked_candidates": 232,
-  "next_index": 90,
+  "checked_candidates": 241,
+  "next_index": 120,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -177,6 +177,69 @@
       "artist_slug": "mitra-mitra",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-23T16:14:17+00:00"
+    },
+    "mouth-ulcers": {
+      "url": "https://www.therespiratorysystem.com/glossary/oral-cavity/",
+      "domain": "therespiratorysystem.com",
+      "title": "Oral Cavity: Anatomy, Parts and Function (Diagram)",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.therespiratorysystem.com/feed/",
+        "https://www.therespiratorysystem.com/feed",
+        "https://www.therespiratorysystem.com/rss.xml",
+        "https://www.therespiratorysystem.com/feed.xml",
+        "https://www.therespiratorysystem.com/atom.xml"
+      ],
+      "web_pages": [],
+      "artist": "Mouth Ulcers",
+      "artist_slug": "mouth-ulcers",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T18:21:00+00:00"
+    },
+    "sexsomnia": {
+      "url": "https://www.sleepfoundation.org/parasomnias/sexsomnia",
+      "domain": "sleepfoundation.org",
+      "title": "Sexsomnia: What to Know About Sleep Sex",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.sleepfoundation.org/feed/",
+        "https://www.sleepfoundation.org/feed",
+        "https://www.sleepfoundation.org/rss.xml",
+        "https://www.sleepfoundation.org/feed.xml",
+        "https://www.sleepfoundation.org/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.sleepfoundation.org/sleep-news/94-percent-of-us-drink-caffeinated-beverages",
+        "https://www.sleepfoundation.org/nightmares",
+        "https://www.sleepfoundation.org/sleep-news"
+      ],
+      "artist": "Sexsomnia",
+      "artist_slug": "sexsomnia",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T18:21:00+00:00"
+    },
+    "sine": {
+      "url": "https://learnsine.com/",
+      "domain": "learnsine.com",
+      "title": "Ear training games and music theory lessons · Sine",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://learnsine.com/feed/",
+        "https://learnsine.com/feed",
+        "https://learnsine.com/rss.xml",
+        "https://learnsine.com/feed.xml",
+        "https://learnsine.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://learnsine.com/releases"
+      ],
+      "artist": "SINE",
+      "artist_slug": "sine",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T18:21:00+00:00"
     }
   }
 }

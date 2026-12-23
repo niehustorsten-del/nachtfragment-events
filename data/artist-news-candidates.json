@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T16:16:56+00:00",
+  "updated_at": "2026-12-23T18:24:08+00:00",
   "lookback_days": 45,
   "artist_count": 30,
-  "candidate_count": 24,
+  "candidate_count": 25,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
@@ -22,6 +22,22 @@
       "source_type": "publisher_feed",
       "status": "needs_review",
       "date_note": ""
+    },
+    {
+      "id": "b6636314a8f434cf8b29",
+      "artist": "SINE",
+      "artist_slug": "sine",
+      "title": "Release notes · Sine",
+      "summary": "What is new in Sine: release notes for every version, newest first. Release notes · Sine Pre-order C, our first plush. For a short time, he comes with lifetime Encore. Pre-order C, our first plush sine About Roadmap Parents Educators Merch EN English Español 한국어 Français Português 日本語 简体中文 Русский Polski Türkçe ไทย Bahasa Indonesia Desktop edition Get the app What's new. Every version of Sine, newest first. 0.27.0 November 2026 The Daily Sine, and a course on how sounds are made A morning paper about your day, the first Production course, a barbershop quartet that needs your voice, and a new character to play as. New The Daily Sine, a morning paper about your day in Sine. On your first open ",
+      "date": "",
+      "discovered_at": "2026-12-23T18:24:08+00:00",
+      "category": "Release",
+      "publisher": "learnsine.com",
+      "url": "https://learnsine.com/releases",
+      "source": "Official website page: SINE",
+      "source_type": "official_artist_website",
+      "status": "needs_review",
+      "date_note": "Publication date not visible at source"
     },
     {
       "id": "0e97bea5c0b727a0e342",
@@ -393,7 +409,7 @@
     }
   ],
   "html_search_added": 0,
-  "html_search_checked_results": 11,
+  "html_search_checked_results": 24,
   "quality_policy": "Only dated publisher/search results from the last 45 days; artist directories and undated search snippets are excluded. All new items require editorial approval.",
   "filtered_out_directory_records": 12,
   "approval_mode": "mixed",
@@ -408,7 +424,7 @@
     "correction": "Ein Agent-Side-Grinder-Interview war im Kandidatenbestand fälschlich Then Comes Silence zugeordnet; der passende Agent-Side-Grinder-Beitrag ist bereits freigegeben.",
     "decision": "Alle 18 Kandidaten geprüft. Vier neue, aktuelle Beiträge manuell freigegeben; 13 bereits freigegebene Meldungen als Duplikate behandelt; ein veralteter Ayria-Treffer verworfen. Kandidaten-Warteschlange geleert."
   },
-  "search_next_index": 2,
+  "search_next_index": 32,
   "search_batch_size": 30,
   "search_artist_total": 148
 }

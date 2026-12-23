@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T16:17:27+00:00",
+  "updated_at": "2026-12-23T18:24:48+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 148,
   "event_count": 0,
-  "news_count": 43,
+  "news_count": 45,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -22,6 +22,15 @@
       "url": "https://nachtfragment.de/index.php/artists/agent-side-grinder",
       "events": [],
       "news": [
+        {
+          "id": "b7eb3cc91c82c4f02196",
+          "title": "Then Comes Silence and Agent Side Grinder interview: ‘Anything can happen within the frame’",
+          "summary": "<img width=\"1200\" height=\"638\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-agent-side-grinder-live-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence and Agent Side Grinder members performing live, photographed by Karo Kratochwil\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silenc",
+          "date": "2026-12-23T00:00:00+00:00",
+          "category": "Interview",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/then-comes-silence-agent-side-grinder-interview/"
+        },
         {
           "id": "bf3338e597306e9823c3",
           "title": "Agent Side Grinder interview: ‘The Choir’, Metropolis Records and the road to 2027",
@@ -946,6 +955,12 @@
       "events": [],
       "news": []
     },
+    "sexsomnia": {
+      "name": "Sexsomnia",
+      "url": "https://nachtfragment.de/index.php/artists/sexsomnia",
+      "events": [],
+      "news": []
+    },
     "sexual-purity": {
       "name": "Sexual Purity",
       "url": "https://nachtfragment.de/index.php/artists/sexual-purity",
@@ -1088,6 +1103,15 @@
       "url": "https://nachtfragment.de/index.php/artists/then-comes-silence",
       "events": [],
       "news": [
+        {
+          "id": "062fe15ace1aae6ee2a4",
+          "title": "Then Comes Silence and Agent Side Grinder interview: ‘Anything can happen within the frame’",
+          "summary": "<img width=\"1200\" height=\"638\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-agent-side-grinder-live-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence and Agent Side Grinder members performing live, photographed by Karo Kratochwil\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silenc",
+          "date": "2026-12-23T00:00:00+00:00",
+          "category": "Interview",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/then-comes-silence-agent-side-grinder-interview/"
+        },
         {
           "id": "dc9e192eb1edff5df5d0",
           "title": "Then Comes Silence top the Deutsche Alternative Charts with ‘Requiem Ballroom’, confirm European tour",
@@ -1292,14 +1316,8 @@
       "events": [],
       "news": []
     },
-    "sexsomnia": {
-      "name": "Sexsomnia",
-      "url": "https://nachtfragment.de/index.php/artists/sexsomnia",
-      "events": [],
-      "news": []
-    },
     "dk-energetik": {
-      "name": "ДК Енергетик (DK Energetyk)",
+      "name": "ДК Енергетик",
       "url": "https://nachtfragment.de/index.php/artists/dk-energetik",
       "events": [],
       "news": []
