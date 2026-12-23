@@ -27,7 +27,7 @@ def fetch_latest(target):
     ]
     errors = []
     for extra in attempts:
-        cmd = ["yt-dlp", "--flat-playlist", "--playlist-end", "1",
+        cmd = ["yt-dlp", "--no-flat-playlist", "--playlist-end", "1",
                "--dump-single-json", "--no-warnings", "--ignore-errors",
                *extra, target]
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=35)
@@ -69,9 +69,24 @@ def main():
         video_id = str(entry.get("id") or "")
         if len(video_id) != 11 or any(c not in VIDEO_ID_CHARS for c in video_id):
             raise RuntimeError(f"invalid video ID: {video_id!r}")
-        upload = str(entry.get("upload_date") or "")
+        upload = str(entry.get("upload_date") or entry.get("release_date") or "")
         if not re.fullmatch(r"\d{8}", upload):
-            raise RuntimeError("latest video has no verified upload date")
+            video_url = "https://www.youtube.com/watch?v=" + video_id
+            for extra in attempts:
+                detail_cmd = ["yt-dlp", "--skip-download", "--no-warnings",
+                              "--dump-single-json", *extra, video_url]
+                detail = subprocess.run(detail_cmd, capture_output=True, text=True, timeout=35)
+                if detail.returncode == 0 and detail.stdout.strip():
+                    try:
+                        detail_payload = json.loads(detail.stdout)
+                        candidate = str(detail_payload.get("upload_date") or detail_payload.get("release_date") or "")
+                        if re.fullmatch(r"\d{8}", candidate):
+                            upload = candidate
+                            break
+                    except json.JSONDecodeError:
+                        pass
+        if not re.fullmatch(r"\d{8}", upload):
+            raise RuntimeError("latest public video has no verified upload date after metadata lookup")
         published = upload[:4] + "-" + upload[4:6] + "-" + upload[6:8]
         item = {
             "video_id": video_id,
