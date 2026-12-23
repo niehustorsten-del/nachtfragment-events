@@ -86,9 +86,7 @@
           links += '<a href="' + esc(safeUrl(item.nachtfragment_url)) + '" target="_self">Nachtfragment-Porträt ↗</a>';
         }
         (Array.isArray(item.external_urls) ? item.external_urls : []).forEach(function (url) {
-          var host = "";
-          try { host = new URL(url).hostname.replace(/^www\./,""); } catch (e) {}
-          links += externalLink(host.indexOf("bandcamp.com") >= 0 ? "Bandcamp" : "Website", url);
+          links += externalLink(linkLabel(url), url);
         });
         if (!links && safeUrl(item.source_url) && item.source_url !== item.nachtfragment_url) {
           links += externalLink("Quelle", item.source_url);
