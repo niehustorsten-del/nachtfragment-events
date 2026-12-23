@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T20:10:45+00:00",
-  "artist_count": 2,
-  "verified_count": 2,
+  "updated_at": "2026-12-23T14:22:32+00:00",
+  "artist_count": 3,
+  "verified_count": 1,
   "retained_count": 0,
-  "checked_candidates": 223,
-  "next_index": 30,
+  "checked_candidates": 256,
+  "next_index": 60,
   "batch_size": 30,
   "artist_total": 146,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -64,6 +64,28 @@
       "artist_slug": "customs",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-20T20:10:45+00:00"
+    },
+    "haruka": {
+      "url": "https://arknights.wiki.gg/wiki/Haruka",
+      "domain": "arknights.wiki.gg",
+      "title": "Haruka - Arknights Terra Wiki",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://arknights.wiki.gg/wiki/Special:RecentChanges",
+        "https://arknights.wiki.gg/feed/",
+        "https://arknights.wiki.gg/feed",
+        "https://arknights.wiki.gg/rss.xml",
+        "https://arknights.wiki.gg/feed.xml",
+        "https://arknights.wiki.gg/atom.xml"
+      ],
+      "web_pages": [
+        "https://arknights.wiki.gg/wiki/Event"
+      ],
+      "artist": "Haruka",
+      "artist_slug": "haruka",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-23T14:22:32+00:00"
     }
   }
 }

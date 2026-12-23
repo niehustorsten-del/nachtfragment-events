@@ -1,12 +1,28 @@
 {
-  "updated_at": "2026-12-20T20:12:18+00:00",
+  "updated_at": "2026-12-23T14:24:57+00:00",
   "lookback_days": 45,
   "artist_count": 30,
-  "candidate_count": 21,
+  "candidate_count": 22,
   "source_groups": 3,
   "direct_feed_count": 2,
   "approval_required": true,
   "items": [
+    {
+      "id": "a42526ecd991d4189257",
+      "artist": "Dancing Plague",
+      "artist_slug": "dancing-plague",
+      "title": "Dancing Plague share video for ‘Tears of Joy’, from new album ‘Endlessness’",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/dancing-plague-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Dancing Plague band photo\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/dancing-plague-band-photo.webp 1200w, https://www.side-line.com/wp-content/uploads/2026/12/dancing-plague-band-photo-300x300.webp 300w, https://www.side-line.com/wp-content/uploads/2026/12/dancing-plague-band-photo-1024x1024.webp 1024w, https://www.side-line.com/wp-content/uploads/2026/12/dancing-plague-band-photo-150x150.webp 150w,",
+      "date": "2027-02-05T00:00:00+00:00",
+      "discovered_at": "2026-12-23T14:24:57+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/dancing-plague-tears-of-joy/",
+      "source": "Side-Line Magazine",
+      "source_type": "publisher_feed",
+      "status": "needs_review",
+      "date_note": ""
+    },
     {
       "id": "414c2b874e551f957f5a",
       "artist": "Ayria",
@@ -345,7 +361,7 @@
     }
   ],
   "html_search_added": 0,
-  "html_search_checked_results": 43,
+  "html_search_checked_results": 29,
   "quality_policy": "Only dated publisher/search results from the last 45 days; artist directories and undated search snippets are excluded. All new items require editorial approval.",
   "filtered_out_directory_records": 12,
   "approval_mode": "mixed",
@@ -360,7 +376,7 @@
     "correction": "Ein Agent-Side-Grinder-Interview war im Kandidatenbestand fälschlich Then Comes Silence zugeordnet; der passende Agent-Side-Grinder-Beitrag ist bereits freigegeben.",
     "decision": "Alle 18 Kandidaten geprüft. Vier neue, aktuelle Beiträge manuell freigegeben; 13 bereits freigegebene Meldungen als Duplikate behandelt; ein veralteter Ayria-Treffer verworfen. Kandidaten-Warteschlange geleert."
   },
-  "search_next_index": 90,
+  "search_next_index": 120,
   "search_batch_size": 30,
   "search_artist_total": 146
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T12:48:47+00:00",
+  "updated_at": "2026-12-23T14:25:20+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json (manual and trusted-feed auto-approval)",
   "artist_count": 146,
   "event_count": 0,
-  "news_count": 41,
+  "news_count": 43,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -550,7 +550,17 @@
       "name": "Iamnoone",
       "url": "https://nachtfragment.de/index.php/artists/iamnoone",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "c0684a489abd19778c14",
+          "title": "Iamnoone – Gloomy Days (Digital/CD Album – Cold Transmission Music)",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Iamnoone.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Iamnoone – \"Gloomy Days\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Iamnoone.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/Iamnoone-300x300.jpg 300w, https://www.side-line.com/wp-content/uplo",
+          "date": "2026-12-22T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/iamnoone-gloomy-days-review/"
+        }
+      ]
     },
     "in-mitra-medusa-inri": {
       "name": "In Mitra Medusa Inri",
@@ -1216,6 +1226,15 @@
       "url": "https://nachtfragment.de/index.php/artists/vioflesh",
       "events": [],
       "news": [
+        {
+          "id": "0b7389e06ce13a11268c",
+          "title": "Vioflesh releases coldwave EP ‘Abyss’",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-scaled.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Vioflesh \"Abyss\" EP cover artwork\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-scaled.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-300x300.jpg ",
+          "date": "2026-12-18T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/vioflesh-abyss-ep/"
+        },
         {
           "id": "vioflesh-melancolia-review-2026-10-11",
           "title": "Vioflesh – „Melancolia“: Albumreview",
