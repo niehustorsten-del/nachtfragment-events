@@ -1,149 +1,131 @@
 #!/usr/bin/env python3
-"""Find public artist video links across major platforms for automatic display."""
+"""Discover videos by following links published on Nachtfragment artist pages and their linked official websites."""
 from __future__ import annotations
-import hashlib, html, json, re, time, unicodedata, email.utils
+import hashlib, html, json, re, time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote_plus, urlsplit, parse_qs
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qs
 from urllib.request import Request, urlopen
-import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parent
 ARTISTS=ROOT/"data"/"artists.json"
 OUTPUT=ROOT/"data"/"artist-video-candidates.json"
 BATCH=30
 TIMEOUT=12
-UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 NachtfragmentVideoDiscovery/1.0"
-PLATFORMS={
- "vimeo.com":"vimeo","dailymotion.com":"dailymotion","dai.ly":"dailymotion",
- "tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook",
- "youtube.com":"youtube","youtu.be":"youtube"
-}
+UA="Mozilla/5.0 (compatible; NachtfragmentArtistVideoBot/3.0; +https://nachtfragment.de)"
+PLATFORMS={"youtube.com":"youtube","youtu.be":"youtube","vimeo.com":"vimeo","dailymotion.com":"dailymotion","dai.ly":"dailymotion","tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook"}
+SOCIAL_HOSTS=set(PLATFORMS)
+SKIP_HOSTS={"google.com","bing.com","duckduckgo.com","nachtfragment.de","linktr.ee","beacons.ai","spotify.com","bandcamp.com","soundcloud.com","apple.com","music.apple.com","wikipedia.org"}
 def load(path,default):
  try:return json.loads(path.read_text(encoding="utf-8"))
  except (OSError,json.JSONDecodeError):return default
-def norm(value):
- value=unicodedata.normalize("NFKC",html.unescape(str(value or ""))).casefold()
- value=value.replace("ø","o").replace("æ","ae").replace("œ","oe").replace("ß","ss")
- return " ".join(re.findall(r"[^\W_]+",value,re.UNICODE))
-def has_artist(name,text):
- n=norm(name);t=norm(text)
- if not n or not t:return False
- return bool(re.search(r"(?<![\w])"+re.escape(n).replace(r"\ ",r"\s+")+r"(?![\w])",t,re.UNICODE))
-def unwrap(url):
- p=urlsplit(url)
- if "bing.com" in (p.hostname or ""):
-  q=parse_qs(p.query);v=(q.get("u") or [""])[0]
-  if v.startswith("a1"):
-   import base64
-   try:
-    decoded=base64.urlsafe_b64decode(v[2:]+"="*(-len(v[2:])%4)).decode("utf-8","ignore")
-    if decoded.startswith(("http://","https://")):return decoded
-   except Exception:pass
- return url
-def platform_video(url):
- url=unwrap(html.unescape(str(url or "")).strip())
- try:p=urlsplit(url)
+def host(url):
+ try:return (urlsplit(url).hostname or "").lower().removeprefix("www.")
+ except ValueError:return ""
+def platform_url(raw,base=""):
+ raw=html.unescape(str(raw or "")).strip()
+ if not raw:return None
+ u=urljoin(base,raw) if base else raw
+ try:p=urlsplit(u)
  except ValueError:return None
- host=(p.hostname or "").lower().removeprefix("www.")
- platform=next((v for d,v in PLATFORMS.items() if host==d or host.endswith("."+d)),None)
- if not platform:return None
- path=p.path or "/"
- patterns={
-  "vimeo":r"/(?:video/)?(\d+)/?$",
-  "dailymotion":r"/video/([A-Za-z0-9]+)/?$",
-  "tiktok":r"/@[^/]+/video/(\d+)/?$",
-  "instagram":r"/(?:reel|reels|p|tv)/([A-Za-z0-9_-]+)/?$",
-  "facebook":r"/(?:watch/?|reel/|videos/\d+|[^/]+/videos/\d+)",
-  "youtube":r"/(?:watch|shorts/[^/]+|embed/[^/]+|live/[^/]+)"
- }
- if platform=="facebook":
-  valid=bool(re.search(patterns[platform],path,re.I) or host=="fb.watch" and len(path.strip("/"))>3 or p.path=="/watch" and parse_qs(p.query).get("v"))
- elif platform=="youtube":
-  valid=bool((host=="youtu.be" and len(path.strip("/"))>=6) or (re.search(patterns[platform],path,re.I) and (path!="/watch" or parse_qs(p.query).get("v"))))
- else: valid=bool(re.search(patterns[platform],path,re.I))
+ h=host(u)
+ platform=next((v for d,v in PLATFORMS.items() if h==d or h.endswith("."+d)),None)
+ if not platform or p.scheme not in ("http","https"):return None
+ path=p.path or "/"; q=parse_qs(p.query)
+ valid=False
+ if platform=="youtube":valid=(h=="youtu.be" and len(path.strip("/"))>=6) or bool(re.search(r"/(?:watch|shorts/[^/]+|embed/[^/]+|live/[^/]+)",path,re.I) and (path!="/watch" or q.get("v")))
+ elif platform=="vimeo":valid=bool(re.search(r"/(?:video/)?\d+/?$",path))
+ elif platform=="dailymotion":valid=bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or h=="dai.ly" and len(path.strip("/"))>3)
+ elif platform=="tiktok":valid=bool(re.search(r"/@[^/]+/video/\d+",path))
+ elif platform=="instagram":valid=bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
+ elif platform=="facebook":valid=bool(re.search(r"/(?:watch|reel|videos)(?:/|$)",path) or h=="fb.watch" and len(path.strip("/"))>3 or q.get("v"))
  if not valid:return None
- # Drop tracking parameters but preserve Facebook's video id.
- query=""
- if platform in {"facebook","youtube"} and parse_qs(p.query).get("v"):query="v="+parse_qs(p.query)["v"][0]
- clean=p._replace(scheme="https",netloc=host,path=path,query=query,fragment="").geturl()
- return platform,clean
-def search(name):
- query=f'"{name}" (site:vimeo.com OR site:dailymotion.com OR site:dai.ly OR site:tiktok.com OR site:instagram.com OR site:facebook.com OR site:fb.watch OR site:youtube.com OR site:youtu.be) (video OR official OR music)'
- url="https://www.bing.com/search?format=rss&q="+quote_plus(query)
- req=Request(url,headers={"User-Agent":UA,"Accept":"application/rss+xml,application/xml,text/xml"})
- with urlopen(req,timeout=TIMEOUT) as response:raw=response.read(1500000)
- root=ET.fromstring(raw);rows=[]
- for node in root.iter():
-  if node.tag.rsplit("}",1)[-1].lower()!="item":continue
-  vals={}
-  for child in list(node):
-   vals[child.tag.rsplit("}",1)[-1].lower()]=(child.text or "").strip()
-  rows.append({"url":vals.get("link",""),"title":html.unescape(vals.get("title","")),"summary":html.unescape(re.sub(r"<[^>]+>"," ",vals.get("description",""))),"date_text":vals.get("pubdate","")})
- return rows
-def parse_date(value):
- if not value:return ""
- try:
-  d=email.utils.parsedate_to_datetime(value)
-  if d.tzinfo is None:d=d.replace(tzinfo=timezone.utc)
-  return d.date().isoformat()
- except Exception:return ""
+ return platform,urlunsplit(("https",p.netloc,path,p.query,""))
+class PageLinks(HTMLParser):
+ def __init__(self):
+  super().__init__(convert_charrefs=True);self.links=[];self.meta=[];self.title=False;self.title_text=[]
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag in ("a","iframe","video","source","embed") and (a.get("href") or a.get("src")):self.links.append(a.get("href") or a.get("src"))
+  if tag=="meta" and a.get("content"):self.meta.append((str(a.get("property") or a.get("name") or "").lower(),a["content"]))
+  if tag=="title":self.title=True
+ def handle_endtag(self,tag):
+  if tag=="title":self.title=False
+ def handle_data(self,data):
+  if self.title:self.title_text.append(data)
+def fetch_page(url):
+ req=Request(url,headers={"User-Agent":UA,"Accept":"text/html,application/xhtml+xml,*/*","Accept-Language":"en,en-US;q=0.8"})
+ with urlopen(req,timeout=TIMEOUT) as response:
+  final=response.geturl();raw=response.read(1800000).decode("utf-8","replace")
+ parser=PageLinks();parser.feed(raw)
+ return final,parser
+def video_links(url,parser):
+ found=[]
+ for raw in parser.links:
+  hit=platform_url(raw,url)
+  if hit:found.append(hit)
+ for key,value in parser.meta:
+  if key in {"og:video","og:video:url","twitter:player","twitter:player:stream"}:
+   hit=platform_url(value,url)
+   if hit:found.append(hit)
+ unique=[];seen=set()
+ for platform,link in found:
+  if link not in seen:seen.add(link);unique.append((platform,link))
+ return unique
 def main():
- data=load(ARTISTS,{"artists":[]});all_artists=data.get("artists",[])
+ rows=load(ARTISTS,{}).get("artists",[])
  valid=[]
- for row in all_artists:
+ for row in rows:
   if not isinstance(row,dict):continue
-  name=str(row.get("name") or "").strip()
-  match=re.search(r"/index\.php/artists/([a-z0-9-]+)/?$",urlsplit(str(row.get("nachtfragment_url") or "")).path,re.I)
-  if name and match:valid.append({"name":name,"slug":match.group(1).lower(),"page":row.get("nachtfragment_url","")})
- old=load(OUTPUT,{"items":[]});items=old.get("items",[]) if isinstance(old,dict) else []
- by_url={(str(x.get("artist_slug")),str(x.get("url"))):x for x in items if isinstance(x,dict) and x.get("url")}
+  name=str(row.get("name") or "").strip();page=str(row.get("nachtfragment_url") or row.get("url") or "")
+  m=re.search(r"/index\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I)
+  if name and m:valid.append({"name":name,"slug":m.group(1).lower(),"page":page})
+ old=load(OUTPUT,{"items":[]});items=old.get("items",[])
+ by_url={(str(x.get("artist_slug")),str(x.get("url"))):x for x in items if isinstance(x,dict) and x.get("url") and x.get("discovery_method")=="official-link-crawl"}
  start=int(old.get("next_index",0) or 0)%max(1,len(valid))
  batch=valid[start:start+BATCH]
- if len(batch)<BATCH and start+BATCH>len(valid):batch+=valid[:BATCH-len(batch)]
+ if len(batch)<BATCH and valid:batch+=valid[:BATCH-len(batch)]
  checked=0;added=0;errors=0
- for idx,artist in enumerate(batch,1):
+ for i,artist in enumerate(batch,1):
   try:
-   results=search(artist["name"]);checked+=len(results)
-   for row in results:
-    hit=platform_video(row.get("url"))
-    if not hit:continue
-    platform,url=hit
-    title=row.get("title","").strip()
-    summary=row.get("summary","").strip()[:500]
-    # Keep only results whose title or description explicitly identifies this artist.
-    # Search-engine query matching alone is not reliable enough for automatic display.
-    if not (has_artist(artist["name"],title) or has_artist(artist["name"],summary)):
-     continue
-    key=(artist["slug"],url)
-    if key in by_url:continue
-    item={
-     "id":hashlib.sha256((artist["slug"]+"|"+url).encode()).hexdigest()[:20],
-     "artist_slug":artist["slug"],"artist_name":artist["name"],
-     "title":title[:300] or "Video gefunden",
-     "summary":summary,"platform":platform,"url":url,
-     "published_at":parse_date(row.get("date_text","")),
-     "source":"Bing public video search",
-     "status":"auto_discovered","verified_official":False,
-     "discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")
-    }
-    by_url[key]=item;added+=1
+   final,parser=fetch_page(artist["page"])
+   # Follow only outbound links that are actually published on this artist's Nachtfragment portrait.
+   external=[]
+   for raw in parser.links:
+    target=urljoin(final,raw);h=host(target)
+    if not h or h in SKIP_HOSTS or h.endswith(".nachtfragment.de"):continue
+    if h not in SOCIAL_HOSTS:external.append(target)
+    else:
+     hit=platform_url(target)
+     if hit:
+      platform,link=hit
+      key=(artist["slug"],link)
+      if key not in by_url:
+       title="Video auf "+platform
+       by_url[key]={"id":hashlib.sha256((artist["slug"]+"|"+link).encode()).hexdigest()[:20],"artist_slug":artist["slug"],"artist_name":artist["name"],"title":title,"summary":"Direkt auf der Nachtfragment-Künstlerseite verlinkt.","platform":platform,"url":link,"published_at":"","source":"Nachtfragment artist page","discovery_method":"official-link-crawl","artist_match":True,"status":"auto_discovered","verified_official":False,"discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")};added+=1
+   # Visit a small number of linked artist-owned websites and collect embedded/direct video links.
+   seen_domains=set()
+   for website in external[:8]:
+    h=host(website)
+    if not h or h in seen_domains:continue
+    seen_domains.add(h)
+    try:
+     site_url,site_parser=fetch_page(website);checked+=1
+     title=" ".join(site_parser.title_text).strip() or "Artist video"
+     for platform,link in video_links(site_url,site_parser):
+      key=(artist["slug"],link)
+      if key in by_url:continue
+      by_url[key]={"id":hashlib.sha256((artist["slug"]+"|"+link).encode()).hexdigest()[:20],"artist_slug":artist["slug"],"artist_name":artist["name"],"title":title[:300],"summary":"Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.","platform":platform,"url":link,"published_at":"","source":"Website linked from Nachtfragment artist page","discovery_method":"official-link-crawl","artist_match":True,"status":"auto_discovered","verified_official":False,"discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")};added+=1
+    except Exception as exc:
+     errors+=1;print(f"LINKED_SITE_ERROR {artist['slug']} {h}: {type(exc).__name__}",flush=True)
   except Exception as exc:
-   errors+=1;print(f"VIDEO_SEARCH_ERROR {artist['slug']}: {type(exc).__name__}: {str(exc)[:180]}",flush=True)
-  if idx%5==0:print(f"VIDEO_SEARCH_PROGRESS {idx}/{len(batch)} candidates={added}",flush=True)
-  time.sleep(0.35)
- merged=sorted(by_url.values(),key=lambda x:(x.get("discovered_at",""),x.get("artist_name","")),reverse=True)[:3000]
+   errors+=1;print(f"ARTIST_PAGE_ERROR {artist['slug']}: {type(exc).__name__}: {str(exc)[:120]}",flush=True)
+  if i%5==0:print(f"LINK_CRAWL_PROGRESS {i}/{len(batch)} videos_added={added}",flush=True)
+  time.sleep(0.2)
+ merged=sorted(by_url.values(),key=lambda x:x.get("discovered_at",""),reverse=True)[:3000]
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
- payload={
-  "updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),
-  "search_next_index":(start+len(batch))%max(1,len(valid)),
-  "search_batch_size":BATCH,"checked_results":checked,"added_candidates":added,
-  "candidate_count":len(merged),"approval_required":False,
-  "policy":"Public videos from supported platforms are automatically displayed when the exact artist name appears in the title or description. No editorial approval is required; official status is not asserted.",
-  "platforms":["youtube","vimeo","dailymotion","tiktok","instagram","facebook"],
-  "items":merged
- }
+ payload={"updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),"next_index":(start+len(batch))%max(1,len(valid)),"search_batch_size":BATCH,"checked_linked_sites":checked,"added_candidates":added,"candidate_count":len(merged),"approval_required":False,"policy":"Videos are discovered by following links published on Nachtfragment artist portraits and the websites directly linked there. No search-engine scraping and no editorial approval are required.","platforms":["youtube","vimeo","dailymotion","tiktok","instagram","facebook"],"items":merged}
  tmp=OUTPUT.with_suffix(".json.tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUTPUT)
- print(f"VIDEO_SEARCH_DONE artists={len(batch)} checked={checked} added={added} total_candidates={len(merged)} errors={errors}",flush=True)
+ print(f"VIDEO_LINK_CRAWL_DONE artists={len(batch)} linked_sites={checked} added={added} total={len(merged)} errors={errors}",flush=True)
 if __name__=="__main__":main()
