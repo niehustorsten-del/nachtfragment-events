@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T18:25:10+00:00",
+  "updated_at": "2026-12-23T18:32:25+00:00",
   "artist_count": 13,
-  "verified_count": 3,
+  "verified_count": 2,
   "retained_count": 0,
-  "checked_candidates": 248,
-  "next_index": 2,
+  "checked_candidates": 222,
+  "next_index": 32,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -34,8 +34,8 @@
       ],
       "artist": "Ayria",
       "artist_slug": "ayria",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-20T20:10:45+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T18:32:25+00:00"
     },
     "customs": {
       "url": "https://www.cbp.gov/",
@@ -62,8 +62,8 @@
       ],
       "artist": "Customs",
       "artist_slug": "customs",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-20T20:10:45+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-23T18:32:25+00:00"
     },
     "haruka": {
       "url": "https://arknights.wiki.gg/wiki/Haruka",

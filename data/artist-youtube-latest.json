@@ -1,4 +1,13 @@
 {
-  "updated_at": "2026-12-23T18:25:10+00:00",
-  "artists": {}
+  "updated_at": "2026-12-23T18:32:25+00:00",
+  "artists": {
+    "agent-side-grinder": {
+      "video_id": "aq4OS6MpFmw",
+      "title": "Agent Side Grinder - The Choir",
+      "published_at": "",
+      "url": "https://www.youtube.com/watch?v=aq4OS6MpFmw",
+      "channel_url": "https://www.youtube.com/@agentsidegrinder",
+      "checked_at": "2026-12-23T18:32:25+00:00"
+    }
+  }
 }
