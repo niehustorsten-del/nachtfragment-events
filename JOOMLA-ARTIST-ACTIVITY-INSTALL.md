@@ -44,7 +44,7 @@ Auf anderen Seiten wird kein Artist-Block angezeigt.
 
 Die Artist-Activity-Anzeige unterstützt öffentliche Video-Einbettungen von YouTube, Vimeo, Dailymotion, TikTok, Instagram Reels/Posts und Facebook. Die bestehenden Player innerhalb der Künstlerporträts werden davon nicht verändert.
 
-Neue externe Videos werden nur angezeigt, wenn sie in `data/artist-videos.json` für den passenden Artist-Slug eingetragen und redaktionell freigegeben sind. Erforderlich sind `status: "approved"` und `verified_official: true`. Damit werden nur Videos von eindeutig zugeordneten offiziellen Künstlerprofilen bzw. Künstler-Webseiten eingebunden. Nicht unterstützte oder ungültige URLs werden ignoriert.
+Die zusätzliche plattformübergreifende Suche `discover_artist_videos.py` recherchiert öffentliche Treffer für Vimeo, Dailymotion, TikTok, Instagram Reels/Posts und Facebook Video. Die Suche läuft in rotierenden Künstler-Batches und schreibt Funde in `data/artist-video-candidates.json`. Jeder Treffer bleibt zunächst `needs_review` und `verified_official: false`; Suchtreffer werden niemals automatisch eingebettet. Die Redaktion prüft, ob das Video tatsächlich vom offiziellen Künstlerprofil stammt. Erst danach wird es in `data/artist-videos.json` übernommen und mit `status: "approved"` sowie `verified_official: true` freigegeben. Pro Artist sind mehrere freigegebene Videos möglich. Der Feed zeigt alle freigegebenen Videos vor den Artist News.
 
 Beispiel für einen freigegebenen Eintrag:
 
@@ -63,7 +63,7 @@ Beispiel für einen freigegebenen Eintrag:
 }
 ```
 
-Der bestehende YouTube-Feed bleibt kompatibel; seine Videos werden nur übernommen, wenn der zugehörige YouTube-Kanal in `data/artist-youtube.json` als verifiziert markiert ist. Die Feed-Erzeugung läuft weiterhin im bestehenden Artist-Activity-Workflow. Social-Plattformen stellen nicht für alle Profile eine offene, zuverlässige Schnittstelle für eine automatische Suche nach dem jeweils neuesten Video bereit. Deshalb werden externe Fundstücke zunächst geprüft und freigegeben, statt ungeprüft automatisch veröffentlicht zu werden.
+Der bestehende YouTube-Feed bleibt kompatibel; seine Videos werden nur übernommen, wenn der zugehörige YouTube-Kanal in `data/artist-youtube.json` als verifiziert markiert ist. Die Feed-Erzeugung läuft weiterhin im bestehenden Artist-Activity-Workflow. Die Suche verwendet öffentliche Suchergebnisse und kann private Inhalte, nicht indexierte Videos oder Plattformen mit Suchmaschinen-Blockaden nicht vollständig erfassen. Sie findet Kandidaten, keine garantierte Vollständigkeit. Die redaktionelle Prüfung schützt vor Fan-Uploads, falschen Zuordnungen und nicht offiziellen Konten.
 
 ## News-Freigabe
 
