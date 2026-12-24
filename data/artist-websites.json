@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T16:55:13+00:00",
+  "updated_at": "2026-12-24T17:16:33+00:00",
   "artist_count": 17,
-  "verified_count": 5,
+  "verified_count": 2,
   "retained_count": 0,
-  "checked_candidates": 216,
-  "next_index": 10,
+  "checked_candidates": 233,
+  "next_index": 40,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -63,7 +63,7 @@
       "artist": "Customs",
       "artist_slug": "customs",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T23:08:53+00:00"
+      "checked_at": "2026-12-24T17:16:33+00:00"
     },
     "haruka": {
       "url": "https://arknights.wiki.gg/wiki/Haruka",
@@ -360,7 +360,7 @@
       "artist": "Ductape",
       "artist_slug": "ductape",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-23T23:18:53+00:00"
+      "checked_at": "2026-12-24T17:16:33+00:00"
     },
     "traitrs": {
       "url": "https://metropolis-records.com/artist/traitrs",

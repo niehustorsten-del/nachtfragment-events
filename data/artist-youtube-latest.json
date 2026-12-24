@@ -1,4 +1,13 @@
 {
-  "updated_at": "2026-12-24T16:49:56+00:00",
-  "artists": {}
+  "updated_at": "2026-12-24T17:12:14+00:00",
+  "artists": {
+    "twin-tribes": {
+      "video_id": "PnoAMzMV95s",
+      "title": "Twin Tribes: Sick New World Texas Vlog",
+      "published_at": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=PnoAMzMV95s",
+      "channel_url": "https://www.youtube.com/@TwinTribes/videos",
+      "checked_at": "2026-12-24T17:12:10+00:00"
+    }
+  }
 }
