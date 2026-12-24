@@ -65,11 +65,8 @@ def valid_video_url(platform,url):
     if parsed.scheme!="https": return False
     if platform=="youtube":
         return host in {"youtube.com","m.youtube.com","youtu.be"} and bool(re.search(r"/(?:embed|shorts|live)/[A-Za-z0-9_-]{11}",path) or re.search(r"(?:^|&)v=[A-Za-z0-9_-]{11}(?:&|$)",query) or host=="youtu.be" and re.fullmatch(r"/[A-Za-z0-9_-]{11}",path))
-    if platform=="vimeo":
         return host in {"vimeo.com","player.vimeo.com"} and bool(re.search(r"/(?:video/)?\d+/?$",path))
-    if platform=="dailymotion":
         return host in {"dailymotion.com","dai.ly"} and bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or host=="dai.ly" and re.fullmatch(r"/[A-Za-z0-9]+/?",path))
-    if platform=="tiktok":
         return host=="tiktok.com" and bool(re.search(r"/@[A-Za-z0-9._-]+/video/\d+",path) or re.search(r"/embed/v2/\d+",path))
     if platform=="instagram":
         return host=="instagram.com" and bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
@@ -142,7 +139,7 @@ def main():
             if not (direct_artist_page or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
             video_url=str(item.get("url") or "").strip()
             platform=str(item.get("platform") or "").casefold()
-            if platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook","bandcamp"} or not valid_video_url(platform,video_url): continue
+            if platform not in {"youtube","instagram","facebook","bandcamp"} or not valid_video_url(platform,video_url): continue
             if any(v.get("url")==video_url for v in approved_videos): continue
             approved_videos.append({**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False})
         curated=curated_videos.get(slug,[])
