@@ -56,15 +56,6 @@
         const id=host==="youtu.be"?u.pathname.split("/").filter(Boolean)[0]:(u.searchParams.get("v")||u.pathname.match(/\/(?:embed|shorts)\/([A-Za-z0-9_-]{11})/)?.[1]);
         if(!id||!/^[A-Za-z0-9_-]{11}$/.test(id))return null;
         src="https://www.youtube-nocookie.com/embed/"+id;platform="YouTube";
-      }else if(host==="vimeo.com"||host==="player.vimeo.com"){
-        const id=u.pathname.match(/\/(?:video\/)?(\d+)/)?.[1];if(!id)return null;
-        src="https://player.vimeo.com/video/"+id;platform="Vimeo";
-      }else if(host==="dailymotion.com"||host==="dai.ly"){
-        const id=host==="dai.ly"?u.pathname.split("/").filter(Boolean)[0]:u.pathname.match(/\/video\/([A-Za-z0-9]+)/)?.[1];if(!id)return null;
-        src="https://www.dailymotion.com/embed/video/"+id;platform="Dailymotion";
-      }else if(host==="tiktok.com"){
-        const id=u.pathname.match(/\/(?:video|embed\/v2)\/(\d+)/)?.[1];if(!id)return null;
-        src="https://www.tiktok.com/player/v1/"+id;platform="TikTok";
       }else if(host==="instagram.com"){
         const code=u.pathname.match(/\/(?:reel|p|tv)\/([A-Za-z0-9_-]+)/)?.[1];if(!code)return null;
         const kind=u.pathname.match(/\/(reel|reels|p|tv)\//)?.[1]||"reel";src="https://www.instagram.com/"+kind+"/"+code+"/embed/";platform="Instagram";
