@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T20:44:16+00:00",
+  "updated_at": "2026-12-24T21:03:04+00:00",
   "artist_count": 148,
   "checked_artists": 50,
-  "next_index": 78,
+  "next_index": 128,
   "search_batch_size": 50,
-  "checked_linked_sites": 382,
+  "checked_linked_sites": 390,
   "added_candidates": 0,
   "candidate_count": 5042,
   "approval_required": false,
