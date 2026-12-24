@@ -56,7 +56,7 @@ jobs:
       - name: Neueste Videos verifizierter Artist-Kanäle abrufen
         run: python update_artist_youtube.py
         continue-on-error: true
-      - name: Öffentliche Videos auf Vimeo, Dailymotion, TikTok, Instagram und Facebook suchen
+      - name: Öffentliche Videos und Bandcamp-Player auf YouTube, Vimeo, Dailymotion, TikTok, Instagram, Facebook und Bandcamp-Profilen finden
         run: python discover_artist_videos.py
       - name: "Offizielle Artist-Websites finden und verifizieren"
         run: python discover_artist_websites.py
