@@ -33,6 +33,7 @@
     ".nf-artist-video{margin:0 0 1.4rem}"+
     ".nf-artist-video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#080808;overflow:hidden}"+
     ".nf-artist-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}"+
+    ".nf-artist-video-frame.nf-bandcamp-frame{aspect-ratio:auto;height:120px}"+
     ".nf-artist-video-title{display:block;margin-top:.55rem;color:#e8e3e9;font-weight:600}"+
     ".nf-artist-video-date{display:block;margin-top:.2rem;color:#96909b;font-size:.76rem}"+
     "@media(max-width:600px){.nf-activity-event,.nf-activity-news{grid-template-columns:1fr;gap:.25rem}.nf-artist-activity{padding:1rem}}";
@@ -66,8 +67,10 @@
         src="https://www.tiktok.com/player/v1/"+id;platform="TikTok";
       }else if(host==="instagram.com"){
         const code=u.pathname.match(/\/(?:reel|p|tv)\/([A-Za-z0-9_-]+)/)?.[1];if(!code)return null;
-        src="https://www.instagram.com/reel/"+code+"/embed/";platform="Instagram";
+        const kind=u.pathname.match(/\/(reel|reels|p|tv)\//)?.[1]||"reel";src="https://www.instagram.com/"+kind+"/"+code+"/embed/";platform="Instagram";
       }else if(host==="facebook.com"||host==="fb.watch"){
+        const valid=/\/(?:reel|videos?)/i.test(u.pathname)||/\/[A-Za-z0-9._-]+\/videos\//i.test(u.pathname)||/\/watch\/?$/i.test(u.pathname)&&/^\d+$/.test(u.searchParams.get("v")||"")||host==="fb.watch"&&/^\/[A-Za-z0-9_-]+\/?$/.test(u.pathname);
+        if(!valid)return null;
         src="https://www.facebook.com/plugins/video.php?href="+encodeURIComponent(u.href)+"&show_text=false";platform="Facebook";
       }else if(host==="bandcamp.com"){
         if(!/\/EmbeddedPlayer\/(?:track|album)=\d+/i.test(u.pathname))return null;
@@ -80,7 +83,7 @@
       const automatic=video.status==="auto_discovered"&&video.verified_official===false;
       return '<section class="nf-artist-video" aria-label="Automatisch gefundenes Künstlervideo">'+
       '<span class="nf-activity-kicker">'+(automatic?"NACHTFRAGMENT · NEUES ARTIST VIDEO":"NACHTFRAGMENT · ARTIST VIDEO")+'</span>'+
-      '<div class="nf-artist-video-frame"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
+      '<div class="nf-artist-video-frame'+(embed.platform==="Bandcamp"?" nf-bandcamp-frame":"")+'"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
       '<span class="nf-artist-video-title">'+esc(video.title||"Offizielle Veröffentlichung")+'</span>'+
       '<span class="nf-artist-video-date">'+esc(embed.platform)+(video.published_at?" · "+esc(dateLabel(video.published_at)):"")+'</span>'+
       '</section>';
