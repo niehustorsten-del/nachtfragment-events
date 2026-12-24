@@ -116,11 +116,11 @@ def main():
             # Accept a direct video linked on the artist portrait, or a video whose
             # title/description explicitly names the artist. Do not trust a crawler
             # flag alone for videos embedded on third-party websites.
-            direct_artist_page = source == "Nachtfragment artist page"
+            direct_artist_page = source in {"Nachtfragment artist page","Artist profile or website linked from Nachtfragment artist page"}
             if not (direct_artist_page or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
             video_url=str(item.get("url") or "").strip()
             platform=str(item.get("platform") or "").casefold()
-            if not video_url.startswith("https://") or platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook"}: continue
+            if not video_url.startswith("https://") or platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook","bandcamp"}: continue
             if any(v.get("url")==video_url for v in approved_videos): continue
             approved_videos.append({**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False})
         curated=curated_videos.get(slug,[])
