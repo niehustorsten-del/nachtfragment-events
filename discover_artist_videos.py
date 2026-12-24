@@ -11,10 +11,10 @@ from urllib.request import Request, urlopen
 ROOT=Path(__file__).resolve().parent
 ARTISTS=ROOT/"data"/"artists.json"
 OUTPUT=ROOT/"data"/"artist-video-candidates.json"
-BATCH=30
+BATCH=50
 TIMEOUT=12
 UA="Mozilla/5.0 (compatible; NachtfragmentArtistVideoBot/3.0; +https://nachtfragment.de)"
-PLATFORMS={"youtube.com":"youtube","youtu.be":"youtube","vimeo.com":"vimeo","dailymotion.com":"dailymotion","dai.ly":"dailymotion","tiktok.com":"tiktok","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook","bandcamp.com":"bandcamp"}
+PLATFORMS={"youtube.com":"youtube","youtu.be":"youtube","instagram.com":"instagram","facebook.com":"facebook","fb.watch":"facebook","bandcamp.com":"bandcamp"}
 SOCIAL_HOSTS=set(PLATFORMS)
 SKIP_HOSTS={"google.com","bing.com","duckduckgo.com","nachtfragment.de","linktr.ee","beacons.ai","spotify.com","soundcloud.com","apple.com","music.apple.com","wikipedia.org"}
 def load(path,default):
@@ -38,9 +38,6 @@ def platform_url(raw,base=""):
  path=p.path or "/"; q=parse_qs(p.query)
  valid=False
  if platform=="youtube":valid=(h=="youtu.be" and len(path.strip("/"))>=6) or bool(re.search(r"/(?:watch|shorts/[^/]+|embed/[^/]+|live/[^/]+)",path,re.I) and (path!="/watch" or q.get("v")))
- elif platform=="vimeo":valid=bool(re.search(r"/(?:video/)?\d+/?$",path))
- elif platform=="dailymotion":valid=bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or h=="dai.ly" and len(path.strip("/"))>3)
- elif platform=="tiktok":valid=bool(re.search(r"/@[^/]+/video/\d+",path) or re.search(r"/embed/v2/\d+",path))
  elif platform=="instagram":valid=bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
  elif platform=="facebook":valid=bool(re.search(r"/(?:reel|videos?)/[A-Za-z0-9._-]+",path,re.I) or re.search(r"/watch/?$",path,re.I) and bool(q.get("v")) or re.search(r"/[^/]+/videos/[A-Za-z0-9._-]+",path,re.I) or h=="fb.watch" and len(path.strip("/"))>3)
  elif platform=="bandcamp":valid=bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I))
@@ -87,8 +84,6 @@ def profile_url(raw,base=""):
  h=host(u);path=p.path or "/"
  if p.scheme not in ("http","https"):return None
  if h.endswith("youtube.com") and re.search(r"/(?:@[^/]+|channel/|c/|user/)",path,re.I):return ("youtube",urlunsplit(("https",p.netloc,path.rstrip("/")+"/videos","","")))
- if h.endswith("vimeo.com") and path.strip("/") and not re.search(r"/(?:video|showcase)/",path,re.I):return ("vimeo",urlunsplit(("https",p.netloc,path,"","")))
- if h.endswith("tiktok.com") and re.fullmatch(r"/@[^/]+/?",path):return ("tiktok",urlunsplit(("https",p.netloc,path,"","")))
  if h.endswith("instagram.com") and re.fullmatch(r"/[A-Za-z0-9._]+/?",path) and path.strip("/") not in {"p","reel","reels","explore","accounts"}:return ("instagram",urlunsplit(("https",p.netloc,path,"","")))
  if h.endswith("facebook.com") and re.fullmatch(r"/[A-Za-z0-9.\-_]+/?",path) and path.strip("/") not in {"watch","login","share","plugins"}:return ("facebook",urlunsplit(("https",p.netloc,path,"","")))
  if h.endswith("bandcamp.com") and h.count(".")>=2:return ("bandcamp",urlunsplit(("https",p.netloc,path,"","")))
@@ -104,11 +99,8 @@ def video_links(url,parser):
    if embed:found.append(("bandcamp",embed))
  raw_html=getattr(parser,"raw","")
  patterns={
-  "vimeo":r"https?://(?:www\.)?vimeo\.com/(?:video/)?\d+",
-  "tiktok":r"https?://(?:www\.)?tiktok\.com/@[A-Za-z0-9._-]+/video/\d+",
   "instagram":r"https?://(?:www\.)?instagram\.com/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",
   "facebook":r"https?://(?:www\.)?facebook\.com/(?:watch/\?v=\d+|reel/[A-Za-z0-9._-]+|[A-Za-z0-9._-]+/videos/[A-Za-z0-9._-]+)|https?://fb\.watch/[A-Za-z0-9_-]+",
-  "dailymotion":r"https?://(?:www\.)?(?:dailymotion\.com/video/[A-Za-z0-9]+|dai\.ly/[A-Za-z0-9]+)"
  }
  for platform,pattern in patterns.items():
   for match in re.findall(pattern,raw_html,re.I):
@@ -176,7 +168,7 @@ def main():
   time.sleep(0.2)
  merged=sorted(by_url.values(),key=lambda x:x.get("discovered_at",""),reverse=True)[:10000]
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
- payload={"updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),"next_index":(start+len(batch))%max(1,len(valid)),"search_batch_size":BATCH,"checked_linked_sites":checked,"added_candidates":added,"candidate_count":len(merged),"approval_required":False,"policy":"Videos are discovered by following links published on Nachtfragment artist portraits and the websites directly linked there. No search-engine scraping and no editorial approval are required.","platforms":["youtube","vimeo","dailymotion","tiktok","instagram","facebook","bandcamp"],"items":merged}
+ payload={"updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),"next_index":(start+len(batch))%max(1,len(valid)),"search_batch_size":BATCH,"checked_linked_sites":checked,"added_candidates":added,"candidate_count":len(merged),"approval_required":False,"policy":"Videos are discovered by following links published on Nachtfragment artist portraits and the websites directly linked there. No search-engine scraping and no editorial approval are required.","platforms":["youtube","instagram","facebook","bandcamp"],"items":merged}
  tmp=OUTPUT.with_suffix(".json.tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUTPUT)
  print(f"VIDEO_LINK_CRAWL_DONE artists={len(batch)} linked_sites={checked} added={added} total={len(merged)} errors={errors}",flush=True)
 if __name__=="__main__":main()
