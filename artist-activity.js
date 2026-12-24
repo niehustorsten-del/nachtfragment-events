@@ -79,7 +79,7 @@
       const embed=videoEmbed(video);if(!embed)return "";
       const automatic=video.status==="auto_discovered"&&video.verified_official===false;
       return '<section class="nf-artist-video" aria-label="Automatisch gefundenes Künstlervideo">'+
-      '<span class="nf-activity-kicker">'+(automatic?"NACHTFRAGMENT · AUTOMATISCH GEFUNDEN":"NACHTFRAGMENT · ARTIST VIDEO")+'</span>'+
+      '<span class="nf-activity-kicker">'+(automatic?"NACHTFRAGMENT · NEUES ARTIST VIDEO":"NACHTFRAGMENT · ARTIST VIDEO")+'</span>'+
       '<div class="nf-artist-video-frame"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
       '<span class="nf-artist-video-title">'+esc(video.title||"Offizielle Veröffentlichung")+'</span>'+
       '<span class="nf-artist-video-date">'+esc(embed.platform)+(video.published_at?" · "+esc(dateLabel(video.published_at)):"")+'</span>'+
@@ -100,7 +100,7 @@
       '<div class="nf-activity-heading"><span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST NEWS</span><h2>Aktuelles</h2></div>'+
       (newsRows?'<div class="nf-activity-section"><h3>News & Veröffentlichungen</h3><ul class="nf-activity-list">'+newsRows+'</ul></div>':'')+
       (eventRows?'<div class="nf-activity-section"><h3>Konzerte & Termine</h3><ul class="nf-activity-list">'+eventRows+'</ul></div>':'')+
-      '<p class="nf-activity-foot">Pro Artist-Seite wird höchstens ein zugehöriges Video aus verlinkten Künstlerquellen angezeigt. Künstlernews und Konzertdaten bleiben nach den bestehenden Freigaberegeln kuratiert. · <a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender</a></p></section>';
+      '<p class="nf-activity-foot"><a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender ↗</a></p></section>';
     const heading=document.querySelector("main h1, .item-page h1, article h1, h1");
     if(heading){
       const anchor=heading.closest(".page-header")||heading;
