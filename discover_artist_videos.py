@@ -126,7 +126,7 @@ def main():
   m=re.search(r"/index\.php/artists/([a-z0-9-]+)/?$",urlsplit(page).path,re.I)
   if name and m:valid.append({"name":name,"slug":m.group(1).lower(),"page":page})
  old=load(OUTPUT,{"items":[]});items=old.get("items",[])
- by_url={(str(x.get("artist_slug")),str(x.get("url"))):x for x in items if isinstance(x,dict) and x.get("url") and x.get("discovery_method")=="official-link-crawl"}
+ by_url={(str(x.get("artist_slug")),str(x.get("url"))):x for x in items if isinstance(x,dict) and x.get("url") and x.get("discovery_method")=="official-link-crawl" and x.get("platform") in {"youtube","instagram","facebook","bandcamp"}}
  start=int(old.get("next_index",0) or 0)%max(1,len(valid))
  batch=valid[start:start+BATCH]
  if len(batch)<BATCH and valid:batch+=valid[:BATCH-len(batch)]
@@ -177,7 +177,7 @@ def main():
   time.sleep(0.2)
  merged=sorted(by_url.values(),key=lambda x:x.get("discovered_at",""),reverse=True)[:10000]
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
- payload={"updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),"next_index":(start+len(batch))%max(1,len(valid)),"search_batch_size":BATCH,"checked_linked_sites":checked,"added_candidates":added,"candidate_count":len(merged),"approval_required":False,"policy":"Videos are discovered by following links published on Nachtfragment artist portraits and the websites directly linked there. No search-engine scraping and no editorial approval are required.","platforms":["youtube","instagram","facebook","bandcamp"],"items":merged}
+ payload={"updated_at":now,"artist_count":len(valid),"checked_artists":len(batch),"next_index":(start+len(batch))%max(1,len(valid)),"search_batch_size":BATCH,"checked_linked_sites":checked,"added_candidates":added,"candidate_count":len(merged),"approval_required":False,"policy":"YouTube, Instagram, Facebook and Bandcamp videos/releases are discovered from links published on Nachtfragment artist portraits and linked official artist profiles. Bandcamp artist pages and linked releases are crawled. No editorial approval is required.","platforms":["youtube","instagram","facebook","bandcamp"],"items":merged}
  tmp=OUTPUT.with_suffix(".json.tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUTPUT)
  print(f"VIDEO_LINK_CRAWL_DONE artists={len(batch)} linked_sites={checked} added={added} total={len(merged)} errors={errors}",flush=True)
 if __name__=="__main__":main()
