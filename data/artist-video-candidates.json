@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T17:16:33+00:00",
+  "updated_at": "2026-12-24T17:32:55+00:00",
   "artist_count": 148,
   "checked_artists": 30,
-  "next_index": 92,
+  "next_index": 122,
   "search_batch_size": 30,
-  "checked_linked_sites": 197,
-  "added_candidates": 214,
-  "candidate_count": 4625,
+  "checked_linked_sites": 224,
+  "added_candidates": 2,
+  "candidate_count": 4627,
   "approval_required": false,
   "policy": "Videos are discovered by following links published on Nachtfragment artist portraits and the websites directly linked there. No search-engine scraping and no editorial approval are required.",
   "platforms": [
@@ -19,6 +19,38 @@
     "bandcamp"
   ],
   "items": [
+    {
+      "id": "027d0d529cc9f8dd3b4d",
+      "artist_slug": "scheitan",
+      "artist_name": "Scheitan",
+      "title": "Goth Music | Scheitan | Official Website | Gothic Rock Band",
+      "summary": "Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
+      "platform": "bandcamp",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=3599669310/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+      "published_at": "",
+      "source": "Artist profile or website linked from Nachtfragment artist page",
+      "discovery_method": "official-link-crawl",
+      "artist_match": true,
+      "status": "auto_discovered",
+      "verified_official": false,
+      "discovered_at": "2026-12-24T17:30:55+00:00"
+    },
+    {
+      "id": "ccc7de59afe9b1252438",
+      "artist_slug": "scheitan",
+      "artist_name": "Scheitan",
+      "title": "Goth Music | Scheitan | Official Website | Gothic Rock Band",
+      "summary": "Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
+      "platform": "bandcamp",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=1585654580/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+      "published_at": "",
+      "source": "Artist profile or website linked from Nachtfragment artist page",
+      "discovery_method": "official-link-crawl",
+      "artist_match": true,
+      "status": "auto_discovered",
+      "verified_official": false,
+      "discovered_at": "2026-12-24T17:30:55+00:00"
+    },
     {
       "id": "adcc8a4b4992259c92d9",
       "artist_slug": "mouth-ulcers",
