@@ -90,11 +90,14 @@ def profile_url(raw,base=""):
  return None
 def video_links(url,parser):
  found=[];bandcamp_checked=0
+ if host(url).endswith("bandcamp.com") and re.search(r"/(?:track|album)/[^/]+",urlsplit(url).path,re.I):
+  embed=bandcamp_embed(url)
+  if embed:found.append(("bandcamp",embed))
  for raw in parser.links:
   hit=platform_url(raw,url)
   if hit:found.append(hit);continue
   target=urljoin(url,html.unescape(str(raw or "")))
-  if host(target).endswith("bandcamp.com") and re.search(r"/(?:track|album)/[^/]+",urlsplit(target).path,re.I) and bandcamp_checked<5:
+  if host(target).endswith("bandcamp.com") and re.search(r"/(?:track|album)/[^/]+",urlsplit(target).path,re.I) and bandcamp_checked<20:
    bandcamp_checked+=1;embed=bandcamp_embed(target)
    if embed:found.append(("bandcamp",embed))
  raw_html=getattr(parser,"raw","")
@@ -145,14 +148,20 @@ def main():
       by_url[key]={"id":hashlib.sha256((artist["slug"]+"|"+link).encode()).hexdigest()[:20],"artist_slug":artist["slug"],"artist_name":artist["name"],"title":title,"summary":"Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.","platform":platform,"url":link,"published_at":"","source":"Nachtfragment artist page","discovery_method":"official-link-crawl","artist_match":True,"status":"auto_discovered","verified_official":False,"discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")};added+=1
      continue
     profile=profile_url(target)
-    if profile:external.append(profile[1])
+    if profile:
+     external.append(profile[1])
+     if profile[0]=="bandcamp":external.append(profile[1].rstrip("/")+"/music")
     elif h not in SOCIAL_HOSTS:external.append(target)
    # Follow artist profiles as well as official websites. Public profile pages may expose their video permalinks or embeds.
-   seen_domains=set()
-   for website in external[:12]:
+   # Bandcamp artist profiles are prioritized and both the landing page and /music listing are checked.
+   external=sorted(dict.fromkeys(external),key=lambda u:(0 if host(u).endswith("bandcamp.com") else 1,u))
+   seen_pages=set()
+   for website in external[:24]:
     h=host(website)
-    if not h or h in seen_domains:continue
-    seen_domains.add(h)
+    parsed_site=urlsplit(website)
+    page_key=(h,parsed_site.path.rstrip("/") if h.endswith("bandcamp.com") else h)
+    if not h or page_key in seen_pages:continue
+    seen_pages.add(page_key)
     try:
      site_url,site_parser=fetch_page(website);checked+=1
      title=" ".join(site_parser.title_text).strip() or (artist["name"]+" · Artist profile")
