@@ -104,7 +104,7 @@ def video_links(url,parser):
   "vimeo":r"https?://(?:www\.)?vimeo\.com/(?:video/)?\d+",
   "tiktok":r"https?://(?:www\.)?tiktok\.com/@[A-Za-z0-9._-]+/video/\d+",
   "instagram":r"https?://(?:www\.)?instagram\.com/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",
-  "facebook":r"https?://(?:www\.)?facebook\.com/(?:watch/\?v=\d+|reel/[A-Za-z0-9._-]+|[^/\s""']+/videos/[A-Za-z0-9._-]+)|https?://fb\.watch/[A-Za-z0-9_-]+",
+  "facebook":r"https?://(?:www\.)?facebook\.com/(?:watch/\?v=\d+|reel/[A-Za-z0-9._-]+|[A-Za-z0-9._-]+/videos/[A-Za-z0-9._-]+)|https?://fb\.watch/[A-Za-z0-9_-]+",
   "dailymotion":r"https?://(?:www\.)?(?:dailymotion\.com/video/[A-Za-z0-9]+|dai\.ly/[A-Za-z0-9]+)"
  }
  for platform,pattern in patterns.items():
