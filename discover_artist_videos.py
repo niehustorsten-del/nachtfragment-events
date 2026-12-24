@@ -150,7 +150,7 @@ def main():
     profile=profile_url(target)
     if profile:
      external.append(profile[1])
-     if profile[0]=="bandcamp":external.append(profile[1].rstrip("/")+"/music")
+     if profile[0]=="bandcamp" and urlsplit(profile[1]).path.strip("/")=="":external.append(profile[1].rstrip("/")+"/music")
     elif h not in SOCIAL_HOSTS:external.append(target)
    # Follow artist profiles as well as official websites. Public profile pages may expose their video permalinks or embeds.
    # Bandcamp artist profiles are prioritized and both the landing page and /music listing are checked.
