@@ -39,8 +39,8 @@ def platform_url(raw,base=""):
  elif platform=="dailymotion":valid=bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or h=="dai.ly" and len(path.strip("/"))>3)
  elif platform=="tiktok":valid=bool(re.search(r"/@[^/]+/video/\d+",path))
  elif platform=="instagram":valid=bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
- elif platform=="facebook":valid=bool(re.search(r"/(?:watch|reel|videos)(?:/|$)",path) or h=="fb.watch" and len(path.strip("/"))>3 or q.get("v"))
- elif platform=="bandcamp":valid=bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I) or re.search(r"/(?:track|album)/[^/]+",path,re.I))
+ elif platform=="facebook":valid=bool(re.search(r"/(?:reel|videos?)/[A-Za-z0-9._-]+",path,re.I) or re.search(r"/watch/?$",path,re.I) and bool(q.get("v")) or re.search(r"/[^/]+/videos/[A-Za-z0-9._-]+",path,re.I) or h=="fb.watch" and len(path.strip("/"))>3)
+ elif platform=="bandcamp":valid=bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I))
  if not valid:return None
  return platform,urlunsplit(("https",p.netloc,path,p.query,""))
 class PageLinks(HTMLParser):
