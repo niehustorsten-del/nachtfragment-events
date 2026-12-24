@@ -70,7 +70,7 @@ def valid_video_url(platform,url):
     if platform=="dailymotion":
         return host in {"dailymotion.com","dai.ly"} and bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or host=="dai.ly" and re.fullmatch(r"/[A-Za-z0-9]+/?",path))
     if platform=="tiktok":
-        return host=="tiktok.com" and bool(re.search(r"/@[A-Za-z0-9._-]+/video/\d+",path))
+        return host=="tiktok.com" and bool(re.search(r"/@[A-Za-z0-9._-]+/video/\d+",path) or re.search(r"/embed/v2/\d+",path))
     if platform=="instagram":
         return host=="instagram.com" and bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
     if platform=="facebook":
