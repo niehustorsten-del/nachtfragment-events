@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T19:13:50+00:00",
-  "artist_count": 17,
-  "verified_count": 3,
+  "updated_at": "2026-12-24T19:34:43+00:00",
+  "artist_count": 18,
+  "verified_count": 4,
   "retained_count": 0,
-  "checked_candidates": 226,
-  "next_index": 102,
+  "checked_candidates": 183,
+  "next_index": 132,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -218,7 +218,7 @@
       "artist": "Sexsomnia",
       "artist_slug": "sexsomnia",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T17:57:54+00:00"
+      "checked_at": "2026-12-24T19:34:43+00:00"
     },
     "sine": {
       "url": "https://learnsine.com/",
@@ -239,7 +239,7 @@
       "artist": "SINE",
       "artist_slug": "sine",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T17:57:54+00:00"
+      "checked_at": "2026-12-24T19:34:43+00:00"
     },
     "they-die": {
       "url": "https://en.wiktionary.org/wiki/they",
@@ -339,7 +339,7 @@
       "artist": "SIIE",
       "artist_slug": "siie",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T17:57:54+00:00"
+      "checked_at": "2026-12-24T19:34:43+00:00"
     },
     "ductape": {
       "url": "https://www.ductape.info/",
@@ -384,6 +384,29 @@
       "artist_slug": "traitrs",
       "discovered_by": "previously-verified",
       "checked_at": "2026-12-24T18:19:09+00:00"
+    },
+    "rein": {
+      "url": "https://www.thefreedictionary.com/rein",
+      "domain": "thefreedictionary.com",
+      "title": "Rein - definition of rein by The Free Dictionary",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.thefreedictionary.com/_/WoD/rss.aspx",
+        "https://www.thefreedictionary.com/feed/",
+        "https://www.thefreedictionary.com/feed",
+        "https://www.thefreedictionary.com/rss.xml",
+        "https://www.thefreedictionary.com/feed.xml",
+        "https://www.thefreedictionary.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.thefreedictionary.com/Reimpress",
+        "https://www.thefreedictionary.com/reimpression"
+      ],
+      "artist": "REIN",
+      "artist_slug": "rein",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-24T19:34:43+00:00"
     }
   }
 }
