@@ -57,6 +57,28 @@ def matches_artist(name,event):
     needle=norm(name)
     return bool(needle and re.search(r"(?<![\w])"+re.escape(needle)+r"(?![\w])",haystack,flags=re.UNICODE))
 
+def valid_video_url(platform,url):
+    try:
+        parsed=urlsplit(str(url or ""));host=(parsed.hostname or "").lower().removeprefix("www.");path=parsed.path or "";query=parsed.query
+    except ValueError:
+        return False
+    if parsed.scheme!="https": return False
+    if platform=="youtube":
+        return host in {"youtube.com","m.youtube.com","youtu.be"} and bool(re.search(r"/(?:embed|shorts|live)/[A-Za-z0-9_-]{11}",path) or re.search(r"(?:^|&)v=[A-Za-z0-9_-]{11}(?:&|$)",query) or host=="youtu.be" and re.fullmatch(r"/[A-Za-z0-9_-]{11}",path))
+    if platform=="vimeo":
+        return host in {"vimeo.com","player.vimeo.com"} and bool(re.search(r"/(?:video/)?\d+/?$",path))
+    if platform=="dailymotion":
+        return host in {"dailymotion.com","dai.ly"} and bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or host=="dai.ly" and re.fullmatch(r"/[A-Za-z0-9]+/?",path))
+    if platform=="tiktok":
+        return host=="tiktok.com" and bool(re.search(r"/@[A-Za-z0-9._-]+/video/\d+",path))
+    if platform=="instagram":
+        return host=="instagram.com" and bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
+    if platform=="facebook":
+        return host in {"facebook.com","fb.watch"} and bool(re.search(r"/(?:reel|videos?)/[A-Za-z0-9._-]+",path) or re.search(r"/watch/?$",path) and re.search(r"(?:^|&)v=\d+(?:&|$)",query) or re.search(r"/[A-Za-z0-9._-]+/videos/[A-Za-z0-9._-]+",path) or host=="fb.watch" and re.fullmatch(r"/[A-Za-z0-9_-]+/?",path))
+    if platform=="bandcamp":
+        return host=="bandcamp.com" and bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I))
+    return False
+
 def main():
     artists=load_artists()
     concert_data=load_json(CONCERTS_FILE,{})
@@ -120,7 +142,7 @@ def main():
             if not (direct_artist_page or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
             video_url=str(item.get("url") or "").strip()
             platform=str(item.get("platform") or "").casefold()
-            if not video_url.startswith("https://") or platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook","bandcamp"}: continue
+            if platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook","bandcamp"} or not valid_video_url(platform,video_url): continue
             if any(v.get("url")==video_url for v in approved_videos): continue
             approved_videos.append({**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False})
         curated=curated_videos.get(slug,[])
