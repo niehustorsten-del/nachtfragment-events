@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:48:31+00:00",
+  "updated_at": "2026-12-24T17:59:30+00:00",
   "lookback_days": 45,
   "artist_count": 30,
   "candidate_count": 34,
@@ -553,7 +553,7 @@
     }
   ],
   "html_search_added": 0,
-  "html_search_checked_results": 17,
+  "html_search_checked_results": 19,
   "quality_policy": "Only dated publisher/search results from the last 45 days; artist directories and undated search snippets are excluded. All new items require editorial approval.",
   "filtered_out_directory_records": 12,
   "approval_mode": "mixed",
@@ -568,7 +568,7 @@
     "correction": "Ein Agent-Side-Grinder-Interview war im Kandidatenbestand fälschlich Then Comes Silence zugeordnet; der passende Agent-Side-Grinder-Beitrag ist bereits freigegeben.",
     "decision": "Alle 18 Kandidaten geprüft. Vier neue, aktuelle Beiträge manuell freigegeben; 13 bereits freigegebene Meldungen als Duplikate behandelt; ein veralteter Ayria-Treffer verworfen. Kandidaten-Warteschlange geleert."
   },
-  "search_next_index": 12,
+  "search_next_index": 42,
   "search_batch_size": 30,
   "search_artist_total": 148
 }

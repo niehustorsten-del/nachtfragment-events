@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:49:38+00:00",
+  "updated_at": "2026-12-24T18:00:18+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
@@ -904,38 +904,38 @@
       "news": [],
       "videos": [
         {
-          "id": "65a644aa45d0b4653c1e",
+          "id": "dc37606c2d111b34f4e7",
           "artist_slug": "cult-noir",
           "artist_name": "Cult Noir",
           "title": "Shining in Gloom - Cult Noir",
           "summary": "Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
           "platform": "instagram",
-          "url": "https://www.instagram.com/p/Dc3qDh6iMX_/",
+          "url": "https://www.instagram.com/p/Dc3qDh6iMX_",
           "published_at": "",
           "source": "Artist profile or website linked from Nachtfragment artist page",
           "discovery_method": "official-link-crawl",
           "artist_match": true,
           "status": "auto_discovered",
           "verified_official": false,
-          "discovered_at": "2026-12-24T16:41:12+00:00",
+          "discovered_at": "2026-12-24T17:55:28+00:00",
           "auto_discovered": true
         }
       ],
       "video": {
-        "id": "65a644aa45d0b4653c1e",
+        "id": "dc37606c2d111b34f4e7",
         "artist_slug": "cult-noir",
         "artist_name": "Cult Noir",
         "title": "Shining in Gloom - Cult Noir",
         "summary": "Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
         "platform": "instagram",
-        "url": "https://www.instagram.com/p/Dc3qDh6iMX_/",
+        "url": "https://www.instagram.com/p/Dc3qDh6iMX_",
         "published_at": "",
         "source": "Artist profile or website linked from Nachtfragment artist page",
         "discovery_method": "official-link-crawl",
         "artist_match": true,
         "status": "auto_discovered",
         "verified_official": false,
-        "discovered_at": "2026-12-24T16:41:12+00:00",
+        "discovered_at": "2026-12-24T17:55:28+00:00",
         "auto_discovered": true
       }
     },
