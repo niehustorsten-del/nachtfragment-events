@@ -110,7 +110,14 @@ def main():
         for item in candidates_by_artist.get(slug,[]):
             title=str(item.get("title") or "")
             summary=str(item.get("summary") or "")
-            if not (item.get("artist_match") is True or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
+            source=str(item.get("source") or "")
+            # Klangwald charts and other chart-feed embeds are never artist videos.
+            if re.search(r"klangwald|die etwas dunkleren charts", " ".join((title,summary,source)), re.I): continue
+            # Accept a direct video linked on the artist portrait, or a video whose
+            # title/description explicitly names the artist. Do not trust a crawler
+            # flag alone for videos embedded on third-party websites.
+            direct_artist_page = source == "Nachtfragment artist page"
+            if not (direct_artist_page or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
             video_url=str(item.get("url") or "").strip()
             platform=str(item.get("platform") or "").casefold()
             if not video_url.startswith("https://") or platform not in {"youtube","vimeo","dailymotion","tiktok","instagram","facebook"}: continue
@@ -131,7 +138,8 @@ def main():
                 approved_videos.append({**item,"url":video_url})
         if approved_videos:
             approved_videos.sort(key=lambda v:str(v.get("published_at") or v.get("discovered_at") or ""),reverse=True)
-            artist["videos"]=approved_videos[:8]
+            # Exactly one artist-related video per artist page.
+            artist["videos"]=approved_videos[:1]
             artist["video"]=artist["videos"][0]
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
