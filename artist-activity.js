@@ -69,6 +69,9 @@
         src="https://www.instagram.com/reel/"+code+"/embed/";platform="Instagram";
       }else if(host==="facebook.com"||host==="fb.watch"){
         src="https://www.facebook.com/plugins/video.php?href="+encodeURIComponent(u.href)+"&show_text=false";platform="Facebook";
+      }else if(host==="bandcamp.com"){
+        if(!/\/EmbeddedPlayer\/(?:track|album)=\d+/i.test(u.pathname))return null;
+        src=u.href;platform="Bandcamp";
       }else return null;
       return {src,platform};
     };
