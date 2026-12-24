@@ -30,6 +30,9 @@ def platform_url(raw,base=""):
  try:p=urlsplit(u)
  except ValueError:return None
  h=host(u)
+ try:q=parse_qs(urlsplit(u).query);path=urlsplit(u).path or "/"
+ except ValueError:return None
+ if h=="facebook.com" and path.rstrip("/").endswith("/plugins/video.php") and q.get("href"):return platform_url(q["href"][0])
  platform=next((v for d,v in PLATFORMS.items() if h==d or h.endswith("."+d)),None)
  if not platform or p.scheme not in ("http","https"):return None
  path=p.path or "/"; q=parse_qs(p.query)
@@ -37,7 +40,7 @@ def platform_url(raw,base=""):
  if platform=="youtube":valid=(h=="youtu.be" and len(path.strip("/"))>=6) or bool(re.search(r"/(?:watch|shorts/[^/]+|embed/[^/]+|live/[^/]+)",path,re.I) and (path!="/watch" or q.get("v")))
  elif platform=="vimeo":valid=bool(re.search(r"/(?:video/)?\d+/?$",path))
  elif platform=="dailymotion":valid=bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or h=="dai.ly" and len(path.strip("/"))>3)
- elif platform=="tiktok":valid=bool(re.search(r"/@[^/]+/video/\d+",path))
+ elif platform=="tiktok":valid=bool(re.search(r"/@[^/]+/video/\d+",path) or re.search(r"/embed/v2/\d+",path))
  elif platform=="instagram":valid=bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
  elif platform=="facebook":valid=bool(re.search(r"/(?:reel|videos?)/[A-Za-z0-9._-]+",path,re.I) or re.search(r"/watch/?$",path,re.I) and bool(q.get("v")) or re.search(r"/[^/]+/videos/[A-Za-z0-9._-]+",path,re.I) or h=="fb.watch" and len(path.strip("/"))>3)
  elif platform=="bandcamp":valid=bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I))
