@@ -59,8 +59,22 @@ def fetch_page(url):
  req=Request(url,headers={"User-Agent":UA,"Accept":"text/html,application/xhtml+xml,*/*","Accept-Language":"en,en-US;q=0.8"})
  with urlopen(req,timeout=TIMEOUT) as response:
   final=response.geturl();raw=response.read(1800000).decode("utf-8","replace")
- parser=PageLinks();parser.feed(raw)
+ parser=PageLinks();parser.feed(raw);parser.raw=raw
  return final,parser
+def bandcamp_embed(raw_url,base=""):
+ url=urljoin(base,raw_url) if base else raw_url
+ try:path=urlsplit(url).path.lower()
+ except ValueError:return None
+ kind="track" if "/track/" in path else "album" if "/album/" in path else ""
+ if not kind:return None
+ try:final,parser=fetch_page(url);raw=getattr(parser,"raw","")
+ except Exception:return None
+ direct=re.search(r"/EmbeddedPlayer/(track|album)=(\d+)",raw,re.I)
+ if direct:return "https://bandcamp.com/EmbeddedPlayer/"+direct.group(1).lower()+"="+direct.group(2)+"/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/artwork=small/transparent=true/"
+ key=kind+"_id"
+ match=re.search(r'"'+key+r'"\s*:\s*"?(\d+)',raw,re.I)
+ if not match:return None
+ return "https://bandcamp.com/EmbeddedPlayer/"+kind+"="+match.group(1)+"/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/artwork=small/transparent=true/"
 def profile_url(raw,base=""):
  raw=html.unescape(str(raw or "")).strip()
  if not raw:return None
@@ -74,14 +88,29 @@ def profile_url(raw,base=""):
  if h.endswith("tiktok.com") and re.fullmatch(r"/@[^/]+/?",path):return ("tiktok",urlunsplit(("https",p.netloc,path,"","")))
  if h.endswith("instagram.com") and re.fullmatch(r"/[A-Za-z0-9._]+/?",path) and path.strip("/") not in {"p","reel","reels","explore","accounts"}:return ("instagram",urlunsplit(("https",p.netloc,path,"","")))
  if h.endswith("facebook.com") and re.fullmatch(r"/[A-Za-z0-9.\-_]+/?",path) and path.strip("/") not in {"watch","login","share","plugins"}:return ("facebook",urlunsplit(("https",p.netloc,path,"","")))
- if h.endswith("bandcamp.com") and (h.count(".")>=2 or path.strip("/")):return ("bandcamp",urlunsplit(("https",p.netloc,path,"","")))
+ if h.endswith("bandcamp.com") and h.count(".")>=2:return ("bandcamp",urlunsplit(("https",p.netloc,path,"","")))
  return None
-
 def video_links(url,parser):
- found=[]
+ found=[];bandcamp_checked=0
  for raw in parser.links:
   hit=platform_url(raw,url)
-  if hit:found.append(hit)
+  if hit:found.append(hit);continue
+  target=urljoin(url,html.unescape(str(raw or "")))
+  if host(target).endswith("bandcamp.com") and re.search(r"/(?:track|album)/[^/]+",urlsplit(target).path,re.I) and bandcamp_checked<5:
+   bandcamp_checked+=1;embed=bandcamp_embed(target)
+   if embed:found.append(("bandcamp",embed))
+ raw_html=getattr(parser,"raw","")
+ patterns={
+  "vimeo":r"https?://(?:www\.)?vimeo\.com/(?:video/)?\d+",
+  "tiktok":r"https?://(?:www\.)?tiktok\.com/@[A-Za-z0-9._-]+/video/\d+",
+  "instagram":r"https?://(?:www\.)?instagram\.com/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",
+  "facebook":r"https?://(?:www\.)?facebook\.com/(?:watch/\?v=\d+|reel/[A-Za-z0-9._-]+|[^/\s""']+/videos/[A-Za-z0-9._-]+)|https?://fb\.watch/[A-Za-z0-9_-]+",
+  "dailymotion":r"https?://(?:www\.)?(?:dailymotion\.com/video/[A-Za-z0-9]+|dai\.ly/[A-Za-z0-9]+)"
+ }
+ for platform,pattern in patterns.items():
+  for match in re.findall(pattern,raw_html,re.I):
+   hit=platform_url(match,url)
+   if hit:found.append(hit)
  for key,value in parser.meta:
   if key in {"og:video","og:video:url","twitter:player","twitter:player:stream"}:
    hit=platform_url(value,url)
