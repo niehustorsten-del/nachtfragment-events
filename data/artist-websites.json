@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T17:57:54+00:00",
+  "updated_at": "2026-12-24T18:19:09+00:00",
   "artist_count": 17,
-  "verified_count": 3,
+  "verified_count": 5,
   "retained_count": 0,
-  "checked_candidates": 207,
-  "next_index": 130,
+  "checked_candidates": 219,
+  "next_index": 12,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -35,7 +35,7 @@
       "artist": "Ayria",
       "artist_slug": "ayria",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T16:55:13+00:00"
+      "checked_at": "2026-12-24T18:19:09+00:00"
     },
     "customs": {
       "url": "https://www.cbp.gov/",
@@ -259,7 +259,7 @@
       "artist": "They Die",
       "artist_slug": "they-die",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T16:55:13+00:00"
+      "checked_at": "2026-12-24T18:19:09+00:00"
     },
     "vera": {
       "url": "https://my.verawholehealth.com/",
@@ -278,7 +278,7 @@
       "artist": "VeRa",
       "artist_slug": "vera",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T16:55:13+00:00"
+      "checked_at": "2026-12-24T18:19:09+00:00"
     },
     "zanias": {
       "url": "https://www.zanias-music.com/",
@@ -299,7 +299,7 @@
       "artist": "Zanias",
       "artist_slug": "zanias",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T16:55:13+00:00"
+      "checked_at": "2026-12-24T18:19:09+00:00"
     },
     "modele": {
       "url": "https://www.modelemusic.com/",
@@ -383,7 +383,7 @@
       "artist": "TRAITRS",
       "artist_slug": "traitrs",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T16:55:13+00:00"
+      "checked_at": "2026-12-24T18:19:09+00:00"
     }
   }
 }
