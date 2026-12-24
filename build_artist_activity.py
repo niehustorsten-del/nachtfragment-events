@@ -65,9 +65,6 @@ def valid_video_url(platform,url):
     if parsed.scheme!="https": return False
     if platform=="youtube":
         return host in {"youtube.com","m.youtube.com","youtu.be"} and bool(re.search(r"/(?:embed|shorts|live)/[A-Za-z0-9_-]{11}",path) or re.search(r"(?:^|&)v=[A-Za-z0-9_-]{11}(?:&|$)",query) or host=="youtu.be" and re.fullmatch(r"/[A-Za-z0-9_-]{11}",path))
-        return host in {"vimeo.com","player.vimeo.com"} and bool(re.search(r"/(?:video/)?\d+/?$",path))
-        return host in {"dailymotion.com","dai.ly"} and bool(re.search(r"/video/[A-Za-z0-9]+/?$",path) or host=="dai.ly" and re.fullmatch(r"/[A-Za-z0-9]+/?",path))
-        return host=="tiktok.com" and bool(re.search(r"/@[A-Za-z0-9._-]+/video/\d+",path) or re.search(r"/embed/v2/\d+",path))
     if platform=="instagram":
         return host=="instagram.com" and bool(re.search(r"/(?:reel|reels|p|tv)/[A-Za-z0-9_-]+",path))
     if platform=="facebook":
