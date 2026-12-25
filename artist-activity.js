@@ -75,7 +75,7 @@
       return '<section class="nf-artist-video" aria-label="Automatisch gefundenes Künstlervideo">'+
       '<span class="nf-activity-kicker">'+(automatic?"NACHTFRAGMENT · NEUES ARTIST VIDEO":"NACHTFRAGMENT · ARTIST VIDEO")+'</span>'+
       '<div class="nf-artist-video-frame'+(embed.platform==="Bandcamp"?" nf-bandcamp-frame":"")+'"><iframe src="'+esc(embed.src)+'" title="'+esc(video.title||("Offizielles Video von "+artist.name))+'" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'+
-      '<span class="nf-artist-video-title">'+esc(video.title||"Offizielle Veröffentlichung")+'</span>'+
+      '<span class="nf-artist-video-title">'+esc(embed.platform==="YouTube"?(video.display_title||(artist.name+" – "+(video.title||"Offizielle Veröffentlichung"))):(video.title||"Offizielle Veröffentlichung"))+'</span>'+
       '<span class="nf-artist-video-date">'+esc(embed.platform)+(video.published_at?" · "+esc(dateLabel(video.published_at)):"")+'</span>'+
       '</section>';
     }).join("");
@@ -90,7 +90,7 @@
       return '<li class="nf-activity-news"><time datetime="'+esc(n.date)+'">'+esc(dateLabel(n.date))+'</time><div class="nf-activity-main"><a href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.title)+'</a>'+(n.summary?'<span class="nf-activity-summary">'+esc(n.summary)+'</span>':'')+(meta?'<span class="nf-activity-meta">'+meta+'</span>':'')+'</div></li>';
     }).join("");
     const newsHeading=newsRows?'<div class="nf-activity-heading"><span class="nf-activity-kicker">NACHTFRAGMENT · ARTIST NEWS</span><h2>Aktuelles</h2></div><div class="nf-activity-section"><h3>News & Veröffentlichungen</h3><ul class="nf-activity-list">'+newsRows+'</ul></div>':'';
-    const calendarLink=Number(feed.event_count||0)>0?'<p class="nf-activity-foot"><a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender ↗</a></p>':'';
+    const calendarLink=Number(feed.calendar_event_count||0)>0?'<p class="nf-activity-foot"><a href="https://niehustorsten-del.github.io/nachtfragment-events/concerts.html">Zum Konzertkalender ↗</a></p>':'';
     mount.innerHTML='<section class="nf-artist-activity" aria-label="Aktuelle Künstleraktivität">'+
       videoBlocks+
       newsHeading+
