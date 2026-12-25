@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:32:09+00:00",
+  "updated_at": "2026-12-25T17:45:58+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
@@ -1401,253 +1401,37 @@
       "name": "Denuit",
       "url": "https://nachtfragment.de/index.php/artists/denuit",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "48341d25c883ff873b6f",
-          "artist_slug": "denuit",
-          "artist_name": "Denuit",
-          "title": "Denuit · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/cdFeenmqyB8?si=AUuJd_bA3yEuSvuo",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:43:14+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "48341d25c883ff873b6f",
-        "artist_slug": "denuit",
-        "artist_name": "Denuit",
-        "title": "Denuit · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/cdFeenmqyB8?si=AUuJd_bA3yEuSvuo",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:43:14+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "destroy-me-again": {
       "name": "Destroy Me Again",
       "url": "https://nachtfragment.de/index.php/artists/destroy-me-again",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "51bc55edc61cc4d138a5",
-          "artist_slug": "destroy-me-again",
-          "artist_name": "Destroy Me Again",
-          "title": "Destroy Me Again · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/sQm0q8SkL5k?si=AcXGegVn4xUEHlg3",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:43:24+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "51bc55edc61cc4d138a5",
-        "artist_slug": "destroy-me-again",
-        "artist_name": "Destroy Me Again",
-        "title": "Destroy Me Again · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/sQm0q8SkL5k?si=AcXGegVn4xUEHlg3",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:43:24+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "deus-ex-lumina": {
       "name": "Deus Ex Lumina",
       "url": "https://nachtfragment.de/index.php/artists/deus-ex-lumina",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "3f2cfc0ba2ea2239e3c4",
-          "artist_slug": "deus-ex-lumina",
-          "artist_name": "Deus Ex Lumina",
-          "title": "Deus Ex Lumina · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/oZr8P1-19I0?si=E21pWkE6FbYxrk8m",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:49:56+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "3f2cfc0ba2ea2239e3c4",
-        "artist_slug": "deus-ex-lumina",
-        "artist_name": "Deus Ex Lumina",
-        "title": "Deus Ex Lumina · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/oZr8P1-19I0?si=E21pWkE6FbYxrk8m",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:49:56+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "deux-ex-lumina": {
       "name": "Deux Ex Lumina",
       "url": "https://nachtfragment.de/index.php/artists/deux-ex-lumina",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "d4101dbb8872c3b29854",
-          "artist_slug": "deux-ex-lumina",
-          "artist_name": "Deux Ex Lumina",
-          "title": "Deux Ex Lumina · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/oZr8P1-19I0?si=Pa4XHqhjcEAemoQP",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:49:59+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "d4101dbb8872c3b29854",
-        "artist_slug": "deux-ex-lumina",
-        "artist_name": "Deux Ex Lumina",
-        "title": "Deux Ex Lumina · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/oZr8P1-19I0?si=Pa4XHqhjcEAemoQP",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:49:59+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "devil-m": {
       "name": "Devil - M",
       "url": "https://nachtfragment.de/index.php/artists/devil-m",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "63fad8ebce748334cfa0",
-          "artist_slug": "devil-m",
-          "artist_name": "Devil - M",
-          "title": "Devil - M · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/CCzdZj-KTbo?si=tmAaQP9Dw4u0SFj0",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:50:09+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "63fad8ebce748334cfa0",
-        "artist_slug": "devil-m",
-        "artist_name": "Devil - M",
-        "title": "Devil - M · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/CCzdZj-KTbo?si=tmAaQP9Dw4u0SFj0",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:50:09+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "diavol-strain": {
       "name": "Diavol Strâin",
       "url": "https://nachtfragment.de/index.php/artists/diavol-strain",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "0e4719794f2e66f14e25",
-          "artist_slug": "diavol-strain",
-          "artist_name": "Diavol Strâin",
-          "title": "Diavol Strâin · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/9OQxXlo2b_A?si=qXgYQo2h_6o28C30",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:50:17+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "0e4719794f2e66f14e25",
-        "artist_slug": "diavol-strain",
-        "artist_name": "Diavol Strâin",
-        "title": "Diavol Strâin · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/9OQxXlo2b_A?si=qXgYQo2h_6o28C30",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:50:17+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "digital-energy": {
       "name": "DIGITAL ENERGY",
@@ -1663,85 +1447,13 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/digital-energy-echoes-of-tomorrow-review/"
         }
-      ],
-      "videos": [
-        {
-          "id": "26a99ffa3bf9e8ac457d",
-          "artist_slug": "digital-energy",
-          "artist_name": "DIGITAL ENERGY",
-          "title": "DIGITAL ENERGY · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/MCcGZN4S750?si=NCSDHbWzXriuYolg",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:50:28+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "26a99ffa3bf9e8ac457d",
-        "artist_slug": "digital-energy",
-        "artist_name": "DIGITAL ENERGY",
-        "title": "DIGITAL ENERGY · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/MCcGZN4S750?si=NCSDHbWzXriuYolg",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:50:28+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "drab-majesty": {
       "name": "Drab Majesty",
       "url": "https://nachtfragment.de/index.php/artists/drab-majesty",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "5f94ba2b75f9a215e5f3",
-          "artist_slug": "drab-majesty",
-          "artist_name": "Drab Majesty",
-          "title": "Drab Majesty · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/qdpBiNz7ABY?si=5aVi0bfEGo58tdzL",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:50:35+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "5f94ba2b75f9a215e5f3",
-        "artist_slug": "drab-majesty",
-        "artist_name": "Drab Majesty",
-        "title": "Drab Majesty · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/qdpBiNz7ABY?si=5aVi0bfEGo58tdzL",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:50:35+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "ductape": {
       "name": "Ductape",
@@ -1757,43 +1469,7 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/ductape-dert-video/"
         }
-      ],
-      "videos": [
-        {
-          "id": "d2f6b9ac84d48deeda66",
-          "artist_slug": "ductape",
-          "artist_name": "Ductape",
-          "title": "Ductape · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/vupPJBhDPyU?si=QUT5WodmS6XyjP0i",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:50:47+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "d2f6b9ac84d48deeda66",
-        "artist_slug": "ductape",
-        "artist_name": "Ductape",
-        "title": "Ductape · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/vupPJBhDPyU?si=QUT5WodmS6XyjP0i",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:50:47+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "emmon": {
       "name": "Emmon",
@@ -1809,85 +1485,13 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/emmon-iconmixed-digital-album/"
         }
-      ],
-      "videos": [
-        {
-          "id": "c5fb98361d2543dc271d",
-          "artist_slug": "emmon",
-          "artist_name": "Emmon",
-          "title": "Emmon · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/r3j_sUOt1h4?si=apZH3C0t5_3wZRFQ",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:50:56+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "c5fb98361d2543dc271d",
-        "artist_slug": "emmon",
-        "artist_name": "Emmon",
-        "title": "Emmon · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/r3j_sUOt1h4?si=apZH3C0t5_3wZRFQ",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:50:56+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "euroshima": {
       "name": "Euroshima",
       "url": "https://nachtfragment.de/index.php/artists/euroshima",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "be0552471b7032dd51f7",
-          "artist_slug": "euroshima",
-          "artist_name": "Euroshima",
-          "title": "Euroshima · Youtube Veröffentlichung",
-          "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-          "platform": "youtube",
-          "url": "https://youtu.be/OfcVm-oi8OI?si=9j4dtLM0A9-lszbk",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-24T16:51:04+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "be0552471b7032dd51f7",
-        "artist_slug": "euroshima",
-        "artist_name": "Euroshima",
-        "title": "Euroshima · Youtube Veröffentlichung",
-        "summary": "Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.",
-        "platform": "youtube",
-        "url": "https://youtu.be/OfcVm-oi8OI?si=9j4dtLM0A9-lszbk",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-24T16:51:04+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "excubitors": {
       "name": "Excubitors",
@@ -1945,85 +1549,13 @@
           "publisher": "Post-Punk.com",
           "url": "https://post-punk.com/release-me-from-this-web-ethereal-darkwave-duo-feyleux-examines-the-dark-half-of-self-on-shadeweaver/"
         }
-      ],
-      "videos": [
-        {
-          "id": "5a423d4a0b5f1bd8aaf7",
-          "artist_slug": "feyleux",
-          "artist_name": "Feyleux",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/Hxj5NloHnNc?si=vg2E6AZWVZFdnT4U",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:57:39+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "5a423d4a0b5f1bd8aaf7",
-        "artist_slug": "feyleux",
-        "artist_name": "Feyleux",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/Hxj5NloHnNc?si=vg2E6AZWVZFdnT4U",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:57:39+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "fixed-lens": {
       "name": "Fixed Lens",
       "url": "https://nachtfragment.de/index.php/artists/fixed-lens",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "88bb910fbb86b4f9df9d",
-          "artist_slug": "fixed-lens",
-          "artist_name": "Fixed Lens",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/pb5_SESKC04?si=-TS_nZem_KGHEmOv",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:57:46+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "88bb910fbb86b4f9df9d",
-        "artist_slug": "fixed-lens",
-        "artist_name": "Fixed Lens",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/pb5_SESKC04?si=-TS_nZem_KGHEmOv",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:57:46+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "frontal-boundary": {
       "name": "Frontal Boundary",
@@ -2081,127 +1613,19 @@
       "name": "Geometric Vision",
       "url": "https://nachtfragment.de/index.php/artists/geometric-vision",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "8beea3f6b84aa76ab9ea",
-          "artist_slug": "geometric-vision",
-          "artist_name": "Geometric Vision",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/SrsT1DKO3r0?si=iG1lqJKPuvzOWf6c",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:58:00+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "8beea3f6b84aa76ab9ea",
-        "artist_slug": "geometric-vision",
-        "artist_name": "Geometric Vision",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/SrsT1DKO3r0?si=iG1lqJKPuvzOWf6c",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:58:00+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "ghost-cop": {
       "name": "Ghost Cop",
       "url": "https://nachtfragment.de/index.php/artists/ghost-cop",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "cb96aeaf9c0768429306",
-          "artist_slug": "ghost-cop",
-          "artist_name": "Ghost Cop",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/i1nn3Mre-hw?si=-brGw4ta6RKT4Ztc",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:58:07+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "cb96aeaf9c0768429306",
-        "artist_slug": "ghost-cop",
-        "artist_name": "Ghost Cop",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/i1nn3Mre-hw?si=-brGw4ta6RKT4Ztc",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:58:07+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "ghost-enclave": {
       "name": "Ghost Enclave",
       "url": "https://nachtfragment.de/index.php/artists/ghost-enclave",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "5f09a5e647226612c671",
-          "artist_slug": "ghost-enclave",
-          "artist_name": "Ghost Enclave",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/MUqed34ZBKw?si=wLJON5uXe20T6Nr1",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:58:13+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "5f09a5e647226612c671",
-        "artist_slug": "ghost-enclave",
-        "artist_name": "Ghost Enclave",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/MUqed34ZBKw?si=wLJON5uXe20T6Nr1",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:58:13+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "ghostbells": {
       "name": "ghostbells",
@@ -2220,38 +1644,38 @@
       ],
       "videos": [
         {
-          "id": "3ebb39b48765dec355af",
+          "id": "f0a9d35493f669ae3fc1",
           "artist_slug": "ghostbells",
           "artist_name": "ghostbells",
-          "title": "Emerging goth duo ghostbells unveil new single 'Immortal Lovers' • GRIMM Gent Link to Facebook Link to X Link to Youtube Link to Instagram Link to Pinterest Link to Flickr Click to open the search input field Link to Facebook Link to X Link to Youtube Link to Instagram Link to Pinterest Link to Flic",
-          "summary": "Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
+          "title": "ghostbells – Immortal Lovers - FEMMUSIC Magazine",
+          "summary": "Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
           "platform": "youtube",
-          "url": "https://youtu.be/HB4egnB1ajQ",
+          "url": "https://www.youtube.com/embed/wT571op2Gr8?feature=oembed",
           "published_at": "",
-          "source": "Artist profile or website linked from Nachtfragment artist page",
+          "source": "Website linked from Nachtfragment artist page",
           "discovery_method": "official-link-crawl",
           "artist_match": true,
           "status": "auto_discovered",
           "verified_official": false,
-          "discovered_at": "2026-12-24T16:52:36+00:00",
+          "discovered_at": "2026-12-23T22:58:33+00:00",
           "auto_discovered": true
         }
       ],
       "video": {
-        "id": "3ebb39b48765dec355af",
+        "id": "f0a9d35493f669ae3fc1",
         "artist_slug": "ghostbells",
         "artist_name": "ghostbells",
-        "title": "Emerging goth duo ghostbells unveil new single 'Immortal Lovers' • GRIMM Gent Link to Facebook Link to X Link to Youtube Link to Instagram Link to Pinterest Link to Flickr Click to open the search input field Link to Facebook Link to X Link to Youtube Link to Instagram Link to Pinterest Link to Flic",
-        "summary": "Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
+        "title": "ghostbells – Immortal Lovers - FEMMUSIC Magazine",
+        "summary": "Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
         "platform": "youtube",
-        "url": "https://youtu.be/HB4egnB1ajQ",
+        "url": "https://www.youtube.com/embed/wT571op2Gr8?feature=oembed",
         "published_at": "",
-        "source": "Artist profile or website linked from Nachtfragment artist page",
+        "source": "Website linked from Nachtfragment artist page",
         "discovery_method": "official-link-crawl",
         "artist_match": true,
         "status": "auto_discovered",
         "verified_official": false,
-        "discovered_at": "2026-12-24T16:52:36+00:00",
+        "discovered_at": "2026-12-23T22:58:33+00:00",
         "auto_discovered": true
       }
     },
@@ -2259,85 +1683,13 @@
       "name": "Ground Nero",
       "url": "https://nachtfragment.de/index.php/artists/ground-nero",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "f2b09218a3c2c79a1137",
-          "artist_slug": "ground-nero",
-          "artist_name": "Ground Nero",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/6Mw0_B5APjM?si=ew0beQ_gWUp7Igq2",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:58:34+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "f2b09218a3c2c79a1137",
-        "artist_slug": "ground-nero",
-        "artist_name": "Ground Nero",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/6Mw0_B5APjM?si=ew0beQ_gWUp7Igq2",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:58:34+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "guerel": {
       "name": "Gürel",
       "url": "https://nachtfragment.de/index.php/artists/guerel",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "769d496b2b2f7ca673b3",
-          "artist_slug": "guerel",
-          "artist_name": "Gürel",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/u5wd5ST_uvI?si=PMNmNpVfuxikrVjN",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:58:47+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "769d496b2b2f7ca673b3",
-        "artist_slug": "guerel",
-        "artist_name": "Gürel",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/u5wd5ST_uvI?si=PMNmNpVfuxikrVjN",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:58:47+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "harsh-symmetry": {
       "name": "Harsh Symmetry",
@@ -2385,43 +1737,7 @@
       "name": "Haruka",
       "url": "https://nachtfragment.de/index.php/artists/haruka",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "6d9f0f1ddac64ef0fd31",
-          "artist_slug": "haruka",
-          "artist_name": "Haruka",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/FNIuj2QB6zs?si=VVpCwL4ka-Wn84hs",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:59:00+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "6d9f0f1ddac64ef0fd31",
-        "artist_slug": "haruka",
-        "artist_name": "Haruka",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/FNIuj2QB6zs?si=VVpCwL4ka-Wn84hs",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:59:00+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "hinfort": {
       "name": "Hinfort",
@@ -2430,15 +1746,15 @@
       "news": [],
       "videos": [
         {
-          "id": "d68ba9c93f80b6ab35dc",
+          "id": "afa9ed5190bc9be14624",
           "artist_slug": "hinfort",
           "artist_name": "Hinfort",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
+          "title": "Music | hinfort",
+          "summary": "Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
           "platform": "youtube",
-          "url": "https://www.youtube.com/embed/0UvE_nZkaP0?si=Bg8HYA2CDBwof95h",
+          "url": "https://www.youtube.com/watch?v=zoXTqNDJG1c",
           "published_at": "",
-          "source": "Nachtfragment artist page",
+          "source": "Website linked from Nachtfragment artist page",
           "discovery_method": "official-link-crawl",
           "artist_match": true,
           "status": "auto_discovered",
@@ -2448,15 +1764,15 @@
         }
       ],
       "video": {
-        "id": "d68ba9c93f80b6ab35dc",
+        "id": "afa9ed5190bc9be14624",
         "artist_slug": "hinfort",
         "artist_name": "Hinfort",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
+        "title": "Music | hinfort",
+        "summary": "Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
         "platform": "youtube",
-        "url": "https://www.youtube.com/embed/0UvE_nZkaP0?si=Bg8HYA2CDBwof95h",
+        "url": "https://www.youtube.com/watch?v=zoXTqNDJG1c",
         "published_at": "",
-        "source": "Nachtfragment artist page",
+        "source": "Website linked from Nachtfragment artist page",
         "discovery_method": "official-link-crawl",
         "artist_match": true,
         "status": "auto_discovered",
@@ -2469,43 +1785,7 @@
       "name": "Hiroszyma",
       "url": "https://nachtfragment.de/index.php/artists/hiroszyma",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "f8d14b9bbe8b8b3078c8",
-          "artist_slug": "hiroszyma",
-          "artist_name": "Hiroszyma",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/ua2R4bCpCYQ?si=MoC8QShJbtkTabEA",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:59:13+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "f8d14b9bbe8b8b3078c8",
-        "artist_slug": "hiroszyma",
-        "artist_name": "Hiroszyma",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/ua2R4bCpCYQ?si=MoC8QShJbtkTabEA",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:59:13+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "hormonica": {
       "name": "HORMONICA",
@@ -2514,15 +1794,15 @@
       "news": [],
       "videos": [
         {
-          "id": "acd3ef86432c36072011",
+          "id": "09ca288a94987656fcce",
           "artist_slug": "hormonica",
           "artist_name": "HORMONICA",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
+          "title": "Test | HORMONICA",
+          "summary": "Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
           "platform": "youtube",
-          "url": "https://www.youtube.com/embed/6PnRirbAhGE?si=StWkLQ19-TMssTxA",
+          "url": "https://www.youtube.com/watch?v=NifqcYWFUvM",
           "published_at": "",
-          "source": "Nachtfragment artist page",
+          "source": "Website linked from Nachtfragment artist page",
           "discovery_method": "official-link-crawl",
           "artist_match": true,
           "status": "auto_discovered",
@@ -2532,15 +1812,15 @@
         }
       ],
       "video": {
-        "id": "acd3ef86432c36072011",
+        "id": "09ca288a94987656fcce",
         "artist_slug": "hormonica",
         "artist_name": "HORMONICA",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
+        "title": "Test | HORMONICA",
+        "summary": "Video-Link oder Player auf einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.",
         "platform": "youtube",
-        "url": "https://www.youtube.com/embed/6PnRirbAhGE?si=StWkLQ19-TMssTxA",
+        "url": "https://www.youtube.com/watch?v=NifqcYWFUvM",
         "published_at": "",
-        "source": "Nachtfragment artist page",
+        "source": "Website linked from Nachtfragment artist page",
         "discovery_method": "official-link-crawl",
         "artist_match": true,
         "status": "auto_discovered",
@@ -2563,85 +1843,13 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/horror-vacui-shadows-sanctuary-review/"
         }
-      ],
-      "videos": [
-        {
-          "id": "56103cb96c867673a3da",
-          "artist_slug": "horror-vacui",
-          "artist_name": "Horror Vacui",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/66Wa78Ew_EE?si=RLf5JTTefzxt2q1U",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:59:26+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "56103cb96c867673a3da",
-        "artist_slug": "horror-vacui",
-        "artist_name": "Horror Vacui",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/66Wa78Ew_EE?si=RLf5JTTefzxt2q1U",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:59:26+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "house-of-harm": {
       "name": "House of Harm",
       "url": "https://nachtfragment.de/index.php/artists/house-of-harm",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "9e70749d28f65fdaf005",
-          "artist_slug": "house-of-harm",
-          "artist_name": "House of Harm",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/ew-KH8EHTPs?si=LE-7OMJnCCYVW796",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:59:33+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "9e70749d28f65fdaf005",
-        "artist_slug": "house-of-harm",
-        "artist_name": "House of Harm",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/ew-KH8EHTPs?si=LE-7OMJnCCYVW796",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:59:33+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "iamnoone": {
       "name": "Iamnoone",
@@ -2657,379 +1865,55 @@
           "publisher": "side-line.com",
           "url": "https://www.side-line.com/iamnoone-gloomy-days-review/"
         }
-      ],
-      "videos": [
-        {
-          "id": "761b77ba5d4f07a46d22",
-          "artist_slug": "iamnoone",
-          "artist_name": "Iamnoone",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/3kiLqRAJUPQ?si=rHz8MbCActRlH9gW",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:59:39+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "761b77ba5d4f07a46d22",
-        "artist_slug": "iamnoone",
-        "artist_name": "Iamnoone",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/3kiLqRAJUPQ?si=rHz8MbCActRlH9gW",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:59:39+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "in-mitra-medusa-inri": {
       "name": "In Mitra Medusa Inri",
       "url": "https://nachtfragment.de/index.php/artists/in-mitra-medusa-inri",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "5728e55149cfbbbc80f9",
-          "artist_slug": "in-mitra-medusa-inri",
-          "artist_name": "In Mitra Medusa Inri",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/TuFlJH6QqoE?si=aLLrkwTBjiLWAqD3",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T22:59:47+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "5728e55149cfbbbc80f9",
-        "artist_slug": "in-mitra-medusa-inri",
-        "artist_name": "In Mitra Medusa Inri",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/TuFlJH6QqoE?si=aLLrkwTBjiLWAqD3",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T22:59:47+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "incirrina": {
       "name": "Incirrina",
       "url": "https://nachtfragment.de/index.php/artists/incirrina",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "d14cdb004efe4d8c5883",
-          "artist_slug": "incirrina",
-          "artist_name": "Incirrina",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/EpNxJgUdPH0?si=QG30POoJdtZ2hvvh",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:05:32+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "d14cdb004efe4d8c5883",
-        "artist_slug": "incirrina",
-        "artist_name": "Incirrina",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/EpNxJgUdPH0?si=QG30POoJdtZ2hvvh",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:05:32+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "ist-ist": {
       "name": "IST IST",
       "url": "https://nachtfragment.de/index.php/artists/ist-ist",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "6a242697fba5ec9bb658",
-          "artist_slug": "ist-ist",
-          "artist_name": "IST IST",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/PJaIVRkKOCg?si=vRcQg9_qZy8WlpzN",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:05:40+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "6a242697fba5ec9bb658",
-        "artist_slug": "ist-ist",
-        "artist_name": "IST IST",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/PJaIVRkKOCg?si=vRcQg9_qZy8WlpzN",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:05:40+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "izol": {
       "name": "IżoL",
       "url": "https://nachtfragment.de/index.php/artists/izol",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "408bda5f8aaeb486eed8",
-          "artist_slug": "izol",
-          "artist_name": "IżoL",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/wWx6TSNsUbU?si=dhPMPJAmWDPDlX9e",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:05:48+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "408bda5f8aaeb486eed8",
-        "artist_slug": "izol",
-        "artist_name": "IżoL",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/wWx6TSNsUbU?si=dhPMPJAmWDPDlX9e",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:05:48+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "jean-luc-loret": {
       "name": "J'ean-Luc Loret",
       "url": "https://nachtfragment.de/index.php/artists/jean-luc-loret",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "2b027998138f84a51d9a",
-          "artist_slug": "jean-luc-loret",
-          "artist_name": "J'ean-Luc Loret",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/JCSylxoWqZM?si=UgBrwGrrcxZWMdZE",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:05:54+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "2b027998138f84a51d9a",
-        "artist_slug": "jean-luc-loret",
-        "artist_name": "J'ean-Luc Loret",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/JCSylxoWqZM?si=UgBrwGrrcxZWMdZE",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:05:54+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "j-lmusic": {
       "name": "J-LMusic",
       "url": "https://nachtfragment.de/index.php/artists/j-lmusic",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "9228890fcc8c3ac4785a",
-          "artist_slug": "j-lmusic",
-          "artist_name": "J-LMusic",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/JCSylxoWqZM?si=2Z8sLCbc4JmFOgqE",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:04+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "9228890fcc8c3ac4785a",
-        "artist_slug": "j-lmusic",
-        "artist_name": "J-LMusic",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/JCSylxoWqZM?si=2Z8sLCbc4JmFOgqE",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:04+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "jahrund": {
       "name": "Jahrund",
       "url": "https://nachtfragment.de/index.php/artists/jahrund",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "75a344413ca70e7bbf75",
-          "artist_slug": "jahrund",
-          "artist_name": "Jahrund",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/MrhHTEgRt8M?si=QR1BTYwAKjkTkHZH",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:11+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "75a344413ca70e7bbf75",
-        "artist_slug": "jahrund",
-        "artist_name": "Jahrund",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/MrhHTEgRt8M?si=QR1BTYwAKjkTkHZH",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:11+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "julia-holter": {
       "name": "Julia Holter",
       "url": "https://nachtfragment.de/index.php/artists/julia-holter",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "51761bf75d66c46e5f9e",
-          "artist_slug": "julia-holter",
-          "artist_name": "Julia Holter",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/mL7ihzEA_FU?si=_yWL0AL5l_ZU3NRL",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:18+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "51761bf75d66c46e5f9e",
-        "artist_slug": "julia-holter",
-        "artist_name": "Julia Holter",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/mL7ihzEA_FU?si=_yWL0AL5l_ZU3NRL",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:18+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "julien-k": {
       "name": "Julien-K",
@@ -3077,43 +1961,7 @@
       "name": "Kiss of the Whip",
       "url": "https://nachtfragment.de/index.php/artists/kiss-of-the-whip",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "bac780208e068eeac122",
-          "artist_slug": "kiss-of-the-whip",
-          "artist_name": "Kiss of the Whip",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/heODF-TS8OE?si=pDBcTLIxXvdiELsA",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:31+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "bac780208e068eeac122",
-        "artist_slug": "kiss-of-the-whip",
-        "artist_name": "Kiss of the Whip",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/heODF-TS8OE?si=pDBcTLIxXvdiELsA",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:31+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "kontravoid": {
       "name": "Kontravoid",
@@ -3156,253 +2004,37 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/kontravoid-europe-fall-tour-2026/"
         }
-      ],
-      "videos": [
-        {
-          "id": "77013b85d2471aad5cec",
-          "artist_slug": "kontravoid",
-          "artist_name": "Kontravoid",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/3R8YwrDU-vc?si=FcWVwOc1861z0GJz",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:37+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "77013b85d2471aad5cec",
-        "artist_slug": "kontravoid",
-        "artist_name": "Kontravoid",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/3R8YwrDU-vc?si=FcWVwOc1861z0GJz",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:37+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "kopetti": {
       "name": "Kopetti",
       "url": "https://nachtfragment.de/index.php/artists/kopetti",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "caab345c23f8d221c8a8",
-          "artist_slug": "kopetti",
-          "artist_name": "Kopetti",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/fuHhI3mdmeg?si=B0br80FK8FXmwwTI",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:38+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "caab345c23f8d221c8a8",
-        "artist_slug": "kopetti",
-        "artist_name": "Kopetti",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/fuHhI3mdmeg?si=B0br80FK8FXmwwTI",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:38+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "korine": {
       "name": "Korine",
       "url": "https://nachtfragment.de/index.php/artists/korine",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "c706801f34a53d9d2061",
-          "artist_slug": "korine",
-          "artist_name": "Korine",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/hF8AdLbyfcs?si=So_RKv8Fso8uOUrA",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:45+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "c706801f34a53d9d2061",
-        "artist_slug": "korine",
-        "artist_name": "Korine",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/hF8AdLbyfcs?si=So_RKv8Fso8uOUrA",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:45+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "kurs-valuet": {
       "name": "Kurs Valüt",
       "url": "https://nachtfragment.de/index.php/artists/kurs-valuet",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "47bcb650745cd31c2253",
-          "artist_slug": "kurs-valuet",
-          "artist_name": "Kurs Valüt",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/MILP-me8paY?si=g-W9s0HrqZbBVBus",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:52+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "47bcb650745cd31c2253",
-        "artist_slug": "kurs-valuet",
-        "artist_name": "Kurs Valüt",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/MILP-me8paY?si=g-W9s0HrqZbBVBus",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:52+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "kaelan-mikla": {
       "name": "Kælan Mikla",
       "url": "https://nachtfragment.de/index.php/artists/kaelan-mikla",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "ad35aa15c00db2cef444",
-          "artist_slug": "kaelan-mikla",
-          "artist_name": "Kælan Mikla",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/9UtKIPS9sP4?si=QHYlXIbbLFnU2czt",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:06:59+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "ad35aa15c00db2cef444",
-        "artist_slug": "kaelan-mikla",
-        "artist_name": "Kælan Mikla",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/9UtKIPS9sP4?si=QHYlXIbbLFnU2czt",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:06:59+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "la-rissa-uk": {
       "name": "La Rissa uk",
       "url": "https://nachtfragment.de/index.php/artists/la-rissa-uk",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "2d7d8d31d93f7d519f8b",
-          "artist_slug": "la-rissa-uk",
-          "artist_name": "La Rissa uk",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/S89mH224UHA?si=os1xaBJ2wRcH6Wfs",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:07:06+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "2d7d8d31d93f7d519f8b",
-        "artist_slug": "la-rissa-uk",
-        "artist_name": "La Rissa uk",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/S89mH224UHA?si=os1xaBJ2wRcH6Wfs",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:07:06+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "lana-del-rabies": {
       "name": "Lana Del Rabies",
@@ -3450,43 +2082,7 @@
       "name": "Last Grasp",
       "url": "https://nachtfragment.de/index.php/artists/last-grasp",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "42b1821f9f782da38a0f",
-          "artist_slug": "last-grasp",
-          "artist_name": "Last Grasp",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/omEGnW3w_aM?si=r2plNsGOK4XpGD3i",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:07:17+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "42b1821f9f782da38a0f",
-        "artist_slug": "last-grasp",
-        "artist_name": "Last Grasp",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/omEGnW3w_aM?si=r2plNsGOK4XpGD3i",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:07:17+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "lilinanna": {
       "name": "Lilinanna",
@@ -3502,127 +2098,19 @@
           "publisher": "SIDE-LINE",
           "url": "https://www.side-line.com/lilinanna-vampire-desire/"
         }
-      ],
-      "videos": [
-        {
-          "id": "a1de9bc314fab0d65b97",
-          "artist_slug": "lilinanna",
-          "artist_name": "Lilinanna",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/7aSnzC7-8iI?si=6phChRSE_d8tLuYg",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:07:23+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "a1de9bc314fab0d65b97",
-        "artist_slug": "lilinanna",
-        "artist_name": "Lilinanna",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/7aSnzC7-8iI?si=6phChRSE_d8tLuYg",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:07:23+00:00",
-        "auto_discovered": true
-      }
+      ]
     },
     "lowsunday": {
       "name": "LOWSUNDAY",
       "url": "https://nachtfragment.de/index.php/artists/lowsunday",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "85b7b25ddc2392af45ea",
-          "artist_slug": "lowsunday",
-          "artist_name": "LOWSUNDAY",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://youtu.be/E6hZds13_h8",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:07:30+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "85b7b25ddc2392af45ea",
-        "artist_slug": "lowsunday",
-        "artist_name": "LOWSUNDAY",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://youtu.be/E6hZds13_h8",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:07:30+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "loena": {
       "name": "LÖNA",
       "url": "https://nachtfragment.de/index.php/artists/loena",
       "events": [],
-      "news": [],
-      "videos": [
-        {
-          "id": "b477b838ad27d28b2723",
-          "artist_slug": "loena",
-          "artist_name": "LÖNA",
-          "title": "Video auf youtube",
-          "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/sC7HaVwww5o?si=QlY-5tFkRyXTfm1x",
-          "published_at": "",
-          "source": "Nachtfragment artist page",
-          "discovery_method": "official-link-crawl",
-          "artist_match": true,
-          "status": "auto_discovered",
-          "verified_official": false,
-          "discovered_at": "2026-12-23T23:07:36+00:00",
-          "auto_discovered": true
-        }
-      ],
-      "video": {
-        "id": "b477b838ad27d28b2723",
-        "artist_slug": "loena",
-        "artist_name": "LÖNA",
-        "title": "Video auf youtube",
-        "summary": "Direkt auf der Nachtfragment-Künstlerseite verlinkt.",
-        "platform": "youtube",
-        "url": "https://www.youtube.com/embed/sC7HaVwww5o?si=QlY-5tFkRyXTfm1x",
-        "published_at": "",
-        "source": "Nachtfragment artist page",
-        "discovery_method": "official-link-crawl",
-        "artist_match": true,
-        "status": "auto_discovered",
-        "verified_official": false,
-        "discovered_at": "2026-12-23T23:07:36+00:00",
-        "auto_discovered": true
-      }
+      "news": []
     },
     "martine": {
       "name": "MARTINÉ",
