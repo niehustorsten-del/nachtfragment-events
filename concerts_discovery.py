@@ -817,6 +817,14 @@ def main():
     for r in old_rows:
         if not isinstance(r,dict) or not r.get('id') or r.get('id') in bad_ids:
             continue
+        # Expired events are removed from the review queue for every source type,
+        # not only RSS. Known noisy calendars stay excluded until their parser is fixed.
+        if not valid_date(r.get('date')):
+            continue
+        source_url = str(r.get('source_url') or r.get('url') or '').lower()
+        source_name = str(r.get('source_name') or '').casefold()
+        if 'catastrophe-ballet.com' in source_url or 'catastrophe ballet' in source_name:
+            continue
         if r.get('source_type') == 'public_google_news_rss':
             old_text=str(r.get('artist',''))+' '+str(r.get('title',''))+' '+str(r.get('snippet',''))
             if NON_MUSIC_CONTEXT.search(old_text):
