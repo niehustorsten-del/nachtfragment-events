@@ -8,6 +8,7 @@ on:
       - 'build_artist_activity.py'
       # Artist registry changes refresh concerts and the shared Artist Activity feed.
       - 'data/artists.json'
+      - 'data/music-charts.json'
       - 'data/concert_sources.json'
       - '.github/workflows/concerts-update.yml'
   schedule:
