@@ -9,6 +9,7 @@ on:
       # Artist registry changes refresh concerts and the shared Artist Activity feed.
       - 'data/artists.json'
       - 'data/music-charts.json'
+      - 'data/nachtfragment.json'
       - 'data/concert_sources.json'
       - '.github/workflows/concerts-update.yml'
   schedule:
@@ -50,10 +51,11 @@ jobs:
           test -f data/artists.json
           test -f data/concert_sources.json
           test -f data/music-charts.json
+          test -f data/nachtfragment.json
           python - <<'PY'
           import json
           from pathlib import Path
-          for name in ("data/artists.json", "data/concert_sources.json", "data/music-charts.json"):
+          for name in ("data/artists.json", "data/concert_sources.json", "data/music-charts.json", "data/nachtfragment.json"):
               with Path(name).open(encoding="utf-8") as f:
                   obj = json.load(f)
               assert isinstance(obj, (dict, list)), name
