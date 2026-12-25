@@ -138,6 +138,37 @@ def load_sources():
     return out
 
 
+def load_festival_sources():
+    """Use verified festival entries in the Nachtfragment directory as lineup cross-check pages."""
+    data = load_json(ROOT / 'data' / 'nachtfragment.json', [])
+    out = []
+    seen = set()
+    for row in data if isinstance(data, list) else []:
+        if not isinstance(row, dict):
+            continue
+        kinds = row.get('type') or []
+        if isinstance(kinds, str):
+            kinds = [kinds]
+        categories = row.get('categories') or []
+        if isinstance(categories, str):
+            categories = [categories]
+        is_festival = (
+            str(row.get('record_type') or '').casefold() == 'festival'
+            or any('festival' in str(x).casefold() for x in kinds)
+            or any('festival' in str(x).casefold() for x in categories)
+        )
+        if not is_festival:
+            continue
+        url = canonical_url(row.get('source_url') or row.get('url') or row.get('website'))
+        if not url or url in seen:
+            continue
+        name = str(row.get('name') or 'Nachtfragment Festival-Eintrag').strip()
+        out.append({'url': url, 'name': name, 'artists': [], 'kind': 'festival_directory'})
+        seen.add(url)
+    print(f'Festival-Abgleich: {len(out)} Festival-/Line-up-Seiten aus data/nachtfragment.json geladen.')
+    return out
+
+
 def load_artist_search_domains():
     """Read configured artist-search URL templates (e.g. Songkick/Bandsintown)."""
     domains=[]
@@ -755,16 +786,18 @@ def main():
     artists=load_artists()
     if MAX_ARTISTS: artists=artists[:MAX_ARTISTS]
     sources=load_sources()
+    festival_sources=load_festival_sources()
     search_domains=load_artist_search_domains()
     pages=[]
     for a in artists:
         if a['page']: pages.append({'url':a['page'],'name':a['name'],'artists':[a['name']],'kind':'nachtfragment_artist_page'})
+    for s in festival_sources: pages.append(s)
     for s in sources: pages.append({'url':s['url'],'name':s['name'],'artists':s['artists'],'kind':'public_source'})
     unique=[]; seen=set()
     for p in pages:
         if p['url'] not in seen: unique.append(p); seen.add(p['url'])
     pages=unique[:MAX_PAGES]
-    print(f'Konfiguration: Künstler={len(artists)} öffentliche_Zusatzquellen={len(sources)} Suchdomains={search_domains or ["songkick.com", "bandsintown.com"]} Seiten={len(pages)} RSS={RSS_ENABLED} API_Key=False')
+    print(f'Konfiguration: Künstler={len(artists)} öffentliche_Zusatzquellen={len(sources)} Festival-Abgleichsseiten={len(festival_sources)} Suchdomains={search_domains or ["songkick.com", "bandsintown.com"]} Seiten={len(pages)} RSS={RSS_ENABLED} API_Key=False')
     old=load_json(CANDIDATES_FILE, {'candidates':[]})
     old_rows=old.get('candidates',[]) if isinstance(old,dict) else old if isinstance(old,list) else []
     status_obj=load_json(STATUS_FILE, {'statuses':{}})
@@ -783,7 +816,7 @@ def main():
             if not valid_date(r.get('date')):
                 continue
         by_id[r['id']]=r
-    stats={'pages_attempted':0,'pages_ok':0,'page_errors':0,'schema_events_seen':0,'accepted':0,'rejected_no_artist_match':0,'rejected_no_future_date':0,'rss_queries':0,'rss_feeds_ok':0,'rss_feed_errors':0,'rss_items_seen':0,'rss_rejected_no_artist_match':0,'rss_rejected_no_date':0,'rss_rejected_no_event_word':0,'rss_rejected_non_music_context':0,'html_event_cards_seen':0,'ical_feeds_ok':0,'ical_events_seen':0,'ical_candidates':0,'facebook_queries':0,'facebook_search_errors':0,'facebook_search_items_seen':0,'facebook_events_seen':0,'facebook_candidates':0}
+    stats={'pages_attempted':0,'pages_ok':0,'page_errors':0,'schema_events_seen':0,'accepted':0,'rejected_no_artist_match':0,'rejected_no_future_date':0,'rss_queries':0,'rss_feeds_ok':0,'rss_feed_errors':0,'rss_items_seen':0,'rss_rejected_no_artist_match':0,'rss_rejected_no_date':0,'rss_rejected_no_event_word':0,'rss_rejected_non_music_context':0,'html_event_cards_seen':0,'ical_feeds_ok':0,'ical_events_seen':0,'ical_candidates':0,'facebook_queries':0,'facebook_search_errors':0,'facebook_search_items_seen':0,'facebook_events_seen':0,'facebook_candidates':0,'festival_pages_checked':0,'festival_lineup_matches':0}
     # Keep a few real examples of RSS rejections in the Actions log, so filters can be tuned from evidence.
     rejection_samples = {'no_artist_match': [], 'no_event_word': [], 'no_date': [], 'non_music_context': []}
     def remember_rejection(reason, artist_name, item, combined):
@@ -802,6 +835,9 @@ def main():
         if not result['ok']:
             stats['page_errors']+=1; print(f"  FEHLER {n}/{len(pages)} {p['url']}: {result['reason']}"); continue
         raw=result['raw']; final=canonical_url(result['url']) or p['url']; found=[]
+        is_festival_page = p.get('kind') == 'festival_directory'
+        if is_festival_page:
+            stats['festival_pages_checked'] += 1
         if p.get('kind') == 'calendar_feed' or 'calendar' in result.get('content_type','') or final.lower().endswith(('.ics','.ical')):
             feed_events=parse_ical_events(raw); stats['ical_feeds_ok']+=1; stats['ical_events_seen']+=len(feed_events)
             for ev in feed_events:
@@ -851,9 +887,14 @@ def main():
             by_id[cid]={**prev,'id':cid,'artist':artist,'date':dt,'title':title or f'{artist} – Konzert','url':final,
                 'snippet':performer or p['name'],'venue':venue or prev.get('venue'),'city':city or prev.get('city'),'score':20,
                 'status':statuses.get(cid,prev.get('status','needs_review')),'first_seen':prev.get('first_seen') or stamp,'last_seen':stamp,
-                'source_type':'public_schema_org_event','review_required':True,'candidate_type':'structured_event',
-                'page_evidence_checked':True,'event_startdate_evidence':True}
+                'source_type':'public_festival_crosscheck_schema_event' if is_festival_page else 'public_schema_org_event',
+                'review_required':True,'candidate_type':'festival_lineup_crosscheck' if is_festival_page else 'structured_event',
+                'page_evidence_checked':True,'event_startdate_evidence':True,
+                'source_name':p['name'],'source_url':final,
+                'verification_note':'Künstlername und Festivaltermin auf einer im Nachtfragment-Verzeichnis geführten Festival-Seite gefunden; als Recherchehinweis gespeichert, nicht automatisch veröffentlicht.' if is_festival_page else prev.get('verification_note')}
             stats['accepted']+=1
+            if is_festival_page:
+                stats['festival_lineup_matches'] += 1
         html_cards=extract_html_event_cards(raw, final, artists)
         for card in html_cards:
             artist=card['artist']; dt=card['date']; title=card['title']; event_url=card['url']
@@ -861,12 +902,15 @@ def main():
             by_id[cid]={**prev,'id':cid,'artist':artist,'date':dt,'title':title,'url':event_url,
                 'snippet':card['snippet'],'venue':prev.get('venue'),'city':prev.get('city'),'score':12,
                 'status':statuses.get(cid,prev.get('status','needs_review')),'first_seen':prev.get('first_seen') or stamp,'last_seen':stamp,
-                'source_type':'public_html_event_card','review_required':True,'candidate_type':'html_event_card',
+                'source_type':'public_festival_crosscheck_html_card' if is_festival_page else 'public_html_event_card',
+                'review_required':True,'candidate_type':'festival_lineup_crosscheck' if is_festival_page else 'html_event_card',
                 'page_evidence_checked':True,'event_startdate_evidence':True,'source_name':p['name'],
-                'source_url':final,'verification_note':'Datum und Künstlername auf öffentlicher Kalenderseite gefunden; Veranstaltungsort/Stadt noch manuell prüfen.'}
+                'source_url':final,'verification_note':'Künstlername und Festivaltermin auf einer im Nachtfragment-Verzeichnis geführten Festival-Seite gefunden; als Recherchehinweis gespeichert, nicht automatisch veröffentlicht.' if is_festival_page else 'Datum und Künstlername auf öffentlicher Kalenderseite gefunden; Veranstaltungsort/Stadt noch manuell prüfen.'}
             stats['accepted']+=1
+            if is_festival_page:
+                stats['festival_lineup_matches'] += 1
         stats['html_event_cards_seen'] = stats.get('html_event_cards_seen',0)+len(html_cards)
-        print(f"  OK {n}/{len(pages)} {p['url']} | Schema.org-Events: {len(found)} | HTML-Eventkarten: {len(html_cards)}")
+        print(f"  OK {n}/{len(pages)} {p['url']} | Schema.org-Events: {len(found)} | HTML-Eventkarten: {len(html_cards)}" + (' | Festival-Line-up-Abgleich' if is_festival_page else ''))
         if PAUSE: time.sleep(PAUSE)
     # Search public news RSS for event announcements. A result is only kept when the
     # artist is explicitly named, the headline/snippet signals a live event, and an
@@ -961,6 +1005,7 @@ def main():
             if PAUSE: time.sleep(min(PAUSE,0.5))
 
     stamp=now_iso()
+    print(f"Festival-Abgleich Ergebnis: {stats['festival_pages_checked']} Seiten geprüft, {stats['festival_lineup_matches']} Künstler-/Termin-Treffer als redaktionelle Recherchehinweise.")
     rows=deduplicate_candidates(list(by_id.values()))
     rows=sorted(rows,key=lambda x:(x.get('date') or '9999',str(x.get('artist','')).casefold()))
     save_json(CANDIDATES_FILE,{'updated_at':stamp,'count':len(rows),'candidates':rows})
