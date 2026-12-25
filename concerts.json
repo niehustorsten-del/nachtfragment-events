@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T22:17:51+00:00",
+  "updated_at": "2026-12-25T22:23:36.475Z",
   "source": "Nachtfragment Concert Discovery",
-  "count": 24,
+  "count": 34,
   "events": [
     {
       "id": "0aa7e7b2f507e9aa",
@@ -14,6 +14,18 @@
       "source": "Hinfort – offizielle Künstlerseite"
     },
     {
+      "id": "agent-side-grinder-2027-01-08-molotow",
+      "artist": "Agent Side Grinder",
+      "date": "2027-01-08",
+      "title": "Agent Side Grinder + Then Comes Silence",
+      "url": "https://molotowclub.com/programm/programm.php",
+      "venue": "Molotow",
+      "city": "Hamburg",
+      "source": "Molotow – offizielles Konzertprogramm",
+      "status": "verified",
+      "category": "concert"
+    },
+    {
       "id": "fliehende-stuerme-2027-01-08",
       "artist": "Fliehende Stürme",
       "date": "2027-01-08",
@@ -24,6 +36,30 @@
       "source": "Broken Silence – Live on Tour",
       "status": "needs_verification",
       "category": "concert"
+    },
+    {
+      "id": "then-comes-silence-2027-01-08-molotow",
+      "artist": "Then Comes Silence",
+      "date": "2027-01-08",
+      "title": "Agent Side Grinder + Then Comes Silence",
+      "url": "https://molotowclub.com/programm/programm.php",
+      "venue": "Molotow",
+      "city": "Hamburg",
+      "source": "Molotow – offizielles Konzertprogramm",
+      "status": "verified",
+      "category": "concert"
+    },
+    {
+      "id": "agent-side-grinder-2027-01-09-owls-n-bats",
+      "artist": "Agent Side Grinder",
+      "date": "2027-01-09",
+      "title": "Owls'n'Bats Winterfest 2027",
+      "url": "https://www.stadthalle-detmold.de/veranstaltungen/kalender/veranstaltung/owlsnbats-winterfest-1/",
+      "venue": "Stadthalle Detmold",
+      "city": "Detmold",
+      "source": "Stadthalle Detmold – offizielles Festivalprogramm",
+      "status": "verified",
+      "category": "festival"
     },
     {
       "id": "fliehende-stuerme-2027-01-09",
@@ -48,6 +84,42 @@
       "source": "Festivalhopper",
       "status": "listed_check_organizer",
       "category": "festival"
+    },
+    {
+      "id": "then-comes-silence-2027-01-09-owls-n-bats",
+      "artist": "Then Comes Silence",
+      "date": "2027-01-09",
+      "title": "Owls'n'Bats Winterfest 2027",
+      "url": "https://www.stadthalle-detmold.de/veranstaltungen/kalender/veranstaltung/owlsnbats-winterfest-1/",
+      "venue": "Stadthalle Detmold",
+      "city": "Detmold",
+      "source": "Stadthalle Detmold – offizielles Festivalprogramm",
+      "status": "verified",
+      "category": "festival"
+    },
+    {
+      "id": "agent-side-grinder-2027-01-10-kulttempel",
+      "artist": "Agent Side Grinder",
+      "date": "2027-01-10",
+      "title": "Then Comes Silence + Agent Side Grinder",
+      "url": "https://www.kulttempel.com/",
+      "venue": "Kulttempel",
+      "city": "Oberhausen",
+      "source": "Kulttempel – offizieller Veranstaltungskalender",
+      "status": "verified",
+      "category": "concert"
+    },
+    {
+      "id": "then-comes-silence-2027-01-10-kulttempel",
+      "artist": "Then Comes Silence",
+      "date": "2027-01-10",
+      "title": "Then Comes Silence + Agent Side Grinder",
+      "url": "https://www.kulttempel.com/",
+      "venue": "Kulttempel",
+      "city": "Oberhausen",
+      "source": "Kulttempel – offizieller Veranstaltungskalender",
+      "status": "verified",
+      "category": "concert"
     },
     {
       "id": "fliehende-stuerme-2027-01-22",
@@ -164,6 +236,18 @@
       "category": "festival"
     },
     {
+      "id": "potochkine-2027-03-20-etropolis",
+      "artist": "Potochkine",
+      "date": "2027-03-20",
+      "title": "E-tropolis Festival 2027",
+      "url": "https://etropolis-festival.de/en/act/potochkine/",
+      "venue": "Turbinenhalle",
+      "city": "Oberhausen",
+      "source": "E-tropolis Festival – offizielle Artist-/Line-up-Seite",
+      "status": "verified",
+      "category": "festival"
+    },
+    {
       "id": "fliehende-stuerme-2027-03-25",
       "artist": "Fliehende Stürme",
       "date": "2027-03-25",
@@ -184,6 +268,30 @@
       "venue": "Astra Kulturhaus",
       "city": "Berlin",
       "source": "Bandsintown"
+    },
+    {
+      "id": "zanias-2027-05-06-out-of-line-weekender",
+      "artist": "Zanias",
+      "date": "2027-05-06",
+      "title": "Out Of Line Weekender 2027",
+      "url": "https://www.outoflineshop.de/back-catalogue/s/suicide-commando/out-of-line-weekender-2027-do-06-05-27-berlin-dayticket.html",
+      "venue": "Astra Kulturhaus",
+      "city": "Berlin",
+      "source": "Out Of Line – offizieller Tagesplan Donnerstag",
+      "status": "verified",
+      "category": "festival"
+    },
+    {
+      "id": "hinfort-2027-05-08-out-of-line-weekender",
+      "artist": "Hinfort",
+      "date": "2027-05-08",
+      "title": "Out Of Line Weekender 2027",
+      "url": "https://www.outoflineshop.de/back-catalogue/out-of-line-weekender-2027-sa-08-05-27-berlin-dayticket.html",
+      "venue": "Astra Kulturhaus",
+      "city": "Berlin",
+      "source": "Out Of Line – offizieller Tagesplan Samstag",
+      "status": "verified",
+      "category": "festival"
     },
     {
       "id": "lana-del-rabies-2027-05-08",
@@ -253,6 +361,18 @@
       "city": "Köln",
       "source": "Official festival website",
       "status": "date_confirmed_lineup_pending",
+      "category": "festival"
+    },
+    {
+      "id": "darkways-2027-07-25-amphi",
+      "artist": "Darkways",
+      "date": "2027-07-25",
+      "title": "Amphi Festival 2027",
+      "url": "https://amphi-festival.de/en/act/darkways/",
+      "venue": "Tanzbrunnen",
+      "city": "Köln",
+      "source": "Amphi Festival – offizielle Artist-/Line-up-Seite",
+      "status": "verified",
       "category": "festival"
     },
     {
