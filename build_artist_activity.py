@@ -5,6 +5,7 @@ import json, re
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
 
 ROOT=Path(__file__).resolve().parent
 ARTISTS_FILE=ROOT/"data"/"artists.json"
@@ -73,6 +74,23 @@ def valid_video_url(platform,url):
         return host=="bandcamp.com" and bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I))
     return False
 
+YOUTUBE_TITLE_CACHE={}
+
+def youtube_oembed_title(url):
+    if url in YOUTUBE_TITLE_CACHE:
+        return YOUTUBE_TITLE_CACHE[url]
+    title=""
+    try:
+        endpoint="https://www.youtube.com/oembed?format=json&url="+__import__("urllib.parse",fromlist=["quote"]).quote(url,safe="")
+        request=Request(endpoint,headers={"User-Agent":"NachtfragmentArtistActivity/1.0"})
+        with urlopen(request,timeout=5) as response:
+            payload=json.loads(response.read(65536).decode("utf-8","replace"))
+        title=str(payload.get("title") or "").strip()
+    except Exception:
+        title=""
+    YOUTUBE_TITLE_CACHE[url]=title
+    return title
+
 def main():
     artists=load_artists()
     concert_data=load_json(CONCERTS_FILE,{})
@@ -138,7 +156,17 @@ def main():
             platform=str(item.get("platform") or "").casefold()
             if platform not in {"youtube","instagram","facebook","bandcamp"} or not valid_video_url(platform,video_url): continue
             if any(v.get("url")==video_url for v in approved_videos): continue
-            approved_videos.append({**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False})
+            video_item={**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False}
+            if platform=="youtube":
+                actual_title=youtube_oembed_title(video_url) or title.strip()
+                generic_title=re.fullmatch(re.escape(artist["name"])+r"\s*[·–-]\s*(?:Youtube|YouTube) Veröffentlichung",actual_title,re.I)
+                if generic_title:
+                    actual_title=""
+                if actual_title:
+                    video_item["title"]=actual_title
+                    video_item["artist_name"]=artist["name"]
+                    video_item["display_title"]=artist["name"]+" – "+actual_title
+            approved_videos.append(video_item)
         curated=curated_videos.get(slug,[])
         if isinstance(curated,dict):
             curated=[curated]
@@ -159,7 +187,7 @@ def main():
             artist["video"]=artist["videos"][0]
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
-    output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
+    output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"calendar_event_count":len([e for e in concert_data.get("events",[]) if isinstance(e,dict) and str(e.get("date") or "")[:10]>=today]),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
     OUTPUT_FILE.parent.mkdir(parents=True,exist_ok=True)
     temp=OUTPUT_FILE.with_suffix(".json.tmp")
     temp.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
