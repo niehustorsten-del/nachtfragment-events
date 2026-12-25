@@ -61,7 +61,7 @@ def video_identity(platform,url):
   if not vid and host=="fb.watch":vid=path.strip("/")
   return ("facebook",vid) if vid else None
  if platform=="bandcamp":
-  m=re.search(r"/EmbeddedPlayer/(track|album)=(\\d+)",path,re.I)
+  m=re.search(r"/EmbeddedPlayer/(track|album)=(\d+)",path,re.I)
   return ("bandcamp",m.group(1).lower(),m.group(2)) if m else None
  return None
 class PageLinks(HTMLParser):
