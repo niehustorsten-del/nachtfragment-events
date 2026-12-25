@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T18:31:55+00:00",
+  "updated_at": "2026-12-25T19:16:53+00:00",
   "artist_count": 19,
   "verified_count": 4,
   "retained_count": 0,
-  "checked_candidates": 223,
-  "next_index": 76,
+  "checked_candidates": 239,
+  "next_index": 106,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -176,7 +176,7 @@
       "artist": "Mitra Mitra",
       "artist_slug": "mitra-mitra",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:03:04+00:00"
+      "checked_at": "2026-12-25T19:16:53+00:00"
     },
     "mouth-ulcers": {
       "url": "https://www.therespiratorysystem.com/glossary/oral-cavity/",
@@ -195,7 +195,7 @@
       "artist": "Mouth Ulcers",
       "artist_slug": "mouth-ulcers",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:03:04+00:00"
+      "checked_at": "2026-12-25T19:16:53+00:00"
     },
     "sexsomnia": {
       "url": "https://www.sleepfoundation.org/parasomnias/sexsomnia",
@@ -320,7 +320,7 @@
       "artist": "Modele",
       "artist_slug": "modele",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:03:04+00:00"
+      "checked_at": "2026-12-25T19:16:53+00:00"
     },
     "siie": {
       "url": "https://siie.nlaredo.tecnm.mx/",
@@ -405,9 +405,8 @@
       ],
       "artist": "REIN",
       "artist_slug": "rein",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-24T19:34:43+00:00",
-      "last_check_at": "2026-12-24T21:29:32+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-25T19:16:53+00:00"
     },
     "excubitors": {
       "url": "https://excubitors.de/",
