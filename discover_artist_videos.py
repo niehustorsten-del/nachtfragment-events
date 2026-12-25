@@ -43,6 +43,27 @@ def platform_url(raw,base=""):
  elif platform=="bandcamp":valid=bool(re.search(r"/EmbeddedPlayer/(?:track|album)=\d+",path,re.I))
  if not valid:return None
  return platform,urlunsplit(("https",p.netloc,path,p.query,""))
+def video_identity(platform,url):
+ try:
+  p=urlsplit(str(url or ""));host=(p.hostname or "").lower().removeprefix("www.");path=p.path or "/";q=parse_qs(p.query)
+ except ValueError:return None
+ if platform=="youtube":
+  m=re.search(r"/(?:embed|shorts|live)/([A-Za-z0-9_-]{11})",path)
+  vid=m.group(1) if m else (q.get("v") or [None])[0]
+  if not vid and host=="youtu.be":vid=path.strip("/").split("/")[0]
+  return ("youtube",vid) if vid else None
+ if platform=="instagram":
+  m=re.search(r"/(?:reel|reels|p|tv)/([A-Za-z0-9_-]+)",path,re.I)
+  return ("instagram",m.group(1)) if m else None
+ if platform=="facebook":
+  m=re.search(r"/(?:reel|videos?)/([A-Za-z0-9._-]+)",path,re.I) or re.search(r"/[^/]+/videos/([A-Za-z0-9._-]+)",path,re.I)
+  vid=m.group(1) if m else (q.get("v") or [None])[0]
+  if not vid and host=="fb.watch":vid=path.strip("/")
+  return ("facebook",vid) if vid else None
+ if platform=="bandcamp":
+  m=re.search(r"/EmbeddedPlayer/(track|album)=(\\d+)",path,re.I)
+  return ("bandcamp",m.group(1).lower(),m.group(2)) if m else None
+ return None
 class PageLinks(HTMLParser):
  def __init__(self):
   super().__init__(convert_charrefs=True);self.links=[];self.meta=[];self.title=False;self.title_text=[]
@@ -135,6 +156,7 @@ def main():
   try:
    final,parser=fetch_page(artist["page"])
    # Follow only outbound links that are actually published on this artist's Nachtfragment portrait.
+   manual_page_video_ids=set()
    external=[]
    for raw in parser.links:
     target=urljoin(final,raw);h=host(target)
@@ -142,16 +164,17 @@ def main():
     hit=platform_url(target)
     if hit:
      platform,link=hit
-     key=(artist["slug"],link)
-     if key not in by_url:
-      title=artist["name"]+" · "+platform.capitalize()+" Veröffentlichung"
-      by_url[key]={"id":hashlib.sha256((artist["slug"]+"|"+link).encode()).hexdigest()[:20],"artist_slug":artist["slug"],"artist_name":artist["name"],"title":title,"summary":"Direkt auf dem Nachtfragment-Künstlerporträt verlinkt.","platform":platform,"url":link,"published_at":"","source":"Nachtfragment artist page","discovery_method":"official-link-crawl","artist_match":True,"status":"auto_discovered","verified_official":False,"discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")};added+=1
+     identity=video_identity(platform,link)
+     if identity:manual_page_video_ids.add(identity)
      continue
     profile=profile_url(target)
     if profile:
      external.append(profile[1])
      if profile[0]=="bandcamp" and urlsplit(profile[1]).path.strip("/")=="":external.append(profile[1].rstrip("/")+"/music")
     elif h not in SOCIAL_HOSTS:external.append(target)
+   # Remove stale crawler entries for videos already embedded by the Nachtfragment editor.
+   if manual_page_video_ids:
+    by_url={key:item for key,item in by_url.items() if key[0]!=artist["slug"] or video_identity(str(item.get("platform") or ""),str(item.get("url") or "")) not in manual_page_video_ids}
    # Follow artist profiles as well as official websites. Public profile pages may expose their video permalinks or embeds.
    # Bandcamp artist profiles are prioritized and both the landing page and /music listing are checked.
    external=sorted(dict.fromkeys(external),key=lambda u:(0 if host(u).endswith("bandcamp.com") else 1,u))
@@ -166,6 +189,7 @@ def main():
      site_url,site_parser=fetch_page(website);checked+=1
      title=" ".join(site_parser.title_text).strip() or (artist["name"]+" · Artist profile")
      for platform,link in video_links(site_url,site_parser):
+      if video_identity(platform,link) in manual_page_video_ids:continue
       key=(artist["slug"],link)
       if key in by_url:continue
       by_url[key]={"id":hashlib.sha256((artist["slug"]+"|"+link).encode()).hexdigest()[:20],"artist_slug":artist["slug"],"artist_name":artist["name"],"title":title[:300],"summary":"Öffentlicher Video- oder Bandcamp-Player auf einem Künstlerprofil oder einer Website, die direkt im Nachtfragment-Künstlerporträt verlinkt ist.","platform":platform,"url":link,"published_at":"","source":"Artist profile or website linked from Nachtfragment artist page","discovery_method":"official-link-crawl","artist_match":True,"status":"auto_discovered","verified_official":False,"discovered_at":datetime.now(timezone.utc).isoformat(timespec="seconds")};added+=1
