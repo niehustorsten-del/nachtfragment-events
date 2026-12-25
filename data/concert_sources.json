@@ -1,6 +1,6 @@
 {
-  "version": "1.3",
-  "updated_at": "2026-11-16",
+  "version": "1.4",
+  "updated_at": "2026-12-25",
   "purpose": "Erweiterte öffentliche Quellenbasis inklusive gezielter Suche nach öffentlich indexierten Facebook-Veranstaltungen.",
   "important": "Facebook-Treffer sind ausschließlich Recherchekandidaten. Keine Umgehung von Login-Schranken und keine automatische Veröffentlichung ohne unabhängige Prüfung.",
   "sources": [
@@ -156,8 +156,9 @@
         "minimal wave",
         "synth wave"
       ],
-      "priority": "high",
-      "notes": "Kuratiertes Berlin-Agendaformat mit Verweisen auf Venue-Quellen; Termine einzeln prüfen."
+      "priority": "disabled",
+      "notes": "Vorläufig deaktiviert: Der aktuelle HTML-Kartenparser übernimmt generischen Seitentext als Konzerttreffer. Erst nach Anpassung und Test des Parsers wieder aktivieren.",
+      "enabled": false
     },
     {
       "name": "Dark Synthesis – internationale Tourdaten",
