@@ -49,10 +49,11 @@ jobs:
           test -f concerts_discovery.py
           test -f data/artists.json
           test -f data/concert_sources.json
+          test -f data/music-charts.json
           python - <<'PY'
           import json
           from pathlib import Path
-          for name in ("data/artists.json", "data/concert_sources.json"):
+          for name in ("data/artists.json", "data/concert_sources.json", "data/music-charts.json"):
               with Path(name).open(encoding="utf-8") as f:
                   obj = json.load(f)
               assert isinstance(obj, (dict, list)), name
