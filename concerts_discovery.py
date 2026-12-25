@@ -795,9 +795,10 @@ def main():
     sources=load_sources()
     festival_sources=load_festival_sources()
     search_domains=load_artist_search_domains()
+    # Nachtfragment artist profile pages are directory entries, not concert sources.
+    # Keep their artist names in the discovery pool, but only fetch external calendars,
+    # configured public event sources, and festival lineup pages.
     pages=[]
-    for a in artists:
-        if a['page']: pages.append({'url':a['page'],'name':a['name'],'artists':[a['name']],'kind':'nachtfragment_artist_page'})
     for s in festival_sources: pages.append(s)
     for s in sources: pages.append({'url':s['url'],'name':s['name'],'artists':s['artists'],'kind':'public_source'})
     unique=[]; seen=set()
@@ -866,10 +867,6 @@ def main():
             print(f"  OK {n}/{len(pages)} {p['url']} | iCalendar-Termine: {len(feed_events)} | passende Künstler: {stats['ical_candidates']}")
             if PAUSE: time.sleep(PAUSE)
             continue
-        if p.get('kind') == 'nachtfragment_artist_page':
-            for discovered in discover_event_links(raw, final, p['name']):
-                if discovered['url'] not in seen and len(pages) < MAX_PAGES:
-                    pages.append(discovered); seen.add(discovered['url'])
         for obj in jsonld_objects(raw): found.extend(events_in(obj))
         stats['pages_ok']+=1; stats['schema_events_seen']+=len(found)
         for ev in found:
