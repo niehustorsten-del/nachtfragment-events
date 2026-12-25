@@ -159,7 +159,8 @@ def main():
             video_item={**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False}
             if platform=="youtube":
                 actual_title=youtube_oembed_title(video_url) or title.strip()
-                generic_title=re.fullmatch(re.escape(artist["name"])+r"\s*[·–-]\s*(?:Youtube|YouTube) Veröffentlichung",actual_title,re.I)
+                generic_title=(re.fullmatch(re.escape(artist["name"])+r"\s*[·–-]\s*(?:Youtube|YouTube) Veröffentlichung",actual_title,re.I)
+                    or norm(actual_title)==norm(artist["name"]))
                 if generic_title:
                     actual_title=""
                 if actual_title:
