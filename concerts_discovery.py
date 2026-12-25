@@ -710,9 +710,11 @@ def publishable_candidate(row):
     url = canonical_url(row.get('url'))
     if not artist or not title or not url:
         return False
-    # Structured Event markup is strongest evidence. RSS candidates need a direct
-    # non-Google source link plus both venue and city; otherwise keep them as candidates.
-    if row.get('source_type') == 'public_schema_org_event':
+    # Structured Event markup and explicit festival line-up cards are publishable
+    # when the artist, future event date and source page were all verified.
+    if row.get('source_type') in ('public_schema_org_event',
+                                  'public_festival_crosscheck_schema_event',
+                                  'public_festival_crosscheck_html_card'):
         return bool(row.get('page_evidence_checked') and row.get('event_startdate_evidence'))
     if row.get('source_type') == 'public_html_event_card':
         parts = urlsplit(url)
@@ -767,8 +769,13 @@ def publish_concerts(candidates, stamp):
             'url': canonical_url(row.get('url')),
             'venue': str(row.get('venue') or '').strip() or None,
             'city': str(row.get('city') or '').strip() or None,
-            'source': str(row.get('source_name') or ('Nachtfragment Künstler-/Veranstaltungsseite'
-                         if row.get('source_type') == 'public_schema_org_event' else 'Öffentliche Konzertmeldung')),
+            'source': str(row.get('source_name') or (
+                'Nachtfragment Festival-Line-up-Abgleich'
+                if row.get('source_type') in ('public_festival_crosscheck_schema_event',
+                                              'public_festival_crosscheck_html_card')
+                else 'Nachtfragment Künstler-/Veranstaltungsseite'
+                if row.get('source_type') == 'public_schema_org_event'
+                else 'Öffentliche Konzertmeldung')),
         }
         if key not in events_by_key:
             published_now += 1
