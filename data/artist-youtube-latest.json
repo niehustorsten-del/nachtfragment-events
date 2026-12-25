@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:48:47+00:00",
+  "updated_at": "2026-12-25T18:13:14+00:00",
   "artists": {
     "twin-tribes": {
       "video_id": "PnoAMzMV95s",
@@ -8,6 +8,14 @@
       "url": "https://www.youtube.com/watch?v=PnoAMzMV95s",
       "channel_url": "https://www.youtube.com/@TwinTribes/videos",
       "checked_at": "2026-12-24T17:12:10+00:00"
+    },
+    "sleek-teeth": {
+      "video_id": "B3BKTtkH_F4",
+      "title": "Sleek Teeth - Same (Official Music Video)",
+      "published_at": "2025-06-24",
+      "url": "https://www.youtube.com/watch?v=B3BKTtkH_F4",
+      "channel_url": "https://www.youtube.com/@sleekteeth",
+      "checked_at": "2026-12-25T18:13:03+00:00"
     }
   }
 }
