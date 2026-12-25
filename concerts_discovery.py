@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
 ARTISTS_FILE = ROOT / 'data' / 'artists.json'
+CHARTS_FILE = ROOT / 'data' / 'music-charts.json'
 SOURCES_FILE = ROOT / 'data' / 'concert_sources.json'
 CANDIDATES_FILE = ROOT / 'data' / 'concert_candidates.json'
 CONCERTS_FILE = ROOT / 'concerts.json'
@@ -88,6 +89,26 @@ def load_artists():
         if key not in seen:
             result.append({'name': name, 'page': canonical_url(page)})
             seen.add(key)
+
+    # Chart artists are an additional discovery pool for live dates. They are
+    # searched for public event announcements, but chart/release entries are
+    # never converted into concert records themselves.
+    chart_obj = load_json(CHARTS_FILE, {})
+    chart_tracks = rows_from(chart_obj, ('tracks', 'artists', 'items'))
+    chart_added = 0
+    for track in chart_tracks:
+        if not isinstance(track, dict):
+            continue
+        name = str(track.get('artist') or track.get('name') or '').strip()
+        if not name or len(name) > 100 or SKIP_NAME.search(name):
+            continue
+        key = name.casefold()
+        if key in seen:
+            continue
+        result.append({'name': name, 'page': '', 'discovery_source': 'nachtfragment_music_charts'})
+        seen.add(key)
+        chart_added += 1
+    print(f'Chart-Erweiterung: {chart_added} zusätzliche Künstler aus data/music-charts.json geladen.')
     return result
 
 def load_sources():
