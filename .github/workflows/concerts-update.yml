@@ -30,7 +30,7 @@ concurrency:
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v5
@@ -69,11 +69,11 @@ jobs:
       - name: Öffentliche Künstler- und Szenekalender durchsuchen
         env:
           CONCERTS_MAX_ARTISTS: "0"
-          CONCERTS_MAX_PAGE_CHECKS: "240"
-          CONCERTS_QUERY_PAUSE: "0.6"
-          CONCERTS_RSS_ENABLED: "0"
+          CONCERTS_MAX_PAGE_CHECKS: "360"
+          CONCERTS_QUERY_PAUSE: "0.35"
+          CONCERTS_RSS_ENABLED: "1"
           FACEBOOK_EVENTS_ENABLED: "1"
-          CONCERTS_RSS_RESULTS: "18"
+          CONCERTS_RSS_RESULTS: "30"
         run: python concerts_discovery.py
 
       - name: Internationale Dark-Music-Szene durchsuchen
