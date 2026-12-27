@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T14:21:06+00:00",
+  "updated_at": "2026-12-27T21:52:35+00:00",
   "artist_count": 148,
   "checked_artists": 50,
-  "next_index": 132,
+  "next_index": 34,
   "search_batch_size": 50,
-  "checked_linked_sites": 446,
+  "checked_linked_sites": 384,
   "added_candidates": 0,
   "candidate_count": 4723,
   "approval_required": false,
@@ -75584,5 +75584,7 @@
       "verified_official": false,
       "discovered_at": "2026-12-23T22:57:38+00:00"
     }
-  ]
+  ],
+  "added_bandcamp_profiles": 0,
+  "bandcamp_profile_count": 12
 }

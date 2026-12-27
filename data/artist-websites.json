@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T14:21:06+00:00",
-  "artist_count": 20,
-  "verified_count": 6,
+  "updated_at": "2026-12-27T21:52:35+00:00",
+  "artist_count": 21,
+  "verified_count": 4,
   "retained_count": 0,
-  "checked_candidates": 171,
-  "next_index": 136,
+  "checked_candidates": 220,
+  "next_index": 18,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -35,7 +35,7 @@
       "artist": "Ayria",
       "artist_slug": "ayria",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-25T17:41:59+00:00"
+      "checked_at": "2026-12-27T21:52:35+00:00"
     },
     "customs": {
       "url": "https://www.cbp.gov/",
@@ -278,7 +278,7 @@
       "artist": "VeRa",
       "artist_slug": "vera",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-25T17:41:59+00:00"
+      "checked_at": "2026-12-27T21:52:35+00:00"
     },
     "zanias": {
       "url": "https://www.zanias-music.com/",
@@ -299,7 +299,7 @@
       "artist": "Zanias",
       "artist_slug": "zanias",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-25T17:41:59+00:00"
+      "checked_at": "2026-12-27T21:52:35+00:00"
     },
     "modele": {
       "url": "https://www.modelemusic.com/",
@@ -452,6 +452,31 @@
       "artist_slug": "selofan",
       "discovered_by": "Bing RSS",
       "checked_at": "2026-12-27T14:21:06+00:00"
+    },
+    "athamay": {
+      "url": "https://www.athamay.com/",
+      "domain": "athamay.com",
+      "title": "Athamay - Band",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.athamay.com/blog-feed.xml",
+        "https://www.athamay.com/feed/",
+        "https://www.athamay.com/feed",
+        "https://www.athamay.com/rss.xml",
+        "https://www.athamay.com/feed.xml",
+        "https://www.athamay.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://www.athamay.com/tour",
+        "https://www.athamay.com/media",
+        "https://www.athamay.com/post/new-live-date-confirmed",
+        "https://www.athamay.com/post/new-live-dates"
+      ],
+      "artist": "Athamay",
+      "artist_slug": "athamay",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-27T21:52:35+00:00"
     }
   }
 }
