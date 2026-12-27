@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:35:00+00:00",
+  "updated_at": "2026-12-27T17:48:11.446Z",
   "scope": "worldwide_dark_music_scene",
   "count": 4,
   "stats": {
@@ -27,9 +27,9 @@
       ],
       "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
       "source_name": "Bandsintown",
-      "status": "needs_review",
-      "review_required": true,
-      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "years-of-denial-2027-07-30",
@@ -48,9 +48,9 @@
       ],
       "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
       "source_name": "Bandsintown",
-      "status": "needs_review",
-      "review_required": true,
-      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "years-of-denial-2027-09-25",
@@ -69,9 +69,9 @@
       ],
       "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
       "source_name": "Bandsintown",
-      "status": "needs_review",
-      "review_required": true,
-      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "years-of-denial-2027-11-19",
@@ -90,9 +90,9 @@
       ],
       "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
       "source_name": "Bandsintown",
-      "status": "needs_review",
-      "review_required": true,
-      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     }
   ]
 }
