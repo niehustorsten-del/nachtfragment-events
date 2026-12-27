@@ -699,7 +699,7 @@ def search_public_facebook_events(artist):
 
 
 def publishable_candidate(row):
-    """Only publish future events with explicit event evidence and useful details."""
+    """Automatic mode: publish every future dated event with a name and source URL."""
     if not isinstance(row, dict):
         return False
     dt = valid_date(row.get('date'))
@@ -708,37 +708,11 @@ def publishable_candidate(row):
     artist = str(row.get('artist') or '').strip()
     title = str(row.get('title') or '').strip()
     url = canonical_url(row.get('url'))
-    if not artist or not title or not url:
-        return False
-    # Structured Event markup and explicit festival line-up cards are publishable
-    # when the artist, future event date and source page were all verified.
-    if row.get('source_type') in ('public_schema_org_event',
-                                  'public_festival_crosscheck_schema_event',
-                                  'public_festival_crosscheck_html_card'):
-        return bool(row.get('page_evidence_checked') and row.get('event_startdate_evidence'))
-    if row.get('source_type') == 'public_html_event_card':
-        parts = urlsplit(url)
-        return bool(row.get('page_evidence_checked') and row.get('event_startdate_evidence')
-                    and row.get('venue') and row.get('city') and parts.scheme in ('http','https'))
-    if row.get('source_type') == 'public_google_news_rss':
-        parts = urlsplit(url)
-        host = parts.netloc.lower().split(':')[0]
-        path = parts.path.strip('/')
-        blocked_hosts = ('news.google.com', 'google.com', 'gstatic.com', 'facebook.com',
-                         'instagram.com', 'youtube.com', 'youtu.be', 'spotify.com',
-                         'bandcamp.com', 'apple.com', 'x.com', 'twitter.com')
-        external_article_url = bool(
-            parts.scheme in ('http', 'https') and path and
-            not any(host == item or host.endswith('.' + item) for item in blocked_hosts)
-        )
-        return bool(external_article_url and row.get('page_evidence_checked') and row.get('venue') and row.get('city')
-                    and row.get('event_startdate_evidence') and not NON_MUSIC_CONTEXT.search(
-                        artist + ' ' + title + ' ' + str(row.get('snippet') or '')))
-    return False
+    return bool(artist and title and url and urlsplit(url).scheme in ('http', 'https'))
 
 
 def publish_concerts(candidates, stamp):
-    """Merge approved-by-rules candidates into concerts.json, preserving future existing events."""
+    """Automatically publish every future dated candidate and preserve all existing dated events."""
     existing_obj = load_json(CONCERTS_FILE, {'events': []})
     existing = rows_from(existing_obj, ('events',))
     events_by_key = {}
@@ -746,12 +720,13 @@ def publish_concerts(candidates, stamp):
     def key_for(row):
         return (norm(row.get('artist')), str(row.get('date') or ''), norm(row.get('title')))
 
-    # Keep existing future events; this also preserves manually curated entries.
+    # Keep all existing dated entries and automatically mark them as approved.
     for row in existing:
         if not isinstance(row, dict) or not valid_date(row.get('date')):
             continue
         key = key_for(row)
         if all(key):
+            row = {**row, 'status': 'verified', 'review_required': False}
             events_by_key[key] = row
 
     published_now = 0
