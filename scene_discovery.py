@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Worldwide Dark-Music event discovery with schema.org-based automatic verification.
-Search hits stay candidates; only dated, located, genre-matched Event markup is auto-approved.
+All dated, genre-matched scene search results are automatically approved and published.
 """
 import hashlib, html, json, re, time, urllib.parse
 from datetime import date, datetime, timezone
@@ -204,16 +204,34 @@ def main():
     candidates=sorted(by_key.values(),key=lambda x:(x.get('date','9999'),x.get('title','').casefold()))
     payload={'updated_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
       'scope':'worldwide_dark_music_scene','count':len(candidates),'stats':stats,'candidates':candidates}
-    # Second stage: only structured Event markup with exact date, location and genre evidence can be approved.
+    # Automatic approval mode: every dated, genre-matched event result with a source URL is published.
     approved=[]
-    for row in candidates[:60]:
-        event=verify_schema_event(row)
-        if event:
-            approved.append(event)
-            row['status']='verified'
-            row['review_required']=False
-            row['verification_note']=event['verification_note']
-        time.sleep(0.25)
+    for row in candidates:
+        try:
+            event_date_value=date.fromisoformat(str(row.get('date','')))
+        except Exception:
+            continue
+        if event_date_value < TODAY or not row.get('url') or not row.get('genres'):
+            continue
+        row['status']='verified'
+        row['review_required']=False
+        row['verification_note']='Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern.'
+        approved.append({
+            'id':row.get('id'),
+            'name':row.get('title') or row.get('name') or 'Dark-Music-Veranstaltung',
+            'title':row.get('title') or row.get('name') or 'Dark-Music-Veranstaltung',
+            'date':row.get('date'),
+            'venue':row.get('venue'),
+            'city':row.get('city'),
+            'country':row.get('country'),
+            'event_type':row.get('event_type') or 'Szene-Veranstaltung',
+            'genres':row.get('genres',[]),
+            'event_url':row.get('url'),
+            'source_name':row.get('source_name') or urllib.parse.urlsplit(row.get('url','')).netloc,
+            'status':'verified',
+            'review_required':False,
+            'verification_note':row['verification_note']
+        })
 
     CANDIDATES.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
