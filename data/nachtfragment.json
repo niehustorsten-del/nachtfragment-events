@@ -7466,7 +7466,7 @@
     "quality_status": "red",
     "quality_label": "🔴 Termin nicht aktuell",
     "quality_note": "Kein aktueller bzw. wiederkehrender Terminindikator vorhanden.",
-    "quality_checked_at": "2026-12-20T10:10:30.417084+00:00"
+    "quality_checked_at": "2026-12-27T11:11:19.115910+00:00"
   },
   {
     "id": "directory-831e2591d0b26f",
@@ -9925,7 +9925,7 @@
     "quality_status": "green",
     "quality_label": "🟢 geprüft / relevante Veranstaltung",
     "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
-    "quality_checked_at": "2026-12-20T10:10:30.417084+00:00"
+    "quality_checked_at": "2026-12-27T11:11:19.115910+00:00"
   },
   {
     "id": "directory-b9bed8776281ca",
@@ -11212,7 +11212,7 @@
     "quality_status": "green",
     "quality_label": "🟢 geprüft / relevante Veranstaltung",
     "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
-    "quality_checked_at": "2026-12-20T10:10:30.417084+00:00"
+    "quality_checked_at": "2026-12-27T11:11:19.115910+00:00"
   },
   {
     "id": "directory-ddbbcc69ac7313",
@@ -11730,5 +11730,614 @@
     "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Darkwave+Music+Magazine+%7C+About+Other+Voices%2C+Barcelona%2C+Spanien",
     "google_maps_status": "search_link",
     "geocoded": false
+  },
+  {
+    "id": "directory-feae2878cb7d70",
+    "record_type": "shop",
+    "name": "Devil Fashion – gothic clothing, dresses, coats, corsets",
+    "city": null,
+    "country_name": null,
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://metal-shop.eu/z/devil-fashion",
+    "source_url": "https://metal-shop.eu/z/devil-fashion",
+    "description": "Devil Fashion is an alternative clothing brand that, by its own account, has been around since 2012. It draws on Victorian fashion, post-punk, steampunk and ...",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 7,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt"
+    ],
+    "auto_sources": [
+      "https://metal-shop.eu/z/devil-fashion"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Devil+Fashion+%E2%80%93+gothic+clothing%2C+dresses%2C+coats%2C+corsets",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Devil+Fashion+%E2%80%93+gothic+clothing%2C+dresses%2C+coats%2C+corsets",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-46a320851c9e21",
+    "record_type": "shop",
+    "name": "Darkstore - Gothic Kleidung online bestellen oder im ...",
+    "city": "Berlin",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://darkstore.de",
+    "source_url": "https://darkstore.de",
+    "description": "Darkstore - Dein Gothic Shop in Berlin! Seit über 20 Jahren Kompetenz in Gothic Kleidung, Schuhen, Schmuck und Accessoires, bestellen oder im Laden in Berlin. ...",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://darkstore.de"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Darkstore+-+Gothic+Kleidung+online+bestellen+oder+im+...%2C+Berlin%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Darkstore+-+Gothic+Kleidung+online+bestellen+oder+im+...%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-e6135e9acedc5d",
+    "record_type": "shop",
+    "name": "Independent Record Store | Vinyl, CDs, Books + Merch",
+    "city": "Berlin",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core"
+    ],
+    "url": "https://roughtrade.com/en-de",
+    "source_url": "https://roughtrade.com/en-de",
+    "description": "Buy and pre-order vinyl records, books + merchandise online from Rough Trade, independent purveyors of great music, since 1976.",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://roughtrade.com/en-de"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Independent+Record+Store+%7C+Vinyl%2C+CDs%2C+Books+%2B+Merch%2C+Berlin%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Independent+Record+Store+%7C+Vinyl%2C+CDs%2C+Books+%2B+Merch%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-6ba74ab9b67a8a",
+    "record_type": "shop",
+    "name": "Best Record Shops in Europe: 2027 City Guide - RTS.FM",
+    "city": "Berlin",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "darkwave_wave"
+    ],
+    "szenerelevanz_labels": [
+      "🌑 Darkwave / Wave"
+    ],
+    "url": "https://rts.fm/blog/best-record-shops-in-europe-2026",
+    "source_url": "https://rts.fm/blog/best-record-shops-in-europe-2026",
+    "description": "As of 18 November 2026, the European record shops with the strongest evidence behind them are Hard Wax in Berlin, Rush Hour in Amsterdam, ...",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://rts.fm/blog/best-record-shops-in-europe-2026"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Best+Record+Shops+in+Europe%3A+2027+City+Guide+-+RTS.FM%2C+Berlin%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Best+Record+Shops+in+Europe%3A+2027+City+Guide+-+RTS.FM%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-b11b39bf0cb780",
+    "record_type": "shop",
+    "name": "The 10 best record stores in Berlin",
+    "city": "Berlin",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial"
+    ],
+    "url": "https://faroutmagazine.co.uk/the-10-best-record-stores-in-berlin",
+    "source_url": "https://faroutmagazine.co.uk/the-10-best-record-stores-in-berlin",
+    "description": "Berlin has a rich and varied musical heritage. In this article, we're going to show you 10 of the best record stores the city has to offer.",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://faroutmagazine.co.uk/the-10-best-record-stores-in-berlin"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+10+best+record+stores+in+Berlin%2C+Berlin%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=The+10+best+record+stores+in+Berlin%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-50a6de720718f7",
+    "record_type": "club",
+    "name": "Goth club nights across Europe, part 3: seven nights ...",
+    "city": "Manchester",
+    "country_name": "Polen",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave"
+    ],
+    "url": "https://instagram.com/p/Df9pcoMAgkq",
+    "source_url": "https://instagram.com/p/Df9pcoMAgkq",
+    "description": "Expect 10 DJs, 5 hosts, a special live performance by IARA NAGA and three rooms to explore, including a dedicated goth room and goth karaoke.",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 8,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://instagram.com/p/Df9pcoMAgkq"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Goth+club+nights+across+Europe%2C+part+3%3A+seven+nights+...%2C+Manchester%2C+Polen",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Goth+club+nights+across+Europe%2C+part+3%3A+seven+nights+...%2C+Manchester%2C+Polen",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-32603eb2bfc37b",
+    "record_type": "bar",
+    "name": "Gothic Bars & Music Venues",
+    "city": "Berlin",
+    "country_name": "Deutschland",
+    "type": [
+      "bar"
+    ],
+    "categories": [
+      "Gothic-Bar"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://rockbarlegends.com/genres/gothic",
+    "source_url": "https://rockbarlegends.com/genres/gothic",
+    "description": "Browse 4 venues featuring Gothic, Cellar bar and concert venue in Wola focused on rock, metal, gothic and alternative music. Alternative 112 bars Indie 60 bars",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://rockbarlegends.com/genres/gothic"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gothic+Bars+%26+Music+Venues%2C+Berlin%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Gothic+Bars+%26+Music+Venues%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-e02c563c11fbe7",
+    "record_type": "bar",
+    "name": "Alternative Scene",
+    "city": "Vienna",
+    "country_name": "Deutschland",
+    "type": [
+      "bar"
+    ],
+    "categories": [
+      "Gothic-Bar"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://theeuropeanbarguide.com/alternative-scene",
+    "source_url": "https://theeuropeanbarguide.com/alternative-scene",
+    "description": "Away from the see-and-be-seen crowd, different from the great many generic cookie cutter venues, these pubs and bars offer a slice of sub-culture or the ...",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 9,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://theeuropeanbarguide.com/alternative-scene"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alternative+Scene%2C+Vienna%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Alternative+Scene%2C+Vienna%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-9dc6c2842bb43a",
+    "record_type": "magazine",
+    "name": "Orkus",
+    "city": "Toronto",
+    "country_name": "Deutschland",
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Orkus",
+    "source_url": "https://en.wikipedia.org/wiki/Orkus",
+    "description": "Orkus is a monthly German music and culture magazine published by the Zoomia Media Group. Despite its subtitle (\"Gothic - romantic - industrial - electro\") ...",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://en.wikipedia.org/wiki/Orkus"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Orkus%2C+Toronto%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Orkus%2C+Toronto%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-ec7ffc4eee650d",
+    "record_type": "magazine",
+    "name": "ElektroSpank - FMA - Home",
+    "city": "Malta",
+    "country_name": "Malta",
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://elektrospank.com",
+    "source_url": "https://elektrospank.com",
+    "description": "ElektroSpank FMA is an online music magazine about the darkest side of our lives. We write about Gothic, industrial, dark wave and all of their sub genres.",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 12,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://elektrospank.com"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ElektroSpank+-+FMA+-+Home%2C+Malta%2C+Malta",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=ElektroSpank+-+FMA+-+Home%2C+Malta%2C+Malta",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-2299efd9b67747",
+    "record_type": "magazine",
+    "name": "Darkwave Music Magazine & Post-Punk Online Radio",
+    "city": "Madrid",
+    "country_name": null,
+    "type": [
+      "magazine"
+    ],
+    "categories": [
+      "Dark-Music-Magazin"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://other-voices.com",
+    "source_url": "https://other-voices.com",
+    "description": "Independent darkwave music magazine and 24/7 post-punk radio. Album reviews, live reports, interviews and underground alternative culture worldwide.",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 11,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt"
+    ],
+    "auto_sources": [
+      "https://other-voices.com"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Darkwave+Music+Magazine+%26+Post-Punk+Online+Radio%2C+Madrid",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Darkwave+Music+Magazine+%26+Post-Punk+Online+Radio%2C+Madrid",
+    "google_maps_status": "search_link",
+    "geocoded": false
+  },
+  {
+    "id": "directory-5f6bed466d5611",
+    "record_type": "shop",
+    "name": "Black",
+    "city": "London",
+    "country_name": "Deutschland",
+    "type": [
+      "shop"
+    ],
+    "categories": [
+      "Gothic-Laden"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://blackmagazin.com",
+    "source_url": "https://blackmagazin.com",
+    "description": null,
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_link_sources_v1",
+    "confidence_score": 9,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://www.andre-fuhrmann.de/link_verschiedenes.html",
+      "https://blackmagazin.com"
+    ],
+    "discovered_at": "2026-12-27T11:11:19.115910+00:00",
+    "last_source_check": "2026-12-27T11:11:19.115910+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Black%2C+London%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Black%2C+London%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false,
+    "discovery_source_name": "Andre Fuhrmann – Dark Music Linkpage"
   }
 ]

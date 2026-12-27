@@ -1,5 +1,175 @@
 [
   {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Black",
+    "city": "London",
+    "source": "https://blackmagazin.com",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Darkwave Music Magazine & Post-Punk Online Radio",
+    "city": "Madrid",
+    "source": "https://other-voices.com",
+    "score": 11
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "ElektroSpank - FMA - Home",
+    "city": "Malta",
+    "source": "https://elektrospank.com",
+    "score": 12
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "magazine",
+    "name": "Orkus",
+    "city": "Toronto",
+    "source": "https://en.wikipedia.org/wiki/Orkus",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "bar",
+    "name": "Alternative Scene",
+    "city": "Vienna",
+    "source": "https://theeuropeanbarguide.com/alternative-scene",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "bar",
+    "name": "Gothic Bars & Music Venues",
+    "city": "Berlin",
+    "source": "https://rockbarlegends.com/genres/gothic",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Goth club nights across Europe, part 3: seven nights ...",
+    "city": "Manchester",
+    "source": "https://instagram.com/p/Df9pcoMAgkq",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "The 10 best record stores in Berlin",
+    "city": "Berlin",
+    "source": "https://faroutmagazine.co.uk/the-10-best-record-stores-in-berlin",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Best Record Shops in Europe: 2027 City Guide - RTS.FM",
+    "city": "Berlin",
+    "source": "https://rts.fm/blog/best-record-shops-in-europe-2026",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Independent Record Store | Vinyl, CDs, Books + Merch",
+    "city": "Berlin",
+    "source": "https://roughtrade.com/en-de",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Darkstore - Gothic Kleidung online bestellen oder im ...",
+    "city": "Berlin",
+    "source": "https://darkstore.de",
+    "score": 8
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Devil Fashion – gothic clothing, dresses, coats, corsets",
+    "city": null,
+    "source": "https://metal-shop.eu/z/devil-fashion",
+    "score": 7
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate_web_search",
+    "name": "Startseite - Amphi Festival 2027 - Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "https://amphi-festival.de/",
+    "score": 13
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate_web_search",
+    "name": "Go Goth • European Gothic Festivals & Concerts",
+    "city": "Leipzig",
+    "source": "https://go-goth.eu/",
+    "score": 11
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "source_error",
+    "source": "https://www.plage-noire.de/",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Köln",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Essen",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Hamburg",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate",
+    "name": "Anne Clark & Band - Edge Of Silence Tour - Berlin",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-27T11:11:19.115910+00:00",
+    "type": "candidate",
+    "name": "Wave Indies Night #7 (Einlass 21:00 Uhr)",
+    "city": "",
+    "source": "https://darkandalternativeworld.de/veranstaltungen/",
+    "score": 7
+  },
+  {
     "timestamp": "2026-12-20T10:10:30.417084+00:00",
     "type": "directory_imported",
     "record_type": "magazine",
