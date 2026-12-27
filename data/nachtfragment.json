@@ -7466,7 +7466,7 @@
     "quality_status": "red",
     "quality_label": "🔴 Termin nicht aktuell",
     "quality_note": "Kein aktueller bzw. wiederkehrender Terminindikator vorhanden.",
-    "quality_checked_at": "2026-12-27T11:11:19.115910+00:00"
+    "quality_checked_at": "2026-12-27T18:46:46.387339+00:00"
   },
   {
     "id": "directory-831e2591d0b26f",
@@ -9925,7 +9925,7 @@
     "quality_status": "green",
     "quality_label": "🟢 geprüft / relevante Veranstaltung",
     "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
-    "quality_checked_at": "2026-12-27T11:11:19.115910+00:00"
+    "quality_checked_at": "2026-12-27T18:46:46.387339+00:00"
   },
   {
     "id": "directory-b9bed8776281ca",
@@ -11212,7 +11212,7 @@
     "quality_status": "green",
     "quality_label": "🟢 geprüft / relevante Veranstaltung",
     "quality_note": "Verifizierter Szene-Eintrag mit Quelle und aktuellem bzw. wiederkehrendem Terminindikator.",
-    "quality_checked_at": "2026-12-27T11:11:19.115910+00:00"
+    "quality_checked_at": "2026-12-27T18:46:46.387339+00:00"
   },
   {
     "id": "directory-ddbbcc69ac7313",
@@ -12339,5 +12339,61 @@
     "google_maps_status": "search_link",
     "geocoded": false,
     "discovery_source_name": "Andre Fuhrmann – Dark Music Linkpage"
+  },
+  {
+    "id": "directory-147cddae08a8c2",
+    "record_type": "club",
+    "name": "Schlagwort: Frankfurt",
+    "city": "Berlin",
+    "country_name": "Deutschland",
+    "type": [
+      "club"
+    ],
+    "categories": [
+      "Gothic-Club"
+    ],
+    "szenerelevanz": [
+      "gothic_core",
+      "darkwave_wave",
+      "ebm_industrial",
+      "dark_electro_futurepop",
+      "postpunk_deathrock",
+      "alternative_darkrock"
+    ],
+    "szenerelevanz_labels": [
+      "🖤 Gothic Core",
+      "🌑 Darkwave / Wave",
+      "⚡ EBM / Industrial",
+      "🧪 Dark Electro / Futurepop",
+      "🕷️ Post-Punk / Deathrock",
+      "🎸 Alternative / Dark Rock"
+    ],
+    "url": "https://dark-party.de/tag/frankfurt",
+    "source_url": "https://dark-party.de/tag/frankfurt",
+    "description": "DJ Dead Stefan & DJ Evangel präsentieren einen düsteren Abend im Nachtleben Club Eine Party wie ihr sie aus den 90ern & frühen 2000ern in Erinnerung habt? Als ...",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "aktivitaet": "active",
+    "aktivitaet_label": "🟢 aktuell aktiv",
+    "discovery_status": "published",
+    "auto_discovered": true,
+    "auto_importer": "directory_v5",
+    "confidence_score": 10,
+    "confidence_reasons": [
+      "Originalseite erfolgreich abgerufen",
+      "Kategorie auf Originalseite bestätigt",
+      "Ort erkannt",
+      "Land erkannt"
+    ],
+    "auto_sources": [
+      "https://dark-party.de/tag/frankfurt"
+    ],
+    "discovered_at": "2026-12-27T18:46:46.387339+00:00",
+    "last_source_check": "2026-12-27T18:46:46.387339+00:00",
+    "online_only": false,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Schlagwort%3A+Frankfurt%2C+Berlin%2C+Deutschland",
+    "google_maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=Schlagwort%3A+Frankfurt%2C+Berlin%2C+Deutschland",
+    "google_maps_status": "search_link",
+    "geocoded": false
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-27T18:46:46.387339+00:00",
+    "type": "directory_imported",
+    "record_type": "club",
+    "name": "Schlagwort: Frankfurt",
+    "city": "Berlin",
+    "source": "https://dark-party.de/tag/frankfurt",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-27T18:46:46.387339+00:00",
+    "type": "directory_imported",
+    "record_type": "shop",
+    "name": "Goth and alternative fashion in the heart of NRW, Germany ! If ...",
+    "city": "Essen",
+    "source": "https://facebook.com/darkages.de/posts/goth-and-alternative-fashion-in-the-heart-of-nrw-germany-if-youre-looking-for-a/1486900046803558",
+    "score": 9
+  },
+  {
+    "timestamp": "2026-12-27T18:46:46.387339+00:00",
+    "type": "source_error",
+    "source": "https://www.plage-noire.de/",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
     "timestamp": "2026-12-27T11:11:19.115910+00:00",
     "type": "directory_imported",
     "record_type": "shop",
