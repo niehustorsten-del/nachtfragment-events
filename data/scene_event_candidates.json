@@ -1,13 +1,12 @@
 {
-  "updated_at": "2026-12-27T17:48:11.446Z",
+  "updated_at": "2026-12-27T17:59:02+00:00",
   "scope": "worldwide_dark_music_scene",
   "count": 4,
   "stats": {
-    "queries": 35,
-    "results": 350,
+    "queries": 43,
+    "results": 421,
     "dated_candidates": 0,
-    "search_errors": 0,
-    "manual_seeded_review_candidates": 4
+    "search_errors": 0
   },
   "candidates": [
     {
@@ -29,7 +28,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     },
     {
       "id": "years-of-denial-2027-07-30",
@@ -50,7 +49,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     },
     {
       "id": "years-of-denial-2027-09-25",
@@ -71,7 +70,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     },
     {
       "id": "years-of-denial-2027-11-19",
@@ -92,7 +91,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     }
   ]
 }

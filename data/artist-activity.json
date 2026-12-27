@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T17:28:39+00:00",
+  "updated_at": "2026-12-27T17:59:05+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
-  "calendar_event_count": 34,
+  "calendar_event_count": 40,
   "news_count": 47,
   "artists": {
     "2dcat": {

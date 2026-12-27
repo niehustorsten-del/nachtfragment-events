@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:48:06.768Z",
+  "updated_at": "2026-12-27T17:59:02+00:00",
   "scope": "international_dark_music_scene",
   "count": 18,
   "events": [
@@ -45,7 +45,7 @@
     },
     {
       "id": "years-of-denial-2027-01-23",
-      "name": "Years of Denial",
+      "name": "Years of Denial · Transbordeur",
       "title": "Years of Denial · Transbordeur",
       "date": "2027-01-23",
       "venue": "Transbordeur",
@@ -62,7 +62,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     },
     {
       "id": "berlin-darknights-2027",
@@ -288,7 +288,7 @@
     },
     {
       "id": "years-of-denial-2027-07-30",
-      "name": "Years of Denial",
+      "name": "Years of Denial · Restaurang Mastmagasinet",
       "title": "Years of Denial · Restaurang Mastmagasinet",
       "date": "2027-07-30",
       "venue": "Restaurang Mastmagasinet",
@@ -305,7 +305,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     },
     {
       "id": "mera-luna-2027",
@@ -352,7 +352,7 @@
     },
     {
       "id": "years-of-denial-2027-09-25",
-      "name": "Years of Denial",
+      "name": "Years of Denial · Kantine am Berghain",
       "title": "Years of Denial · Kantine am Berghain",
       "date": "2027-09-25",
       "venue": "Kantine am Berghain",
@@ -369,11 +369,11 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     },
     {
       "id": "years-of-denial-2027-11-19",
-      "name": "Years of Denial",
+      "name": "Years of Denial · Synchrone",
       "title": "Years of Denial · Synchrone",
       "date": "2027-11-19",
       "venue": "Synchrone",
@@ -390,7 +390,7 @@
       "source_name": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
     }
   ]
 }
