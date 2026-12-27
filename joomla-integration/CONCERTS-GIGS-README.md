@@ -1,25 +1,23 @@
-# Konzerte & Gigs – Joomla-Einbindung
+# Konzerte & Gigs – gemeinsame Joomla-Einbindung
 
-Diese Datei bindet die Nachtfragment-Konzertübersicht als responsiven HTML-/CSS-/JavaScript-Block in Joomla ein.
+Die Joomla-Seite **https://nachtfragment.de/index.php/konzerte-gigs** ist der zentrale Einstieg für sämtliche Nachtfragment-Veranstaltungen. Konzerttermine und internationale Dark-Music-Szene-Events werden in einer gemeinsamen Übersicht dargestellt.
 
-## Datei
-- `concerts.html` – vollständiger Quellstand der eigenständigen GitHub-Pages-Seite.
-- `joomla-integration/concerts-gigs.html` – Joomla-Einbindung ohne iframe.
-- Datenquelle: [data/concert_candidates.json](../data/concert_candidates.json)
+## Joomla-Code
+- `joomla-integration/concerts-gigs.html` – vollständiger HTML-/CSS-/JavaScript-Block für den Joomla-Beitrag.
+- Die Einbindung lädt drei Datenquellen:
+  - `data/concert_candidates.json` – Konzert- und Gig-Funde
+  - `data/scene_events.json` – redaktionell freigegebene internationale Szene-Events
+  - `data/scene_event_candidates.json` – internationale Recherchekandidaten
 
-## Einbau
-1. `concerts-gigs.html` öffnen und den gesamten Inhalt kopieren.
-2. In Joomla einen Beitrag oder ein eigenes HTML-Modul anlegen.
-3. Den Code in einen Editor-/Modulbereich einfügen, der JavaScript zulässt. Joomla-Textfilter oder Editor können Script-Tags entfernen; gegebenenfalls einen geeigneten Custom-HTML-Ansatz verwenden.
-4. Beitrag speichern und einen Menüpunkt „Konzerte & Gigs“ darauf verweisen lassen.
+## Einbau / Aktualisierung
+Den vollständigen Inhalt von `concerts-gigs.html` in den bestehenden Joomla-Beitrag **Konzerte & Gigs** übernehmen. Der Beitrag bleibt die einzige öffentliche Seite für diesen Bereich. Eine separate Szene-Events-Seite wird nicht mehr verwendet.
 
-## Datenlogik und redaktionelle Sicherheit
-- Die Einbindung lädt `data/concert_candidates.json` direkt aus dem GitHub-Repository.
-- Standardmäßig werden nur Einträge mit `status: "verified"` und `review_required: false` angezeigt.
-- Ungeprüfte Hinweise bleiben standardmäßig verborgen. Über die optionale Checkbox können sie eingeblendet werden; sie sind dann ausdrücklich als nicht redaktionell bestätigt markiert.
-- Vergangene oder ungültige Datumsangaben werden nicht angezeigt.
-- Die Einbindung veröffentlicht oder verändert keine Daten und greift nicht in GitHub Actions oder Updater ein.
-- Es gibt derzeit keine separate `concerts.json`; daher verwendet das Joomla-Modul bewusst die vorhandene Kandidatendatei.
+## Anzeige und redaktionelle Sicherheit
+- Alle freigegebenen Einträge erscheinen gemeinsam.
+- Ungeprüfte Konzert- und Szenefunde sind standardmäßig ausgeblendet.
+- Über die Checkbox können Recherchefunde ausdrücklich eingeblendet werden; sie sind als ungeprüft markiert.
+- Vergangene und ungültige Datumsangaben werden nicht angezeigt.
+- Die Einbindung verändert keine Daten und greift nicht in die redaktionelle Freigabe ein.
+- Die bestehende Konzertsuche und der Zeitraumfilter gelten für beide Bereiche.
 
-## Hinweise
-Die Anzeige kann nur so aktuell und vollständig sein wie die zugrunde liegende Datenquelle. Termine vor Ticketkauf und Anreise immer über die verlinkte Künstler-, Veranstalter- oder Venue-Seite prüfen. Die eigenständige GitHub-Pages-Seite bleibt unverändert.
+Vor Ticketkauf und Anreise bitte immer die verlinkte Künstler-, Veranstalter- oder Venue-Seite prüfen.
