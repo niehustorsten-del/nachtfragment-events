@@ -44,6 +44,7 @@
     const root=document.getElementById('nf-concerts');if(!root||root.dataset.ready)return;root.dataset.ready='1';
     const BASE='https://raw.githubusercontent.com/niehustorsten-del/nachtfragment-events/main/';
     const SOURCES=[
+      {url:'concerts.json',kind:'concert-feed'},
       {url:'data/concert_candidates.json',kind:'concert'},
       {url:'data/scene_events.json',kind:'scene'},
       {url:'data/scene_event_candidates.json',kind:'scene-review'}
@@ -91,7 +92,7 @@
         const genres=Array.isArray(e.genres)?e.genres.join(' · '):clean(e.genre);
         if(genres)tags.append(make('span','nf-tag',genres));
         if(clean(e.source_name))tags.append(make('span','nf-tag',clean(e.source_name)));
-        if(review)tags.lastChild.classList.add('review');
+        if(review)tags.firstChild.classList.add('review');
         card.append(tags);
         const url=safeUrl(e.event_url)||safeUrl(e.url)||safeUrl(e.source_url)||safeUrl(e.link);
         if(url){const actions=make('div','nf-actions');const a=make('a','',review?'Fundstelle prüfen ↗':'Veranstaltung / Quelle öffnen ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);card.append(actions)}
@@ -102,7 +103,7 @@
     }
     async function init(){
       const results=await Promise.all(SOURCES.map(async source=>{
-        try{const r=await fetch(BASE+source.url+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(source.url+' HTTP '+r.status);const data=await r.json();updated.push(data.updated_at);return rowsOf(data,source.kind).map(e=>({...e,_kind:source.kind,_review:source.kind==='scene-review'||e.review_required===true||e.status==='needs_review'||(source.kind==='concert'&&e.status!=='verified')}));}
+        try{const r=await fetch(BASE+source.url+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(source.url+' HTTP '+r.status);const data=await r.json();updated.push(data.updated_at);return rowsOf(data,source.kind).map(e=>{const approved=['verified','date_confirmed','date_confirmed_lineup_pending','lineup_announced'].includes(String(e.status||'').toLowerCase())||e.review_required===false;return {...e,_kind:source.kind,_review:source.kind==='scene-review'||e.review_required===true||e.status==='needs_review'||(source.kind==='concert-feed'&&!approved)||(source.kind==='concert'&&!approved)};});}
         catch(err){console.warn('Nachtfragment Quelle nicht erreichbar:',source.url,err);return[]}
       }));
       events=results.flat();
