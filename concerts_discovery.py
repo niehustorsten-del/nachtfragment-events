@@ -466,6 +466,56 @@ def resolve_google_news_url(url):
     return useful[0] if useful else original
 
 
+def preferred_event_url(source_url, artist_name, event_title):
+    """Prefer the artist, venue, festival or concrete ticket page over PR/news articles."""
+    source_url = canonical_url(source_url)
+    if not source_url:
+        return ''
+    source_host = urlsplit(source_url).netloc.lower().removeprefix('www.')
+    source_path = urlsplit(source_url).path.casefold()
+    # Direct event/calendar pages are already the preferred destination.
+    if re.search(r'/(events?|gigs?|shows?|tour|termine|konzerte|calendar|line-?up)(/|$)', source_path):
+        return source_url
+    result = fetch_text(source_url, 'text/html,application/xhtml+xml,*/*;q=0.8')
+    if not result.get('ok'):
+        return source_url
+    raw = html.unescape(result.get('raw', ''))
+    blocked = ('facebook.com','instagram.com','tiktok.com','youtube.com','youtu.be',
+               'spotify.com','soundcloud.com','bandcamp.com','apple.com','x.com','twitter.com')
+    ticket_hosts = ('ticketmaster.','eventbrite.','dice.fm','ticketweb.','eventim.',
+                    'seetickets.','ticket.io','universe.com','ra.co')
+    event_markers = ('/event','/events','/gig','/gigs','/show','/shows','/concert',
+                     '/konzert','/tickets','/tour','/live','/calendar','/termine')
+    candidates = []
+    for match in re.finditer(r'(?is)<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', raw):
+        href = html.unescape(match.group(1)).strip()
+        label = re.sub(r'(?s)<[^>]+>', ' ', html.unescape(match.group(2)))
+        label = re.sub(r'\s+', ' ', label).strip()
+        link = canonical_url(urljoin(result.get('url') or source_url, href))
+        if not link:
+            continue
+        parts = urlsplit(link)
+        host = parts.netloc.lower().removeprefix('www.')
+        if host == source_host or any(host == x or host.endswith('.' + x) for x in blocked):
+            continue
+        if host.endswith('google.com') or host.endswith('bing.com'):
+            continue
+        clue = (label + ' ' + parts.path).casefold()
+        eventish = any(marker in parts.path.casefold() for marker in event_markers)
+        ticketish = any(hint in host for hint in ticket_hosts)
+        artist_match = bool(artist_name and mentioned(artist_name, label + ' ' + link))
+        title_words = [w for w in re.findall(r'[a-z0-9]{4,}', event_title.casefold()) if w not in {'live','tour','concert','konzert','tickets'}]
+        title_match = sum(1 for w in title_words if w in clue) >= min(2, len(title_words)) if title_words else False
+        label_event = bool(re.search(r'\b(tickets?|event|veranstaltung|konzert|concert|gig|live|tour|line.?up|dates)\b', clue, re.I))
+        if not (eventish or ticketish or (label_event and (artist_match or title_match))):
+            continue
+        score = (100 if eventish else 0) + (80 if artist_match else 0) + (60 if title_match else 0) + (45 if ticketish else 0) + (25 if label_event else 0)
+        candidates.append((score, link))
+    if not candidates:
+        return source_url
+    candidates.sort(key=lambda item: (-item[0], len(item[1])))
+    return candidates[0][1]
+
 def parse_rss_date(text):
     """Extract an explicit event date from result text; never use RSS publication date as gig date."""
     text=html.unescape(re.sub(r'<[^>]+>',' ',str(text or '')))
@@ -971,6 +1021,9 @@ def main():
                 # preserve the publisher source URL/name separately.
                 if url and 'news.google.com' in urlsplit(url).netloc.lower():
                     url = resolve_google_news_url(url)
+                # If the search result is a news/PR article, follow its direct
+                # artist, venue, festival or concrete ticket link when available.
+                url = preferred_event_url(url, artist['name'], item['title'])
                 title=item['title']
                 guessed_venue, guessed_city = extract_rss_venue_city(title, artist['name'])
                 cid=make_id(artist['name'],url,dt,title); prev=by_id.get(cid,{}); stamp=now_iso()
