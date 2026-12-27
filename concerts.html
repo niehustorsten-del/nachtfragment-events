@@ -73,7 +73,7 @@ const CITY_COUNTRIES={
 function countryFor(c){
   const direct=text(first(c,['country_name','country']));
   if(direct)return direct;
-  const city=text(c.city).replace(/^\\s*\\/\\s*/,'').trim().toLocaleLowerCase('de');
+  const city=text(c.city).replace(/^\\/\\s*/,'').trim().toLocaleLowerCase('de');
   return CITY_COUNTRIES[city]||'';
 }
 function populateCountryFilter(){
