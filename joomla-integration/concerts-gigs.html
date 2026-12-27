@@ -37,7 +37,7 @@
     <select id="nf-concert-range" aria-label="Zeitraum auswählen"><option value="all">Alle kommenden Termine</option><option value="30">Nächste 30 Tage</option><option value="90">Nächste 90 Tage</option><option value="365">Nächste 12 Monate</option></select>
   </div>
   <div class="nf-grid" id="nf-concert-grid"><div class="nf-empty">Konzerttermine werden geladen …</div></div>
-  <div class="nf-foot">Alle vier Datenquellen werden gemeinsam angezeigt. Die Angaben können sich ändern; bitte vor Ticketkauf und Anreise die verlinkte Künstler-, Venue- oder Veranstalterseite prüfen. <span id="nf-concert-updated"></span></div>
+  <div class="nf-foot">Alle vier Datenquellen werden gemeinsam angezeigt. Auch noch nicht abschließend geprüfte Recherchefunde erscheinen direkt und sind gekennzeichnet. Bitte vor Ticketkauf und Anreise die verlinkte Künstler-, Venue- oder Veranstalterseite prüfen. <span id="nf-concert-updated"></span></div>
   <script>
   (function(){
     const root=document.getElementById('nf-concerts');if(!root||root.dataset.ready)return;root.dataset.ready='1';
@@ -67,7 +67,6 @@
       const range=$('nf-concert-range').value;
       const today=new Date();today.setHours(0,0,0,0);
       const shown=events.filter(e=>{
-        const review=false;
         const d=dateOf(e.date);if(!d||d<today)return false;
         if(range!=='all'&&d>new Date(today.getTime()+Number(range)*86400000))return false;
         const hay=[e.artist,e.band,e.name,e.title,e.city,e.venue,e.country,e.snippet,e.source_name,e.event_type,...(Array.isArray(e.genres)?e.genres:[])].join(' ').toLocaleLowerCase('de');
@@ -85,12 +84,12 @@
         const where=[clean(e.venue),clean(e.city),clean(e.country)].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
         if(where)card.append(make('p','nf-meta','📍 '+where));
         const tags=make('div','nf-tags');
-        const label='Freigegebener Eintrag';tags.append(make('span','nf-tag'+(review||e._kind==='concert-feed'&&!e._approved?' review':''),label));
+        const label=review?'Ungeprüfter Recherchefund':'Automatisch übernommener Eintrag';tags.append(make('span','nf-tag'+(review?' review':''),label));
         const type=clean(e.event_type||e.type_label||(e._kind==='scene'?'Szene-Event':'Konzert / Gig'));
         if(type)tags.append(make('span','nf-tag',type));
         const genres=Array.isArray(e.genres)?e.genres.join(' · '):clean(e.genre);
         if(genres)tags.append(make('span','nf-tag',genres));
-        if(clean(e.source_name))tags.append(make('span','nf-tag',clean(e.source_name)));
+        const sourceName=clean(e.source_name||e.source);if(sourceName)tags.append(make('span','nf-tag',sourceName));
         if(review)tags.firstChild.classList.add('review');
         card.append(tags);
         const url=safeUrl(e.event_url)||safeUrl(e.url)||safeUrl(e.source_url)||safeUrl(e.link);
@@ -107,7 +106,7 @@
       }));
       events=results.flat();
       const unique=new Map();
-      for(const e of events){const key=[e.date,e.artist||e.band||e.name,e.title,e.city,e.venue,e.url||e.source_url].join('|');if(!unique.has(key))unique.set(key,e)}
+      for(const e of events){const fallback=[e.date,e.artist||e.band||e.name,e.title,e.city,e.venue,e.url||e.event_url||e.source_url].join('|');const key=clean(e.id)||fallback;if(!unique.has(key))unique.set(key,e)}
       events=[...unique.values()];
       const latest=updated.filter(Boolean).sort().at(-1);
       $('nf-concert-updated').textContent=latest?' · Datenstand: '+new Date(latest).toLocaleString('de-DE'):'';
