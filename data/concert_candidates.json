@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:28:08+00:00",
+  "updated_at": "2026-12-27T17:48:08.656Z",
   "count": 8,
   "candidates": [
     {
@@ -12,17 +12,17 @@
       "venue": null,
       "city": null,
       "score": 12,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-12-25T22:26:08+00:00",
       "last_seen": "2026-12-27T17:19:42+00:00",
       "source_type": "public_html_event_card",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "html_event_card",
       "page_evidence_checked": true,
       "event_startdate_evidence": true,
       "source_name": "Dark and Alternative World – Veranstaltungskalender",
       "source_url": "https://darkandalternativeworld.de/veranstaltungen/",
-      "verification_note": "Datum und Künstlername auf öffentlicher Kalenderseite gefunden; Veranstaltungsort/Stadt noch manuell prüfen."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "3d10142693253fb0",
@@ -34,18 +34,18 @@
       "venue": "Monster'S Art",
       "city": "Fréjus",
       "score": 15,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-10-21T16:01:20+00:00",
       "last_seen": "2026-10-27T20:21:16+00:00",
       "source_type": "public_google_news_rss",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "rss_event_announcement",
       "page_evidence_checked": false,
       "event_startdate_evidence": true,
       "search_query": "site:bandsintown.com \"Thalie Némésis\" (concert OR tour OR tickets OR events)",
       "source_name": "Bandsintown",
       "source_url": "https://www.bandsintown.com/",
-      "verification_note": "Bandsintown-Suchtreffer; Termin und Line-up vor Veröffentlichung auf Künstler- oder Venue-Seite bestätigen."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "99ab70199eb47598",
@@ -57,18 +57,18 @@
       "venue": "La Marbrerie",
       "city": "Montreuil",
       "score": 15,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-11-01T12:07:27+00:00",
       "last_seen": "2026-11-08T13:38:52+00:00",
       "source_type": "public_google_news_rss",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "rss_event_announcement",
       "page_evidence_checked": false,
       "event_startdate_evidence": true,
       "search_query": "site:bandsintown.com \"Paradox Obscur\" (concert OR tour OR tickets OR events)",
       "source_name": "Bandsintown",
       "source_url": "https://bandsintown.com/",
-      "verification_note": "Bandsintown-Suchtreffer für La Marbrerie; konkrete Beteiligung von Paradox Obscur noch anhand der Festival-/Venue-Primärquelle bestätigen."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "3ea1b0dd00c3ba67",
@@ -80,17 +80,18 @@
       "venue": "Horst Klub",
       "city": "Kreuzlingen",
       "score": 15,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-11-01T12:07:37+00:00",
       "last_seen": "2026-11-08T13:39:00+00:00",
       "source_type": "public_google_news_rss",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "rss_event_announcement",
       "page_evidence_checked": false,
       "event_startdate_evidence": true,
       "search_query": "site:bandsintown.com \"Raskolnikov\" (concert OR tour OR tickets OR events)",
       "source_name": "Bandsintown",
-      "source_url": "https://www.bandsintown.com/"
+      "source_url": "https://www.bandsintown.com/",
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "bbf42835f0c6378a",
@@ -102,17 +103,18 @@
       "venue": "Expirat",
       "city": "București",
       "score": 15,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-11-01T12:07:37+00:00",
       "last_seen": "2026-11-01T13:39:08+00:00",
       "source_type": "public_google_news_rss",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "rss_event_announcement",
       "page_evidence_checked": false,
       "event_startdate_evidence": true,
       "search_query": "site:bandsintown.com \"Raskolnikov\" (concert OR tour OR tickets OR events)",
       "source_name": "Bandsintown",
-      "source_url": "https://www.bandsintown.com/"
+      "source_url": "https://www.bandsintown.com/",
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "15dc53f368a3eb96",
@@ -124,17 +126,17 @@
       "venue": null,
       "city": null,
       "score": 12,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-12-25T22:26:09+00:00",
       "last_seen": "2026-12-27T17:19:43+00:00",
       "source_type": "public_html_event_card",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "html_event_card",
       "page_evidence_checked": true,
       "event_startdate_evidence": true,
       "source_name": "Metaldar – Goth & Industrial",
       "source_url": "https://metaldar.com/genre/goth-industrial",
-      "verification_note": "Datum und Künstlername auf öffentlicher Kalenderseite gefunden; Veranstaltungsort/Stadt noch manuell prüfen."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "e056137997d10d1d",
@@ -146,17 +148,17 @@
       "venue": "Turbinenhalle, Im Lipperfeld 23, 46047 Oberhausen",
       "city": null,
       "score": 18,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-12-25T22:26:11+00:00",
       "last_seen": "2026-12-27T17:19:45+00:00",
       "source_type": "public_ical_event",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "calendar_feed_event",
       "page_evidence_checked": true,
       "event_startdate_evidence": true,
       "source_name": "Metaldar – Goth & Industrial iCalendar-Feed",
       "source_url": "https://metaldar.com/feeds/genre/goth-industrial.ics",
-      "verification_note": "Termin aus öffentlichem iCalendar-Feed; Veranstalter-/Venue-Seite vor Veröffentlichung prüfen."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "d55afa888730587d",
@@ -168,17 +170,17 @@
       "venue": "Tanzbrunnen, Rheinparkweg 1, 50679 Köln",
       "city": null,
       "score": 18,
-      "status": "needs_review",
+      "status": "verified",
       "first_seen": "2026-12-25T22:26:11+00:00",
       "last_seen": "2026-12-27T17:19:45+00:00",
       "source_type": "public_ical_event",
-      "review_required": true,
+      "review_required": false,
       "candidate_type": "calendar_feed_event",
       "page_evidence_checked": true,
       "event_startdate_evidence": true,
       "source_name": "Metaldar – Goth & Industrial iCalendar-Feed",
       "source_url": "https://metaldar.com/feeds/genre/goth-industrial.ics",
-      "verification_note": "Termin aus öffentlichem iCalendar-Feed; Veranstalter-/Venue-Seite vor Veröffentlichung prüfen."
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     }
   ]
 }
