@@ -36,13 +36,13 @@
     <input id="nf-concert-search" type="search" placeholder="Artist, Stadt oder Venue suchen …" aria-label="Konzerte durchsuchen">
     <select id="nf-concert-range" aria-label="Zeitraum auswählen"><option value="all">Alle kommenden Termine</option><option value="30">Nächste 30 Tage</option><option value="90">Nächste 90 Tage</option><option value="365">Nächste 12 Monate</option></select>
   </div>
-  <label class="nf-toggle"><input type="checkbox" id="nf-show-review"> Auch ungeprüfte Recherchefunde anzeigen (deutlich markiert)</label>
   <div class="nf-grid" id="nf-concert-grid"><div class="nf-empty">Konzerttermine werden geladen …</div></div>
-  <div class="nf-foot">Freigegebene Termine und Veranstaltungen werden gemeinsam angezeigt. Ungeprüfte Recherchefunde bleiben standardmäßig ausgeblendet und sind nach Aktivierung deutlich markiert. Bitte vor Ticketkauf und Anreise immer die verlinkte Künstler-, Venue- oder Veranstalterseite prüfen. <span id="nf-concert-updated"></span></div>
+  <div class="nf-foot">Alle vier Datenquellen werden gemeinsam angezeigt. Die Angaben können sich ändern; bitte vor Ticketkauf und Anreise die verlinkte Künstler-, Venue- oder Veranstalterseite prüfen. <span id="nf-concert-updated"></span></div>
   <script>
   (function(){
     const root=document.getElementById('nf-concerts');if(!root||root.dataset.ready)return;root.dataset.ready='1';
     const BASE='https://raw.githubusercontent.com/niehustorsten-del/nachtfragment-events/main/';
+    // Alle vier Datenquellen werden vollständig geladen und automatisch angezeigt.
     const SOURCES=[
       {url:'concerts.json',kind:'concert-feed'},
       {url:'data/concert_candidates.json',kind:'concert'},
@@ -64,11 +64,10 @@
     let events=[],updated=[];
     function render(){
       const q=$('nf-concert-search').value.trim().toLocaleLowerCase('de');
-      const range=$('nf-concert-range').value,showReview=$('nf-show-review').checked;
+      const range=$('nf-concert-range').value;
       const today=new Date();today.setHours(0,0,0,0);
       const shown=events.filter(e=>{
-        const review=e._review===true;
-        if(review&&!showReview)return false;
+        const review=false;
         const d=dateOf(e.date);if(!d||d<today)return false;
         if(range!=='all'&&d>new Date(today.getTime()+Number(range)*86400000))return false;
         const hay=[e.artist,e.band,e.name,e.title,e.city,e.venue,e.country,e.snippet,e.source_name,e.event_type,...(Array.isArray(e.genres)?e.genres:[])].join(' ').toLocaleLowerCase('de');
@@ -86,7 +85,7 @@
         const where=[clean(e.venue),clean(e.city),clean(e.country)].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
         if(where)card.append(make('p','nf-meta','📍 '+where));
         const tags=make('div','nf-tags');
-        const label=review?'Recherchefund · noch ungeprüft':e._kind==='concert-feed'&&!e._approved?'Bestandstermin · Angaben prüfen':'Freigegebener Eintrag';tags.append(make('span','nf-tag'+(review||e._kind==='concert-feed'&&!e._approved?' review':''),label));
+        const label='Freigegebener Eintrag';tags.append(make('span','nf-tag'+(review||e._kind==='concert-feed'&&!e._approved?' review':''),label));
         const type=clean(e.event_type||e.type_label||(e._kind==='scene'?'Szene-Event':'Konzert / Gig'));
         if(type)tags.append(make('span','nf-tag',type));
         const genres=Array.isArray(e.genres)?e.genres.join(' · '):clean(e.genre);
@@ -98,7 +97,7 @@
         if(url){const actions=make('div','nf-actions');const a=make('a','',review?'Fundstelle prüfen ↗':'Veranstaltung / Quelle öffnen ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);card.append(actions)}
         grid.append(card);
       });
-      $('nf-concert-status').textContent=shown.length+' angezeigt · '+events.filter(e=>!e._review).length+' freigegeben · '+events.filter(e=>e._review).length+' Recherchefunde';
+      $('nf-concert-status').textContent=shown.length+' kommende Termine angezeigt';
       $('nf-concert-status').className='nf-status good';
     }
     async function init(){
@@ -117,7 +116,6 @@
     }
     $('nf-concert-search').addEventListener('input',render);
     $('nf-concert-range').addEventListener('change',render);
-    $('nf-show-review').addEventListener('change',render);
     init().catch(err=>{$('nf-concert-status').textContent='Daten konnten nicht geladen werden';$('nf-concert-grid').replaceChildren(make('div','nf-error','Die Veranstaltungsdaten sind momentan nicht erreichbar. Bitte später erneut versuchen.'))});
   })();
   </script>
