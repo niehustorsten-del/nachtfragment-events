@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "description": "Unsichere Treffer, die nicht automatisch veröffentlicht wurden.",
   "candidates": [
     {
@@ -273,6 +273,27 @@
       "name": "Tattoo & Piercing in Borås and Jönköping",
       "url": "https://darktattoo.se/en",
       "query": "dark art blackwork tattoo studio Sweden official",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "handmade jewelry - Vienna",
+      "url": "https://zierkuss.com/en",
+      "query": "Gothic Schmuck Designer handmade Österreich official shop",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Bijouterie en Ligne • Les Georgettes",
+      "url": "https://lesgeorgettes.com",
+      "query": "créateur bijoux gothiques boutique indépendante France officiel",
+      "reason": "Official page reachable, but category match is not strong enough for automatic publication."
+    },
+    {
+      "type": "stuff",
+      "name": "Fosseth: Bijoux de créateur faits main en France",
+      "url": "https://fosseth.com",
+      "query": "créateur bijoux gothiques boutique indépendante France officiel",
       "reason": "Official page reachable, but category match is not strong enough for automatic publication."
     }
   ]
