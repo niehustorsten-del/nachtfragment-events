@@ -204,8 +204,6 @@ def main():
     candidates=sorted(by_key.values(),key=lambda x:(x.get('date','9999'),x.get('title','').casefold()))
     payload={'updated_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
       'scope':'worldwide_dark_music_scene','count':len(candidates),'stats':stats,'candidates':candidates}
-    CANDIDATES.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-
     # Second stage: only structured Event markup with exact date, location and genre evidence can be approved.
     approved=[]
     for row in candidates[:60]:
@@ -216,6 +214,8 @@ def main():
             row['review_required']=False
             row['verification_note']=event['verification_note']
         time.sleep(0.25)
+
+    CANDIDATES.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
     approved_path=ROOT/'data'/'scene_events.json'
     existing_obj=json.loads(approved_path.read_text(encoding='utf-8')) if approved_path.exists() else {'events':[]}
