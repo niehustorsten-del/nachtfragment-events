@@ -103,7 +103,7 @@
     }
     async function init(){
       const results=await Promise.all(SOURCES.map(async source=>{
-        try{const r=await fetch(BASE+source.url+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(source.url+' HTTP '+r.status);const data=await r.json();updated.push(data.updated_at);return rowsOf(data,source.kind).map(e=>{const approved=['verified','date_confirmed','date_confirmed_lineup_pending','lineup_announced'].includes(String(e.status||'').toLowerCase())||e.review_required===false;return {...e,_kind:source.kind,_review:source.kind==='scene-review'||e.review_required===true||e.status==='needs_review'||(source.kind==='concert-feed'&&!approved)||(source.kind==='concert'&&!approved)};});}
+        try{const r=await fetch(BASE+source.url+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(source.url+' HTTP '+r.status);const data=await r.json();updated.push(data.updated_at);return rowsOf(data,source.kind).map(e=>{const approved=['verified','date_confirmed','date_confirmed_lineup_pending','lineup_announced'].includes(String(e.status||'').toLowerCase())||e.review_required===false;return {...e,_kind:source.kind,_review:(source.kind==='scene-review'&&!approved)||e.review_required===true||e.status==='needs_review'||(source.kind==='concert-feed'&&!approved)||(source.kind==='concert'&&!approved)};});}
         catch(err){console.warn('Nachtfragment Quelle nicht erreichbar:',source.url,err);return[]}
       }));
       events=results.flat();
