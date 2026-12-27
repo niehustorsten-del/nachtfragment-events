@@ -18,6 +18,8 @@ on:
       - "update_artist_youtube.py"
       - "discover_artist_youtube.py"
       - "discover_artist_videos.py"
+      - "discover_bandcamp_artist_releases.py"
+      - "data/bandcamp-artist-profiles.json"
       - "data/artist-video-candidates.json"
   schedule:
     - cron: "45 6 * * 3,0"
@@ -48,7 +50,7 @@ jobs:
           python-version: "3.12"
 
       - name: Python-Syntax prüfen
-        run: python -m py_compile discover_artist_websites.py discover_artist_sources.py build_artist_activity.py discover_artist_youtube.py update_artist_youtube.py discover_artist_videos.py
+        run: python -m py_compile discover_artist_websites.py discover_artist_sources.py build_artist_activity.py discover_artist_youtube.py update_artist_youtube.py discover_artist_videos.py discover_bandcamp_artist_releases.py
       - name: YouTube Downloader installieren
         run: python -m pip install --disable-pip-version-check yt-dlp
       - name: Offizielle YouTube-Kanäle auf Artist-Seiten erkennen und prüfen
@@ -58,6 +60,8 @@ jobs:
         continue-on-error: true
       - name: Öffentliche Videos und Bandcamp-Veröffentlichungen auf YouTube, Instagram, Facebook und verlinkten Bandcamp-Künstlerprofilen finden
         run: python discover_artist_videos.py
+      - name: Offizielle Bandcamp-Profile gezielt in Artist Activity übernehmen
+        run: python discover_bandcamp_artist_releases.py
       - name: "Offizielle Artist-Websites finden und verifizieren"
         run: python discover_artist_websites.py
       - name: "Mehrquellen-Recherche: offizielle Artist-Websites, Publisher-Feeds, Underground-Verzeichnisse und Labels"
