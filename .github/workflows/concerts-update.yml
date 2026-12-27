@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'concerts_discovery.py'
+      - 'scene_discovery.py'
+      - 'data/scene_event_sources.json'
       - 'build_artist_activity.py'
       # Artist registry changes refresh concerts and the shared Artist Activity feed.
       - 'data/artists.json'
@@ -41,13 +43,15 @@ jobs:
           python-version: "3.12"
 
       - name: Python-Syntax prüfen
-        run: python -m py_compile concerts_discovery.py build_artist_activity.py
+        run: python -m py_compile concerts_discovery.py scene_discovery.py build_artist_activity.py
 
       - name: Eingabedateien prüfen
         shell: bash
         run: |
           set -euo pipefail
           test -f concerts_discovery.py
+          test -f scene_discovery.py
+          test -f data/scene_event_sources.json
           test -f data/artists.json
           test -f data/concert_sources.json
           test -f data/music-charts.json
@@ -55,7 +59,7 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          for name in ("data/artists.json", "data/concert_sources.json", "data/music-charts.json", "data/nachtfragment.json"):
+          for name in ("data/artists.json", "data/concert_sources.json", "data/music-charts.json", "data/nachtfragment.json", "data/scene_event_sources.json"):
               with Path(name).open(encoding="utf-8") as f:
                   obj = json.load(f)
               assert isinstance(obj, (dict, list)), name
@@ -72,6 +76,9 @@ jobs:
           CONCERTS_RSS_RESULTS: "18"
         run: python concerts_discovery.py
 
+      - name: Internationale Dark-Music-Szene durchsuchen
+        run: python scene_discovery.py
+
       - name: Gemeinsamen Artist Activity Feed aktualisieren
         run: python build_artist_activity.py
 
@@ -80,13 +87,15 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          for name in ("data/concert_candidates.json", "data/concerts_status.json", "concerts.json", "data/artist-activity.json"):
+          for name in ("data/concert_candidates.json", "data/concerts_status.json", "concerts.json", "data/artist-activity.json", "data/scene_event_candidates.json", "data/scene_events.json"):
               p = Path(name)
               if not p.is_file():
                   raise SystemExit(f"Datei fehlt: {name}")
               with p.open(encoding="utf-8") as f:
                   json.load(f)
               print("OK:", name)
+          if not Path("data/scene_events.json").exists():
+              Path("data/scene_events.json").write_text(json.dumps({"updated_at": None, "count": 0, "events": []}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
           activity = json.loads(Path("data/artist-activity.json").read_text(encoding="utf-8"))
           assert isinstance(activity.get("artists"), dict)
           assert activity.get("artist_count") == len(activity["artists"])
@@ -99,7 +108,7 @@ jobs:
           set -euo pipefail
           git config user.name "Nachtfragment Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add concerts_discovery.py build_artist_activity.py data/concert_sources.json data/concert_candidates.json data/concerts_status.json concerts.json data/artist-activity.json
+          git add concerts_discovery.py scene_discovery.py build_artist_activity.py data/concert_sources.json data/scene_event_sources.json data/scene_event_candidates.json data/scene_events.json data/concert_candidates.json data/concerts_status.json concerts.json data/artist-activity.json
           if git diff --cached --quiet; then
             echo "Keine Änderungen – nichts zu committen."
             exit 0
