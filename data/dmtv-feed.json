@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-23T16:14:09+00:00",
+  "updated_at": "2026-12-27T15:41:52+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "artists_in_directory": 148,
-    "approved_news": 43,
+    "approved_news": 47,
     "video_news": 6,
     "chart_highlights": 5
   },
@@ -127,6 +127,46 @@
   ],
   "news": [
     {
+      "id": "95c915d47954b436bbee",
+      "artist": "Black Doldrums",
+      "title": "Black Doldrums – Repetition Compulsion (Digital/CD/Vinyl Album – Fuzz Club Records)",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Black-Doldrums.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums – \"Repetition Compulsion\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Black-Doldrums.jpg 1200w, https://www.s",
+      "date": "2026-12-27T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/black-doldrums-repetition-compulsion-digital-cd-vinyl-album-fuzz-club-records/"
+    },
+    {
+      "id": "dbbc631d5cc80c139d91",
+      "artist": "The Memory Of Snow",
+      "title": "Have Yourself a Gothic Christmas — The Memory of Snow Reimagines Holiday Classics on “The Dark Christmas” EP",
+      "summary": "Every December, there comes a point when the opening bars of Wham!’s “Last Christmas” and Mariah Carey’s “All I Want for Christmas Is You” cease to register as music and… The post Have Yourself a Gothic Christmas — The Memory of Snow Reimagines Holiday Classics on “The Dark Christmas” EP appeared first on Post-Punk.com .",
+      "date": "2026-12-25T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "post-punk.com",
+      "url": "https://post-punk.com/have-yourself-a-gothic-christmas-the-memory-of-snow-reimagines-holiday-classics-on-the-dark-christmas-ep/"
+    },
+    {
+      "id": "b7eb3cc91c82c4f02196",
+      "artist": "Agent Side Grinder",
+      "title": "Then Comes Silence and Agent Side Grinder interview: ‘Anything can happen within the frame’",
+      "summary": "<img width=\"1200\" height=\"638\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-agent-side-grinder-live-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence and Agent Side Grinder members performing live, photographed by Karo Kratochwil\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" fetchpriority=\"high",
+      "date": "2026-12-23T00:00:00+00:00",
+      "category": "Interview",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/then-comes-silence-agent-side-grinder-interview/"
+    },
+    {
+      "id": "062fe15ace1aae6ee2a4",
+      "artist": "Then Comes Silence",
+      "title": "Then Comes Silence and Agent Side Grinder interview: ‘Anything can happen within the frame’",
+      "summary": "<img width=\"1200\" height=\"638\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-agent-side-grinder-live-scaled.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence and Agent Side Grinder members performing live, photographed by Karo Kratochwil\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" fetchpriority=\"high",
+      "date": "2026-12-23T00:00:00+00:00",
+      "category": "Interview",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/then-comes-silence-agent-side-grinder-interview/"
+    },
+    {
       "id": "c0684a489abd19778c14",
       "artist": "Iamnoone",
       "title": "Iamnoone – Gloomy Days (Digital/CD Album – Cold Transmission Music)",
@@ -165,46 +205,6 @@
       "category": "Tour / Live",
       "publisher": "side-line.com",
       "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-dac-tour/"
-    },
-    {
-      "id": "0b7389e06ce13a11268c",
-      "artist": "Vioflesh",
-      "title": "Vioflesh releases coldwave EP ‘Abyss’",
-      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-scaled.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Vioflesh \"Abyss\" EP cover artwork\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/vioflesh-abyss-cover-scaled.jpg 1200w, https:",
-      "date": "2026-12-18T00:00:00+00:00",
-      "category": "Release",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/vioflesh-abyss-ep/"
-    },
-    {
-      "id": "590d7ce8fd1107adb322",
-      "artist": "Black Doldrums",
-      "title": "Black Doldrums release video for ‘Die With Me’",
-      "summary": "<img width=\"1200\" height=\"828\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums band photo\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/black-doldrums-band-photo.webp 1200w, https://www.side-",
-      "date": "2026-12-17T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/black-doldrums-die-with-me/"
-    },
-    {
-      "id": "86d35abe3a6db4dc2ccf",
-      "artist": "Black Doldrums",
-      "title": "London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me”",
-      "summary": "Sometimes, a second chance can look a great deal like the first one. You hear a familiar promise, make a familiar excuse, and find yourself having the same argument in… The post London’s Black Doldrums Break the Cycle and Become Someone New in Video for “Die With Me” appeared first on Post-Punk.com .",
-      "date": "2026-12-15T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "post-punk.com",
-      "url": "https://post-punk.com/londons-black-doldrums-break-the-cycle-and-become-someone-new-in-video-for-die-with-me/"
-    },
-    {
-      "id": "4b80e4835d536cbf0627",
-      "artist": "Ayria",
-      "title": "Ayria – 13 Stitches (Digital/CD/Vinyl Album – Artoffact Records)",
-      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Ayria.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Ayria – \"13 Stitches\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Ayria.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/",
-      "date": "2026-12-15T00:00:00+00:00",
-      "category": "Release",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/ayria-13-stitches-review/"
     }
   ],
   "chart_highlights": [
