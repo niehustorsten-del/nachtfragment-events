@@ -122,7 +122,7 @@ def verify_schema_event(candidate):
     except Exception as exc:
         print('VERIFY_FETCH_ERROR',host,type(exc).__name__)
         return None
-    scripts=re.findall(r'<script\\b[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',page,re.I|re.S)
+    scripts=re.findall(r"<script\b[^>]*type=['\"]application/ld\+json['\"][^>]*>(.*?)</script>",page,re.I|re.S)
     page_text=norm(re.sub(r'(?is)<[^>]+>',' ',page))
     page_genres=genre_tags(page_text)
     if not page_genres: return None
