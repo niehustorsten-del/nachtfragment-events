@@ -29,74 +29,95 @@
     @media(max-width:580px){#nf-concerts{padding:16px}#nf-concerts .nf-controls,#nf-concerts .nf-grid{grid-template-columns:1fr}#nf-concerts .nf-card{padding:15px}}
   </style>
   <div class="nf-top">
-    <div><div class="nf-kicker">Live · Tour · Underground</div><h2>Konzerte &amp; Gigs</h2><p class="nf-intro">Kommende Live-Termine aus dem Nachtfragment-Künstlerumfeld und der Dark-Music-Szene. Die Übersicht wird direkt aus dem GitHub-Datenbestand geladen.</p></div>
+    <div><div class="nf-kicker">Live · Tour · Underground</div><h2>Konzerte, Gigs &amp; Szene-Events</h2><p class="nf-intro">Eine gemeinsame Übersicht für internationale Dark-Music-Veranstaltungen: Konzerte, Touren, Festivals, Clubnächte und Partys – nicht nur von Artists, die bereits auf Nachtfragment vorgestellt wurden.</p></div>
     <div class="nf-status" id="nf-concert-status" aria-live="polite">Lade Konzerttermine …</div>
   </div>
   <div class="nf-controls">
     <input id="nf-concert-search" type="search" placeholder="Artist, Stadt oder Venue suchen …" aria-label="Konzerte durchsuchen">
     <select id="nf-concert-range" aria-label="Zeitraum auswählen"><option value="all">Alle kommenden Termine</option><option value="30">Nächste 30 Tage</option><option value="90">Nächste 90 Tage</option><option value="365">Nächste 12 Monate</option></select>
   </div>
-  <label class="nf-toggle"><input type="checkbox" id="nf-show-review"> Auch ungeprüfte Konzertfunde anzeigen (deutlich markiert)</label>
+  <label class="nf-toggle"><input type="checkbox" id="nf-show-review"> Auch ungeprüfte Recherchefunde anzeigen (deutlich markiert)</label>
   <div class="nf-grid" id="nf-concert-grid"><div class="nf-empty">Konzerttermine werden geladen …</div></div>
-  <div class="nf-foot">Termine mit Prüfstatus „bestätigt“ stammen laut Datenbestand aus geprüften Quellen. Ungeprüfte Funde werden standardmäßig ausgeblendet. Bitte vor Ticketkauf und Anreise immer die verlinkte Künstler-, Venue- oder Veranstalterseite prüfen. <span id="nf-concert-updated"></span></div>
+  <div class="nf-foot">Freigegebene Termine und Veranstaltungen werden gemeinsam angezeigt. Ungeprüfte Recherchefunde bleiben standardmäßig ausgeblendet und sind nach Aktivierung deutlich markiert. Bitte vor Ticketkauf und Anreise immer die verlinkte Künstler-, Venue- oder Veranstalterseite prüfen. <span id="nf-concert-updated"></span></div>
   <script>
   (function(){
     const root=document.getElementById('nf-concerts');if(!root||root.dataset.ready)return;root.dataset.ready='1';
-    const DATA_URL='https://raw.githubusercontent.com/niehustorsten-del/nachtfragment-events/main/data/concert_candidates.json';
+    const BASE='https://raw.githubusercontent.com/niehustorsten-del/nachtfragment-events/main/';
+    const SOURCES=[
+      {url:'data/concert_candidates.json',kind:'concert'},
+      {url:'data/scene_events.json',kind:'scene'},
+      {url:'data/scene_event_candidates.json',kind:'scene-review'}
+    ];
     const $=id=>root.querySelector('#'+id);
     const clean=v=>v==null?'':String(v).trim();
     const safeUrl=v=>{try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u.href:''}catch(e){return''}};
-    const dateOf=v=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(clean(v)))return null;const d=new Date(v+'T12:00:00');return Number.isNaN(d.getTime())?null:d};
+    const dateOf=v=>{if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(clean(v)))return null;const d=new Date(v+'T12:00:00');return Number.isNaN(d.getTime())?null:d};
     const dateLabel=d=>new Intl.DateTimeFormat('de-DE',{weekday:'short',day:'2-digit',month:'long',year:'numeric'}).format(d);
     const make=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
-    let events=[];
+    const rowsOf=(data,kind)=>{
+      if(Array.isArray(data))return data;
+      if(!data||typeof data!=='object')return[];
+      const rows=Array.isArray(data.candidates)?data.candidates:Array.isArray(data.events)?data.events:[];
+      return rows.map(e=>({...e,_updated_at:data.updated_at||'',_kind:kind}));
+    };
+    let events=[],updated=[];
     function render(){
       const q=$('nf-concert-search').value.trim().toLocaleLowerCase('de');
       const range=$('nf-concert-range').value,showReview=$('nf-show-review').checked;
       const today=new Date();today.setHours(0,0,0,0);
       const shown=events.filter(e=>{
-        const verified=e.status==='verified'&&e.review_required!==true;
-        if(!verified&&!showReview)return false;
+        const review=e._review===true;
+        if(review&&!showReview)return false;
         const d=dateOf(e.date);if(!d||d<today)return false;
         if(range!=='all'&&d>new Date(today.getTime()+Number(range)*86400000))return false;
-        const hay=[e.artist,e.title,e.city,e.venue,e.snippet,e.source_name].join(' ').toLocaleLowerCase('de');
+        const hay=[e.artist,e.band,e.name,e.title,e.city,e.venue,e.country,e.snippet,e.source_name,e.event_type,...(Array.isArray(e.genres)?e.genres:[])].join(' ').toLocaleLowerCase('de');
         return !q||hay.includes(q);
       }).sort((a,b)=>a.date.localeCompare(b.date));
       const grid=$('nf-concert-grid');grid.replaceChildren();
-      if(!shown.length){grid.append(make('div','nf-empty','Keine passenden kommenden Termine gefunden.'));$('nf-concert-status').textContent='0 Termine';return}
+      if(!shown.length){grid.append(make('div','nf-empty',events.length?'Keine passenden kommenden Termine gefunden.':'Aktuell sind noch keine passenden Termine im Datenbestand. Die Recherche wird automatisch erweitert.'));$('nf-concert-status').textContent='0 Termine angezeigt';return}
       shown.forEach(e=>{
-        const verified=e.status==='verified'&&e.review_required!==true;
+        const review=e._review===true;
         const card=make('article','nf-card');
         const d=dateOf(e.date);if(d)card.append(make('div','nf-date',dateLabel(d)));
-        card.append(make('h3','',clean(e.artist)||'Konzert'));
-        if(clean(e.title)&&clean(e.title).toLocaleLowerCase('de')!==clean(e.artist).toLocaleLowerCase('de'))card.append(make('p','nf-meta',clean(e.title)));
-        const where=[clean(e.venue),clean(e.city)].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
+        const artist=clean(e.artist||e.band||e.name)||'Veranstaltung';
+        card.append(make('h3','',artist));
+        const title=clean(e.title);if(title&&title.toLocaleLowerCase('de')!==artist.toLocaleLowerCase('de'))card.append(make('p','nf-meta',title));
+        const where=[clean(e.venue),clean(e.city),clean(e.country)].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
         if(where)card.append(make('p','nf-meta','📍 '+where));
         const tags=make('div','nf-tags');
-        tags.append(make('span','nf-tag',verified?'Quelle geprüft':'Noch nicht redaktionell bestätigt'));
+        tags.append(make('span','nf-tag',review?'Recherchefund · noch ungeprüft':'Freigegebener Eintrag'));
+        const type=clean(e.event_type||e.type_label||(e._kind==='scene'?'Szene-Event':'Konzert / Gig'));
+        if(type)tags.append(make('span','nf-tag',type));
+        const genres=Array.isArray(e.genres)?e.genres.join(' · '):clean(e.genre);
+        if(genres)tags.append(make('span','nf-tag',genres));
         if(clean(e.source_name))tags.append(make('span','nf-tag',clean(e.source_name)));
-        if(!verified)tags.lastChild.classList.add('review');
+        if(review)tags.lastChild.classList.add('review');
         card.append(tags);
-        const url=safeUrl(e.url)||safeUrl(e.source_url);
-        if(url){const actions=make('div','nf-actions');const a=make('a','',verified?'Termin / Quelle öffnen ↗':'Fundstelle prüfen ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);card.append(actions)}
+        const url=safeUrl(e.event_url)||safeUrl(e.url)||safeUrl(e.source_url)||safeUrl(e.link);
+        if(url){const actions=make('div','nf-actions');const a=make('a','',review?'Fundstelle prüfen ↗':'Veranstaltung / Quelle öffnen ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);card.append(actions)}
         grid.append(card);
       });
-      $('nf-concert-status').textContent=shown.length+' Termine angezeigt';$('nf-concert-status').className='nf-status good';
+      $('nf-concert-status').textContent=shown.length+' angezeigt · '+events.filter(e=>!e._review).length+' freigegeben · '+events.filter(e=>e._review).length+' Recherchefunde';
+      $('nf-concert-status').className='nf-status good';
     }
     async function init(){
-      try{
-        const r=await fetch(DATA_URL+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
-        const data=await r.json();events=Array.isArray(data.candidates)?data.candidates:[];
-        $('nf-concert-updated').textContent=data.updated_at?' · Datenstand: '+new Date(data.updated_at).toLocaleString('de-DE'):'';
-        render();
-        const reviewCount=events.filter(e=>e.status!=='verified'||e.review_required===true).length;
-        $('nf-concert-status').textContent=$('nf-concert-status').textContent+' · '+reviewCount+' ungeprüfte Hinweise zurückgehalten';
-      }catch(err){$('nf-concert-status').textContent='Daten konnten nicht geladen werden';$('nf-concert-grid').replaceChildren(make('div','nf-error','Die Konzertdaten sind momentan nicht erreichbar. Bitte später erneut versuchen. ('+err.message+')'))}
+      const results=await Promise.all(SOURCES.map(async source=>{
+        try{const r=await fetch(BASE+source.url+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(source.url+' HTTP '+r.status);const data=await r.json();updated.push(data.updated_at);return rowsOf(data,source.kind).map(e=>({...e,_kind:source.kind,_review:source.kind==='scene-review'||e.review_required===true||e.status==='needs_review'||(source.kind==='concert'&&e.status!=='verified')}));}
+        catch(err){console.warn('Nachtfragment Quelle nicht erreichbar:',source.url,err);return[]}
+      }));
+      events=results.flat();
+      const unique=new Map();
+      for(const e of events){const key=[e.date,e.artist||e.band||e.name,e.title,e.city,e.venue,e.url||e.source_url].join('|');if(!unique.has(key))unique.set(key,e)}
+      events=[...unique.values()];
+      const latest=updated.filter(Boolean).sort().at(-1);
+      $('nf-concert-updated').textContent=latest?' · Datenstand: '+new Date(latest).toLocaleString('de-DE'):'';
+      render();
+      if(!events.length)$('nf-concert-status').textContent='Datenquellen erreichbar, derzeit keine Einträge vorhanden';
     }
     $('nf-concert-search').addEventListener('input',render);
     $('nf-concert-range').addEventListener('change',render);
     $('nf-show-review').addEventListener('change',render);
-    init();
+    init().catch(err=>{$('nf-concert-status').textContent='Daten konnten nicht geladen werden';$('nf-concert-grid').replaceChildren(make('div','nf-error','Die Veranstaltungsdaten sind momentan nicht erreichbar. Bitte später erneut versuchen.'))});
   })();
   </script>
 </div>
