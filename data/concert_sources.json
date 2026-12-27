@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "updated_at": "2026-12-25",
-  "purpose": "Erweiterte öffentliche Quellenbasis inklusive gezielter Suche nach öffentlich indexierten Facebook-Veranstaltungen.",
+  "version": "1.5",
+  "updated_at": "2026-12-27",
+  "purpose": "Erweiterte öffentliche Quellenbasis mit Künstler-Tour-Suchdiensten, Szenekalendern und gezielter Suche nach öffentlich indexierten Facebook-Veranstaltungen.",
   "important": "Facebook-Treffer sind ausschließlich Recherchekandidaten. Keine Umgehung von Login-Schranken und keine automatische Veröffentlichung ohne unabhängige Prüfung.",
   "sources": [
     {
@@ -330,7 +330,35 @@
         "festivals"
       ],
       "notes": "Die Recherche sucht pro Nachtfragment-Act nach öffentlich indexierten Facebook-Eventseiten. Nur ohne Login öffentlich erreichbare Eventseiten; Treffer bleiben Kandidaten und werden nicht automatisch veröffentlicht."
+    },
+    {
+      "name": "Songkick – Künstler- und Tourtermine",
+      "type": "artist_search",
+      "url_template": "https://www.songkick.com/search?query={artist}",
+      "region": "worldwide",
+      "enabled": true,
+      "focus": [
+        "concerts",
+        "gigs",
+        "tour dates"
+      ],
+      "priority": "high",
+      "notes": "Künstlerbezogene Suche; nur konkrete Dark-Music-Termine übernehmen."
+    },
+    {
+      "name": "Bandsintown – Künstler- und Tourtermine",
+      "type": "artist_search",
+      "url_template": "https://www.bandsintown.com/search?query={artist}",
+      "region": "worldwide",
+      "enabled": true,
+      "focus": [
+        "concerts",
+        "gigs",
+        "tour dates"
+      ],
+      "priority": "high",
+      "notes": "Künstlerbezogene Suche; nur konkrete Dark-Music-Termine übernehmen."
     }
   ],
-  "source_count": 19
+  "source_count": 21
 }
