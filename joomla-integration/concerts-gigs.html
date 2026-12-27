@@ -52,7 +52,7 @@
     const $=id=>root.querySelector('#'+id);
     const clean=v=>v==null?'':String(v).trim();
     const safeUrl=v=>{try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u.href:''}catch(e){return''}};
-    const dateOf=v=>{if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(clean(v)))return null;const d=new Date(v+'T12:00:00');return Number.isNaN(d.getTime())?null:d};
+    const dateOf=v=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(clean(v)))return null;const d=new Date(v+'T12:00:00');return Number.isNaN(d.getTime())?null:d};
     const dateLabel=d=>new Intl.DateTimeFormat('de-DE',{weekday:'short',day:'2-digit',month:'long',year:'numeric'}).format(d);
     const make=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
     const rowsOf=(data,kind)=>{
