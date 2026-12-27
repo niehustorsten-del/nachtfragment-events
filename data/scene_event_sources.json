@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "purpose": "Breite internationale Recherche nach öffentlich auffindbaren Dark-Music-Veranstaltungen. Alle Treffer sind Kandidaten und benötigen redaktionelle Prüfung.",
+  "queries": [
+    "\"darkwave\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"post-punk\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"coldwave\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"gothic rock\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"goth club night\" OR \"gothic party\" 2027",
+    "\"EBM\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"industrial music\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"dark electro\" (concert OR gig OR festival OR \"club night\") 2027",
+    "\"minimal synth\" OR \"minimal wave\" (concert OR festival OR live) 2027",
+    "\"deathrock\" OR \"ethereal wave\" (concert OR festival OR live) 2027",
+    "\"neofolk\" (concert OR festival OR tour) 2027",
+    "\"dark music festival\" 2027 international",
+    "\"goth festival\" OR \"darkwave festival\" 2027",
+    "\"industrial festival\" OR \"EBM festival\" 2027",
+    "\"darkwave party\" OR \"EBM party\" 2027",
+    "\"schwarze szene\" (Konzert OR Festival OR Party) 2027",
+    "\"Gothic Party\" OR \"Wave Party\" Deutschland 2027",
+    "\"Darkwave Konzert\" OR \"Post-Punk Konzert\" Deutschland 2027",
+    "\"EBM Industrial Party\" Europe 2027",
+    "\"post-punk festival\" Europe 2027",
+    "\"darkwave\" (concert OR festival OR party) 2028",
+    "\"post-punk\" (concert OR festival OR party) 2028",
+    "\"EBM\" (concert OR festival OR party) 2028"
+  ],
+  "directories": [
+    "nocturna.events",
+    "mygothcalendar.com",
+    "gothic.lv",
+    "events.musicofourdesire.com",
+    "dark-party.de",
+    "darkandalternativeworld.de",
+    "hiddenagenda.nl",
+    "darksynthesis.net",
+    "metaldar.com",
+    "festivolts.com",
+    "wildwechsel.de",
+    "spontis.de"
+  ]
+}
