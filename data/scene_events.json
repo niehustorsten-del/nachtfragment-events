@@ -1,8 +1,70 @@
 {
-  "updated_at": "2026-12-27T18:20:00+00:00",
+  "updated_at": "2026-12-27T18:35:00+00:00",
   "scope": "international_dark_music_scene",
-  "count": 8,
+  "count": 14,
   "events": [
+    {
+      "id": "crimewave-petaluma-2027-01-08",
+      "name": "Crimewave",
+      "title": "A Goth, Post-Punk and Darkwave Party",
+      "date": "2027-01-08",
+      "venue": "Mystic Theatre",
+      "city": "Petaluma, California",
+      "country": "USA",
+      "event_type": "Clubnacht / Party",
+      "genres": [
+        "Goth",
+        "Post-Punk",
+        "Darkwave"
+      ],
+      "event_url": "https://www.axs.com/events/1750758/crimewave-a-goth-post-punk-and-darkwave-party-21-event-tickets",
+      "source_name": "AXS · offizieller Ticket- und Veranstaltungseintrag",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Venue und Genreprofil im offiziellen Ticketing-Eintrag bestätigt."
+    },
+    {
+      "id": "crimewave-minneapolis-2027-01-16",
+      "name": "Crimewave",
+      "title": "A Goth, Post-Punk & Darkwave Party",
+      "date": "2027-01-16",
+      "venue": "Fine Line",
+      "city": "Minneapolis, Minnesota",
+      "country": "USA",
+      "event_type": "Clubnacht / Party",
+      "genres": [
+        "Goth",
+        "Post-Punk",
+        "Darkwave"
+      ],
+      "event_url": "https://www.axs.com/events/1672946/crimewave-a-goth-post-punk-darkwave-party-tickets",
+      "source_name": "AXS · offizieller Ticket- und Veranstaltungseintrag",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Venue und Genreprofil im offiziellen Ticketing-Eintrag bestätigt."
+    },
+    {
+      "id": "berlin-darknights-2027",
+      "name": "Berlin Darknights Festival 2027",
+      "title": "Berlin Darknights Festival · 29.–30. Januar",
+      "date": "2027-01-29",
+      "end_date": "2027-01-30",
+      "venue": "Festsaal Kreuzberg",
+      "city": "Berlin",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Synthpop",
+        "EBM",
+        "Darkwave",
+        "Industrial"
+      ],
+      "event_url": "https://www.berlin.de/tickets/konzerte/berlin-darknights-festival-presented-by-synthpop-eventmanagement-7ef52e39-835c-47b9-8ebc-fca113bd09f7/",
+      "source_name": "Berlin.de · offizieller Veranstaltungseintrag",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Veranstaltungsort und Programm auf dem offiziellen Berliner Veranstaltungskalender bestätigt."
+    },
     {
       "id": "disorder-festival-2027",
       "name": "Disorder Festival 2027",
@@ -48,6 +110,29 @@
       "verification_note": "Festivaltermin und Veranstaltungsort aus dem bestehenden Abgleich mit der offiziellen Festivalwebsite."
     },
     {
+      "id": "the-wake-2027",
+      "name": "The Wake 2027",
+      "title": "The Wake · Darkwave / New-Wave / Post-Punk Fest",
+      "date": "2027-04-17",
+      "venue": "The Rave / Eagles Club",
+      "city": "Milwaukee, Wisconsin",
+      "country": "USA",
+      "event_type": "Festival",
+      "genres": [
+        "Goth",
+        "Darkwave",
+        "Post-Punk",
+        "Industrial",
+        "Synth",
+        "New Wave"
+      ],
+      "event_url": "https://www.therave.com/concert.asp?id=8531",
+      "source_name": "The Rave / Eagles Club · offizieller Veranstaltungseintrag",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Line-up, Veranstaltungsort und Szenebezug auf der offiziellen Venue-Seite bestätigt."
+    },
+    {
       "id": "new-waves-day-2027",
       "name": "New Waves Day 2027",
       "title": "New Waves Day",
@@ -66,6 +151,30 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Datum, Veranstaltungsort und Line-up in der Festivalankündigung bestätigt."
+    },
+    {
+      "id": "dark-force-fest-2027",
+      "name": "Dark Force Fest 2027",
+      "title": "Dark Force Fest · Goth-Industrial Festival",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "venue": "Dolce by Wyndham Parsippany",
+      "city": "Parsippany, New Jersey",
+      "country": "USA",
+      "event_type": "Festival",
+      "genres": [
+        "Goth",
+        "Industrial",
+        "Darkwave",
+        "EBM",
+        "Post-Punk",
+        "Synthpop"
+      ],
+      "event_url": "https://www.darkforcefest.com/",
+      "source_name": "Dark Force Fest · offizielle Festivalwebsite",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Festivaldaten, Veranstaltungsort und musikalischer Schwerpunkt auf der offiziellen Festivalwebsite bestätigt."
     },
     {
       "id": "wave-gotik-treffen-2027",
@@ -89,6 +198,27 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Festivalzeitraum auf der offiziellen Website; erste Line-up-Welle zusätzlich veröffentlicht."
+    },
+    {
+      "id": "world-goth-day-san-diego-2027",
+      "name": "World Goth Day San Diego Expo Festival 2027",
+      "title": "World Goth Day · Expo Festival",
+      "date": "2027-05-22",
+      "venue": "Handlery Hotel",
+      "city": "San Diego, California",
+      "country": "USA",
+      "event_type": "Festival / Szene-Event",
+      "genres": [
+        "Goth",
+        "Darkwave",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "event_url": "https://www.eventbrite.com/e/world-goth-day-san-diego-expo-festival-2027-earlybird-tickets-tickets-2003529283019",
+      "source_name": "World Goth Day San Diego · Veranstalter-Ticketseite",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Ort, Veranstalter und angekündigtes Musikprogramm auf der Ticketseite des Veranstalters bestätigt."
     },
     {
       "id": "eastside-festival-2027",
