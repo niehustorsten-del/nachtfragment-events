@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T18:35:00+00:00",
+  "updated_at": "2026-12-27T17:48:06.768Z",
   "scope": "international_dark_music_scene",
-  "count": 14,
+  "count": 18,
   "events": [
     {
       "id": "crimewave-petaluma-2027-01-08",
@@ -42,6 +42,27 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Datum, Venue und Genreprofil im offiziellen Ticketing-Eintrag bestätigt."
+    },
+    {
+      "id": "years-of-denial-2027-01-23",
+      "name": "Years of Denial",
+      "title": "Years of Denial · Transbordeur",
+      "date": "2027-01-23",
+      "venue": "Transbordeur",
+      "city": "Villeurbanne",
+      "country": "Frankreich",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "event_url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     },
     {
       "id": "berlin-darknights-2027",
@@ -266,6 +287,27 @@
       "verification_note": "Festivaldatum und bestätigte Acts auf der offiziellen Festivalwebsite."
     },
     {
+      "id": "years-of-denial-2027-07-30",
+      "name": "Years of Denial",
+      "title": "Years of Denial · Restaurang Mastmagasinet",
+      "date": "2027-07-30",
+      "venue": "Restaurang Mastmagasinet",
+      "city": "Kristinehamn",
+      "country": "Schweden",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "event_url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+    },
+    {
       "id": "mera-luna-2027",
       "name": "M'era Luna Festival 2027",
       "title": "M'era Luna Festival",
@@ -307,6 +349,48 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Datum, Venue, Line-up und Genreprofil auf der Veranstalterseite bestätigt."
+    },
+    {
+      "id": "years-of-denial-2027-09-25",
+      "name": "Years of Denial",
+      "title": "Years of Denial · Kantine am Berghain",
+      "date": "2027-09-25",
+      "venue": "Kantine am Berghain",
+      "city": "Berlin",
+      "country": "Deutschland",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "event_url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
+    },
+    {
+      "id": "years-of-denial-2027-11-19",
+      "name": "Years of Denial",
+      "title": "Years of Denial · Synchrone",
+      "date": "2027-11-19",
+      "venue": "Synchrone",
+      "city": "Quimper",
+      "country": "Frankreich",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "event_url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern."
     }
   ]
 }
