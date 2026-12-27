@@ -7,6 +7,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
+from discover_artist_videos import bandcamp_embed
+
 ROOT=Path(__file__).resolve().parent
 ARTISTS_FILE=ROOT/"data"/"artists.json"
 CONCERTS_FILE=ROOT/"concerts.json"
@@ -154,8 +156,16 @@ def main():
             if not (direct_artist_page or matches_artist(artist["name"],{"artist":title,"title":summary})): continue
             video_url=str(item.get("url") or "").strip()
             platform=str(item.get("platform") or "").casefold()
-            if platform not in {"youtube","instagram","facebook","bandcamp"} or not valid_video_url(platform,video_url): continue
+            if platform not in {"youtube","instagram","facebook","bandcamp"}: continue
+            # Bandcamp artist pages link to ordinary /album/ and /track/ URLs.
+            # Resolve those public releases to the numeric EmbeddedPlayer URL
+            # required by the browser renderer. Keep at most one release per artist.
+            if platform=="bandcamp" and not valid_video_url(platform,video_url):
+                if any(v.get("platform")=="bandcamp" for v in approved_videos): continue
+                video_url=bandcamp_embed(video_url) or ""
+            if not valid_video_url(platform,video_url): continue
             if any(v.get("url")==video_url for v in approved_videos): continue
+            if any(v.get("platform")==platform for v in approved_videos): continue
             video_item={**item,"url":video_url,"status":"auto_discovered","auto_discovered":True,"verified_official":False}
             if platform=="youtube":
                 actual_title=youtube_oembed_title(video_url) or title.strip()
@@ -183,9 +193,15 @@ def main():
                 approved_videos.append({**item,"url":video_url})
         if approved_videos:
             approved_videos.sort(key=lambda v:str(v.get("published_at") or v.get("discovered_at") or ""),reverse=True)
-            # Exactly one artist-related video per artist page.
-            artist["videos"]=approved_videos[:1]
-            artist["video"]=artist["videos"][0]
+            # Keep one item per platform so YouTube and Bandcamp can appear
+            # together on the same artist page without duplicating either player.
+            selected_videos=[]
+            for platform in ("youtube","bandcamp","instagram","facebook"):
+                match=next((v for v in approved_videos if str(v.get("platform") or "").casefold()==platform),None)
+                if match:
+                    selected_videos.append(match)
+            artist["videos"]=selected_videos
+            artist["video"]=selected_videos[0] if selected_videos else None
         artist["events"].sort(key=lambda x:(x["date"],x["city"],x["title"]))
         artist["news"].sort(key=lambda x:x["date"],reverse=True)
     output={"updated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),"source":"Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos","artist_count":len(artists),"event_count":sum(len(a["events"]) for a in artists.values()),"calendar_event_count":len([e for e in concert_data.get("events",[]) if isinstance(e,dict) and str(e.get("date") or "")[:10]>=today]),"news_count":sum(len(a["news"]) for a in artists.values()),"artists":artists}
