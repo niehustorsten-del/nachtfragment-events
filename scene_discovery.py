@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Broad, worldwide Dark-Music scene event discovery.
-Search results are research candidates only. Nothing is auto-published.
+"""Worldwide Dark-Music event discovery with schema.org-based automatic verification.
+Search hits stay candidates; only dated, located, genre-matched Event markup is auto-approved.
 """
 import hashlib, html, json, re, time, urllib.parse
 from datetime import date, datetime, timezone
@@ -55,6 +55,8 @@ def event_date(text):
     t=norm(text)
     pats=[
       (r'\b(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})\b','ymd'),
+      (r'\b(\d{1,2})\s*[-–]\s*(\d{1,2})\.?\s+([A-Za-zÄÖÜäöü]+)\s+(20\d{2})\b','range_month'),
+      (r'\b([A-Za-zÄÖÜäöü]+)\s+(\d{1,2})\s*[-–]\s*(\d{1,2})[,]?\s+(20\d{2})\b','range_monthfirst'),
       (r'\b(\d{1,2})[./-](\d{1,2})[./-](20\d{2})\b','dmy'),
       (r'\b(\d{1,2})\.?\s+([A-Za-zÄÖÜäöü]+)\s+(20\d{2})\b','month'),
       (r'\b([A-Za-zÄÖÜäöü]+)\s+(\d{1,2})(?:st|nd|rd|th)?[,]?\s+(20\d{2})\b','monthfirst')]
@@ -63,6 +65,10 @@ def event_date(text):
       for m in re.finditer(pat,t,re.I):
         try:
           if kind=='ymd': y,mo,d=map(int,m.groups())
+          elif kind=='range_month':
+            d,_,mon,y=m.groups(); mo=MONTHS.get(mon.casefold(),MONTHS.get(mon.casefold()[:3])); d=int(d); y=int(y)
+          elif kind=='range_monthfirst':
+            mon,d,_,y=m.groups(); mo=MONTHS.get(mon.casefold(),MONTHS.get(mon.casefold()[:3])); d=int(d); y=int(y)
           elif kind=='dmy':
             d,mo,y=map(int,m.groups())
             if mo>12: continue
@@ -87,6 +93,69 @@ def genre_tags(text):
     terms=['darkwave','post-punk','post punk','coldwave','gothic','goth','goth-rock','deathrock','ebm','industrial','dark electro','dark electronic','minimal synth','minimal wave','synthpop','neofolk','ethereal wave','futurepop','electro-industrial']
     t=text.casefold()
     return [x for x in terms if x in t][:8]
+
+
+def schema_event_objects(value):
+    if isinstance(value, list):
+        for item in value:
+            yield from schema_event_objects(item)
+    elif isinstance(value, dict):
+        types=value.get('@type',[])
+        if isinstance(types,str): types=[types]
+        if any(str(t).casefold() in {'event','musicevent','festival','theaterevent'} for t in types):
+            yield value
+        for key,val in value.items():
+            if key not in {'@context','@type'}:
+                yield from schema_event_objects(val)
+
+def verify_schema_event(candidate):
+    """Approve only a real Event object with exact date, location and dark-scene genre evidence."""
+    url=candidate.get('url','')
+    host=urllib.parse.urlsplit(url).netloc.lower()
+    if not url or any(x in host for x in ('news.google.com','facebook.com','instagram.com','youtube.com','spotify.com')):
+        return None
+    req=Request(url,headers={'User-Agent':UA,'Accept':'text/html,application/xhtml+xml'})
+    try:
+        with urlopen(req,timeout=15) as response:
+            if response.status!=200: return None
+            page=response.read(MAX_BYTES).decode('utf-8','replace')
+    except Exception as exc:
+        print('VERIFY_FETCH_ERROR',host,type(exc).__name__)
+        return None
+    scripts=re.findall(r'<script\\b[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',page,re.I|re.S)
+    page_text=norm(re.sub(r'(?is)<[^>]+>',' ',page))
+    page_genres=genre_tags(page_text)
+    if not page_genres: return None
+    for raw in scripts:
+        try: data=json.loads(html.unescape(raw))
+        except Exception: continue
+        for event in schema_event_objects(data):
+            start=str(event.get('startDate') or '')[:10]
+            if start!=candidate.get('date'): continue
+            loc=event.get('location') or {}
+            if isinstance(loc,str):
+                venue=loc; address={}
+            else:
+                venue=str(loc.get('name') or '') if isinstance(loc,dict) else ''
+                address=(loc.get('address') or {}) if isinstance(loc,dict) else {}
+            if isinstance(address,str): address={'streetAddress':address}
+            if not venue and not address: continue
+            city=str(address.get('addressLocality') or '') if isinstance(address,dict) else ''
+            country=str(address.get('addressCountry') or '') if isinstance(address,dict) else ''
+            name=norm(event.get('name') or candidate.get('title'))
+            if not name: continue
+            return {
+                'id':candidate.get('id'),'name':name,
+                'title':str(event.get('name') or candidate.get('title')),
+                'date':start,'venue':venue or None,'city':city or None,
+                'country':country or None,
+                'event_type':candidate.get('event_type') or 'Szene-Veranstaltung',
+                'genres':page_genres[:8],'event_url':url,'source_name':host,
+                'status':'verified','review_required':False,
+                'verified_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                'verification_note':'Automatisch freigegeben: schema.org-Event mit übereinstimmendem Datum, Veranstaltungsort und Dark-Music-Genre auf der Quellseite bestätigt.'
+            }
+    return None
 
 def main():
     cfg=json.loads(CONFIG.read_text(encoding='utf-8'))
@@ -136,7 +205,32 @@ def main():
     payload={'updated_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
       'scope':'worldwide_dark_music_scene','count':len(candidates),'stats':stats,'candidates':candidates}
     CANDIDATES.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+
+    # Second stage: only structured Event markup with exact date, location and genre evidence can be approved.
+    approved=[]
+    for row in candidates[:60]:
+        event=verify_schema_event(row)
+        if event:
+            approved.append(event)
+            row['status']='verified'
+            row['review_required']=False
+            row['verification_note']=event['verification_note']
+        time.sleep(0.25)
+
+    approved_path=ROOT/'data'/'scene_events.json'
+    existing_obj=json.loads(approved_path.read_text(encoding='utf-8')) if approved_path.exists() else {'events':[]}
+    existing=existing_obj.get('events',[]) if isinstance(existing_obj,dict) else []
+    merged={}
+    for row in existing+approved:
+        if isinstance(row,dict) and row.get('date') and (row.get('event_url') or row.get('url')):
+            key=(row.get('id') or '',row.get('date'))
+            merged[key]=row
+    approved_rows=sorted(merged.values(),key=lambda x:(x.get('date','9999'),x.get('name','').casefold()))
+    approved_payload={'updated_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
+      'scope':'international_dark_music_scene','count':len(approved_rows),'events':approved_rows}
+    approved_path.write_text(json.dumps(approved_payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('SCENE_DISCOVERY',json.dumps(stats,ensure_ascii=False))
     print('SCENE_CANDIDATES',len(candidates))
+    print('SCENE_AUTO_APPROVED',len(approved))
 
 if __name__=='__main__': main()
