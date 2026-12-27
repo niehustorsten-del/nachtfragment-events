@@ -1,5 +1,182 @@
 {
-  "updated_at": null,
-  "count": 0,
-  "events": []
+  "updated_at": "2026-12-27T18:20:00+00:00",
+  "scope": "international_dark_music_scene",
+  "count": 8,
+  "events": [
+    {
+      "id": "disorder-festival-2027",
+      "name": "Disorder Festival 2027",
+      "title": "Disorder Festival · A Dark Celebration",
+      "date": "2027-02-06",
+      "end_date": "2027-02-07",
+      "venue": "La Marbrerie, Le Chinois, Le Bal Chavaux & La Bicyclette",
+      "city": "Montreuil",
+      "country": "Frankreich",
+      "event_type": "Festival",
+      "genres": [
+        "Goth",
+        "Post-Punk",
+        "Coldwave",
+        "Darkwave",
+        "EBM"
+      ],
+      "event_url": "https://www.paris.fr/evenements/disorder-festival-a-dark-celebration-6-7-fev-2027-montreuil-124437",
+      "source_name": "Ville de Paris · offizieller Veranstaltungseintrag",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Termin, Veranstaltungsorte und Szenebezug auf der offiziellen Veranstaltungsseite der Stadt Paris bestätigt."
+    },
+    {
+      "id": "etropolis-festival-2027",
+      "name": "E-tropolis Festival 2027",
+      "title": "E-tropolis Festival",
+      "date": "2027-03-20",
+      "venue": "Turbinenhalle",
+      "city": "Oberhausen",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "EBM",
+        "Industrial",
+        "Dark Electro",
+        "Electro"
+      ],
+      "event_url": "https://etropolis-festival.de/",
+      "source_name": "E-tropolis Festival · offizielle Festivalwebsite",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Festivaltermin und Veranstaltungsort aus dem bestehenden Abgleich mit der offiziellen Festivalwebsite."
+    },
+    {
+      "id": "new-waves-day-2027",
+      "name": "New Waves Day 2027",
+      "title": "New Waves Day",
+      "date": "2027-04-24",
+      "venue": "Turbinenhalle",
+      "city": "Oberhausen",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Post-Punk",
+        "Darkwave",
+        "Gothic"
+      ],
+      "event_url": "https://www.side-line.com/new-waves-day-2027-oberhausen/",
+      "source_name": "Side-Line · Festivalankündigung",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Veranstaltungsort und Line-up in der Festivalankündigung bestätigt."
+    },
+    {
+      "id": "wave-gotik-treffen-2027",
+      "name": "Wave-Gotik-Treffen 2027",
+      "title": "Wave-Gotik-Treffen",
+      "date": "2027-05-14",
+      "end_date": "2027-05-17",
+      "venue": "Leipzig · verschiedene Veranstaltungsorte",
+      "city": "Leipzig",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Gothic",
+        "Darkwave",
+        "Industrial",
+        "EBM",
+        "Neofolk"
+      ],
+      "event_url": "https://www.wavegotik.de/info/info.php",
+      "source_name": "Wave-Gotik-Treffen · offizielle Festivalwebsite",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Festivalzeitraum auf der offiziellen Website; erste Line-up-Welle zusätzlich veröffentlicht."
+    },
+    {
+      "id": "eastside-festival-2027",
+      "name": "Eastside Festival 2027",
+      "title": "Eastside Festival",
+      "date": "2027-07-02",
+      "end_date": "2027-07-03",
+      "venue": "Karlsbad an den Angersdorfer Teichen",
+      "city": "Halle (Saale)",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Synthpop",
+        "EBM",
+        "Darkwave",
+        "Post-Punk"
+      ],
+      "event_url": "https://www.ebm.gr/?p=62239",
+      "source_name": "EBM.gr · Festival- und Line-up-Bericht",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Ort und angekündigtes Szeneline-up in der veröffentlichten Festivalmeldung bestätigt."
+    },
+    {
+      "id": "amphi-festival-2027",
+      "name": "Amphi Festival 2027",
+      "title": "Amphi Festival",
+      "date": "2027-07-24",
+      "end_date": "2027-07-25",
+      "venue": "Tanzbrunnen",
+      "city": "Köln",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Gothic",
+        "Darkwave",
+        "Post-Punk",
+        "EBM",
+        "Industrial"
+      ],
+      "event_url": "https://amphi-festival.de/en/news/amphi-2027-second-band-wave/",
+      "source_name": "Amphi Festival · offizielle Line-up-Ankündigung",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Festivaldatum und bestätigte Acts auf der offiziellen Festivalwebsite."
+    },
+    {
+      "id": "mera-luna-2027",
+      "name": "M'era Luna Festival 2027",
+      "title": "M'era Luna Festival",
+      "date": "2027-08-07",
+      "end_date": "2027-08-08",
+      "venue": "Flugplatz Hildesheim-Drispenstedt",
+      "city": "Hildesheim",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Gothic",
+        "Industrial",
+        "Darkwave",
+        "EBM"
+      ],
+      "event_url": "https://www.mera-luna.de/",
+      "source_name": "M'era Luna · offizielle Festivalwebsite",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Festivaldatum aus dem bestehenden Abgleich mit der offiziellen Festivalwebsite."
+    },
+    {
+      "id": "grey-scale-festival-2027",
+      "name": "Grey Scale Festival 2027",
+      "title": "Grey Scale Festival",
+      "date": "2027-09-25",
+      "venue": "Columbiahalle",
+      "city": "Berlin",
+      "country": "Deutschland",
+      "event_type": "Festival",
+      "genres": [
+        "Darkwave",
+        "Post-Punk",
+        "Modern Goth",
+        "Electronic"
+      ],
+      "event_url": "https://www.greyzone-concerts.de/events/id/2562",
+      "source_name": "Greyzone Concerts · offizieller Veranstaltungseintrag",
+      "status": "verified",
+      "review_required": false,
+      "verification_note": "Datum, Venue, Line-up und Genreprofil auf der Veranstalterseite bestätigt."
+    }
+  ]
 }
