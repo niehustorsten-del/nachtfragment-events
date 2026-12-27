@@ -76,7 +76,7 @@ def main():
                 "platform": "bandcamp",
                 "url": embed,
                 "published_at": "",
-                "source": "Nachtfragment artist page · verified Bandcamp profile",
+                "source": "Nachtfragment artist page",
                 "discovery_method": "official-link-crawl",
                 "artist_match": True,
                 "status": "auto_discovered",
