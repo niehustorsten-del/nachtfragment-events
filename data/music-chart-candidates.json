@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Music Charts – Recherchekandidaten",
-  "updated_at": "2026-12-23T16:24:59+00:00",
+  "updated_at": "2026-12-27T15:23:11+00:00",
   "approval_required": false,
   "automatic_approval": true,
   "automatic_publication": true,
@@ -10,7 +10,7 @@
     {
       "name": "Side-Line",
       "url": "https://www.side-line.com/",
-      "article_links": 45,
+      "article_links": 46,
       "candidates": 10
     },
     {
@@ -50,7 +50,8 @@
     {
       "name": "Dais Records",
       "url": "https://daisrecords.com/collections/all",
-      "error": "HTTPError"
+      "article_links": 0,
+      "candidates": 0
     },
     {
       "name": "Dark Entries Records",
@@ -78,8 +79,8 @@
     {
       "name": "Chain D.L.K. – Releases",
       "url": "https://chaindlk.com/category/news/releases/",
-      "article_links": 8,
-      "candidates": 0
+      "article_links": 9,
+      "candidates": 1
     },
     {
       "name": "Sounds and Shadows",
@@ -169,8 +170,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -188,7 +189,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -260,8 +261,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -281,7 +282,7 @@
         "https://aktionfiasko.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -349,8 +350,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -370,7 +371,7 @@
         "https://athamay.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -417,8 +418,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -473,8 +474,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -494,7 +495,7 @@
         "https://blind-delon.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -504,8 +505,9 @@
       "providers": [
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -522,7 +524,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -592,8 +594,9 @@
       "providers": [
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -612,7 +615,7 @@
         "https://brittanybindrim.bandcamp.com/album/bellow"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -622,8 +625,9 @@
       "providers": [
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -642,7 +646,7 @@
         "https://buzzkull.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -780,8 +784,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 3,
-          "unique_results": 3,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -840,8 +844,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -897,8 +902,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -984,8 +989,9 @@
       "providers": [
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -1075,9 +1081,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
@@ -1096,7 +1101,7 @@
         "https://denuit.bandcamp.com/track/tiens-moi-le-monde-tombe"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -1261,8 +1266,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -1292,8 +1297,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 2,
-          "unique_results": 2,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -1323,8 +1328,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -1408,8 +1413,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 0,
-          "unique_results": 0,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -1429,7 +1434,7 @@
         "https://excubitors.bandcamp.com/track/feel-again"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 2,
       "candidates": 0
     },
     {
@@ -1567,8 +1572,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -1653,8 +1658,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -1674,7 +1679,7 @@
         "https://groundnero.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -1751,8 +1756,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -1776,8 +1781,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -1797,7 +1802,7 @@
         "https://hinfort.bandcamp.com/music"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 1,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -1991,8 +1996,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
@@ -2012,7 +2017,7 @@
         "https://incirrina.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -2269,8 +2274,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 2,
-          "unique_results": 2,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -2452,8 +2457,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -2660,8 +2666,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -2681,7 +2687,7 @@
         "https://midnightpoetrygr.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -2904,8 +2910,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 2,
-          "unique_results": 2,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -2925,7 +2931,7 @@
         "https://moonsinretrograde.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 2,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -2941,8 +2947,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -3147,14 +3153,14 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
+          "results": 3,
+          "unique_results": 3,
           "status": "ok"
         },
         {
           "provider": "Bing News RSS",
-          "results": 4,
-          "unique_results": 4,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3166,7 +3172,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 4,
+      "results_checked": 3,
       "candidates": 0
     },
     {
@@ -3395,8 +3401,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 2,
-          "unique_results": 2,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3566,6 +3572,37 @@
       "candidates": 0
     },
     {
+      "name": "Nachtfragment Artist – Sexsomnia",
+      "artist": "Sexsomnia",
+      "artist_url": "https://nachtfragment.de/index.php/artists/sexsomnia",
+      "providers": [
+        {
+          "provider": "Google News",
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing News RSS",
+          "results": 2,
+          "unique_results": 2,
+          "status": "ok"
+        },
+        {
+          "provider": "Bing",
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
+        }
+      ],
+      "bandcamp_profiles": [
+        "https://sexsomnia.bandcamp.com/"
+      ],
+      "bandcamp_status": "ok",
+      "results_checked": 4,
+      "candidates": 0
+    },
+    {
       "name": "Nachtfragment Artist – Sexual Purity",
       "artist": "Sexual Purity",
       "artist_url": "https://nachtfragment.de/index.php/artists/sexual-purity",
@@ -3609,8 +3646,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 3,
-          "unique_results": 3,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3640,8 +3677,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 2,
-          "unique_results": 2,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -3671,8 +3708,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 0,
-          "unique_results": 0,
+          "results": 1,
+          "unique_results": 1,
           "status": "ok"
         },
         {
@@ -3696,9 +3733,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
-          "status": "ok"
+          "status": "error",
+          "error": "HTTPError"
         },
         {
           "provider": "Bing News RSS",
@@ -3715,7 +3751,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 0,
       "candidates": 0
     },
     {
@@ -3754,8 +3790,9 @@
       "providers": [
         {
           "provider": "Google News",
-          "status": "error",
-          "error": "HTTPError"
+          "results": 4,
+          "unique_results": 4,
+          "status": "ok"
         },
         {
           "provider": "Bing News RSS",
@@ -3774,7 +3811,7 @@
         "https://sleepingwitchandsaturn.bandcamp.com/"
       ],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -3871,8 +3908,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -3890,7 +3927,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -4123,8 +4160,9 @@
         },
         {
           "provider": "Bing News RSS",
-          "status": "error",
-          "error": "ParseError"
+          "results": 0,
+          "unique_results": 0,
+          "status": "ok"
         },
         {
           "provider": "Bing",
@@ -4307,8 +4345,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 3,
-          "unique_results": 3,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -4400,8 +4438,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -4425,8 +4463,8 @@
       "providers": [
         {
           "provider": "Google News",
-          "results": 3,
-          "unique_results": 3,
+          "results": 4,
+          "unique_results": 4,
           "status": "ok"
         },
         {
@@ -4444,7 +4482,7 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 3,
+      "results_checked": 4,
       "candidates": 0
     },
     {
@@ -4522,8 +4560,8 @@
         },
         {
           "provider": "Bing News RSS",
-          "results": 1,
-          "unique_results": 1,
+          "results": 0,
+          "unique_results": 0,
           "status": "ok"
         },
         {
@@ -4603,45 +4641,14 @@
       "candidates": 0
     },
     {
-      "name": "Nachtfragment Artist – Sexsomnia",
-      "artist": "Sexsomnia",
-      "artist_url": "https://nachtfragment.de/index.php/artists/sexsomnia",
-      "providers": [
-        {
-          "provider": "Google News",
-          "results": 4,
-          "unique_results": 4,
-          "status": "ok"
-        },
-        {
-          "provider": "Bing News RSS",
-          "results": 2,
-          "unique_results": 2,
-          "status": "ok"
-        },
-        {
-          "provider": "Bing",
-          "results": 0,
-          "unique_results": 0,
-          "status": "ok"
-        }
-      ],
-      "bandcamp_profiles": [
-        "https://sexsomnia.bandcamp.com/"
-      ],
-      "bandcamp_status": "ok",
-      "results_checked": 4,
-      "candidates": 0
-    },
-    {
-      "name": "Nachtfragment Artist – ДК Енергетик (DK Energetyk)",
-      "artist": "ДК Енергетик (DK Energetyk)",
+      "name": "Nachtfragment Artist – ДК Енергетик",
+      "artist": "ДК Енергетик",
       "artist_url": "https://nachtfragment.de/index.php/artists/dk-energetik",
       "providers": [
         {
           "provider": "Google News",
-          "results": 0,
-          "unique_results": 0,
+          "results": 2,
+          "unique_results": 2,
           "status": "ok"
         },
         {
@@ -4659,14 +4666,65 @@
       ],
       "bandcamp_profiles": [],
       "bandcamp_status": "ok",
-      "results_checked": 0,
+      "results_checked": 2,
       "candidates": 0
     }
   ],
   "nachtfragment_artist_count": 148,
   "nachtfragment_artist_candidates": 0,
-  "candidate_count": 10,
+  "candidate_count": 11,
   "candidates": [
+    {
+      "id": "827f3cea5ec220da",
+      "artist_guess": "Gothminister",
+      "release_title_guess": "Evil",
+      "headline": "Gothminister releases 'Evil' EP with new track",
+      "genre_tags": [
+        "EBM",
+        "Industrial",
+        "Dark Electro",
+        "Synthpop"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-27",
+      "format_guess": "Single / Track",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/gothminister-evil-ep/",
+      "primary_release_url": "https://officialgothminister.bandcamp.com/album/evil-ep-including-never-before-released-track",
+      "artist_bandcamp_url": "https://officialgothminister.bandcamp.com/album/evil-ep-including-never-before-released-track",
+      "external_release_links": [
+        "https://officialgothminister.bandcamp.com/album/evil-ep-including-never-before-released-track"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/gothminister-evil-ep-cover.webp",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
+    },
+    {
+      "id": "6975a23c2a937665",
+      "artist_guess": "MARY",
+      "release_title_guess": "In Venus",
+      "headline": "MARY releases 'In Venus' goth post-punk album",
+      "genre_tags": [
+        "Post-Punk"
+      ],
+      "release_date": "",
+      "article_date": "2026-12-26",
+      "format_guess": "EP / Album / unklar",
+      "publisher": "Side-Line",
+      "source_url": "https://www.side-line.com/mary-in-venus-album/",
+      "primary_release_url": "https://maryofficial.bandcamp.com/album/in-venus",
+      "artist_bandcamp_url": "https://maryofficial.bandcamp.com/album/in-venus",
+      "external_release_links": [
+        "https://maryofficial.bandcamp.com/album/in-venus"
+      ],
+      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/mary-in-venus-cover.webp",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Kein eindeutig belegtes Veröffentlichungsdatum."
+    },
     {
       "id": "1b5bcebdee0dd334",
       "artist_guess": "Sorry We Weren't Here Before",
@@ -4813,54 +4871,6 @@
       "automatic_review_reason": "Titel ist bereits in den Charts oder in dieser Recherche vorhanden."
     },
     {
-      "id": "b342e85cde470b97",
-      "artist_guess": "KY",
-      "release_title_guess": "Not in Love",
-      "headline": "KY release acoustic 'Not in Love' as Christmas surprise",
-      "genre_tags": [
-        "EBM",
-        "Dark Electro",
-        "Synthpop"
-      ],
-      "release_date": "2026-12-18",
-      "article_date": "2026-12-18",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/ky-not-in-love-acoustic-version/",
-      "primary_release_url": "",
-      "artist_bandcamp_url": "",
-      "external_release_links": [],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/ky-not-in-love-acoustic-version-cover.webp",
-      "status": "not_auto_approved",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true,
-      "automatic_review_reason": "Titel ist bereits in den Charts oder in dieser Recherche vorhanden."
-    },
-    {
-      "id": "a66cfce9425308c3",
-      "artist_guess": "Betume",
-      "release_title_guess": "Cães de Guerra",
-      "headline": "Betume release 'Cães de Guerra'",
-      "genre_tags": [
-        "Post-Punk"
-      ],
-      "release_date": "2026-12-17",
-      "article_date": "2026-12-17",
-      "format_guess": "EP / Album / unklar",
-      "publisher": "Side-Line",
-      "source_url": "https://www.side-line.com/betume-caes-de-guerra/",
-      "primary_release_url": "https://betume.bandcamp.com/track/c-es-de-guerra",
-      "artist_bandcamp_url": "https://betume.bandcamp.com/track/c-es-de-guerra",
-      "external_release_links": [
-        "https://betume.bandcamp.com/track/c-es-de-guerra"
-      ],
-      "artwork": "https://www.side-line.com/wp-content/uploads/2026/12/betume-caes-de-guerra-cover.webp",
-      "status": "not_auto_approved",
-      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
-      "already_in_chart": true,
-      "automatic_review_reason": "Titel ist bereits in den Charts oder in dieser Recherche vorhanden."
-    },
-    {
       "id": "f2c2a5c9ecc16cc2",
       "artist_guess": "ÆN",
       "release_title_guess": "Theatre of Lies",
@@ -4907,6 +4917,30 @@
       "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
       "already_in_chart": true,
       "automatic_review_reason": "Titel ist bereits in den Charts oder in dieser Recherche vorhanden."
+    },
+    {
+      "id": "2a7af8b173d2dbd6",
+      "artist_guess": "D-BELL",
+      "release_title_guess": "Overshade",
+      "headline": "D-BELL releases new single “Overshade”",
+      "genre_tags": [
+        "Industrial"
+      ],
+      "release_date": "2026-01-20",
+      "article_date": "2026-12-25",
+      "format_guess": "Single / Track",
+      "publisher": "Chain D.L.K. – Releases",
+      "source_url": "https://chaindlk.com/news/releases/d-bell-releases-new-single-overshade/",
+      "primary_release_url": "https://open.spotify.com/track/5d6fgjSlz1YewslQXMVMLP",
+      "artist_bandcamp_url": "",
+      "external_release_links": [
+        "https://open.spotify.com/track/5d6fgjSlz1YewslQXMVMLP"
+      ],
+      "artwork": "https://i0.wp.com/chaindlk.com/wp-content/uploads/2020/05/cropped-ChainDLK_favicon.png?fit=512%2C512&ssl=1",
+      "status": "not_auto_approved",
+      "verification_note": "Artikel gefunden; Release-Datum und genaue Artist-/Titel-Zuordnung vor Chartaufnahme prüfen.",
+      "already_in_chart": false,
+      "automatic_review_reason": "Veröffentlichungsdatum liegt außerhalb des aktuellen Recherchefensters."
     }
   ],
   "note": "Recherche aus redaktionellen Websites (einschließlich Cold Transmission, Chain D.L.K. und Sounds and Shadows), zusätzlichen offiziellen Label-Bandcamp-Katalogen (Icy Cold Records, Young & Cold Records und Metropolis Records), Bandcamp-Genre-Seiten, den auf Nachtfragment-Artistseiten verlinkten Bandcamp-Profilen sowie unabhängigen öffentlichen Suchen (Google News und Bing). Automatische Freigabe und Veröffentlichung nur bei eindeutig erkanntem Artist und Titel, explizitem Veröffentlichungsdatum im 45-Tage-Fenster, passendem Genre und freigegebener Quelle. Reissues, Remixe, Remaster, Compilations, Dubletten und undatierte Kandidaten werden ausgeschlossen."
