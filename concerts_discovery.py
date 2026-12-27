@@ -30,6 +30,24 @@ REVIEW_OR_RELEASE = re.compile(r'\b(review|live review|concert review|album revi
 PAST_EVENT = re.compile(r'\b(20(?:19|20|21|22|23|24|25)|past dates|last night|last week|last month|yesterday|reviewed live)\b', re.I)
 # News words that strongly indicate non-music meanings of ambiguous artist names.
 NON_MUSIC_CONTEXT = re.compile(r'\b(customs? seizes?|customs? officials?|customs? officers?|customs? authorities?|border (control|officials?|police)|cannabis|marijuana|drug seizure|seized .*?(drug|cannabis|marijuana)|ghana revenue authority|tax authority|import duties|smuggling|contraband)\b', re.I)
+
+# Sports results and fixtures are never concert events, even when a search result contains a future date.
+SPORTS_CONTEXT = re.compile(r'\b(live\s+score|final\s+score|box\s+score|scoreboard|game\s+recap|match\s+preview|game\s+preview|game\s+results?|college\s+basketball|college\s+football|basketball|american\s+football|soccer|baseball|hockey|tennis|ncaa|ncaaf|ncaab|espn|athletics\s+score|sports?\s+news)\b', re.I)
+
+def is_sports_result(row):
+    """Reject sports fixtures/results using title, snippet, publisher and URL evidence."""
+    if not isinstance(row, dict):
+        return False
+    url = ' '.join(str(row.get(k) or '') for k in ('url', 'source_url')).casefold()
+    host = urlsplit(canonical_url(row.get('url') or row.get('source_url'))).netloc.lower()
+    if host == 'espn.com' or host.endswith('.espn.com'):
+        return True
+    content = ' '.join(str(row.get(k) or '') for k in ('title', 'snippet', 'source_name', 'source', 'search_query'))
+    if SPORTS_CONTEXT.search(content) or SPORTS_CONTEXT.search(url):
+        return True
+    if re.search(r'\bvs\.?\s+', content, re.I) and re.search(r'\b(score|game|match|basketball|football|soccer|baseball|hockey|ncaa|espn)\b', content + ' ' + url, re.I):
+        return True
+    return False
 TRACKING = {'fbclid', 'gclid', 'mc_cid', 'mc_eid', 'ref', 'referrer'}
 SKIP_NAME = re.compile(r'newcomer|linkliste|weblinks|rezension|review|top\s*50|zwischen darkwave|playlist|porträt|portrait', re.I)
 
@@ -708,6 +726,8 @@ def publishable_candidate(row):
     artist = str(row.get('artist') or '').strip()
     title = str(row.get('title') or '').strip()
     url = canonical_url(row.get('url'))
+    if is_sports_result(row):
+        return False
     return bool(artist and title and url and urlsplit(url).scheme in ('http', 'https'))
 
 
@@ -722,7 +742,7 @@ def publish_concerts(candidates, stamp):
 
     # Keep all existing dated entries and automatically mark them as approved.
     for row in existing:
-        if not isinstance(row, dict) or not valid_date(row.get('date')):
+        if not isinstance(row, dict) or not valid_date(row.get('date')) or is_sports_result(row):
             continue
         key = key_for(row)
         if all(key):
@@ -797,7 +817,7 @@ def main():
             continue
         # Expired events are removed from the review queue for every source type,
         # not only RSS. Known noisy calendars stay excluded until their parser is fixed.
-        if not valid_date(r.get('date')):
+        if not valid_date(r.get('date')) or is_sports_result(r):
             continue
         source_url = str(r.get('source_url') or r.get('url') or '').lower()
         source_name = str(r.get('source_name') or '').casefold()
@@ -997,6 +1017,9 @@ def main():
     stamp=now_iso()
     print(f"Festival-Abgleich Ergebnis: {stats['festival_pages_checked']} Seiten geprüft, {stats['festival_lineup_matches']} Künstler-/Termin-Treffer als redaktionelle Recherchehinweise.")
     rows=deduplicate_candidates(list(by_id.values()))
+    rejected_sports = sum(1 for row in rows if is_sports_result(row))
+    rows = [row for row in rows if not is_sports_result(row)]
+    stats['rejected_sports_results'] = rejected_sports
     rows=sorted(rows,key=lambda x:(x.get('date') or '9999',str(x.get('artist','')).casefold()))
     save_json(CANDIDATES_FILE,{'updated_at':stamp,'count':len(rows),'candidates':rows})
     save_json(STATUS_FILE,{'updated_at':stamp,'statuses':statuses})
