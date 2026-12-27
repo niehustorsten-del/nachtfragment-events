@@ -776,6 +776,9 @@ def publish_concerts(candidates, stamp):
                 else 'Nachtfragment Künstler-/Veranstaltungsseite'
                 if row.get('source_type') == 'public_schema_org_event'
                 else 'Öffentliche Konzertmeldung')),
+            'status': 'verified',
+            'review_required': False,
+            'verified_at': stamp,
         }
         if key not in events_by_key:
             published_now += 1
