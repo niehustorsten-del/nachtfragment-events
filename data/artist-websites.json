@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T19:16:53+00:00",
-  "artist_count": 19,
-  "verified_count": 4,
+  "updated_at": "2026-12-27T14:21:06+00:00",
+  "artist_count": 20,
+  "verified_count": 6,
   "retained_count": 0,
-  "checked_candidates": 239,
-  "next_index": 106,
+  "checked_candidates": 171,
+  "next_index": 136,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -218,7 +218,7 @@
       "artist": "Sexsomnia",
       "artist_slug": "sexsomnia",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:29:32+00:00"
+      "checked_at": "2026-12-27T14:21:06+00:00"
     },
     "sine": {
       "url": "https://learnsine.com/",
@@ -239,7 +239,7 @@
       "artist": "SINE",
       "artist_slug": "sine",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:29:32+00:00"
+      "checked_at": "2026-12-27T14:21:06+00:00"
     },
     "they-die": {
       "url": "https://en.wiktionary.org/wiki/they",
@@ -259,7 +259,7 @@
       "artist": "They Die",
       "artist_slug": "they-die",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:29:32+00:00"
+      "checked_at": "2026-12-27T14:21:06+00:00"
     },
     "vera": {
       "url": "https://my.verawholehealth.com/",
@@ -339,7 +339,7 @@
       "artist": "SIIE",
       "artist_slug": "siie",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-24T21:29:32+00:00"
+      "checked_at": "2026-12-27T14:21:06+00:00"
     },
     "ductape": {
       "url": "https://www.ductape.info/",
@@ -383,7 +383,7 @@
       "artist": "TRAITRS",
       "artist_slug": "traitrs",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-25T17:41:59+00:00"
+      "checked_at": "2026-12-27T14:21:06+00:00"
     },
     "rein": {
       "url": "https://www.thefreedictionary.com/rein",
@@ -429,6 +429,29 @@
       "artist_slug": "excubitors",
       "discovered_by": "previously-verified",
       "checked_at": "2026-12-25T18:06:45+00:00"
+    },
+    "selofan": {
+      "url": "https://www.fabrikarecords.com/Selofan-artist",
+      "domain": "fabrikarecords.com",
+      "title": "Selofan",
+      "verified": true,
+      "verification": "artist-name-and-music-context",
+      "feeds": [
+        "https://www.fabrikarecords.com/feed/",
+        "https://www.fabrikarecords.com/feed",
+        "https://www.fabrikarecords.com/rss.xml",
+        "https://www.fabrikarecords.com/feed.xml",
+        "https://www.fabrikarecords.com/atom.xml"
+      ],
+      "web_pages": [
+        "https://fabrikarecords.com/index.php",
+        "https://fabrikarecords.com/PAST-RELEASES",
+        "https://fabrikarecords.com/on-tour-bandcamp"
+      ],
+      "artist": "Selofan",
+      "artist_slug": "selofan",
+      "discovered_by": "Bing RSS",
+      "checked_at": "2026-12-27T14:21:06+00:00"
     }
   }
 }

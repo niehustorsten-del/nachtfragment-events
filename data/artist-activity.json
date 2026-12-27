@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T12:08:30+00:00",
+  "updated_at": "2026-12-27T14:24:00+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
   "calendar_event_count": 34,
-  "news_count": 45,
+  "news_count": 47,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -163,6 +163,15 @@
       "url": "https://nachtfragment.de/index.php/artists/black-doldrums",
       "events": [],
       "news": [
+        {
+          "id": "95c915d47954b436bbee",
+          "title": "Black Doldrums – Repetition Compulsion (Digital/CD/Vinyl Album – Fuzz Club Records)",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Black-Doldrums.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Black Doldrums – \"Repetition Compulsion\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Black-Doldrums.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/Black-Doldrums-300x300.jpg 300w, https:/",
+          "date": "2026-12-27T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/black-doldrums-repetition-compulsion-digital-cd-vinyl-album-fuzz-club-records/"
+        },
         {
           "id": "590d7ce8fd1107adb322",
           "title": "Black Doldrums release video for ‘Die With Me’",
@@ -1665,6 +1674,15 @@
       "url": "https://nachtfragment.de/index.php/artists/the-memory-of-snow",
       "events": [],
       "news": [
+        {
+          "id": "dbbc631d5cc80c139d91",
+          "title": "Have Yourself a Gothic Christmas — The Memory of Snow Reimagines Holiday Classics on “The Dark Christmas” EP",
+          "summary": "Every December, there comes a point when the opening bars of Wham!’s “Last Christmas” and Mariah Carey’s “All I Want for Christmas Is You” cease to register as music and… The post Have Yourself a Gothic Christmas — The Memory of Snow Reimagines Holiday Classics on “The Dark Christmas” EP appeared first on Post-Punk.com .",
+          "date": "2026-12-25T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "post-punk.com",
+          "url": "https://post-punk.com/have-yourself-a-gothic-christmas-the-memory-of-snow-reimagines-holiday-classics-on-the-dark-christmas-ep/"
+        },
         {
           "id": "3ab045ad3dc2e9718d30",
           "title": "The Memory Of Snow – Obsidian Dust (Digital Album – Transmission Nova)",
