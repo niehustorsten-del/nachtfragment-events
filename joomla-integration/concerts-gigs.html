@@ -79,7 +79,7 @@
       shown.forEach(e=>{
         const review=e._review===true;
         const card=make('article','nf-card');
-        const d=dateOf(e.date);if(d)card.append(make('div','nf-date',dateLabel(d)));
+        const d=dateOf(e.date),endDate=dateOf(e.end_date);if(d)card.append(make('div','nf-date',dateLabel(d)+(endDate&&endDate>d?' – '+dateLabel(endDate):'')));
         const artist=clean(e.artist||e.band||e.name)||'Veranstaltung';
         card.append(make('h3','',artist));
         const title=clean(e.title);if(title&&title.toLocaleLowerCase('de')!==artist.toLocaleLowerCase('de'))card.append(make('p','nf-meta',title));
