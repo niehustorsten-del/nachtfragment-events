@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:26:44+00:00",
+  "updated_at": "2026-12-27T18:36:21+00:00",
   "source": "Nachtfragment Concert Discovery",
   "count": 40,
   "events": [
@@ -144,7 +144,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-01-22",
@@ -184,7 +184,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "disorder-festival-2027-02-06",
@@ -211,7 +211,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "grauzone-festival-2027-02-11",
@@ -238,7 +238,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "da0448fd93bac38a",
@@ -264,7 +264,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-12",
@@ -304,7 +304,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "e-tropolis-festival-2027-03-20",
@@ -344,7 +344,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-25",
@@ -486,7 +486,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T18:26:44+00:00"
+      "verified_at": "2026-12-27T18:36:21+00:00"
     },
     {
       "id": "darkways-2027-07-25-amphi",
