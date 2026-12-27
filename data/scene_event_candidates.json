@@ -1,12 +1,98 @@
 {
-  "updated_at": "2026-12-27T17:28:37+00:00",
+  "updated_at": "2026-12-27T18:35:00+00:00",
   "scope": "worldwide_dark_music_scene",
-  "count": 0,
+  "count": 4,
   "stats": {
     "queries": 35,
     "results": 350,
     "dated_candidates": 0,
-    "search_errors": 0
+    "search_errors": 0,
+    "manual_seeded_review_candidates": 4
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "years-of-denial-2027-01-23",
+      "title": "Years of Denial · Transbordeur",
+      "name": "Years of Denial",
+      "date": "2027-01-23",
+      "venue": "Transbordeur",
+      "city": "Villeurbanne",
+      "country": "Frankreich",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "needs_review",
+      "review_required": true,
+      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+    },
+    {
+      "id": "years-of-denial-2027-07-30",
+      "title": "Years of Denial · Restaurang Mastmagasinet",
+      "name": "Years of Denial",
+      "date": "2027-07-30",
+      "venue": "Restaurang Mastmagasinet",
+      "city": "Kristinehamn",
+      "country": "Schweden",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "needs_review",
+      "review_required": true,
+      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+    },
+    {
+      "id": "years-of-denial-2027-09-25",
+      "title": "Years of Denial · Kantine am Berghain",
+      "name": "Years of Denial",
+      "date": "2027-09-25",
+      "venue": "Kantine am Berghain",
+      "city": "Berlin",
+      "country": "Deutschland",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "needs_review",
+      "review_required": true,
+      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+    },
+    {
+      "id": "years-of-denial-2027-11-19",
+      "title": "Years of Denial · Synchrone",
+      "name": "Years of Denial",
+      "date": "2027-11-19",
+      "venue": "Synchrone",
+      "city": "Quimper",
+      "country": "Frankreich",
+      "event_type": "Konzert",
+      "genres": [
+        "Darkwave",
+        "EBM",
+        "Industrial",
+        "Post-Punk"
+      ],
+      "url": "https://www.bandsintown.com/a/14285012-years-of-denial",
+      "source_name": "Bandsintown",
+      "status": "needs_review",
+      "review_required": true,
+      "verification_note": "Termin auf Bandsintown gelistet; Künstler- oder Venue-Primärquelle noch gegenprüfen."
+    }
+  ]
 }
