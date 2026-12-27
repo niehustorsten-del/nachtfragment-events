@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T19:17:39+00:00",
+  "updated_at": "2026-12-27T19:36:31+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 40,
+  "count": 63,
   "events": [
     {
       "id": "0aa7e7b2f507e9aa",
@@ -14,6 +14,32 @@
       "source": "Hinfort – offizielle Künstlerseite",
       "status": "verified",
       "review_required": false
+    },
+    {
+      "id": "d8b6125fbde647d7",
+      "artist": "Hinfort",
+      "date": "2026-12-27",
+      "title": "hinfort Meschede Tickets, mono-deluxe Cocktailbar Veranstaltungsort Dec 27, 2026 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWWI4TnBNS1dRNVJpUjhFUGI4NHJpV1A5LXR3eFk1ZXFLYUpyS05TR0h5RlJUbDEwWVF2eEp6by12bnZSbzlUMzRITEpIYkktYzE0TVBQb0F3R0pyNElLZ0d0TG1VSG5ldkVVT0NOdW53WkRqcmRadDRaeDlEUHdScWFKRWQzNkxUcGRLV3Z5cmNuSkZhbTNlY0lsd09IMDZoVnN5d1NsTEc0TVd2aWR2akJoTEp4U01Bb19Hd0o3LVRlX0JxR0hGVFoybThMSzVWTkttcVY3Q1c0eDk4NUk3Y2FnODh5VU1KRnZOdUVMVnFMbkZFVldvTl9UWQ?oc=5",
+      "venue": "mono-deluxe Cocktailbar Veranstaltungsort",
+      "city": "Meschede",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "8e950309f5a57f11",
+      "artist": "KY",
+      "date": "2026-12-29",
+      "title": "Union Commonwealth (KY) vs. Miami (OH) (Dec 29, 2026) Live Score - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXJpaUhGaTI4b2pIVUpVYTBESVZBM0gxbE1sT0dPMFFMUno2VWlqNWl3Y1JZY1VCdHdnNXlWWEdzYnlWaTl5NnlQTUVhRVg4aXFvVDJnS05LdHY1S2RXZ1pRd2N5R2cyaGpkUG5BWnl2aWZfQTdleHp1RTRoeHJvZk5qZzAwb3BtcWozWmdyVQ?oc=5",
+      "venue": null,
+      "city": null,
+      "source": "ESPN",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "agent-side-grinder-2027-01-08-molotow",
@@ -144,7 +170,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-01-22",
@@ -160,6 +186,19 @@
       "review_required": false
     },
     {
+      "id": "a4a3d1e3d3449906",
+      "artist": "Emmon",
+      "date": "2027-01-23",
+      "title": "Emmon Leipzig Tickets, Felsenkeller Leipzig Jan 23, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSFAzX2NjSm5nUi1ycHYycFluVlJvdE04NG9lVkdWQWZNNnZmM1VUMVhkSC1xcUVxMnB2UGxMWnN3ekVMcmtldW5oZnphdXhma1B1MEVrQWFqd3dTd1ZWZEU2WHBEY2ZTcHVNdGlsN3puTE4zck9WSzhGbHBWaW1TcGw0aUlMUU15X29JRVhnSnhkR3JZeUw1RnB2emdrMVpjV0YwSS1CaHRBRjhWSnl6Sk4zMjVDbkhRS3oxbEQxb1k?oc=5",
+      "venue": "Felsenkeller Leipzig",
+      "city": "Leipzig",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "fliehende-stuerme-2027-01-23",
       "artist": "Fliehende Stürme",
       "date": "2027-01-23",
@@ -173,6 +212,32 @@
       "review_required": false
     },
     {
+      "id": "a0f4b58072577cc5",
+      "artist": "Pentastone",
+      "date": "2027-01-23",
+      "title": "Pentastone München Tickets, Backstage Jan 23, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNXNUcVRzd0thV3FNQlRmc3dXWF85QlhXTjVrOVZFQ3l1ZHVIVzh2R0swb3AzNnJkT3FFdzlGLTFIVF9fc045V25ZOUVaVmFOOFUzVU1GUFpPZ1FFOG1EMzhwU3J2VVJTd3V1WEtFdGxRUEU0OXlZYnBMYlhGRDkyRTVKR0htY29UV21KWVZDbC1UN1djSGp1YklzMDd6X1FOUWROOHVHeVlxZE9LWGtTSGE0X2tBaDVwdDRVZ1dscTZGUGhIQ3BYM3o5T2Q3cmc?oc=5",
+      "venue": "Backstage",
+      "city": "München",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "28564ac096142854",
+      "artist": "Pentastone",
+      "date": "2027-01-26",
+      "title": "Pentastone Köln Tickets, Gloria-Theater Jan 26, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYklBeW1CaHNsQVdiYUo1Ymk2MGI0TnhsQlBibEw5V0RKblhCTkVkVGdxT2hDT1UwblpaWTNwNW9RQUljUzNhU3gzR21MdFBNRHo0RzFtdjZsZERjVzBHM2ZPazRRUGlaZFA4TENTa3BNVmdzeFF4UFNDbW05V0lRZVEyR21jbGkyT2Y0WEVsSmNCajlwa1oxU2xJT29ZSGlYaGRmenViZ3VuZDNDVWFvM29HOVJMSjRvRDFYQjY0VVo3WmhtTXZLdXJQSmhhWXZrV1FoNWxEbFdjODhPMHptb3RJWWVyeDA?oc=5",
+      "venue": "Gloria-Theater",
+      "city": "Köln",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "3d10142693253fb0",
       "artist": "Thalie Némésis",
       "date": "2027-01-29",
@@ -184,7 +249,20 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "383bf1487559415e",
+      "artist": "Incirrina",
+      "date": "2027-02-05",
+      "title": "Incirrina Athina Tickets, ΙΛΙΟΝ Plus Feb 05, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWnoxNjVJZk5VX0JSLXFKVFB6QlViRU5McXgtQ1lvSGdObmRWRVlwMDNkb3ozc0c1LWhOTU52TFQ5U1dSeEJvVEc4N1NZeDhGSnUxNGxqWkxvYVpKbGJLcG1sRG5tZG01b3hSQ2ZiN195cEpMdko3U3FWZGRrSFFCNWhkdS0wWHNRY0EzQ0wzdjNnMlVwZ3ktbWVtcEVUMTRLWDlfVW5vWGlNMEd0bnpURGlKa1RiTlo1NWc?oc=5",
+      "venue": "ΙΛΙΟΝ Plus",
+      "city": "Athina",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "disorder-festival-2027-02-06",
@@ -211,7 +289,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "grauzone-festival-2027-02-11",
@@ -227,6 +305,19 @@
       "review_required": false
     },
     {
+      "id": "1c0cdb8859cb97d9",
+      "artist": "Darkways",
+      "date": "2027-02-13",
+      "title": "Darkways Munich Tickets, Feierwerk Feb 13, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYkJ6NVZ3Z0RNTXhJQTlkSXY1UDJyY3VWVWh1U3lVMy16ZnloRzdTX1dXbUJ3S1k5eDhhNFFnMW1DOWhwWUtnWVBCRy1pWTBNZTNqN2ZiaUthaC1iSFByMncwZzVGYktrV3RWT2dOVlhPUTMwUzVJTUNZTmxxd0tnQWVERFRhYWtvc2NrU01NSEVRcmxJWkxpVUp4MDB5bkxNSzB1dVF0Z0xIaEU1TkJqOVNjMHR2TTVwOGl5SkhsblhXYmhZMWRIN05tYWdkNjJQZ2pfTGliSEU3UlBmNEQzMlNlZE1BNnBCYU93?oc=5",
+      "venue": "Feierwerk",
+      "city": "Munich",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "3ea1b0dd00c3ba67",
       "artist": "Raskolnikov",
       "date": "2027-02-13",
@@ -238,7 +329,46 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "bab5850b8173555f",
+      "artist": "Darkways",
+      "date": "2027-02-16",
+      "title": "Darkways Karlsruhe Tickets, Die Stadtmitte Feb 16, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQempoaV9lZW5lZFZMOUtHQi1WYXFJbmgtUlN6WnEtR1R3b0xwTzdXNFB0bTk1SERXcWdlMHpxOVAwUXBKQmRiRzhHdkduRFpISjBpUkVNOWhVOUs1LW5sdHhLZXVSYnduM0ZiQU01eXk0WnAwVzJ5MWdJLXlPVFUzWTBaOFVLcVpNSmNJb3Rfcm9vN0praFUzNlVOSkZWc1c1NjBqOUJTZWJNcDZDZ1RKSnhYMUxyNkpXaDB1UnY0MUpFdEpQMVU5ZGR2RUpWamI5OG9UQ0J0dkQwaWgzN3hwR3JSZzlaaFVB?oc=5",
+      "venue": "Die Stadtmitte",
+      "city": "Karlsruhe",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "b8edf95929c0dba2",
+      "artist": "Cult Noir",
+      "date": "2027-02-19",
+      "title": "Cult Noir Cologne Tickets, Blue Shell Feb 19, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdnVab3Uxb1J5OGpJcVQ3QWhnOVJ5YmZ0UVdZeFo1QTBVNWREdVoydHN5SllOZFJTaExfSGVRaldBd095OTk0ZUVydHozb3dDUjdsU3pzOG9DbjFGUmMwam93QVYyRTB1aVZ3cmhESkU4dTBid1p1anF2TGVZMW5QZEEzZkhta09zMFNlaThBNGN0emJqWmx6UWFaVk0zRDY2clR2VlVTSndvVDFWaDhreGNDUU9yZllTejVTdWNYNG5OVUdrSE85S1oybTdjMEdkN1NjODFtUQ?oc=5",
+      "venue": "Blue Shell",
+      "city": "Cologne",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "5519e3f258a2395a",
+      "artist": "Darkways",
+      "date": "2027-02-20",
+      "title": "Darkways Berlin Tickets, Urban Spree Feb 20, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWlhrQ2pMQk5CazBucnlpNlBrZUVqT1RPT1BaUlBVWUtha0NqVzV4ZTdzVjhrc1dkY0VlVEJKMHhNOFJlV1dQM2JrWVRQVW9rcHhUSS1MLVJsRlFoSHZQWWt1MHd4NElCaW9DMklUWDVHak54V1RQWVJILW0yQWZsaERBdw?oc=5",
+      "venue": "Urban Spree",
+      "city": "Berlin",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "da0448fd93bac38a",
@@ -253,6 +383,19 @@
       "review_required": false
     },
     {
+      "id": "d94fa3418cda9a6d",
+      "artist": "Anja Huwe",
+      "date": "2027-02-27",
+      "title": "Anja Huwe Prague Tickets, MeetFactory Feb 27, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObVdUNkZJVXkwM25oV2UwU3NYZ3pHZWNsaXNCdTVyeVAxTHR3dERBQmQzamFLQjBLbmp0TV9IY1RFM2d5SzlfN0ZPMFNrelI5T2RwUjFocUlTTWNYajFuenRkNU5TOU9OQ1M0eDktS2pDT1U2Nk1UZHdVT2NBSGJsRVZ3X2t5dmlWQ1IyYngyTlhZalpKRnpHajYtSGhwT2pKcTFsWDdNSUdHMmFxNVZ4RE40OHZDd0tRbEtMQVN6WWt1dnpGUngtME1LXzIwNktDUlZQNmp5S1MyZlEtUDJmMA?oc=5",
+      "venue": "MeetFactory",
+      "city": "Prague",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "bbf42835f0c6378a",
       "artist": "Raskolnikov",
       "date": "2027-03-05",
@@ -264,7 +407,33 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "9914f98d9bba4e70",
+      "artist": "Darkways",
+      "date": "2027-03-10",
+      "title": "Darkways València Tickets, 16 TONELADAS | ROCK CLUB Mar 10, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU1dkUlp2TzAzblJEODdGdGNHdEhzbmZoY0RvRUhmVk8wYXhLRDV1eFFFR1ExOFhHanJIXzhJdk9VOXRNdDFteTBpVHUtaUZjRDNrX0cydTZkSF94dWVaQzJuRTBKVEl6cC1UTWcxOVBBUVdGYkVIa0JISTRESjJBMnhIZUc5XzVRZ1lhZ3J5b0NmT1dHZ20tQ1F6dlJ1MmhKYWJpWWl5aGx0bVdkbkpMN1J1VzFiZEVLWmlWOWlzRHM4R3NlQ1JabEZLNjZVS3gzNEozSEVPb1hra3dDaEcwREVBcnpqa0NDWFFr?oc=5",
+      "venue": "16 TONELADAS | ROCK CLUB",
+      "city": "València",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "13dce0f936e226d7",
+      "artist": "Darkways",
+      "date": "2027-03-11",
+      "title": "Darkways Madrid Tickets, Sala El Sol Mar 11, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWdYeXkxNzN1Z1ROdHlDdVRtT1FlQy1WV19OYnA0eElxazNaMVpPai1uZi1jMklpRUpnbm5tWUU3MGx2U3FkY1liRnZQMnNvck9zUWhZajhpNVRQY25aMUxyVnBadE9DYXVRT1U2TEY3Yk52X1hLTzdfNUtlaEhKRW84bzRITnBGVkFkd0ZDNjRTMERHQjR1eEhaZVNMcVUyR2RVdVotbWRDdm9UelBRZW4yd3FhWEpHVTlicw?oc=5",
+      "venue": "Sala El Sol",
+      "city": "Madrid",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-12",
@@ -293,6 +462,19 @@
       "review_required": false
     },
     {
+      "id": "52f51b053b267d07",
+      "artist": "Darkways",
+      "date": "2027-03-14",
+      "title": "Darkways Barcelona Tickets, Sala Upload Mar 14, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS1RoMVhPa1JPWlVCUlJEYkwtb3JjRHVpV0dRTFJJS2xSTGRvbVRFY2N3R0hVcTJaTGdLSWlCU0NXTnVmbWcycG5SUTBhMy02MVVkXzA5cWY3WGFWQ0hGcWM2SHcyWmFES3lZOWdwX1JLaklvWi1KT280X244Z09NTFREN0RPa3NMbzlRem8xZDZnd09zOHQxT0JYdG9uTElZX2VkRXpSNFpKc21vVDZ0SjduVU9yM1Q4Rmt5ZTVZdHNiTWpQdU5nODJlUG01ejkyTTNMVWZhcHBxN2JtM3pNa0hkSDk1c1dYNGk0U3Bn?oc=5",
+      "venue": "Sala Upload",
+      "city": "Barcelona",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "15dc53f368a3eb96",
       "artist": "Potochkine",
       "date": "2027-03-19",
@@ -304,7 +486,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "e-tropolis-festival-2027-03-20",
@@ -344,7 +526,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-25",
@@ -423,6 +605,19 @@
       "review_required": false
     },
     {
+      "id": "609dace25cf555ee",
+      "artist": "Hinfort",
+      "date": "2027-05-13",
+      "title": "hinfort Frankfurt Tickets, Nachtleben May 13, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQblIwMWZOblhkNEVWZjA0OHkzd0MzVlpTZmNjTUItLU5ZdlBHRE9FSlZWLUJhZnVhMERnSDY3UjExWU5hYWh0Yk9vLXBmR1Z1Sk5QVkIyTWljSDhvU3FyQU9IUTBCQlhRdHRhdks3MHFIZFk0ZGhqNWFRbGZubDlUcXpJOE5XUjJlQnB3X0FvNlhtM2RRendqU0wxdVc3b3E5S0U5ZXFRbHVybnpoWHFjdHJiWUgwZkEzNkZGZjh6VVVCTlBCcFcxUFdVWG4wMS0tc3NjTUJra2V3X1ZPNWJPUQ?oc=5",
+      "venue": "Nachtleben",
+      "city": "Frankfurt",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "505b132edf97335c",
       "artist": "Hinfort",
       "date": "2027-05-14",
@@ -449,6 +644,32 @@
       "review_required": false
     },
     {
+      "id": "39c75054d7a5439d",
+      "artist": "Unverkalt",
+      "date": "2027-06-04",
+      "title": "unverkalt Senftenberg Tickets, Spielplatz Schulstraße Jun 04, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObmZLOS1IQ1k1dndBb2JhXzVmX2VIRjZXQ0ZETXBnTFJRYURxbjdGczJlZTMxbmRiOWlFSnhmWnlzT1pndHJOTzRyc1FnTzNvU0sya29za3hVYlRkSlJwa2tnSWd6UzdiVnAtUF9aN3JIUVMyUUhDc1ZEMGxsNWlXVlQzcnRSLVcxRUZhdkhKWFFsU2FnelJYckJVVjVreTQ3NndUdmFJbFhVSHpCSXZvdnBTbkdrQkxOR3VqQy0xVEY?oc=5",
+      "venue": "Spielplatz Schulstraße",
+      "city": "Senftenberg",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "41a30515a3e4137c",
+      "artist": "Vioflesh",
+      "date": "2027-06-05",
+      "title": "vioflesh Denver Tickets, ReelWorks Denver Jun 05, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHVTdHM1NmhRMWFMcFhpR002UG5TWlpJSFREY3BHd3RqSVd3ajZ0WmJWanN6enJKNjFFaGNOSk91NUJtV0l1RngtVFJLaHFOUGJnM2tqME1jZ2hmNl82QW4tOVI2OTduRlQ4RGV6cFI4RTQ2ZEpLOXlqU1hkUjNYMDFiMWVyU1VFMFE?oc=5",
+      "venue": "ReelWorks Denver",
+      "city": "Denver",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
       "id": "fliehende-stuerme-2027-06-12",
       "artist": "Fliehende Stürme",
       "date": "2027-06-12",
@@ -460,6 +681,32 @@
       "status": "verified",
       "category": "concert",
       "review_required": false
+    },
+    {
+      "id": "7bd28eaaae5d0b20",
+      "artist": "VIOLENT VICKIE",
+      "date": "2027-06-12",
+      "title": "VIOLENT VICKIE Fresno Tickets, Procreations Brewing Company Jun 12, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZDRvamF6NEYzd0VjY2t0dnYyTDVHaERXMEhXdVVLcDZQbmhMWHZEREVIVjBNX0ZRTXVlM3dPY3B4X0V2RG9HUEYyNEl6SlNEbEpWT3JoU3owcW40MVdJM1p3UVJDQWF0S251WmZYNXExNmtwbE5nLVNiSVNXWjlLTnlOOWFkM3ZidXp6NEVYRVdDdllJZVN0ZUI0c2tIUW5tRGFpclV0alUxZVd3NlBnQkkyMHMwZjhwb1JPOFhlMXQzcWNDWVh4T3JhdG5Wd2c1X3BHMy15NmE2RU9TMm52QUlGWmNmQlo0dWFsbWE0dE4wOXpybnAw?oc=5",
+      "venue": "Procreations Brewing Company",
+      "city": "Fresno",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "93f8267443453ffb",
+      "artist": "Scheitan",
+      "date": "2027-07-01",
+      "title": "Scheitan Trollhättan Tickets, Folkets Park Jul 01, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa3lzRUlqZXRpdmVybGxlbXlsSFI4dnBpa2g1a09kU3ZyOWNOLUZfbk9ERlBFZ2pnMmxqLVFYYm1HRjM4UnVsMFRrMkpKVXhSa0FPRkt1alp1SjVCZzBiSHNQSWJ3ak0wQWdWaVlYT0JRcm9sQ0NHb2tWRHRYdS1sWVJTNWJBM05kY0I3b2Z3WFZIV3JaY2ZFQmM0NjdqSFk0eU9Sd3FHaTJ5MWpFSVBxdXNkcGpDd3RGWFVnd19TcVV4cEJWNERnMmhtMmJoV3A2a1FMdU15SEIwUQ?oc=5",
+      "venue": "Folkets Park",
+      "city": "Trollhättan",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "amphi-festival-2027-07-24",
@@ -486,7 +733,20 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T19:17:39+00:00"
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "0b9c3bcd15cd6865",
+      "artist": "ghostbells",
+      "date": "2027-07-24",
+      "title": "ghostbells Cologne Tickets, Tanzbrunnen Köln Jul 24, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRkV6MGlVemN1aTR4c19pU2VraEVsczJuVWhrQ3RNWDg4djZNTkVOQnRDYzZlQWsxb0JPMWw4Ri1sUFVORlVzRHJOdjFOUHpPWS0xY2NSdFFDS3Q3dnl2VWlzQVJqeGxuLUZVWG9XODNUUmNCNGJncExPd2hvSmxSZjJnV0g3M0VkWG1mV254VzBIMW1zUU42aFlqMmlsVzlHRUNYeW1obllyN3hYeVpYTWNqdzhwU3ZHN0JxTzhvZFk5azFaUENPLVpzVFBMWXlvRmQ1Um4xOUpkUXZTQTlpX3dMc3ZaVWpr?oc=5",
+      "venue": "Tanzbrunnen Köln",
+      "city": "Cologne",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "darkways-2027-07-25-amphi",
@@ -500,6 +760,19 @@
       "status": "verified",
       "category": "festival",
       "review_required": false
+    },
+    {
+      "id": "94ac13de97fa5083",
+      "artist": "Anja Huwe",
+      "date": "2027-08-07",
+      "title": "Anja Huwe Hildesheim Tickets, M'era Luna Aug 07, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN1NOaGFXUWNZcWVId0h2R2RKM00yYUlxRHctOGMwMFRPR1pkTl9jUFZBS1o1OHVwa3I1Ul8wLW1pc1hWR3VKRjBqd3JIUGNyZFFTZER3azZFTzBTRGhGVGU1NndkZ21nVUVHRjJiWUNnLUpqXzJzOFBjRHpQLWQyUHQtdU9ua0dUbnZidUhhR3VZR3ZIdjRpelBaNnFhWjRjZzJVSm9XRzZqbmRDUmVyUmtqb1NDSzdXUmZab05lSGVpWXNDMEVtYlAtR2ZlVjZ2TFRaRGstUQ?oc=5",
+      "venue": "M'era Luna",
+      "city": "Hildesheim",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     },
     {
       "id": "mera-luna-2027-08-07",
@@ -526,6 +799,32 @@
       "status": "verified",
       "category": "festival",
       "review_required": false
+    },
+    {
+      "id": "a305150dc4ca560e",
+      "artist": "Angelzoom",
+      "date": "2027-09-04",
+      "title": "Angelzoom Berlin Tickets, Maschinenhaus in der Kulturbrauerei Sep 04, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPa0dtZWtoTXdwZG1TTDJfLVJNQUs2bHFlLTFaWWFQZk9hVjV3MDNucUJ5XzJrMjNwRHFNMmxacTBfZW9IRkF4blprYzE5bWUtcmNubTFaYU9kQVZkem1DV1p2RndiUWM2WW5neTRrLVpfWTBNWkliN2VLY2Ziai16MzFuLS1OSF93YXltX1VCejlzenpjdGdLNGRzUmdqTV9jYTFlc0pXenZXWkU1ZlY3d3ZzaDRQUFJtMnBiVk1XeDRBN2I4WlRxNUwyR0RVVDMwclhiRE9TUmwxQjdfdEZkSmJPQ19xbmhRLUFCX09hNkw0NU1sX3kxa242SQ?oc=5",
+      "venue": "Maschinenhaus in der Kulturbrauerei",
+      "city": "Berlin",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
+    },
+    {
+      "id": "e27696cc7ff6fffd",
+      "artist": "MAGNAVOLT",
+      "date": "2027-11-13",
+      "title": "MAGNAVOLT/ Sheffield Tickets, Corporation Nov 13, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtNjBqQ0d1OHZJV1F4emg1Y3Flejc5TmE2X3J3RDhlcS0tUXMxdUtFblM5OVpabUlWT082R2h5UFJYaHM4Rm03Q1ExSDZ5SzNKcXlRRUd6V1lBdy1XUmxiR0FOV1AzMmtFWEFQMHpJUXpCdw?oc=5",
+      "venue": "Corporation",
+      "city": "/ Sheffield",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-27T19:36:31+00:00"
     }
   ]
 }
