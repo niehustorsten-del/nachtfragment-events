@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T17:53:18+00:00",
+  "updated_at": "2026-12-28T18:20:48+00:00",
   "artist_count": 21,
-  "verified_count": 4,
+  "verified_count": 7,
   "retained_count": 0,
-  "checked_candidates": 198,
-  "next_index": 108,
+  "checked_candidates": 235,
+  "next_index": 138,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -218,7 +218,7 @@
       "artist": "Sexsomnia",
       "artist_slug": "sexsomnia",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T14:21:06+00:00"
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "sine": {
       "url": "https://learnsine.com/",
@@ -239,7 +239,7 @@
       "artist": "SINE",
       "artist_slug": "sine",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T14:21:06+00:00"
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "they-die": {
       "url": "https://en.wiktionary.org/wiki/they",
@@ -259,7 +259,7 @@
       "artist": "They Die",
       "artist_slug": "they-die",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T14:21:06+00:00"
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "vera": {
       "url": "https://my.verawholehealth.com/",
@@ -278,7 +278,7 @@
       "artist": "VeRa",
       "artist_slug": "vera",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T21:52:35+00:00"
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "zanias": {
       "url": "https://www.zanias-music.com/",
@@ -339,7 +339,7 @@
       "artist": "SIIE",
       "artist_slug": "siie",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T14:21:06+00:00"
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "ductape": {
       "url": "https://www.ductape.info/",
@@ -383,7 +383,7 @@
       "artist": "TRAITRS",
       "artist_slug": "traitrs",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T14:21:06+00:00"
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "rein": {
       "url": "https://www.thefreedictionary.com/rein",
@@ -450,8 +450,8 @@
       ],
       "artist": "Selofan",
       "artist_slug": "selofan",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-27T14:21:06+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-28T18:20:48+00:00"
     },
     "athamay": {
       "url": "https://www.athamay.com/",
