@@ -94,6 +94,22 @@ def genre_tags(text):
     t=text.casefold()
     return [x for x in terms if x in t][:8]
 
+SPORTS_CONTEXT=re.compile(
+    r'\\b(live\\s+score|final\\s+score|box\\s+score|scoreboard|game\\s+recap|match\\s+preview|game\\s+preview|'
+    r'game\\s+results?|college\\s+basketball|college\\s+football|basketball|american\\s+football|soccer|baseball|'
+    r'hockey|tennis|ncaa|ncaaf|ncaab|espn|nfl|nba|mlb|nhl|sports?\\s+news|athletics\\s+score|'
+    r'play.?by.?play|standings|league\\s+table|kickoff|tip.?off|quarterback|touchdown|'
+    r'jaguars|cowboys|union\\s+commonwealth|miami\\s*\\(oh\\))\\b',re.I)
+
+def is_sports_result(row):
+    """Reject sports fixtures/results using actual result text and source URL."""
+    fields=[row.get(k,'') for k in ('title','name','snippet','url','event_url','source_name','search_query')]
+    content=' '.join(str(v or '') for v in fields)
+    url=' '.join(str(row.get(k,'') or '') for k in ('url','event_url')).casefold()
+    if SPORTS_CONTEXT.search(content): return True
+    if re.search(r'(?:espn\\.com|foxsports\\.com|cbssports\\.com|sports\\.yahoo\\.com|ncaa\\.com|nba\\.com|nfl\\.com|mlb\\.com|nhl\\.com)',url): return True
+    return False
+
 
 def schema_event_objects(value):
     if isinstance(value, list):
@@ -168,7 +184,8 @@ def main():
     for r in rows:
         if isinstance(r,dict) and r.get('date') and r.get('url'):
             try:
-                if date.fromisoformat(r['date'])>=TODAY: by_key[(r['url'],r['date'])]=r
+                if date.fromisoformat(r['date'])>=TODAY and not is_sports_result(r):
+                    by_key[(r['url'],r['date'])]=r
             except Exception: pass
     stats={'queries':0,'results':0,'dated_candidates':0,'search_errors':0}
     for i,q in enumerate(queries,1):
@@ -177,7 +194,9 @@ def main():
             combined=hit['title']+' '+hit['snippet']
             # Reject obvious non-event editorial content and broad unrelated results.
             if re.search(r'\b(album review|track review|new album|new single|music video|interview|playlist|lyrics)\b',combined,re.I): continue
-            tags=genre_tags(combined+' '+q)
+            # Genre evidence must occur in the result itself, never merely in the search query.
+            if is_sports_result({**hit,'search_query':q}): continue
+            tags=genre_tags(combined)
             if not tags: continue
             dt=event_date(hit['title'])
             if not dt: dt=event_date(hit['snippet'])
@@ -204,43 +223,38 @@ def main():
     candidates=sorted(by_key.values(),key=lambda x:(x.get('date','9999'),x.get('title','').casefold()))
     payload={'updated_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
       'scope':'worldwide_dark_music_scene','count':len(candidates),'stats':stats,'candidates':candidates}
-    # Automatic approval mode: every dated, genre-matched event result with a source URL is published.
+    # Auto-publish only when the original page itself confirms a matching schema.org Event,
+    # exact date, location and dark-music genre evidence. Search-result wording is not enough.
     approved=[]
+    verified_count=0
     for row in candidates:
+        if is_sports_result(row): continue
         try:
             event_date_value=date.fromisoformat(str(row.get('date','')))
         except Exception:
             continue
-        if event_date_value < TODAY or not row.get('url') or not row.get('genres'):
+        if event_date_value < TODAY or not row.get('url') or not genre_tags(
+            str(row.get('title',''))+' '+str(row.get('snippet',''))
+        ):
             continue
+        verified=verify_schema_event(row)
+        if not verified: continue
+        verified_count+=1
         row['status']='verified'
         row['review_required']=False
-        row['verification_note']='Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern.'
-        approved.append({
-            'id':row.get('id'),
-            'name':row.get('title') or row.get('name') or 'Dark-Music-Veranstaltung',
-            'title':row.get('title') or row.get('name') or 'Dark-Music-Veranstaltung',
-            'date':row.get('date'),
-            'venue':row.get('venue'),
-            'city':row.get('city'),
-            'country':row.get('country'),
-            'event_type':row.get('event_type') or 'Szene-Veranstaltung',
-            'genres':row.get('genres',[]),
-            'event_url':row.get('url'),
-            'source_name':row.get('source_name') or urllib.parse.urlsplit(row.get('url','')).netloc,
-            'status':'verified',
-            'review_required':False,
-            'verification_note':row['verification_note']
-        })
+        row['verification_note']=verified['verification_note']
+        approved.append(verified)
 
     CANDIDATES.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
     approved_path=ROOT/'data'/'scene_events.json'
     existing_obj=json.loads(approved_path.read_text(encoding='utf-8')) if approved_path.exists() else {'events':[]}
     existing=existing_obj.get('events',[]) if isinstance(existing_obj,dict) else []
+    # Remove legacy false positives from the published scene feed as well.
+    existing=[row for row in existing if isinstance(row,dict) and not is_sports_result(row)]
     merged={}
     for row in existing+approved:
-        if isinstance(row,dict) and row.get('date') and (row.get('event_url') or row.get('url')):
+        if isinstance(row,dict) and row.get('date') and (row.get('event_url') or row.get('url')) and not is_sports_result(row):
             key=(row.get('id') or '',row.get('date'))
             merged[key]=row
     approved_rows=sorted(merged.values(),key=lambda x:(x.get('date','9999'),x.get('name','').casefold()))
@@ -250,5 +264,6 @@ def main():
     print('SCENE_DISCOVERY',json.dumps(stats,ensure_ascii=False))
     print('SCENE_CANDIDATES',len(candidates))
     print('SCENE_AUTO_APPROVED',len(approved))
+    print('SCENE_SCHEMA_VERIFIED',verified_count)
 
 if __name__=='__main__': main()
