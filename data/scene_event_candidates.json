@@ -1,14 +1,37 @@
 {
-  "updated_at": "2026-12-27T22:40:24+00:00",
+  "updated_at": "2026-12-28T00:01:18+00:00",
   "scope": "worldwide_dark_music_scene",
-  "count": 4,
+  "count": 5,
   "stats": {
     "queries": 91,
-    "results": 908,
-    "dated_candidates": 0,
+    "results": 857,
+    "dated_candidates": 1,
     "search_errors": 0
   },
   "candidates": [
+    {
+      "id": "cb208dd07b2874e2",
+      "title": "Jacksonville Jaguars vs. Dallas Cowboys : Dec 28, 2026",
+      "date": "2026-12-28",
+      "url": "https://www.bing.com/ck/a?%21=&p=7bfb601a4f66ca3e004688eab14fd5b423b97e3e6396279c44202e4575b3d7e3JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=361a7422-5002-62c6-28ed-6c1f515263da&u=a1aHR0cHM6Ly93d3cuZm94c3BvcnRzLmNvbS9uZmwvd2Vlay0xNi1qYWNrc29udmlsbGUtamFndWFycy12cy1kYWxsYXMtY293Ym95cy1kZWMtMjctMjAyNi1nYW1lLWJveHNjb3JlLTExMTI4&ntb=1",
+      "snippet": "1 day ago · Live score and updates for Jaguars vs. Cowboys on December 27, 2026.",
+      "event_type": "Festival",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "gothic",
+        "goth",
+        "ebm",
+        "industrial"
+      ],
+      "source_name": "www.bing.com",
+      "search_query": "site:mygothcalendar.com (darkwave OR post-punk OR gothic OR EBM OR industrial) (concert OR gig OR festival OR \"club night\" OR party) 2027",
+      "status": "verified",
+      "review_required": false,
+      "first_seen": "2026-12-28T00:01:01+00:00",
+      "last_seen": "2026-12-28T00:01:01+00:00",
+      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
+    },
     {
       "id": "years-of-denial-2027-01-23",
       "title": "Years of Denial · Transbordeur",

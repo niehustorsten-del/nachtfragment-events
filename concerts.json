@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T22:39:10+00:00",
+  "updated_at": "2026-12-28T00:00:01+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 64,
+  "count": 63,
   "events": [
     {
       "id": "0aa7e7b2f507e9aa",
@@ -26,20 +26,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
-    },
-    {
-      "id": "8e950309f5a57f11",
-      "artist": "KY",
-      "date": "2026-12-29",
-      "title": "Union Commonwealth (KY) vs. Miami (OH) (Dec 29, 2026) Live Score - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXJpaUhGaTI4b2pIVUpVYTBESVZBM0gxbE1sT0dPMFFMUno2VWlqNWl3Y1JZY1VCdHdnNXlWWEdzYnlWaTl5NnlQTUVhRVg4aXFvVDJnS05LdHY1S2RXZ1pRd2N5R2cyaGpkUG5BWnl2aWZfQTdleHp1RTRoeHJvZk5qZzAwb3BtcWozWmdyVQ?oc=5",
-      "venue": null,
-      "city": null,
-      "source": "ESPN",
-      "status": "verified",
-      "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "agent-side-grinder-2027-01-08-molotow",
@@ -170,7 +157,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-01-22",
@@ -196,7 +183,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-01-23",
@@ -222,7 +209,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "28564ac096142854",
@@ -235,7 +222,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "3d10142693253fb0",
@@ -249,7 +236,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "383bf1487559415e",
@@ -262,7 +249,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "disorder-festival-2027-02-06",
@@ -289,7 +276,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "grauzone-festival-2027-02-11",
@@ -315,7 +302,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "1c0cdb8859cb97d9",
@@ -328,7 +315,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "3ea1b0dd00c3ba67",
@@ -342,7 +329,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "bab5850b8173555f",
@@ -355,7 +342,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "b8edf95929c0dba2",
@@ -368,7 +355,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "5519e3f258a2395a",
@@ -381,7 +368,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "da0448fd93bac38a",
@@ -406,7 +393,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "bbf42835f0c6378a",
@@ -420,7 +407,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "9914f98d9bba4e70",
@@ -433,7 +420,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "13dce0f936e226d7",
@@ -446,7 +433,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-12",
@@ -485,7 +472,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "15dc53f368a3eb96",
@@ -499,7 +486,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "e-tropolis-festival-2027-03-20",
@@ -539,7 +526,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-25",
@@ -628,7 +615,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "505b132edf97335c",
@@ -667,7 +654,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "41a30515a3e4137c",
@@ -680,7 +667,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-06-12",
@@ -706,7 +693,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "93f8267443453ffb",
@@ -719,7 +706,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "amphi-festival-2027-07-24",
@@ -746,7 +733,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "0b9c3bcd15cd6865",
@@ -759,7 +746,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "darkways-2027-07-25-amphi",
@@ -785,7 +772,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "mera-luna-2027-08-07",
@@ -824,7 +811,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     },
     {
       "id": "e27696cc7ff6fffd",
@@ -837,7 +824,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-27T22:39:10+00:00"
+      "verified_at": "2026-12-28T00:00:01+00:00"
     }
   ]
 }
