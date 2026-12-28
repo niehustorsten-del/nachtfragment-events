@@ -1,9 +1,31 @@
 {
   "version": "1.5",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "purpose": "Erweiterte öffentliche Quellenbasis mit Künstler-Tour-Suchdiensten, Szenekalendern und gezielter Suche nach öffentlich indexierten Facebook-Veranstaltungen.",
   "important": "Facebook-Treffer sind ausschließlich Recherchekandidaten. Keine Umgehung von Login-Schranken und keine automatische Veröffentlichung ohne unabhängige Prüfung.",
   "sources": [
+    {
+      "name": "Medienkonverter – Konzert- und Festivaltermine",
+      "url": "https://www.medienkonverter.de/termine",
+      "type": "scene_source",
+      "region": "Germany, Austria and Switzerland",
+      "focus": [
+        "gothic",
+        "darkwave",
+        "post-punk",
+        "coldwave",
+        "ebm",
+        "industrial",
+        "dark electro",
+        "synthpop",
+        "alternative",
+        "concerts",
+        "festivals"
+      ],
+      "priority": "high",
+      "resolve_original_event_links": true,
+      "notes": "Zusätzliche Recherchequelle für Konzert- und Festivaltermine. Künstlerbezug und zukünftiges Datum müssen bestätigt werden. Wenn der Medienkonverter-Artikel auf eine konkrete Veranstalter-, Venue- oder Ticketseite verweist, wird diese Original-/Primärseite als Ziel bevorzugt."
+    },
     {
       "name": "Nocturna Events – Dark Music Events weltweit",
       "url": "https://nocturna.events/events",
@@ -360,5 +382,5 @@
       "notes": "Künstlerbezogene Suche; nur konkrete Dark-Music-Termine übernehmen."
     }
   ],
-  "source_count": 21
+  "source_count": 22
 }
