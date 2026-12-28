@@ -95,11 +95,11 @@ def genre_tags(text):
     return [x for x in terms if x in t][:8]
 
 SPORTS_CONTEXT=re.compile(
-    r'\\b(live\\s+score|final\\s+score|box\\s+score|scoreboard|game\\s+recap|match\\s+preview|game\\s+preview|'
-    r'game\\s+results?|college\\s+basketball|college\\s+football|basketball|american\\s+football|soccer|baseball|'
-    r'hockey|tennis|ncaa|ncaaf|ncaab|espn|nfl|nba|mlb|nhl|sports?\\s+news|athletics\\s+score|'
-    r'play.?by.?play|standings|league\\s+table|kickoff|tip.?off|quarterback|touchdown|'
-    r'jaguars|cowboys|union\\s+commonwealth|miami\\s*\\(oh\\))\\b',re.I)
+    r'\b(live\s+score|final\s+score|box\s+score|scoreboard|game\s+recap|match\s+preview|game\s+preview|'
+    r'game\s+results?|college\s+basketball|college\s+football|basketball|american\s+football|soccer|baseball|'
+    r'hockey|tennis|ncaa|ncaaf|ncaab|espn|nfl|nba|mlb|nhl|sports?\s+news|athletics\s+score|'
+    r'play.?by.?play|standings|league\s+table|kickoff|tip.?off|quarterback|touchdown|'
+    r'jaguars|cowboys|union\s+commonwealth|miami\s*\(oh\))\b',re.I)
 
 def is_sports_result(row):
     """Reject sports fixtures/results using actual result text and source URL."""
@@ -107,7 +107,7 @@ def is_sports_result(row):
     content=' '.join(str(v or '') for v in fields)
     url=' '.join(str(row.get(k,'') or '') for k in ('url','event_url')).casefold()
     if SPORTS_CONTEXT.search(content): return True
-    if re.search(r'(?:espn\\.com|foxsports\\.com|cbssports\\.com|sports\\.yahoo\\.com|ncaa\\.com|nba\\.com|nfl\\.com|mlb\\.com|nhl\\.com)',url): return True
+    if re.search(r'(?:espn\.com|foxsports\.com|cbssports\.com|sports\.yahoo\.com|ncaa\.com|nba\.com|nfl\.com|mlb\.com|nhl\.com)',url): return True
     return False
 
 
