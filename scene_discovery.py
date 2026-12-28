@@ -202,7 +202,7 @@ def main():
             if not dt: dt=event_date(hit['snippet'])
             if not dt: continue
             # Keep only results with an explicit event signal, not generic genre pages.
-            if not re.search(r'\b(event|festival|concert|gig|tour|live|show|party|club.?night|konzert|veranstaltung|tickets|line.?up)\b',combined+' '+q,re.I): continue
+            if not re.search(r'\b(event|festival|concert|gig|tour|live|show|party|club.?night|konzert|veranstaltung|tickets|line.?up)\b',combined,re.I): continue
             url=hit['url']
             host=urllib.parse.urlsplit(url).netloc.lower()
             if any(x in host for x in ('facebook.com','instagram.com','tiktok.com','youtube.com','youtu.be','spotify.com')): continue
