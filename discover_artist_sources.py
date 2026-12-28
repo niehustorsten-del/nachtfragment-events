@@ -52,6 +52,30 @@ def load_json(path: Path, default):
         return default
 
 
+def load_magazine_domains():
+    """Load current online magazine domains from Nachtfragment's live directory data."""
+    data = load_json(ROOT / "Magazine" / "nachtfragment-magazine.json", {})
+    magazines = data.get("magazines", []) if isinstance(data, dict) else []
+    domains = []
+    seen = set()
+    for magazine in magazines:
+        if not isinstance(magazine, dict):
+            continue
+        status = str(magazine.get("status") or "").strip().casefold()
+        formats = magazine.get("format", [])
+        if status not in {"aktiv", "projektbasiert"} or not isinstance(formats, list) or "online" not in formats:
+            continue
+        website = str(magazine.get("website") or "").strip()
+        parts = urlsplit(website)
+        if parts.scheme not in {"http", "https"} or not parts.hostname:
+            continue
+        host = parts.hostname.lower().removeprefix("www.")
+        if host not in seen:
+            seen.add(host)
+            domains.append(host)
+    return domains
+
+
 def norm(value):
     return " ".join(re.findall(r"[^\W_]+", html.unescape(str(value or "")).casefold(), re.UNICODE))
 
@@ -396,7 +420,7 @@ def build_queries(name, source_config):
         for domain in group.get("domains", []):
             if domain not in domains:
                 domains.append(domain)
-    site_filter = " OR ".join("site:" + domain for domain in domains[:40])
+    site_filter = " OR ".join("site:" + domain for domain in domains[:80])
     query = f'"{name}" (music OR band OR album OR single OR video OR tour OR festival OR concert OR interview OR review OR release)'
     if site_filter:
         query += f' OR ("{name}" ({site_filter}))'
@@ -498,6 +522,18 @@ def main():
     artist_data = load_json(ARTISTS_FILE, {})
     artists = artist_data.get("artists", []) if isinstance(artist_data, dict) else []
     source_config = load_json(SOURCE_CONFIG, {})
+    magazine_domains = load_magazine_domains()
+    if magazine_domains:
+        groups = source_config.setdefault("search_domain_groups", [])
+        groups.insert(0, {
+            "name": "Nachtfragment Magazine-Verzeichnis (dynamisch)",
+            "domains": magazine_domains,
+        })
+    print(
+        f"MAGAZINE_DIRECTORY_LOADED magazines_online_domains={len(magazine_domains)} "
+        f"source=Magazine/nachtfragment-magazine.json",
+        flush=True,
+    )
     candidate_data = load_json(CANDIDATES_FILE, {"items": []})
     existing = candidate_data.get("items", []) if isinstance(candidate_data, dict) else []
     by_key = {}
