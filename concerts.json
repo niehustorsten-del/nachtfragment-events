@@ -1,33 +1,8 @@
 {
-  "updated_at": "2026-12-28T00:00:01+00:00",
+  "updated_at": "2026-12-28T00:22:37+00:00",
   "source": "Nachtfragment Concert Discovery",
-  "count": 63,
+  "count": 65,
   "events": [
-    {
-      "id": "0aa7e7b2f507e9aa",
-      "artist": "Hinfort",
-      "date": "2026-12-27",
-      "title": "Hinfort – Inbetween Days",
-      "url": "https://hinfortmusic.com/",
-      "venue": "monoBAR",
-      "city": "Meschede",
-      "source": "Hinfort – offizielle Künstlerseite",
-      "status": "verified",
-      "review_required": false
-    },
-    {
-      "id": "d8b6125fbde647d7",
-      "artist": "Hinfort",
-      "date": "2026-12-27",
-      "title": "hinfort Meschede Tickets, mono-deluxe Cocktailbar Veranstaltungsort Dec 27, 2026 - Bandsintown",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWWI4TnBNS1dRNVJpUjhFUGI4NHJpV1A5LXR3eFk1ZXFLYUpyS05TR0h5RlJUbDEwWVF2eEp6by12bnZSbzlUMzRITEpIYkktYzE0TVBQb0F3R0pyNElLZ0d0TG1VSG5ldkVVT0NOdW53WkRqcmRadDRaeDlEUHdScWFKRWQzNkxUcGRLV3Z5cmNuSkZhbTNlY0lsd09IMDZoVnN5d1NsTEc0TVd2aWR2akJoTEp4U01Bb19Hd0o3LVRlX0JxR0hGVFoybThMSzVWTkttcVY3Q1c0eDk4NUk3Y2FnODh5VU1KRnZOdUVMVnFMbkZFVldvTl9UWQ?oc=5",
-      "venue": "mono-deluxe Cocktailbar Veranstaltungsort",
-      "city": "Meschede",
-      "source": "Bandsintown",
-      "status": "verified",
-      "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
-    },
     {
       "id": "agent-side-grinder-2027-01-08-molotow",
       "artist": "Agent Side Grinder",
@@ -157,7 +132,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-01-22",
@@ -183,7 +158,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-01-23",
@@ -209,7 +184,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "28564ac096142854",
@@ -222,7 +197,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "3d10142693253fb0",
@@ -236,7 +211,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "383bf1487559415e",
@@ -249,7 +224,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "disorder-festival-2027-02-06",
@@ -276,7 +251,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "grauzone-festival-2027-02-11",
@@ -292,6 +267,19 @@
       "review_required": false
     },
     {
+      "id": "17ba2f7c8c1b9480",
+      "artist": "Cult Noir",
+      "date": "2027-02-12",
+      "title": "DARKWAYS, Cult Noir, and aux animaux Zwickau Tickets, Club Seilerstrasse, 12 Feb 2027 - Songkick",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnM1g3OXFpVE1RY2hQdGt2SnJfWmNkSjl1R0swRkJqTFRWUTE2bl95SXdLb2VhcDhQUmpZUTlmQ01OdXFSTW53bm1RRGdjaWt1UkVLMVNCeFd5VVFJc0RWT0gxZmtOelN3bXRma1Z1Wmt6U0h2TEZMcHJnbVIwZw?oc=5",
+      "venue": null,
+      "city": null,
+      "source": "Songkick",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-28T00:22:37+00:00"
+    },
+    {
       "id": "b120074ec3f26166",
       "artist": "VIOLENT VICKIE",
       "date": "2027-02-12",
@@ -302,7 +290,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "1c0cdb8859cb97d9",
@@ -315,7 +303,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "3ea1b0dd00c3ba67",
@@ -329,7 +317,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "bab5850b8173555f",
@@ -342,7 +330,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "b8edf95929c0dba2",
@@ -355,7 +343,20 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
+    },
+    {
+      "id": "41c7f1e39c617578",
+      "artist": "Cult Noir",
+      "date": "2027-02-20",
+      "title": "DARKWAYS and Cult Noir Berlin Tickets, Urban Spree, 20 Feb 2027 - Songkick",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jVXp2RnRkYVQxVFRLbnM4N0JKbmlCTFpjX3F5Tk82Q0llc1pPc3h4REg0aGZFVUQxdVFjcFJCdGhtX2gzcTFJX0xjeVBNc3gtZF9HVWpyTzQ4OUk4SlVWeHpxSlJfU0JjSzdmdzgyMlpDcEhZ?oc=5",
+      "venue": null,
+      "city": null,
+      "source": "Songkick",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "5519e3f258a2395a",
@@ -368,7 +369,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "da0448fd93bac38a",
@@ -393,7 +394,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "bbf42835f0c6378a",
@@ -407,7 +408,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "9914f98d9bba4e70",
@@ -420,7 +421,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "13dce0f936e226d7",
@@ -433,7 +434,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-12",
@@ -472,7 +473,33 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
+    },
+    {
+      "id": "55fe2628f1da09e4",
+      "artist": "Kontravoid",
+      "date": "2027-03-16",
+      "title": "Kontravoid Dardilly Tickets, HANGAR 58 Mar 16, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSmQ2MjktYzlYWG10ak9xTGZ0cThDbnphTFk1cUdLUG9QLU42dzRfLUkzMTNKM2RRWk9uT0ZkSXp5dkJvMlRkdVRJNXk3MHRyZ0VhbjlYUHFQVThlcUdIUHVKdTlSM2RMREJWamxjTzMxaEdMWEZQcXZwaDU4dDNXYmw0STE2Q2gzMUlGMU1CYmFnOVdJM2pKNDhLZ0V4aWFhMi1IenRuYzVISXRGTEZhdFhDODFVWmVrZmMyMVFVWlI5cHNWZG9LVUhHMTVxWXFkcHp0SGsxZ0lldXFiLUFXM3g0WQ?oc=5",
+      "venue": "HANGAR 58",
+      "city": "Dardilly",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-28T00:22:37+00:00"
+    },
+    {
+      "id": "241f919e67fde7f9",
+      "artist": "Kontravoid",
+      "date": "2027-03-17",
+      "title": "Kontravoid Montreuil Tickets, Bal Chavaux Mar 17, 2027 - Bandsintown",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN1didXZKZC1xYTRGWWRBZjJMbF9XUDh5Zm9CQzBKWHdXQzg2VnRRTDlEZ19fQnN4eWJuWkcwS0dNN1ZoMHhUdWp2VGdSV0lGVmRGYkhhNzdTVVhxc05Edy1POE5XdVhDMWlMLW1XTlJTNnhmVkFFOEJ2eGwtWUZYUFJ6ZFcwbzB0Sms0WkxiWUtPdXpGU1pJN3A1Wmt2eUJHQVpxRF93UlR5N3p1UGVlcWZoNXhPNWxvaEFEQU1WRVlLeXRVZzAtbERweXZ6MjJMbFpQaFM2TWhqamduQnBfUUdVTGotUQ?oc=5",
+      "venue": "Bal Chavaux",
+      "city": "Montreuil",
+      "source": "Bandsintown",
+      "status": "verified",
+      "review_required": false,
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "15dc53f368a3eb96",
@@ -486,7 +513,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "e-tropolis-festival-2027-03-20",
@@ -526,7 +553,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-03-25",
@@ -615,7 +642,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "505b132edf97335c",
@@ -654,7 +681,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "41a30515a3e4137c",
@@ -667,7 +694,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "fliehende-stuerme-2027-06-12",
@@ -693,7 +720,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "93f8267443453ffb",
@@ -706,7 +733,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "amphi-festival-2027-07-24",
@@ -733,7 +760,7 @@
       "status": "verified",
       "review_required": false,
       "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment; Quelldaten können sich ändern.",
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "0b9c3bcd15cd6865",
@@ -746,7 +773,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "darkways-2027-07-25-amphi",
@@ -772,7 +799,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "mera-luna-2027-08-07",
@@ -811,7 +838,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     },
     {
       "id": "e27696cc7ff6fffd",
@@ -824,7 +851,7 @@
       "source": "Bandsintown",
       "status": "verified",
       "review_required": false,
-      "verified_at": "2026-12-28T00:00:01+00:00"
+      "verified_at": "2026-12-28T00:22:37+00:00"
     }
   ]
 }

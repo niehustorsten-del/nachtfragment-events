@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T00:01:18+00:00",
+  "updated_at": "2026-12-28T00:23:52+00:00",
   "scope": "worldwide_dark_music_scene",
   "count": 5,
   "stats": {
     "queries": 91,
-    "results": 857,
-    "dated_candidates": 1,
+    "results": 901,
+    "dated_candidates": 0,
     "search_errors": 0
   },
   "candidates": [
