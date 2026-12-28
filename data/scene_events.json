@@ -1,31 +1,8 @@
 {
-  "updated_at": "2026-12-28T00:23:52+00:00",
+  "updated_at": "2026-12-28T15:44:32.540Z",
   "scope": "international_dark_music_scene",
-  "count": 19,
+  "count": 18,
   "events": [
-    {
-      "id": "cb208dd07b2874e2",
-      "name": "Jacksonville Jaguars vs. Dallas Cowboys : Dec 28, 2026",
-      "title": "Jacksonville Jaguars vs. Dallas Cowboys : Dec 28, 2026",
-      "date": "2026-12-28",
-      "venue": null,
-      "city": null,
-      "country": null,
-      "event_type": "Festival",
-      "genres": [
-        "darkwave",
-        "post-punk",
-        "gothic",
-        "goth",
-        "ebm",
-        "industrial"
-      ],
-      "event_url": "https://www.bing.com/ck/a?%21=&p=7bfb601a4f66ca3e004688eab14fd5b423b97e3e6396279c44202e4575b3d7e3JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=361a7422-5002-62c6-28ed-6c1f515263da&u=a1aHR0cHM6Ly93d3cuZm94c3BvcnRzLmNvbS9uZmwvd2Vlay0xNi1qYWNrc29udmlsbGUtamFndWFycy12cy1kYWxsYXMtY293Ym95cy1kZWMtMjctMjAyNi1nYW1lLWJveHNjb3JlLTExMTI4&ntb=1",
-      "source_name": "www.bing.com",
-      "status": "verified",
-      "review_required": false,
-      "verification_note": "Automatisch freigegeben auf Wunsch von Nachtfragment: datierter Dark-Music-Szenefund; Quelle direkt verlinkt. Angaben können sich ändern."
-    },
     {
       "id": "crimewave-petaluma-2027-01-08",
       "name": "Crimewave",
