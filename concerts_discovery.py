@@ -152,7 +152,8 @@ def load_sources():
             continue
         url=canonical_url(url)
         if url:
-            out.append({'url':url,'name':name,'artists':[str(x) for x in artists if x]})
+            out.append({'url':url,'name':name,'artists':[str(x) for x in artists if x],
+                        'resolve_original_event_links':bool(row.get('resolve_original_event_links', False)) if isinstance(row, dict) else False})
     return out
 
 
@@ -342,7 +343,7 @@ def date_from_text(text):
         except (ValueError,KeyError): pass
     return None
 
-def extract_html_event_cards(raw, base_url, artists):
+def extract_html_event_cards(raw, base_url, artists, resolve_original_event_links=False):
     parser=EventCardParser()
     try: parser.feed(raw)
     except Exception: pass
@@ -360,6 +361,10 @@ def extract_html_event_cards(raw, base_url, artists):
             u=canonical_url(urljoin(base_url,html.unescape(href)))
             if u and urlsplit(u).netloc.lower()==urlsplit(base_url).netloc.lower() and u not in links: links.append(u)
         event_url=next((u for u in links if u.rstrip('/')!=base_url.rstrip('/')),base_url)
+        # For selected aggregator sources, follow the linked event article and prefer
+        # its concrete venue, organiser or ticket page over the aggregator article.
+        if resolve_original_event_links and event_url.rstrip('/')!=base_url.rstrip('/'):
+            event_url=preferred_event_url(event_url,artist,title) or event_url
         # Keep the whole card as evidence; venue/city are deliberately not guessed.
         out.append({'artist':artist,'date':dt,'title':title,'url':event_url,'snippet':text[:600]})
     # De-duplicate overlapping article/li/div wrappers.
@@ -848,7 +853,8 @@ def main():
     # configured public event sources, and festival lineup pages.
     pages=[]
     for s in festival_sources: pages.append(s)
-    for s in sources: pages.append({'url':s['url'],'name':s['name'],'artists':s['artists'],'kind':'public_source'})
+    for s in sources: pages.append({'url':s['url'],'name':s['name'],'artists':s['artists'],'kind':'public_source',
+                                    'resolve_original_event_links':s.get('resolve_original_event_links',False)})
     unique=[]; seen=set()
     for p in pages:
         if p['url'] not in seen: unique.append(p); seen.add(p['url'])
@@ -955,7 +961,7 @@ def main():
             stats['accepted']+=1
             if is_festival_page:
                 stats['festival_lineup_matches'] += 1
-        html_cards=extract_html_event_cards(raw, final, artists)
+        html_cards=extract_html_event_cards(raw, final, artists, p.get('resolve_original_event_links',False))
         for card in html_cards:
             artist=card['artist']; dt=card['date']; title=card['title']; event_url=card['url']
             cid=make_id(artist,event_url,dt,title); prev=by_id.get(cid,{}); stamp=now_iso()
