@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T13:26:35+00:00",
+  "updated_at": "2026-12-30T15:06:14+00:00",
   "source": "Nachtfragment published concerts.json + approved artist-news.json + automatically discovered public artist videos",
   "artist_count": 148,
   "event_count": 0,
   "calendar_event_count": 71,
-  "news_count": 47,
+  "news_count": 49,
   "artists": {
     "2dcat": {
       "name": "2DCAT",
@@ -436,7 +436,17 @@
       "name": "Darkways",
       "url": "https://nachtfragment.de/index.php/artists/darkways",
       "events": [],
-      "news": []
+      "news": [
+        {
+          "id": "583c9eaac7289535e1fb",
+          "title": "Darkways release official video for ‘Espectral’, third single from ‘Resilience’",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Darkways band photo, two members photographed in profile\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo.webp 1200w, https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo-300x",
+          "date": "2026-12-29T00:00:00+00:00",
+          "category": "Video",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/darkways-espectral-single/"
+        }
+      ]
     },
     "das-kelzer": {
       "name": "Das Kelzer",
@@ -519,6 +529,15 @@
       "url": "https://nachtfragment.de/index.php/artists/ductape",
       "events": [],
       "news": [
+        {
+          "id": "c45be3c8e062e9d397fc",
+          "title": "Ductape – Faded Flowers (Digital/CD/Vinyl Album – Swiss Dark Nights)",
+          "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Ductape.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Ductape – \"Faded Flowers\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Ductape.jpg 1200w, https://www.side-line.com/wp-content/uploads/2026/12/Ductape-300x300.jpg 300w, https://www.side-line.com/wp-content/upload",
+          "date": "2026-12-30T00:00:00+00:00",
+          "category": "Release",
+          "publisher": "side-line.com",
+          "url": "https://www.side-line.com/ductape-faded-flowers-review/"
+        },
         {
           "id": "ductape-dert-video-2026-11-10",
           "title": "Ductape veröffentlichen neues Video zu „D.E.R.T“",

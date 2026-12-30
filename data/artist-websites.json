@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T18:20:48+00:00",
+  "updated_at": "2026-12-30T15:00:39+00:00",
   "artist_count": 21,
-  "verified_count": 7,
+  "verified_count": 3,
   "retained_count": 0,
   "checked_candidates": 235,
-  "next_index": 138,
+  "next_index": 20,
   "batch_size": 30,
   "artist_total": 148,
   "description": "Verified official artist websites, public feeds and same-domain news/live pages.",
@@ -35,7 +35,7 @@
       "artist": "Ayria",
       "artist_slug": "ayria",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T21:52:35+00:00"
+      "checked_at": "2026-12-30T15:00:39+00:00"
     },
     "customs": {
       "url": "https://www.cbp.gov/",
@@ -299,7 +299,7 @@
       "artist": "Zanias",
       "artist_slug": "zanias",
       "discovered_by": "previously-verified",
-      "checked_at": "2026-12-27T21:52:35+00:00"
+      "checked_at": "2026-12-30T15:00:39+00:00"
     },
     "modele": {
       "url": "https://www.modelemusic.com/",
@@ -475,8 +475,8 @@
       ],
       "artist": "Athamay",
       "artist_slug": "athamay",
-      "discovered_by": "Bing RSS",
-      "checked_at": "2026-12-27T21:52:35+00:00"
+      "discovered_by": "previously-verified",
+      "checked_at": "2026-12-30T15:00:39+00:00"
     }
   }
 }
