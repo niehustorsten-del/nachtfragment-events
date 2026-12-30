@@ -1,6 +1,6 @@
 {
   "title": "Nachtfragment Dark Music TV",
-  "updated_at": "2026-12-27T15:41:52+00:00",
+  "updated_at": "2026-12-30T16:36:48+00:00",
   "refresh": "Mittwoch und Sonntag; zusätzlich bei Änderungen an den Quelldaten",
   "sources": {
     "artists": "data/artists.json",
@@ -9,61 +9,71 @@
   },
   "counts": {
     "artists_in_directory": 148,
-    "approved_news": 47,
+    "approved_news": 49,
     "video_news": 6,
     "chart_highlights": 5
   },
   "underground_artists": [
     {
-      "name": "Iamnoone",
-      "url": "https://nachtfragment.de/index.php/artists/iamnoone"
-    },
-    {
-      "name": "Brittany Bindrim",
-      "url": "https://nachtfragment.de/index.php/artists/brittany-bindrim"
+      "name": "VIOLENT VICKIE",
+      "url": "https://nachtfragment.de/index.php/artists/violent-vickie"
     },
     {
       "name": "Vitrais Mortos",
       "url": "https://nachtfragment.de/index.php/artists/vitrais-mortos"
     },
     {
-      "name": "Vioflesh",
-      "url": "https://nachtfragment.de/index.php/artists/vioflesh"
-    },
-    {
-      "name": "Kælan Mikla",
-      "url": "https://nachtfragment.de/index.php/artists/kaelan-mikla"
-    },
-    {
-      "name": "Deux Ex Lumina",
-      "url": "https://nachtfragment.de/index.php/artists/deux-ex-lumina"
-    },
-    {
-      "name": "VICTORIA NORDMANN",
-      "url": "https://nachtfragment.de/index.php/artists/victoria-nordmann"
-    },
-    {
-      "name": "D'Arcy",
-      "url": "https://nachtfragment.de/index.php/artists/darcy"
-    },
-    {
-      "name": "Horror Vacui",
-      "url": "https://nachtfragment.de/index.php/artists/horror-vacui"
-    },
-    {
-      "name": "The Memory Of Snow",
-      "url": "https://nachtfragment.de/index.php/artists/the-memory-of-snow"
-    },
-    {
       "name": "House of Harm",
       "url": "https://nachtfragment.de/index.php/artists/house-of-harm"
     },
     {
-      "name": "The Drug Apostles",
-      "url": "https://nachtfragment.de/index.php/artists/the-drug-apostles"
+      "name": "Midnight Poetry",
+      "url": "https://nachtfragment.de/index.php/artists/midnight-poetry"
+    },
+    {
+      "name": "Mona Mur",
+      "url": "https://nachtfragment.de/index.php/artists/mona-mur"
+    },
+    {
+      "name": "LÖNA",
+      "url": "https://nachtfragment.de/index.php/artists/loena"
+    },
+    {
+      "name": "Buzz Kull",
+      "url": "https://nachtfragment.de/index.php/artists/buzz-kull"
+    },
+    {
+      "name": "Sexual Purity",
+      "url": "https://nachtfragment.de/index.php/artists/sexual-purity"
+    },
+    {
+      "name": "Incirrina",
+      "url": "https://nachtfragment.de/index.php/artists/incirrina"
+    },
+    {
+      "name": "Raskolnikov",
+      "url": "https://nachtfragment.de/index.php/artists/raskolnikov"
+    },
+    {
+      "name": "Mercy Girl",
+      "url": "https://nachtfragment.de/index.php/artists/mercy-girl"
+    },
+    {
+      "name": "Dancing Plague",
+      "url": "https://nachtfragment.de/index.php/artists/dancing-plague"
     }
   ],
   "videos": [
+    {
+      "id": "583c9eaac7289535e1fb",
+      "artist": "Darkways",
+      "title": "Darkways release official video for ‘Espectral’, third single from ‘Resilience’",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Darkways band photo, two members photographed in profile\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo.webp 1200",
+      "date": "2026-12-29T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/darkways-espectral-single/"
+    },
     {
       "id": "f2e21c070ae2d05189ba",
       "artist": "Dancing Plague",
@@ -113,19 +123,29 @@
       "category": "Video",
       "publisher": "side-line.com",
       "url": "https://www.side-line.com/mouth-ulcers-the-figure/"
-    },
-    {
-      "id": "4909d92cfea7f5f8ee74",
-      "artist": "Dancing Plague",
-      "title": "Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced!",
-      "summary": "Falling in love can make a perfectly rational individual behave like somebody under electronic surveillance. Every telephone call acquires enormous significance, every silence becomes suspicious, and an innocent walk around… The post Portland’s Dancing Plague Shares Video for Romantic Synthpop Single “Heart So Close” — New Album “Endlessness” Announced! appeared first on Post-Punk.com .",
-      "date": "2026-12-03T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "post-punk.com",
-      "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/"
     }
   ],
   "news": [
+    {
+      "id": "c45be3c8e062e9d397fc",
+      "artist": "Ductape",
+      "title": "Ductape – Faded Flowers (Digital/CD/Vinyl Album – Swiss Dark Nights)",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/Ductape.jpg\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Ductape – \"Faded Flowers\" album cover\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/Ductape.jpg 1200w, https://www.side-line.com/wp-content/uploa",
+      "date": "2026-12-30T00:00:00+00:00",
+      "category": "Release",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/ductape-faded-flowers-review/"
+    },
+    {
+      "id": "583c9eaac7289535e1fb",
+      "artist": "Darkways",
+      "title": "Darkways release official video for ‘Espectral’, third single from ‘Resilience’",
+      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Darkways band photo, two members photographed in profile\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/darkways-band-photo.webp 1200",
+      "date": "2026-12-29T00:00:00+00:00",
+      "category": "Video",
+      "publisher": "side-line.com",
+      "url": "https://www.side-line.com/darkways-espectral-single/"
+    },
     {
       "id": "95c915d47954b436bbee",
       "artist": "Black Doldrums",
@@ -185,31 +205,35 @@
       "category": "Release",
       "publisher": "side-line.com",
       "url": "https://www.side-line.com/kontravoid-sound-of-the-void-review/"
-    },
-    {
-      "id": "f2e21c070ae2d05189ba",
-      "artist": "Dancing Plague",
-      "title": "“Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy”",
-      "summary": "I found heaven in your smile I saw endless love in your eyes And it made me cry “Excess of sorrow laughs. Excess of joy weeps,” wrote William Blake in… The post “Excess of joy weeps” — Dancing Plague Drifts Through Silver Lake in Lovestruck Video for “Tears of Joy” appeared first on Post-Punk.com .",
-      "date": "2026-12-18T00:00:00+00:00",
-      "category": "Video",
-      "publisher": "post-punk.com",
-      "url": "https://post-punk.com/excess-of-joy-weeps-dancing-plague-drifts-through-silver-lake-in-lovestruck-video-for-tears-of-joy/"
-    },
-    {
-      "id": "dc9e192eb1edff5df5d0",
-      "artist": "Then Comes Silence",
-      "title": "Then Comes Silence top the Deutsche Alternative Charts with ‘Requiem Ballroom’, confirm European tour",
-      "summary": "<img width=\"1200\" height=\"1200\" src=\"https://www.side-line.com/wp-content/uploads/2026/12/then-comes-silence-requiem-ballroom.webp\" class=\"webfeedsFeaturedVisual wp-post-image wp-post-image\" alt=\"Then Comes Silence \"Requiem Ballroom\" album cover, Metropolis Records\" style=\"display: block; margin-bottom: 10px; clear: both; max-width: 100%;\" decoding=\"async\" srcset=\"https://www.side-line.com/wp-content/uploads/2026/12/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "category": "Tour / Live",
-      "publisher": "side-line.com",
-      "url": "https://www.side-line.com/then-comes-silence-requiem-ballroom-dac-tour/"
     }
   ],
   "chart_highlights": [
     {
       "position": 1,
+      "artist": "The Technical Lovers",
+      "title": "Crash Out",
+      "genre": "Industrial",
+      "release": "2026-12-30",
+      "url": "https://www.side-line.com/the-technical-lovers-crash-out/"
+    },
+    {
+      "position": 2,
+      "artist": "Angels In Shade",
+      "title": "Disorder",
+      "genre": "Darkwave / Synthpop",
+      "release": "2026-12-29",
+      "url": "https://angelsinshade.bandcamp.com/track/disorder"
+    },
+    {
+      "position": 3,
+      "artist": "Nilo Cosmo",
+      "title": "Still You",
+      "genre": "Industrial",
+      "release": "2026-12-04",
+      "url": "https://chaindlk.com/news/releases/nilo-cosmo-shares-the-video-for-still-you-an-electropop-single-about-absence/"
+    },
+    {
+      "position": 4,
       "artist": "Sorry We Weren't Here Before",
       "title": "t Here Before release 'To The Ground",
       "genre": "Gothic Rock",
@@ -217,36 +241,12 @@
       "url": "https://agogerecords.bandcamp.com/track/to-the-ground"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Electrobirds",
       "title": "Will It Rain?",
       "genre": "Post-Punk",
       "release": "2026-12-22",
       "url": "https://electrobirds.bandcamp.com/track/--35"
-    },
-    {
-      "position": 3,
-      "artist": "Vioflesh",
-      "title": "Abyss",
-      "genre": "Coldwave",
-      "release": "2026-12-18",
-      "url": "https://vioflesh.bandcamp.com/"
-    },
-    {
-      "position": 4,
-      "artist": "ÆN",
-      "title": "Theatre of Lies",
-      "genre": "Post-Punk",
-      "release": "2026-12-11",
-      "url": "https://aen-band.bandcamp.com/track/theatre-of-lies"
-    },
-    {
-      "position": 5,
-      "artist": "Zanpanzar",
-      "title": "Draculean Mysteries",
-      "genre": "Gothic Rock",
-      "release": "2026-12-08",
-      "url": "https://zanpanzar.bandcamp.com/album/draculean-mysteries"
     }
   ],
   "editorial_note": "Video-Einträge verlinken auf die jeweilige redaktionelle Meldung; sie sind keine eingebetteten YouTube-Player."
